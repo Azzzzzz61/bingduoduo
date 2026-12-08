@@ -1,0 +1,920 @@
+[
+  {
+    "code": "000002",
+    "company": "万科A",
+    "year": 2021,
+    "title": "2021年年度报告",
+    "announcement_id": "1212750450",
+    "disclosure_date": "2022-03-31",
+    "url": "https://static.cninfo.com.cn/finalpage/2022-03-31/1212750450.PDF",
+    "pages": 322,
+    "sha256": "442f1f49615919ca12698ea41bd2ad1f372b776e06625c03ba95294995ff516d",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "（六）未来发展展望",
+        "first": 30,
+        "last": 32
+      },
+      {
+        "kind": "project_table",
+        "title": "境内主要项目2021 年开发情况和2022 年开发计划",
+        "first": 33,
+        "last": 70
+      }
+    ],
+    "chunks": 47
+  },
+  {
+    "code": "000002",
+    "company": "万科A",
+    "year": 2022,
+    "title": "2022年年度报告",
+    "announcement_id": "1216273938",
+    "disclosure_date": "2023-03-31",
+    "url": "https://static.cninfo.com.cn/finalpage/2023-03-31/1216273938.PDF",
+    "pages": 310,
+    "sha256": "f07519762f9176f9e69b92a9e52ca42f5b9e71e71f285bac95585c5d6f82ae71",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "（六）未来发展展望",
+        "first": 27,
+        "last": 28
+      },
+      {
+        "kind": "project_table",
+        "title": "境内主要项目2022 年开发情况和2023 年开发计划",
+        "first": 29,
+        "last": 63
+      }
+    ],
+    "chunks": 43
+  },
+  {
+    "code": "000002",
+    "company": "万科A",
+    "year": 2023,
+    "title": "2023年年度报告",
+    "announcement_id": "1219487237",
+    "disclosure_date": "2024-03-29",
+    "url": "https://static.cninfo.com.cn/finalpage/2024-03-29/1219487237.PDF",
+    "pages": 324,
+    "sha256": "511a089558610e86605841f39b98f67993bd444c1e23018a204e704706882d0d",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "（六）未来发展展望",
+        "first": 30,
+        "last": 30
+      },
+      {
+        "kind": "project_table",
+        "title": "境内主要项目2023 年开发情况和2024 年开发计划",
+        "first": 31,
+        "last": 62
+      }
+    ],
+    "chunks": 41
+  },
+  {
+    "code": "000002",
+    "company": "万科A",
+    "year": 2024,
+    "title": "2024年年度报告",
+    "announcement_id": "1222974139",
+    "disclosure_date": "2025-04-01",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-04-01/1222974139.PDF",
+    "pages": 327,
+    "sha256": "734370d32036c1a18716e42f2e96c0f6ffd8a48c1fe115ecda945a09eb416ac0",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "（七）未来发展展望",
+        "first": 36,
+        "last": 37
+      },
+      {
+        "kind": "project_table",
+        "title": "境内主要项目2024 年开发情况和2025 年开发计划",
+        "first": 38,
+        "last": 64
+      }
+    ],
+    "chunks": 29
+  },
+  {
+    "code": "000002",
+    "company": "万科A",
+    "year": 2025,
+    "title": "2025年年度报告",
+    "announcement_id": "1225067794",
+    "disclosure_date": "2026-04-01",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-04-01/1225067794.PDF",
+    "pages": 298,
+    "sha256": "b2befc9da2a9e09c798702c351e6af65a4b148e32baa07737b941edc2caf1eba",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "（七）未来发展展望",
+        "first": 34,
+        "last": 35
+      },
+      {
+        "kind": "project_table",
+        "title": "境内主要项目2025 年开发情况和2026 年开发计划",
+        "first": 36,
+        "last": 59
+      }
+    ],
+    "chunks": 27
+  },
+  {
+    "code": "001979",
+    "company": "招商蛇口",
+    "year": 2021,
+    "title": "2021年年度报告",
+    "announcement_id": "1212634443",
+    "disclosure_date": "2022-03-22",
+    "url": "https://static.cninfo.com.cn/finalpage/2022-03-22/1212634443.PDF",
+    "pages": 342,
+    "sha256": "97f3ed6215c7dc1e53e0b5bba604b7c4b966acaa7485540ed26a134d4629520e",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 76,
+        "last": 76
+      },
+      {
+        "kind": "plan",
+        "title": "（三）2022 年度经营计划",
+        "first": 76,
+        "last": 76
+      },
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 77,
+        "last": 77
+      }
+    ],
+    "chunks": 3
+  },
+  {
+    "code": "001979",
+    "company": "招商蛇口",
+    "year": 2022,
+    "title": "2022年年度报告",
+    "announcement_id": "1216166724",
+    "disclosure_date": "2023-03-21",
+    "url": "https://static.cninfo.com.cn/finalpage/2023-03-21/1216166724.PDF",
+    "pages": 319,
+    "sha256": "6a30e0cfae5fbfb0eb8b42e8b96c497f957b0b3e89d643ec84cdf09781adf985",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 57,
+        "last": 57
+      },
+      {
+        "kind": "plan",
+        "title": "（二）2023 年度经营计划",
+        "first": 57,
+        "last": 57
+      }
+    ],
+    "chunks": 2
+  },
+  {
+    "code": "001979",
+    "company": "招商蛇口",
+    "year": 2023,
+    "title": "2023年年度报告",
+    "announcement_id": "1219330022",
+    "disclosure_date": "2024-03-19",
+    "url": "https://static.cninfo.com.cn/finalpage/2024-03-19/1219330022.PDF",
+    "pages": 333,
+    "sha256": "34ca4f552e25b1b356f09a6721e364bd765440ff06a90be5884ee6112f999a84",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 52,
+        "last": 53
+      },
+      {
+        "kind": "plan",
+        "title": "（三）公司2024 年经营计划",
+        "first": 53,
+        "last": 53
+      }
+    ],
+    "chunks": 3
+  },
+  {
+    "code": "001979",
+    "company": "招商蛇口",
+    "year": 2024,
+    "title": "2024年年度报告",
+    "announcement_id": "1222823028",
+    "disclosure_date": "2025-03-18",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-03-18/1222823028.PDF",
+    "pages": 321,
+    "sha256": "6ce3cd63db0b87fe5b95ac712d0bc667a2be9a969e08eeb39e08ceeebd5a3c25",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 47,
+        "last": 47
+      },
+      {
+        "kind": "plan",
+        "title": "（三）2025 年重点工作计划",
+        "first": 47,
+        "last": 48
+      }
+    ],
+    "chunks": 3
+  },
+  {
+    "code": "001979",
+    "company": "招商蛇口",
+    "year": 2025,
+    "title": "2025年年度报告",
+    "announcement_id": "1225012651",
+    "disclosure_date": "2026-03-17",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-03-17/1225012651.PDF",
+    "pages": 340,
+    "sha256": "1ebfc806faa5b9436bb0eaba6dcffc9d99e0fedc577bbb36c14fc0bcf66a2085",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 58,
+        "last": 58
+      },
+      {
+        "kind": "plan",
+        "title": "（三）2026 年工作计划",
+        "first": 58,
+        "last": 58
+      }
+    ],
+    "chunks": 3
+  },
+  {
+    "code": "002244",
+    "company": "滨江集团",
+    "year": 2021,
+    "title": "2021年年度报告",
+    "announcement_id": "1213249284",
+    "disclosure_date": "2022-04-30",
+    "url": "https://static.cninfo.com.cn/finalpage/2022-04-30/1213249284.PDF",
+    "pages": 258,
+    "sha256": "f70f4f375cc6747c65c83863ac2e65fa4a9a3b56f363d63a9af9e40ee0fcb4af",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "发展战略和未来一年经营计划",
+        "first": 25,
+        "last": 25
+      },
+      {
+        "kind": "plan",
+        "title": "二、未来一年经营计划",
+        "first": 25,
+        "last": 25
+      },
+      {
+        "kind": "project_table",
+        "title": "（二）2022年主要计划竣工交付项目",
+        "first": 25,
+        "last": 26
+      },
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 44,
+        "last": 45
+      }
+    ],
+    "chunks": 6
+  },
+  {
+    "code": "002244",
+    "company": "滨江集团",
+    "year": 2022,
+    "title": "2022年年度报告（更新前）",
+    "announcement_id": "1216684787",
+    "disclosure_date": "2023-04-29",
+    "url": "https://static.cninfo.com.cn/finalpage/2023-04-29/1216684787.PDF",
+    "pages": 248,
+    "sha256": "22ee387482b7bc90395026eac9d22f811e618b5de42bc060861c0b100be75753",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "发展战略和未来一年经营计划",
+        "first": 22,
+        "last": 22
+      },
+      {
+        "kind": "plan",
+        "title": "（二）经营计划",
+        "first": 22,
+        "last": 22
+      },
+      {
+        "kind": "project_table",
+        "title": "（三）2023 年主要计划竣工交付项目",
+        "first": 22,
+        "last": 23
+      },
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 36,
+        "last": 37
+      }
+    ],
+    "chunks": 6
+  },
+  {
+    "code": "002244",
+    "company": "滨江集团",
+    "year": 2022,
+    "title": "杭州滨江房产集团股份有限公司2022年年度报告（更新后)",
+    "announcement_id": "1217376050",
+    "disclosure_date": "2023-07-25",
+    "url": "https://static.cninfo.com.cn/finalpage/2023-07-25/1217376050.PDF",
+    "pages": 248,
+    "sha256": "d4d8c39094ca373964bbf40a6ba7bb11bff025952580fae8c89052a8d8f43cb2",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "发展战略和未来一年经营计划",
+        "first": 22,
+        "last": 22
+      },
+      {
+        "kind": "plan",
+        "title": "（二）经营计划",
+        "first": 22,
+        "last": 22
+      },
+      {
+        "kind": "project_table",
+        "title": "（三）2023 年主要计划竣工交付项目",
+        "first": 22,
+        "last": 23
+      },
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 36,
+        "last": 37
+      }
+    ],
+    "chunks": 6
+  },
+  {
+    "code": "002244",
+    "company": "滨江集团",
+    "year": 2023,
+    "title": "2023年年度报告",
+    "announcement_id": "1219860111",
+    "disclosure_date": "2024-04-27",
+    "url": "https://static.cninfo.com.cn/finalpage/2024-04-27/1219860111.PDF",
+    "pages": 252,
+    "sha256": "102dd4a862919dc1dec9061294d0e291548725dab73c009d4eefa7c5a3380f14",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "发展战略和未来一年经营计划",
+        "first": 23,
+        "last": 23
+      },
+      {
+        "kind": "plan",
+        "title": "（二）经营计划",
+        "first": 23,
+        "last": 23
+      },
+      {
+        "kind": "project_table",
+        "title": "（三）2024 年主要计划竣工交付项目",
+        "first": 23,
+        "last": 24
+      },
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 35,
+        "last": 37
+      }
+    ],
+    "chunks": 7
+  },
+  {
+    "code": "002244",
+    "company": "滨江集团",
+    "year": 2024,
+    "title": "2024年年度报告",
+    "announcement_id": "1223305625",
+    "disclosure_date": "2025-04-26",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-04-26/1223305625.PDF",
+    "pages": 247,
+    "sha256": "1ec224a752c40ec9082a6e93e56c8bf858441ffab0b759bfc015bbbfd51d4c8e",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "发展战略和未来一年经营计划",
+        "first": 22,
+        "last": 22
+      },
+      {
+        "kind": "plan",
+        "title": "（二）经营计划",
+        "first": 22,
+        "last": 22
+      },
+      {
+        "kind": "project_table",
+        "title": "（三）2025 年主要计划竣工交付项目",
+        "first": 22,
+        "last": 23
+      },
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 35,
+        "last": 36
+      }
+    ],
+    "chunks": 6
+  },
+  {
+    "code": "002244",
+    "company": "滨江集团",
+    "year": 2025,
+    "title": "2025年年度报告",
+    "announcement_id": "1225163873",
+    "disclosure_date": "2026-04-24",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-04-24/1225163873.PDF",
+    "pages": 231,
+    "sha256": "b7a308a4d84ef247b1ec983335b4b736f15cd41c485b7fe2a3aeb2c72b5b4d99",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "发展战略和未来一年经营计划",
+        "first": 20,
+        "last": 20
+      },
+      {
+        "kind": "plan",
+        "title": "（二）经营计划",
+        "first": 20,
+        "last": 20
+      },
+      {
+        "kind": "project_table",
+        "title": "（三）2026 年主要计划竣工交付项目",
+        "first": 20,
+        "last": 21
+      },
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 33,
+        "last": 34
+      }
+    ],
+    "chunks": 6
+  },
+  {
+    "code": "600048",
+    "company": "保利发展",
+    "year": 2021,
+    "title": "保利发展控股集团股份有限公司2021年年度报告",
+    "announcement_id": "1212964021",
+    "disclosure_date": "2022-04-19",
+    "url": "https://static.cninfo.com.cn/finalpage/2022-04-19/1212964021.PDF",
+    "pages": 410,
+    "sha256": "bda9be18e45ee027492a061e1600e6e4fc072c8691251d04246aec53baf81a0d",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "五、公司关于公司未来发展的讨论与分析",
+        "first": 47,
+        "last": 47
+      },
+      {
+        "kind": "plan",
+        "title": "(三)经营计划",
+        "first": 47,
+        "last": 47
+      },
+      {
+        "kind": "outlook",
+        "title": "五、公司关于公司未来发展的讨论与分析",
+        "first": 47,
+        "last": 48
+      }
+    ],
+    "chunks": 4
+  },
+  {
+    "code": "600048",
+    "company": "保利发展",
+    "year": 2022,
+    "title": "保利发展控股集团股份有限公司2022年年度报告",
+    "announcement_id": "1216282876",
+    "disclosure_date": "2023-03-31",
+    "url": "https://static.cninfo.com.cn/finalpage/2023-03-31/1216282876.PDF",
+    "pages": 370,
+    "sha256": "17fe5dc32e6e4a684b2a771eded096b492975720214b36ba7f188be72c5449b4",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 57,
+        "last": 57
+      },
+      {
+        "kind": "plan",
+        "title": "(三)经营计划",
+        "first": 58,
+        "last": 58
+      },
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 58,
+        "last": 58
+      }
+    ],
+    "chunks": 3
+  },
+  {
+    "code": "600048",
+    "company": "保利发展",
+    "year": 2023,
+    "title": "保利发展控股集团股份有限公司2023年年度报告",
+    "announcement_id": "1219740785",
+    "disclosure_date": "2024-04-23",
+    "url": "https://static.cninfo.com.cn/finalpage/2024-04-23/1219740785.PDF",
+    "pages": 331,
+    "sha256": "d106465e50d2a96c7d93a486f183ce8d91f50a3da42e168abc2633f6acbc726f",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 40,
+        "last": 40
+      },
+      {
+        "kind": "plan",
+        "title": "(三)经营计划",
+        "first": 40,
+        "last": 40
+      },
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 40,
+        "last": 40
+      }
+    ],
+    "chunks": 3
+  },
+  {
+    "code": "600048",
+    "company": "保利发展",
+    "year": 2024,
+    "title": "保利发展控股集团股份有限公司2024年年度报告",
+    "announcement_id": "1223382905",
+    "disclosure_date": "2025-04-29",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-04-29/1223382905.PDF",
+    "pages": 360,
+    "sha256": "59f0076b1b450a4a5fe3f2fdcaaa875fee20c8b80fa1701568f592a95e5263aa",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 55,
+        "last": 55
+      },
+      {
+        "kind": "plan",
+        "title": "(三)经营计划",
+        "first": 55,
+        "last": 55
+      },
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 55,
+        "last": 55
+      }
+    ],
+    "chunks": 3
+  },
+  {
+    "code": "600048",
+    "company": "保利发展",
+    "year": 2025,
+    "title": "保利发展控股集团股份有限公司2025年年度报告",
+    "announcement_id": "1225123569",
+    "disclosure_date": "2026-04-18",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-04-18/1225123569.PDF",
+    "pages": 349,
+    "sha256": "830b11815f1d493465a8913335c5937b06d6221797a59e9256db00a4746c59c8",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 46,
+        "last": 46
+      },
+      {
+        "kind": "plan",
+        "title": "(三)经营计划",
+        "first": 46,
+        "last": 46
+      },
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 46,
+        "last": 46
+      }
+    ],
+    "chunks": 3
+  },
+  {
+    "code": "601155",
+    "company": "新城控股",
+    "year": 2021,
+    "title": "新城控股2021年年度报告",
+    "announcement_id": "1212753271",
+    "disclosure_date": "2022-03-31",
+    "url": "https://static.cninfo.com.cn/finalpage/2022-03-31/1212753271.PDF",
+    "pages": 338,
+    "sha256": "5ad71a00ea660d8cc1a9fea277b227ad7925ad0e18a1041e137c395f62c1a8a4",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 40,
+        "last": 41
+      },
+      {
+        "kind": "plan",
+        "title": "(三)经营计划",
+        "first": 41,
+        "last": 42
+      },
+      {
+        "kind": "project_table",
+        "title": "2022 年公司计划开工项目一览表",
+        "first": 42,
+        "last": 45
+      },
+      {
+        "kind": "project_table",
+        "title": "2022 年公司计划竣工项目一览表",
+        "first": 45,
+        "last": 49
+      },
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 49,
+        "last": 50
+      }
+    ],
+    "chunks": 28
+  },
+  {
+    "code": "601155",
+    "company": "新城控股",
+    "year": 2022,
+    "title": "新城控股2022年年度报告",
+    "announcement_id": "1216298501",
+    "disclosure_date": "2023-04-01",
+    "url": "https://static.cninfo.com.cn/finalpage/2023-04-01/1216298501.PDF",
+    "pages": 344,
+    "sha256": "64e90decb16686204f9be707e97c03226d5de42ec1cf7e64ed86cf8c1606d4af",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 54,
+        "last": 55
+      },
+      {
+        "kind": "plan",
+        "title": "(三)经营计划",
+        "first": 55,
+        "last": 56
+      },
+      {
+        "kind": "project_table",
+        "title": "2023 年公司计划开工项目一览表",
+        "first": 57,
+        "last": 59
+      },
+      {
+        "kind": "project_table",
+        "title": "2023 年公司计划竣工项目一览表",
+        "first": 60,
+        "last": 66
+      },
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 67,
+        "last": 67
+      }
+    ],
+    "chunks": 25
+  },
+  {
+    "code": "601155",
+    "company": "新城控股",
+    "year": 2023,
+    "title": "新城控股2023年年度报告",
+    "announcement_id": "1219446608",
+    "disclosure_date": "2024-03-29",
+    "url": "https://static.cninfo.com.cn/finalpage/2024-03-29/1219446608.PDF",
+    "pages": 342,
+    "sha256": "5c1a27b0fee34a0c3bde121d9fc29d8b15144ade96e14713f8b673f9ce492951",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 41,
+        "last": 42
+      },
+      {
+        "kind": "plan",
+        "title": "(三)经营计划",
+        "first": 42,
+        "last": 43
+      },
+      {
+        "kind": "project_table",
+        "title": "2024 年公司计划开工项目一览表",
+        "first": 44,
+        "last": 45
+      },
+      {
+        "kind": "project_table",
+        "title": "2024 年公司计划竣工项目一览表",
+        "first": 45,
+        "last": 51
+      },
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 52,
+        "last": 52
+      }
+    ],
+    "chunks": 20
+  },
+  {
+    "code": "601155",
+    "company": "新城控股",
+    "year": 2024,
+    "title": "新城控股2024年年度报告",
+    "announcement_id": "1222941295",
+    "disclosure_date": "2025-03-29",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-03-29/1222941295.PDF",
+    "pages": 294,
+    "sha256": "dae3b83bd03b3854fc1b3e2dec50aa391c6a9a3912d93b5d09bec4b2324abbee",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 36,
+        "last": 38
+      },
+      {
+        "kind": "plan",
+        "title": "(三)经营计划",
+        "first": 38,
+        "last": 38
+      },
+      {
+        "kind": "project_table",
+        "title": "2025 年公司计划开工项目一览表",
+        "first": 39,
+        "last": 39
+      },
+      {
+        "kind": "project_table",
+        "title": "2025 年公司计划竣工项目一览表",
+        "first": 39,
+        "last": 41
+      },
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 41,
+        "last": 42
+      }
+    ],
+    "chunks": 13
+  },
+  {
+    "code": "601155",
+    "company": "新城控股",
+    "year": 2024,
+    "title": "新城控股2024年年度报告（更正版）",
+    "announcement_id": "1224697369",
+    "disclosure_date": "2025-10-01",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-10-01/1224697369.PDF",
+    "pages": 295,
+    "sha256": "fa726f4d429201555c153ab2f5e8a5a48d9c6724fb4493e26da0a38471701ce0",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 36,
+        "last": 38
+      },
+      {
+        "kind": "plan",
+        "title": "(三)经营计划",
+        "first": 38,
+        "last": 38
+      },
+      {
+        "kind": "project_table",
+        "title": "2025 年公司计划开工项目一览表",
+        "first": 39,
+        "last": 39
+      },
+      {
+        "kind": "project_table",
+        "title": "2025 年公司计划竣工项目一览表",
+        "first": 39,
+        "last": 41
+      },
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 41,
+        "last": 42
+      }
+    ],
+    "chunks": 13
+  },
+  {
+    "code": "601155",
+    "company": "新城控股",
+    "year": 2025,
+    "title": "新城控股2025年年度报告",
+    "announcement_id": "1225047506",
+    "disclosure_date": "2026-03-28",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-03-28/1225047506.PDF",
+    "pages": 267,
+    "sha256": "c5a357729e4843aeea62f4626bb21d5326098024fc956f0dd8f573b4ca6f8b1d",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 34,
+        "last": 36
+      },
+      {
+        "kind": "plan",
+        "title": "(三)经营计划",
+        "first": 36,
+        "last": 37
+      },
+      {
+        "kind": "project_table",
+        "title": "2026 年公司计划开工项目一览表",
+        "first": 37,
+        "last": 37
+      },
+      {
+        "kind": "project_table",
+        "title": "2026 年公司计划竣工项目一览表",
+        "first": 37,
+        "last": 38
+      },
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 38,
+        "last": 39
+      }
+    ],
+    "chunks": 13
+  }
+]

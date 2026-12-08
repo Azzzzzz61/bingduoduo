@@ -1,0 +1,303 @@
+{
+  "as_of": "2026-12-07",
+  "reports": [
+    {
+      "code": "000002",
+      "company": "万科A",
+      "year": 2021,
+      "title": "2021年年度报告",
+      "announcement_id": "1212750450",
+      "disclosure_date": "2022-03-31",
+      "url": "https://static.cninfo.com.cn/finalpage/2022-03-31/1212750450.PDF",
+      "pages": 322,
+      "sha256": "442f1f49615919ca12698ea41bd2ad1f372b776e06625c03ba95294995ff516d"
+    },
+    {
+      "code": "000002",
+      "company": "万科A",
+      "year": 2022,
+      "title": "2022年年度报告",
+      "announcement_id": "1216273938",
+      "disclosure_date": "2023-03-31",
+      "url": "https://static.cninfo.com.cn/finalpage/2023-03-31/1216273938.PDF",
+      "pages": 310,
+      "sha256": "f07519762f9176f9e69b92a9e52ca42f5b9e71e71f285bac95585c5d6f82ae71"
+    },
+    {
+      "code": "000002",
+      "company": "万科A",
+      "year": 2023,
+      "title": "2023年年度报告",
+      "announcement_id": "1219487237",
+      "disclosure_date": "2024-03-29",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-03-29/1219487237.PDF",
+      "pages": 324,
+      "sha256": "511a089558610e86605841f39b98f67993bd444c1e23018a204e704706882d0d"
+    },
+    {
+      "code": "000002",
+      "company": "万科A",
+      "year": 2024,
+      "title": "2024年年度报告",
+      "announcement_id": "1222974139",
+      "disclosure_date": "2025-04-01",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-01/1222974139.PDF",
+      "pages": 327,
+      "sha256": "734370d32036c1a18716e42f2e96c0f6ffd8a48c1fe115ecda945a09eb416ac0"
+    },
+    {
+      "code": "000002",
+      "company": "万科A",
+      "year": 2025,
+      "title": "2025年年度报告",
+      "announcement_id": "1225067794",
+      "disclosure_date": "2026-04-01",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-01/1225067794.PDF",
+      "pages": 298,
+      "sha256": "b2befc9da2a9e09c798702c351e6af65a4b148e32baa07737b941edc2caf1eba"
+    },
+    {
+      "code": "001979",
+      "company": "招商蛇口",
+      "year": 2021,
+      "title": "2021年年度报告",
+      "announcement_id": "1212634443",
+      "disclosure_date": "2022-03-22",
+      "url": "https://static.cninfo.com.cn/finalpage/2022-03-22/1212634443.PDF",
+      "pages": 342,
+      "sha256": "97f3ed6215c7dc1e53e0b5bba604b7c4b966acaa7485540ed26a134d4629520e"
+    },
+    {
+      "code": "001979",
+      "company": "招商蛇口",
+      "year": 2022,
+      "title": "2022年年度报告",
+      "announcement_id": "1216166724",
+      "disclosure_date": "2023-03-21",
+      "url": "https://static.cninfo.com.cn/finalpage/2023-03-21/1216166724.PDF",
+      "pages": 319,
+      "sha256": "6a30e0cfae5fbfb0eb8b42e8b96c497f957b0b3e89d643ec84cdf09781adf985"
+    },
+    {
+      "code": "001979",
+      "company": "招商蛇口",
+      "year": 2023,
+      "title": "2023年年度报告",
+      "announcement_id": "1219330022",
+      "disclosure_date": "2024-03-19",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-03-19/1219330022.PDF",
+      "pages": 333,
+      "sha256": "34ca4f552e25b1b356f09a6721e364bd765440ff06a90be5884ee6112f999a84"
+    },
+    {
+      "code": "001979",
+      "company": "招商蛇口",
+      "year": 2024,
+      "title": "2024年年度报告",
+      "announcement_id": "1222823028",
+      "disclosure_date": "2025-03-18",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-03-18/1222823028.PDF",
+      "pages": 321,
+      "sha256": "6ce3cd63db0b87fe5b95ac712d0bc667a2be9a969e08eeb39e08ceeebd5a3c25"
+    },
+    {
+      "code": "001979",
+      "company": "招商蛇口",
+      "year": 2025,
+      "title": "2025年年度报告",
+      "announcement_id": "1225012651",
+      "disclosure_date": "2026-03-17",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-17/1225012651.PDF",
+      "pages": 340,
+      "sha256": "1ebfc806faa5b9436bb0eaba6dcffc9d99e0fedc577bbb36c14fc0bcf66a2085"
+    },
+    {
+      "code": "002244",
+      "company": "滨江集团",
+      "year": 2021,
+      "title": "2021年年度报告",
+      "announcement_id": "1213249284",
+      "disclosure_date": "2022-04-30",
+      "url": "https://static.cninfo.com.cn/finalpage/2022-04-30/1213249284.PDF",
+      "pages": 258,
+      "sha256": "f70f4f375cc6747c65c83863ac2e65fa4a9a3b56f363d63a9af9e40ee0fcb4af"
+    },
+    {
+      "code": "002244",
+      "company": "滨江集团",
+      "year": 2022,
+      "title": "2022年年度报告（更新前）",
+      "announcement_id": "1216684787",
+      "disclosure_date": "2023-04-29",
+      "url": "https://static.cninfo.com.cn/finalpage/2023-04-29/1216684787.PDF",
+      "pages": 248,
+      "sha256": "22ee387482b7bc90395026eac9d22f811e618b5de42bc060861c0b100be75753"
+    },
+    {
+      "code": "002244",
+      "company": "滨江集团",
+      "year": 2022,
+      "title": "杭州滨江房产集团股份有限公司2022年年度报告（更新后)",
+      "announcement_id": "1217376050",
+      "disclosure_date": "2023-07-25",
+      "url": "https://static.cninfo.com.cn/finalpage/2023-07-25/1217376050.PDF",
+      "pages": 248,
+      "sha256": "d4d8c39094ca373964bbf40a6ba7bb11bff025952580fae8c89052a8d8f43cb2"
+    },
+    {
+      "code": "002244",
+      "company": "滨江集团",
+      "year": 2023,
+      "title": "2023年年度报告",
+      "announcement_id": "1219860111",
+      "disclosure_date": "2024-04-27",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-04-27/1219860111.PDF",
+      "pages": 252,
+      "sha256": "102dd4a862919dc1dec9061294d0e291548725dab73c009d4eefa7c5a3380f14"
+    },
+    {
+      "code": "002244",
+      "company": "滨江集团",
+      "year": 2024,
+      "title": "2024年年度报告",
+      "announcement_id": "1223305625",
+      "disclosure_date": "2025-04-26",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-26/1223305625.PDF",
+      "pages": 247,
+      "sha256": "1ec224a752c40ec9082a6e93e56c8bf858441ffab0b759bfc015bbbfd51d4c8e"
+    },
+    {
+      "code": "002244",
+      "company": "滨江集团",
+      "year": 2025,
+      "title": "2025年年度报告",
+      "announcement_id": "1225163873",
+      "disclosure_date": "2026-04-24",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-24/1225163873.PDF",
+      "pages": 231,
+      "sha256": "b7a308a4d84ef247b1ec983335b4b736f15cd41c485b7fe2a3aeb2c72b5b4d99"
+    },
+    {
+      "code": "600048",
+      "company": "保利发展",
+      "year": 2021,
+      "title": "保利发展控股集团股份有限公司2021年年度报告",
+      "announcement_id": "1212964021",
+      "disclosure_date": "2022-04-19",
+      "url": "https://static.cninfo.com.cn/finalpage/2022-04-19/1212964021.PDF",
+      "pages": 410,
+      "sha256": "bda9be18e45ee027492a061e1600e6e4fc072c8691251d04246aec53baf81a0d"
+    },
+    {
+      "code": "600048",
+      "company": "保利发展",
+      "year": 2022,
+      "title": "保利发展控股集团股份有限公司2022年年度报告",
+      "announcement_id": "1216282876",
+      "disclosure_date": "2023-03-31",
+      "url": "https://static.cninfo.com.cn/finalpage/2023-03-31/1216282876.PDF",
+      "pages": 370,
+      "sha256": "17fe5dc32e6e4a684b2a771eded096b492975720214b36ba7f188be72c5449b4"
+    },
+    {
+      "code": "600048",
+      "company": "保利发展",
+      "year": 2023,
+      "title": "保利发展控股集团股份有限公司2023年年度报告",
+      "announcement_id": "1219740785",
+      "disclosure_date": "2024-04-23",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-04-23/1219740785.PDF",
+      "pages": 331,
+      "sha256": "d106465e50d2a96c7d93a486f183ce8d91f50a3da42e168abc2633f6acbc726f"
+    },
+    {
+      "code": "600048",
+      "company": "保利发展",
+      "year": 2024,
+      "title": "保利发展控股集团股份有限公司2024年年度报告",
+      "announcement_id": "1223382905",
+      "disclosure_date": "2025-04-29",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-29/1223382905.PDF",
+      "pages": 360,
+      "sha256": "59f0076b1b450a4a5fe3f2fdcaaa875fee20c8b80fa1701568f592a95e5263aa"
+    },
+    {
+      "code": "600048",
+      "company": "保利发展",
+      "year": 2025,
+      "title": "保利发展控股集团股份有限公司2025年年度报告",
+      "announcement_id": "1225123569",
+      "disclosure_date": "2026-04-18",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-18/1225123569.PDF",
+      "pages": 349,
+      "sha256": "830b11815f1d493465a8913335c5937b06d6221797a59e9256db00a4746c59c8"
+    },
+    {
+      "code": "601155",
+      "company": "新城控股",
+      "year": 2021,
+      "title": "新城控股2021年年度报告",
+      "announcement_id": "1212753271",
+      "disclosure_date": "2022-03-31",
+      "url": "https://static.cninfo.com.cn/finalpage/2022-03-31/1212753271.PDF",
+      "pages": 338,
+      "sha256": "5ad71a00ea660d8cc1a9fea277b227ad7925ad0e18a1041e137c395f62c1a8a4"
+    },
+    {
+      "code": "601155",
+      "company": "新城控股",
+      "year": 2022,
+      "title": "新城控股2022年年度报告",
+      "announcement_id": "1216298501",
+      "disclosure_date": "2023-04-01",
+      "url": "https://static.cninfo.com.cn/finalpage/2023-04-01/1216298501.PDF",
+      "pages": 344,
+      "sha256": "64e90decb16686204f9be707e97c03226d5de42ec1cf7e64ed86cf8c1606d4af"
+    },
+    {
+      "code": "601155",
+      "company": "新城控股",
+      "year": 2023,
+      "title": "新城控股2023年年度报告",
+      "announcement_id": "1219446608",
+      "disclosure_date": "2024-03-29",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-03-29/1219446608.PDF",
+      "pages": 342,
+      "sha256": "5c1a27b0fee34a0c3bde121d9fc29d8b15144ade96e14713f8b673f9ce492951"
+    },
+    {
+      "code": "601155",
+      "company": "新城控股",
+      "year": 2024,
+      "title": "新城控股2024年年度报告",
+      "announcement_id": "1222941295",
+      "disclosure_date": "2025-03-29",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-03-29/1222941295.PDF",
+      "pages": 294,
+      "sha256": "dae3b83bd03b3854fc1b3e2dec50aa391c6a9a3912d93b5d09bec4b2324abbee"
+    },
+    {
+      "code": "601155",
+      "company": "新城控股",
+      "year": 2024,
+      "title": "新城控股2024年年度报告（更正版）",
+      "announcement_id": "1224697369",
+      "disclosure_date": "2025-10-01",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-10-01/1224697369.PDF",
+      "pages": 295,
+      "sha256": "fa726f4d429201555c153ab2f5e8a5a48d9c6724fb4493e26da0a38471701ce0"
+    },
+    {
+      "code": "601155",
+      "company": "新城控股",
+      "year": 2025,
+      "title": "新城控股2025年年度报告",
+      "announcement_id": "1225047506",
+      "disclosure_date": "2026-03-28",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-28/1225047506.PDF",
+      "pages": 267,
+      "sha256": "c5a357729e4843aeea62f4626bb21d5326098024fc956f0dd8f573b4ca6f8b1d"
+    }
+  ],
+  "query_errors": {}
+}
