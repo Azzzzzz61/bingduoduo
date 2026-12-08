@@ -1,30 +1,72 @@
-# A 股年报经营计划跨年追踪
+# 饼多多（Bingduoduo）—— A 股年报经营计划跨年追踪
 
-第一阶段覆盖房地产开发行业五家公司，报告期为 2021–2025 年。当前交付公开年报原件清单、经营展望及计划章节切片、一个带原文链接的验收页。万科两项计划用于检查采集质量。承诺分类、人工评测、因子和回测留到后续阶段。
+把上市公司每年年报里「画的饼」（经营计划）和下一年年报里「交的卷」（实际进展）拉到同一张台面上逐条对账，每一条结论都精确锚定公开年报 PDF 原文与页码。
 
-## 直接验收
+当前试点覆盖 **房地产开发行业 5 家公司**（万科A、保利发展、招商蛇口、新城控股、滨江集团）：
+- **27 份** 2021–2025 年公开年报原件（含修订版本，巨潮来源 + SHA-256 锁定）
+- **81 条** 2021–2025 历年经营计划清单
+- **40 条** 2024 执行年度逐项兑现对账与跨年目标变化分析
 
-用浏览器打开 [年报验收页](reports/年报验收.html)。展开万科的两条原句，点「本地 PDF」或「公开原件」。2023 年报 PDF 第 30 页对应年内开复工和竣工计划，2024 年报 PDF 第 20 页对应执行结果。两个复算完成率应为 95.4% 和 107.7%。展开下面的公司名可以检查其他年度。GitHub 文件预览如显示 HTML 源文，下载并用浏览器打开即可。
+---
 
-## 从干净环境复现
+## 快速上手（3 条命令）
 
-Python 3.9 或以上，在项目根目录运行以下命令（macOS / Linux）。安装依赖和首次下载需要网络，无需密钥。
+环境要求：Python 3.9+、Node.js 20+、`pnpm`。
 
 ```sh
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-export PYTHONPATH=src
-python -m promise_tracker.collect --locked
-python -m promise_tracker.sections
-python -m promise_tracker.preview
+# 1. 全量校验数据、PDF 哈希与所有原文引用
+make verify
+
+# 2. 导出最新数据并启动本地「饼多多」前端预览（浏览器打开 http://localhost:5173）
+make dev
+
+# 3. 执行完整生产构建（数据校验导出 + 前端类型检查与静态打包，产物在 web/dist/）
+make build
 ```
 
-`--locked` 按仓库中固定的公告 ID、PDF 地址和 SHA-256 重建本次样本。已有校验通过的文件直接复用。要重新查询公开公告目录，使用 `python -m promise_tracker.collect --refresh`。任一年度缺失或附件出错时，采集命令返回失败；查询所得的不完整清单保存在本地缓存，保留上一次成功清单。中断后可重跑。
+如果是首次在新机器上克隆仓库，请先安装依赖并按锁定清单下载年报原件：
 
-## 数据怎么读
+```sh
+python3 -m pip install -r requirements.txt
+make web-install
+make collect-locked
+make sections
+```
 
-- [来源清单](data/manifest/reports.json) 保存代码、报告年、公告标题、公告 ID、上海时区披露日期、PDF 地址、总页数和 SHA-256。以 [巨潮公告查询](https://www.cninfo.com.cn/new/commonUrl?location=relation&url=disclosure%2Flist%2Fnotice) 为来源。固定观察截止日和公司身份在 [试点配置](config/pilot.json)。此阶段使用日级披露日期，不推断盘中披露时刻。
-- [章节索引](data/processed/sections.json) 含每个公告版本的章节标题、类别和 PDF 物理页码区间。滨江集团 2022 年报及新城控股 2024 年报的不同版本均保留，后续按当时已披露的版本选取。
-- 本地的 `data/cache/pdf/<公告ID>.pdf` 是原件，`data/cache/sections/<公告ID>.json` 是完整的已选章节。每个片段限同一物理页，按原文行分块；每行存原文及四个坐标（PDF 点）。索引分为展望、具体经营计划和项目计划表，表格保留原始位置供下一阶段恢复表头与单元格关系。段落边界按真实正文标题识别，书签缺失时在正文查找。封面是 PDF 第 1 页，印刷页码可能不同。
-- 缓存保存在本地并由 Git 忽略。验收网页展示片段节选，完整切片由上面的命令生成。该批样本使用 PDF 原生文字层；新样本遇到扫描件或无法定位的章节会报告错误。当前记录说明已定位相关章节，全量逐条承诺的召回率和五类状态准确率尚待评测。
+---
+
+## 目录一览
+
+```text
+├── config/companies.json       # 公司与行业配置
+├── data/
+│   ├── manifest/reports.json   # 锁定的 27 份年报原件清单（URL + SHA-256）
+│   ├── curated/plans/          # 按公司拆分的 2021–2025 历年经营计划（5 份）
+│   ├── curated/ledgers/        # 按执行年份组织的年度对账账本（当前含 2024.json）
+│   ├── processed/sections.json # 年报展望/计划章节页码索引
+│   └── cache/                  # [Git 忽略] 本地 PDF 原件与切片缓存
+├── src/bingduoduo/             # Python 数据管道包（collect / sections / verify / build）
+├── tests/                      # Python 自动化测试（make test）
+├── web/                        # 「饼多多」Web 前端（Vite + React + TypeScript）
+├── docs/architecture.md        # 详细架构说明、状态口径与扩充指南
+├── AGENTS.md                   # Antigravity 项目协作规范与数据零幻觉红线
+└── Makefile                    # 统一一键命令入口
+```
+
+---
+
+## 常用命令参考
+
+运行 `make help` 查看全部命令：
+
+| 命令 | 用途 |
+| :--- | :--- |
+| `make verify` | 全量 QA 质检：校验配置、27 份 PDF 哈希、81 条计划原句、40 条对账原句与万科完成率复算 |
+| `make test` | 运行 `tests/` 下的 Python 自动化单元测试 |
+| `make build-data` | 先跑全量校验，再生成前端数据包 `web/src/data/site-data.json` |
+| `make dev` | 刷新数据包并启动 Vite 本地开发服务器预览网页 |
+| `make build` | 校验数据 + TypeScript 严格检查 + Vite 纯静态打包（输出至 `web/dist/`，可直接部署至 Vercel / Cloudflare Pages / GitHub Pages） |
+| `make collect-locked` | 按 `data/manifest/reports.json` 复现或校验本地 PDF 缓存 |
+| `make sections` | 重新定位各份 PDF 中的未来发展展望与经营计划章节 |
+
+更详细的架构说明、六类状态判定口径以及如何扩充 2022/2023/2025 多年份或新行业，请参阅 [docs/architecture.md](docs/architecture.md)。

@@ -1,0 +1,85 @@
+/* 饼多多设计系统变量 —— 全量 OKLCH 色彩体系（专业财经审计风） */
+
+:root {
+  color-scheme: light;
+
+  /* 表面与中性墨色（纯白主审计画布 + 轻度青灰侧栏层） */
+  --bg: oklch(1 0 0);
+  --surface: oklch(0.974 0.004 175);
+  --surface-subtle: oklch(0.986 0.002 175);
+  --surface-hover: oklch(0.948 0.008 175);
+
+  --ink: oklch(0.205 0.014 180);
+  --ink-secondary: oklch(0.39 0.014 180);
+  --muted: oklch(0.49 0.012 180);
+
+  --border: oklch(0.895 0.007 175);
+  --border-strong: oklch(0.79 0.012 175);
+
+  /* 主品牌色（氧化铜青 170°）与强调色（朱砂锈红 32°） */
+  --primary: oklch(0.41 0.082 170);
+  --primary-hover: oklch(0.35 0.085 170);
+  --primary-soft: oklch(0.945 0.022 170);
+  --primary-ink: oklch(0.30 0.075 170);
+
+  --accent: oklch(0.54 0.165 32);
+  --accent-soft: oklch(0.95 0.032 32);
+
+  /* 六类审计判定语义色（条形图实体色 + 浅底标签色 + 高对比文字色） */
+  --status-reached-bar: oklch(0.56 0.14 155);
+  --status-reached-bg: oklch(0.945 0.032 155);
+  --status-reached-ink: oklch(0.31 0.095 155);
+
+  --status-partial-bar: oklch(0.72 0.145 78);
+  --status-partial-bg: oklch(0.955 0.042 82);
+  --status-partial-ink: oklch(0.36 0.095 66);
+
+  --status-missed-bar: oklch(0.56 0.195 27);
+  --status-missed-bg: oklch(0.945 0.036 27);
+  --status-missed-ink: oklch(0.36 0.145 27);
+
+  --status-directional-bar: oklch(0.60 0.08 248);
+  --status-directional-bg: oklch(0.945 0.022 248);
+  --status-directional-ink: oklch(0.34 0.072 248);
+
+  --status-unverified-bar: oklch(0.71 0.016 210);
+  --status-unverified-bg: oklch(0.945 0.006 210);
+  --status-unverified-ink: oklch(0.38 0.014 210);
+
+  --status-not-due-bar: oklch(0.66 0.085 212);
+  --status-not-due-bg: oklch(0.945 0.024 212);
+  --status-not-due-ink: oklch(0.33 0.078 212);
+
+  /* 字体与字号标尺（产品级紧凑清晰层级） */
+  --font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.8125rem;
+  --text-base: 0.875rem;
+  --text-md: 0.9375rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.5rem;
+
+  /* 圆角与层级 */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-pill: 999px;
+
+  --z-sticky: 20;
+  --z-header: 30;
+  --z-dialog: 50;
+
+  --transition-fast: 150ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

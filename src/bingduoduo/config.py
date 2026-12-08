@@ -1,0 +1,122 @@
+"""项目路径、配置加载与通用文件工具。"""
+
+from __future__ import annotations
+
+import hashlib
+import json
+import os
+import re
+from dataclasses import dataclass
+from pathlib import Path
+from tempfile import NamedTemporaryFile
+from typing import Any
+
+# 项目根目录：/Users/a1/Projects/饼
+ROOT = Path(__file__).resolve().parents[2]
+CONFIG_PATH = ROOT / "config/companies.json"
+CACHE_DIR = ROOT / "data/cache"
+PDF_CACHE_DIR = CACHE_DIR / "pdf"
+SECTIONS_CACHE_DIR = CACHE_DIR / "sections"
+CATALOG_CACHE_DIR = CACHE_DIR / "catalog"
+MANIFEST_PATH = ROOT / "data/manifest/reports.json"
+SECTIONS_INDEX_PATH = ROOT / "data/processed/sections.json"
+CURATED_PLANS_DIR = ROOT / "data/curated/plans"
+CURATED_LEDGERS_DIR = ROOT / "data/curated/ledgers"
+WEB_DATA_PATH = ROOT / "web/src/data/site-data.json"
+
+
+@dataclass(frozen=True)
+class CompanyConfig:
+    """单个追踪公司的配置元信息。"""
+
+    code: str
+    name: str
+    org_id: str
+    exchange: str
+    industry: str
+
+
+@dataclass(frozen=True)
+class ProjectConfig:
+    """项目整体采集范围与公司名录配置。"""
+
+    first_year: int
+    last_year: int
+    disclosures_until: str
+    companies: tuple[CompanyConfig, ...]
+
+    @property
+    def years(self) -> range:
+        return range(self.first_year, self.last_year + 1)
+
+    def by_code(self) -> dict[str, CompanyConfig]:
+        return {company.code: company for company in self.companies}
+
+
+def load_json(path: Path) -> Any:
+    """以 UTF-8 读取 JSON 文件。"""
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def save_text(path: Path, content: str) -> None:
+    """原子写入文本文件，避免中途写坏目标文件。"""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with NamedTemporaryFile(dir=path.parent, delete=False, mode="w", encoding="utf-8") as tmp:
+        tmp.write(content)
+        tmp_path = tmp.name
+    os.replace(tmp_path, path)
+
+
+def save_json(path: Path, data: Any) -> None:
+    """原子写入格式化 JSON 文件（保留中文字符）。"""
+    save_text(path, json.dumps(data, ensure_ascii=False, indent=2) + "\n")
+
+
+def compute_sha256(path: Path) -> str:
+    """分块计算文件 SHA-256 哈希。"""
+    hasher = hashlib.sha256()
+    with path.open("rb") as fh:
+        for block in iter(lambda: fh.read(1024 * 1024), b""):
+            hasher.update(block)
+    return hasher.hexdigest()
+
+
+def normalize_text(text: str) -> str:
+    """去除所有空白符（空格、换行、制表符），用于稳健比对 PDF 跨行原句。"""
+    return re.sub(r"\s+", "", text)
+
+
+def pdf_path_for(announcement_id: str) -> Path:
+    """根据巨潮公告 ID 返回本地 PDF 缓存路径。"""
+    return PDF_CACHE_DIR / f"{announcement_id}.pdf"
+
+
+def load_config(path: Path = CONFIG_PATH) -> ProjectConfig:
+    """加载 config/companies.json 为强类型配置对象。"""
+    raw = load_json(path)
+    companies = tuple(
+        CompanyConfig(
+            code=item["code"],
+            name=item["name"],
+            org_id=item["org_id"],
+            exchange=item["exchange"],
+            industry=item["industry"],
+        )
+        for item in raw["companies"]
+    )
+    return ProjectConfig(
+        first_year=int(raw["first_year"]),
+        last_year=int(raw["last_year"]),
+        disclosures_until=str(raw["disclosures_until"]),
+        companies=companies,
+    )
+
+
+def load_manifest(path: Path = MANIFEST_PATH) -> dict[str, Any]:
+    """读取年报原件清单（data/manifest/reports.json）。"""
+    return load_json(path)
+
+
+def load_sections_index(path: Path = SECTIONS_INDEX_PATH) -> list[dict[str, Any]]:
+    """读取年报章节切分索引（data/processed/sections.json）。"""
+    return load_json(path)

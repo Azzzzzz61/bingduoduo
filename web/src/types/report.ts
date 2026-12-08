@@ -1,0 +1,205 @@
+export type LedgerStatus =
+  | '达标'
+  | '部分兑现'
+  | '未达标'
+  | '方向性'
+  | '待核实'
+  | '未到期';
+
+export const STATUS_ORDER: readonly LedgerStatus[] = [
+  '达标',
+  '部分兑现',
+  '未达标',
+  '方向性',
+  '待核实',
+  '未到期',
+];
+
+export const RESOLVED_STATUSES: ReadonlySet<LedgerStatus> = new Set([
+  '达标',
+  '部分兑现',
+  '未达标',
+]);
+
+export interface StatusDefinition {
+  key: LedgerStatus;
+  label: string;
+  group: 'resolved' | 'qualitative' | 'pending';
+  short_desc: string;
+  description: string;
+}
+
+export interface ProjectTableRef {
+  title: string;
+  first_page: number;
+  last_page: number;
+}
+
+export interface ReportRef {
+  announcement_id: string;
+  year: number;
+  title: string;
+  disclosure_date: string;
+  url: string;
+  pages: number | null;
+}
+
+export interface CompanyReport extends ReportRef {
+  project_tables: ProjectTableRef[];
+}
+
+export interface LedgerItem {
+  id: string;
+  metric: string;
+  target: string;
+  actual: string;
+  status: LedgerStatus;
+  plan_page: number;
+  plan_quote: string;
+  result_page: number | null;
+  result_quote: string | null;
+}
+
+export interface TargetShift {
+  topic: string;
+  summary: string;
+  question: string;
+  before_page: number;
+  before_quote: string;
+  next_page: number;
+  next_quote: string;
+}
+
+export interface LedgerStats {
+  total: number;
+  resolved: number;
+  reached: number;
+  partial: number;
+  missed: number;
+  unverified: number;
+  directional: number;
+  not_due: number;
+  resolved_ratio: number;
+  directional_ratio: number;
+  status_counts: Record<LedgerStatus, number>;
+}
+
+export interface CompanyLedger {
+  execution_year: number;
+  plan_report_year: number;
+  result_report_year: number;
+  plan_report: ReportRef;
+  result_report: ReportRef;
+  score: { value: number; methodology: string; note?: string } | null;
+  stats: LedgerStats;
+  target_shift: TargetShift;
+  items: LedgerItem[];
+}
+
+export interface PlanEntry {
+  topic: string;
+  plan_summary: string;
+  source_page: number;
+  source_quote: string;
+}
+
+export interface PlanYearGroup {
+  report_year: number;
+  planning_year: number;
+  report: ReportRef;
+  project_tables: ProjectTableRef[];
+  items: PlanEntry[];
+}
+
+export interface CompanyRecord {
+  code: string;
+  name: string;
+  industry: string;
+  exchange: 'sse' | 'szse' | 'bse';
+  reports: CompanyReport[];
+  ledgers: CompanyLedger[];
+  plans_by_year: PlanYearGroup[];
+}
+
+export interface SiteData {
+  schema_version: string;
+  as_of: string;
+  report_year_range: [number, number];
+  industries: string[];
+  execution_years: number[];
+  status_definitions: StatusDefinition[];
+  summary: {
+    company_count: number;
+    report_count: number;
+    plan_count: number;
+    ledger_item_count: number;
+    status_counts: Record<LedgerStatus, number>;
+  };
+  companies: CompanyRecord[];
+}
+
+export const STATUS_META: Record<
+  LedgerStatus,
+  { label: string; shortLabel: string; tone: string }
+> = {
+  达标: { label: '达标', shortLabel: '达标', tone: 'reached' },
+  部分兑现: { label: '部分兑现', shortLabel: '部分', tone: 'partial' },
+  未达标: { label: '未达标', shortLabel: '未达标', tone: 'missed' },
+  方向性: { label: '方向性口号', shortLabel: '口号', tone: 'directional' },
+  待核实: { label: '待核实', shortLabel: '待核', tone: 'unverified' },
+  未到期: { label: '未到期', shortLabel: '未到期', tone: 'not-due' },
+};
+
+export function buildPdfPageUrl(url: string, page: number | null): string | null {
+  if (!url || !page) return null;
+  try {
+    const parsed = new URL(url);
+    if (parsed.protocol !== 'https:' && parsed.protocol !== 'http:') return null;
+    parsed.hash = `page=${encodeURIComponent(page)}`;
+    return parsed.toString();
+  } catch {
+    return null;
+  }
+}
+
+export function formatPercent(numerator: number, denominator: number): string {
+  if (!denominator) return '—';
+  const pct = (numerator / denominator) * 100;
+  const rounded = Math.round(pct * 10) / 10;
+  return `${Number.isInteger(rounded) ? rounded : rounded.toFixed(1)}%`;
+}
+
+/**
+ * 清理 PDF 抽取时产生的句中断行（如「完成年初计划的\n95.4%」），
+ * 同时保留真正的多段换行与财务明细表格的逐行排版。
+ */
+export function formatQuoteDisplay(raw: string): string {
+  const lines = raw.split('\n').map((l) => l.trim()).filter(Boolean);
+  if (lines.length <= 1) return raw.trim();
+
+  // 若包含大量短单元格行（典型财务附注/项目表），保留原始换行以便对照
+  const shortLines = lines.filter((l) => l.length <= 18).length;
+  if (lines.length >= 5 && shortLines / lines.length >= 0.6) {
+    return lines.join('\n');
+  }
+
+  const out: string[] = [];
+  for (const line of lines) {
+    if (out.length === 0) {
+      out.push(line);
+      continue;
+    }
+    const prev = out[out.length - 1];
+    const endsParagraph = /[。！？：；]$/.test(prev);
+    const startsNewSection =
+      /^(?:[一二三四五六七八九十]+[、.．]|[（(][一二三四五六七八九十0-9]+[）)]|\d+(?:[、．]|\.(?!\d)))/.test(
+        line
+      );
+    if (endsParagraph || startsNewSection) {
+      out.push(line);
+    } else {
+      out[out.length - 1] = `${prev}${line}`;
+    }
+  }
+  return out.join('\n');
+}

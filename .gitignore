@@ -1,4 +1,9 @@
 __pycache__/
+*.py[cod]
+*.egg-info/
 .venv/
+.pytest_cache/
 data/cache/
+web/node_modules/
+web/dist/
 .DS_Store
