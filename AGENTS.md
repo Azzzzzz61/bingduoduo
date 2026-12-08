@@ -25,7 +25,7 @@
 ## 3. 常用命令
 
 ```sh
-make verify      # 全量 QA 校验（配置、PDF SHA-256、81 条计划原句、40 条对账原句与万科基准复算）
+make verify      # 全量 QA 校验（配置、PDF SHA-256、81 条计划原句、180 条四年对账原句与万科基准复算）
 make test        # 运行 Python 单元测试
 make build-data  # 校验并导出 web/src/data/site-data.json
 make dev         # 导出最新数据并启动本地前端预览（http://localhost:5173）

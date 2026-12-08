@@ -18,6 +18,7 @@ export type CompanyTab = 'ledger' | 'plans' | 'reports';
 interface CompanyViewProps {
   company: CompanyRecord;
   executionYear: number;
+  onSelectYear: (year: number) => void;
   activeTab: CompanyTab;
   onTabChange: (tab: CompanyTab) => void;
   onBackOverview: () => void;
@@ -28,12 +29,17 @@ type StatusFilter = 'ALL' | 'RESOLVED' | LedgerStatus;
 export function CompanyView({
   company,
   executionYear,
+  onSelectYear,
   activeTab,
   onTabChange,
   onBackOverview,
 }: CompanyViewProps) {
   const ledger =
     company.ledgers.find((l) => l.execution_year === executionYear) ?? company.ledgers[0] ?? null;
+  const chronologicalLedgers = useMemo(
+    () => [...company.ledgers].sort((a, b) => a.execution_year - b.execution_year),
+    [company.ledgers]
+  );
 
   const [statusFilter, setStatusFilter] = useState<StatusFilter>('ALL');
   const [expandedIds, setExpandedIds] = useState<Set<string>>(() => new Set());
@@ -134,6 +140,41 @@ export function CompanyView({
           </div>
         )}
       </header>
+
+      {chronologicalLedgers.length > 1 && (
+        <section className="year-switcher-strip" aria-label="切换执行年度">
+          {chronologicalLedgers.map((entry) => {
+            const isSelected = ledger?.execution_year === entry.execution_year;
+            const s = entry.stats;
+            return (
+              <button
+                key={entry.execution_year}
+                type="button"
+                className={`year-tile${isSelected ? ' year-tile--active' : ''}`}
+                aria-pressed={isSelected}
+                onClick={() => onSelectYear(entry.execution_year)}
+              >
+                <div className="year-tile-top tabular">
+                  <span className="year-tile-year">{entry.execution_year} 执行年</span>
+                  <span className="year-tile-count">{s.total} 条</span>
+                </div>
+                <PromiseBar counts={s.status_counts} total={s.total} size="xs" />
+                <div className="year-tile-meta tabular">
+                  <span>达标 {s.reached}</span>
+                  <span>部分 {s.partial}</span>
+                  {s.missed > 0 ? (
+                    <span style={{ color: 'var(--status-missed-ink)', fontWeight: 600 }}>
+                      未达 {s.missed}
+                    </span>
+                  ) : (
+                    <span>口号 {s.directional}</span>
+                  )}
+                </div>
+              </button>
+            );
+          })}
+        </section>
+      )}
 
       {ledger && (
         <section className="audit-strip" aria-label="该公司承诺结构拆解">

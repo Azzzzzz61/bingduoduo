@@ -34,11 +34,16 @@ class SchemaAndDataTests(unittest.TestCase):
             total += len(data["plans"])
         self.assertEqual(total, 81)
 
-    def test_ledger_2024_is_valid(self) -> None:
-        ledger = load_json(CURATED_LEDGERS_DIR / "2024.json")
-        validate_ledger_file(ledger)
-        total = sum(len(c["items"]) for c in ledger["companies"])
-        self.assertEqual(total, 40)
+    def test_all_ledgers_are_valid(self) -> None:
+        ledger_files = sorted(CURATED_LEDGERS_DIR.glob("*.json"))
+        self.assertEqual([p.stem for p in ledger_files], ["2022", "2023", "2024", "2025"])
+        total = 0
+        for path in ledger_files:
+            ledger = load_json(path)
+            validate_ledger_file(ledger)
+            self.assertEqual(len(ledger["companies"]), 5)
+            total += sum(len(c["items"]) for c in ledger["companies"])
+        self.assertEqual(total, 180)
 
     def test_ledger_rejects_unknown_status(self) -> None:
         ledger = copy.deepcopy(load_json(CURATED_LEDGERS_DIR / "2024.json"))
@@ -84,10 +89,10 @@ class SchemaAndDataTests(unittest.TestCase):
         self.assertEqual(payload["summary"]["company_count"], 5)
         self.assertEqual(payload["summary"]["report_count"], 27)
         self.assertEqual(payload["summary"]["plan_count"], 81)
-        self.assertEqual(payload["summary"]["ledger_item_count"], 40)
-        self.assertEqual(payload["execution_years"], [2024])
+        self.assertEqual(payload["summary"]["ledger_item_count"], 180)
+        self.assertEqual(payload["execution_years"], [2025, 2024, 2023, 2022])
         for comp in payload["companies"]:
-            self.assertGreaterEqual(len(comp["ledgers"]), 1)
+            self.assertEqual(len(comp["ledgers"]), 4)
             self.assertGreaterEqual(len(comp["plans_by_year"]), 5)
 
     def test_full_pdf_verify_passes(self) -> None:

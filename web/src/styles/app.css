@@ -357,6 +357,123 @@ a:hover {
   max-width: 72ch;
 }
 
+.year-pill-group {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+/* 总览跨年趋势矩阵 */
+.trend-matrix-table {
+  min-width: 720px;
+}
+
+.trend-col-active {
+  background: var(--primary-soft);
+}
+
+.trend-cell {
+  padding: 8px 10px !important;
+  vertical-align: top;
+}
+
+.trend-cell-empty {
+  color: var(--muted);
+  text-align: center;
+}
+
+.trend-cell-btn {
+  width: 100%;
+  border: 1px solid transparent;
+  border-radius: var(--radius-md);
+  background: transparent;
+  padding: 6px 8px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  transition: background var(--transition-fast), border-color var(--transition-fast);
+}
+
+.trend-cell-btn:hover {
+  background: var(--bg);
+  border-color: var(--border-strong);
+}
+
+.trend-cell-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: var(--text-xs);
+  color: var(--ink-secondary);
+}
+
+.trend-cell-total {
+  color: var(--muted);
+}
+
+/* 单公司四年快速切换条 */
+.year-switcher-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.year-tile {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--bg);
+  padding: 10px 12px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  transition: border-color var(--transition-fast), background var(--transition-fast);
+}
+
+.year-tile:hover {
+  border-color: var(--border-strong);
+  background: var(--surface-subtle);
+}
+
+.year-tile--active {
+  border-color: var(--primary);
+  background: var(--primary-soft);
+}
+
+.year-tile-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.year-tile-year {
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.year-tile--active .year-tile-year {
+  color: var(--primary-ink);
+}
+
+.year-tile-count {
+  font-size: var(--text-xs);
+  color: var(--muted);
+}
+
+.year-tile-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: var(--text-xs);
+  color: var(--ink-secondary);
+  flex-wrap: wrap;
+}
+
 /* 承诺结构堆叠色条 */
 .promise-bar {
   width: 100%;
@@ -1278,6 +1395,10 @@ dialog.method-dialog::backdrop {
   }
 
   .status-metrics-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .year-switcher-strip {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 

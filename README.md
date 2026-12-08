@@ -5,7 +5,7 @@
 当前试点覆盖 **房地产开发行业 5 家公司**（万科A、保利发展、招商蛇口、新城控股、滨江集团）：
 - **27 份** 2021–2025 年公开年报原件（含修订版本，巨潮来源 + SHA-256 锁定）
 - **81 条** 2021–2025 历年经营计划清单
-- **40 条** 2024 执行年度逐项兑现对账与跨年目标变化分析
+- **180 条** 2022–2025 连续四个执行年度的逐项兑现对账与跨年目标变化分析
 
 ---
 
@@ -42,7 +42,7 @@ make sections
 ├── data/
 │   ├── manifest/reports.json   # 锁定的 27 份年报原件清单（URL + SHA-256）
 │   ├── curated/plans/          # 按公司拆分的 2021–2025 历年经营计划（5 份）
-│   ├── curated/ledgers/        # 按执行年份组织的年度对账账本（当前含 2024.json）
+│   ├── curated/ledgers/        # 按执行年份组织的年度对账账本（2022–2025 四年完整覆盖）
 │   ├── processed/sections.json # 年报展望/计划章节页码索引
 │   └── cache/                  # [Git 忽略] 本地 PDF 原件与切片缓存
 ├── src/bingduoduo/             # Python 数据管道包（collect / sections / verify / build）
@@ -61,7 +61,7 @@ make sections
 
 | 命令 | 用途 |
 | :--- | :--- |
-| `make verify` | 全量 QA 质检：校验配置、27 份 PDF 哈希、81 条计划原句、40 条对账原句与万科完成率复算 |
+| `make verify` | 全量 QA 质检：校验配置、27 份 PDF 哈希、81 条计划原句、180 条四年对账原句与万科完成率复算 |
 | `make test` | 运行 `tests/` 下的 Python 自动化单元测试 |
 | `make build-data` | 先跑全量校验，再生成前端数据包 `web/src/data/site-data.json` |
 | `make dev` | 刷新数据包并启动 Vite 本地开发服务器预览网页 |

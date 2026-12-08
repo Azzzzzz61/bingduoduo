@@ -222,9 +222,10 @@ export function App() {
         <main className="main-content" id="main">
           {route.view === 'company' && activeCompany ? (
             <CompanyView
-              key={activeCompany.code}
+              key={`${activeCompany.code}-${executionYear}`}
               company={activeCompany}
               executionYear={executionYear}
+              onSelectYear={setExecutionYear}
               activeTab={route.tab}
               onTabChange={(tab) =>
                 navigate({ view: 'company', code: activeCompany.code, tab })
@@ -238,10 +239,12 @@ export function App() {
               data={siteData}
               companies={industryCompanies}
               executionYear={executionYear}
+              onSelectYear={setExecutionYear}
               selectedIndustry={selectedIndustry}
-              onSelectCompany={(code) =>
-                navigate({ view: 'company', code, tab: 'ledger' })
-              }
+              onSelectCompany={(code, year) => {
+                if (year !== undefined) setExecutionYear(year);
+                navigate({ view: 'company', code, tab: 'ledger' });
+              }}
               onOpenMethod={() => setMethodOpen(true)}
             />
           )}
