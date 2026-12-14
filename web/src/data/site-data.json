@@ -1,4 +1,41 @@
 {
+  "markets": [
+    {
+      "id": "A股",
+      "label": "A股",
+      "status": "active",
+      "company_count": 5,
+      "industries": [
+        "房地产开发"
+      ]
+    },
+    {
+      "id": "港股",
+      "label": "港股",
+      "status": "planned",
+      "company_count": 0,
+      "industries": []
+    },
+    {
+      "id": "美股",
+      "label": "美股",
+      "status": "planned",
+      "company_count": 0,
+      "industries": []
+    },
+    {
+      "id": "日股",
+      "label": "日股",
+      "status": "planned",
+      "company_count": 0,
+      "industries": []
+    }
+  ],
+  "cap_tiers": [
+    "大盘",
+    "中盘",
+    "小盘"
+  ],
   "schema_version": "1.0",
   "as_of": "2026-12-07",
   "report_year_range": [
@@ -78,6 +115,8 @@
       "name": "万科A",
       "industry": "房地产开发",
       "exchange": "szse",
+      "market": "A股",
+      "cap_tier": "中盘",
       "reports": [
         {
           "announcement_id": "1225067794",
@@ -186,6 +225,8 @@
             "unverified": 5,
             "directional": 7,
             "not_due": 0,
+            "delivery_rate": 0.3333,
+            "quantified_rate": 0.5333,
             "resolved_ratio": 0.2,
             "directional_ratio": 0.4667,
             "status_counts": {
@@ -404,6 +445,8 @@
             "unverified": 2,
             "directional": 4,
             "not_due": 1,
+            "delivery_rate": 0.5,
+            "quantified_rate": 0.6,
             "resolved_ratio": 0.3,
             "directional_ratio": 0.4,
             "status_counts": {
@@ -567,6 +610,8 @@
             "unverified": 1,
             "directional": 8,
             "not_due": 0,
+            "delivery_rate": 0.5,
+            "quantified_rate": 0.4286,
             "resolved_ratio": 0.3571,
             "directional_ratio": 0.5714,
             "status_counts": {
@@ -774,6 +819,8 @@
             "unverified": 11,
             "directional": 2,
             "not_due": 2,
+            "delivery_rate": 0.5833,
+            "quantified_rate": 0.9048,
             "resolved_ratio": 0.2857,
             "directional_ratio": 0.0952,
             "status_counts": {
@@ -1316,6 +1363,8 @@
       "name": "保利发展",
       "industry": "房地产开发",
       "exchange": "sse",
+      "market": "A股",
+      "cap_tier": "大盘",
       "reports": [
         {
           "announcement_id": "1225123569",
@@ -1394,6 +1443,8 @@
             "unverified": 1,
             "directional": 0,
             "not_due": 0,
+            "delivery_rate": 0.5,
+            "quantified_rate": 1.0,
             "resolved_ratio": 0.6667,
             "directional_ratio": 0.0,
             "status_counts": {
@@ -1480,6 +1531,8 @@
             "unverified": 1,
             "directional": 0,
             "not_due": 0,
+            "delivery_rate": 0.5,
+            "quantified_rate": 1.0,
             "resolved_ratio": 0.6667,
             "directional_ratio": 0.0,
             "status_counts": {
@@ -1566,6 +1619,8 @@
             "unverified": 1,
             "directional": 0,
             "not_due": 0,
+            "delivery_rate": 0.5,
+            "quantified_rate": 1.0,
             "resolved_ratio": 0.6667,
             "directional_ratio": 0.0,
             "status_counts": {
@@ -1652,6 +1707,8 @@
             "unverified": 1,
             "directional": 0,
             "not_due": 0,
+            "delivery_rate": 0.5,
+            "quantified_rate": 1.0,
             "resolved_ratio": 0.6667,
             "directional_ratio": 0.0,
             "status_counts": {
@@ -1822,6 +1879,8 @@
       "name": "招商蛇口",
       "industry": "房地产开发",
       "exchange": "szse",
+      "market": "A股",
+      "cap_tier": "大盘",
       "reports": [
         {
           "announcement_id": "1225012651",
@@ -1900,6 +1959,8 @@
             "unverified": 1,
             "directional": 6,
             "not_due": 0,
+            "delivery_rate": null,
+            "quantified_rate": 0.1429,
             "resolved_ratio": 0.0,
             "directional_ratio": 0.8571,
             "status_counts": {
@@ -2030,6 +2091,8 @@
             "unverified": 1,
             "directional": 4,
             "not_due": 0,
+            "delivery_rate": null,
+            "quantified_rate": 0.2,
             "resolved_ratio": 0.0,
             "directional_ratio": 0.8,
             "status_counts": {
@@ -2138,6 +2201,8 @@
             "unverified": 2,
             "directional": 4,
             "not_due": 0,
+            "delivery_rate": 0.5,
+            "quantified_rate": 0.5556,
             "resolved_ratio": 0.3333,
             "directional_ratio": 0.4444,
             "status_counts": {
@@ -2290,6 +2355,8 @@
             "unverified": 0,
             "directional": 5,
             "not_due": 0,
+            "delivery_rate": 0.5,
+            "quantified_rate": 0.375,
             "resolved_ratio": 0.375,
             "directional_ratio": 0.625,
             "status_counts": {
@@ -2545,6 +2612,8 @@
       "name": "新城控股",
       "industry": "房地产开发",
       "exchange": "sse",
+      "market": "A股",
+      "cap_tier": "中盘",
       "reports": [
         {
           "announcement_id": "1225047506",
@@ -2698,6 +2767,8 @@
             "unverified": 2,
             "directional": 3,
             "not_due": 0,
+            "delivery_rate": 0.8,
+            "quantified_rate": 0.7,
             "resolved_ratio": 0.5,
             "directional_ratio": 0.3,
             "status_counts": {
@@ -2861,6 +2932,8 @@
             "unverified": 2,
             "directional": 1,
             "not_due": 0,
+            "delivery_rate": 0.75,
+            "quantified_rate": 0.9231,
             "resolved_ratio": 0.7692,
             "directional_ratio": 0.0769,
             "status_counts": {
@@ -3057,6 +3130,8 @@
             "unverified": 1,
             "directional": 3,
             "not_due": 0,
+            "delivery_rate": 0.7222,
+            "quantified_rate": 0.7692,
             "resolved_ratio": 0.6923,
             "directional_ratio": 0.2308,
             "status_counts": {
@@ -3253,6 +3328,8 @@
             "unverified": 1,
             "directional": 2,
             "not_due": 0,
+            "delivery_rate": 0.5,
+            "quantified_rate": 0.8333,
             "resolved_ratio": 0.75,
             "directional_ratio": 0.1667,
             "status_counts": {
@@ -3673,6 +3750,8 @@
       "name": "滨江集团",
       "industry": "房地产开发",
       "exchange": "szse",
+      "market": "A股",
+      "cap_tier": "中盘",
       "reports": [
         {
           "announcement_id": "1225163873",
@@ -3796,6 +3875,8 @@
             "unverified": 3,
             "directional": 1,
             "not_due": 0,
+            "delivery_rate": 1.0,
+            "quantified_rate": 0.875,
             "resolved_ratio": 0.5,
             "directional_ratio": 0.125,
             "status_counts": {
@@ -3937,6 +4018,8 @@
             "unverified": 4,
             "directional": 1,
             "not_due": 0,
+            "delivery_rate": 1.0,
+            "quantified_rate": 0.8889,
             "resolved_ratio": 0.4444,
             "directional_ratio": 0.1111,
             "status_counts": {
@@ -4089,6 +4172,8 @@
             "unverified": 0,
             "directional": 1,
             "not_due": 0,
+            "delivery_rate": 0.8571,
+            "quantified_rate": 0.875,
             "resolved_ratio": 0.875,
             "directional_ratio": 0.125,
             "status_counts": {
@@ -4230,6 +4315,8 @@
             "unverified": 2,
             "directional": 1,
             "not_due": 0,
+            "delivery_rate": 0.6667,
+            "quantified_rate": 0.8333,
             "resolved_ratio": 0.5,
             "directional_ratio": 0.1667,
             "status_counts": {

@@ -11,6 +11,8 @@ from pathlib import Path
 from tempfile import NamedTemporaryFile
 from typing import Any
 
+from .schemas import validate_companies_config
+
 # 项目根目录：/Users/a1/Projects/饼
 ROOT = Path(__file__).resolve().parents[2]
 CONFIG_PATH = ROOT / "config/companies.json"
@@ -34,6 +36,8 @@ class CompanyConfig:
     org_id: str
     exchange: str
     industry: str
+    market: str
+    cap_tier: str
 
 
 @dataclass(frozen=True)
@@ -94,6 +98,7 @@ def pdf_path_for(announcement_id: str) -> Path:
 def load_config(path: Path = CONFIG_PATH) -> ProjectConfig:
     """加载 config/companies.json 为强类型配置对象。"""
     raw = load_json(path)
+    validate_companies_config(raw)
     companies = tuple(
         CompanyConfig(
             code=item["code"],
@@ -101,6 +106,8 @@ def load_config(path: Path = CONFIG_PATH) -> ProjectConfig:
             org_id=item["org_id"],
             exchange=item["exchange"],
             industry=item["industry"],
+            market=item["market"],
+            cap_tier=item["cap_tier"],
         )
         for item in raw["companies"]
     )

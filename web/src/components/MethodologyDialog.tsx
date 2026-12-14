@@ -1,81 +1,146 @@
-import { useEffect, useRef } from 'react';
-import { StatusDefinition } from '../types/report';
+import { useState, useRef, useEffect } from 'react';
+import { Search, ChevronRight, X } from 'lucide-react';
+import { site, companyUrl, formulas } from '../model';
 import { StatusPill } from './PromiseBar';
 
-interface MethodologyDialogProps {
-  open: boolean;
-  onClose: () => void;
-  definitions: StatusDefinition[];
-  executionYear: number;
-}
-
-export function MethodologyDialog({
-  open,
-  onClose,
-  definitions,
-  executionYear,
-}: MethodologyDialogProps) {
-  const ref = useRef<HTMLDialogElement>(null);
-
-  useEffect(() => {
-    const dialog = ref.current;
-    if (!dialog) return;
-    if (open && !dialog.open) {
-      dialog.showModal();
-    } else if (!open && dialog.open) {
-      dialog.close();
-    }
-  }, [open]);
-
+function Spotlight({ close }: { close: () => void }) {
+  const [query, setQuery] = useState('');
+  const q = query.trim().toLowerCase();
+  const matches = (fields: string[]) => fields.some((s) => s.toLowerCase().includes(q));
+  const companies = site.companies.filter((c) => matches([c.code, c.name, c.market, c.industry]));
+  const hits = q
+    ? site.companies.flatMap((c) =>
+        c.ledgers.flatMap((l) =>
+          l.items
+            .filter((i) =>
+              matches([i.metric, i.target, i.actual, i.plan_quote, i.result_quote ?? '']),
+            )
+            .map((i) => ({ c, i, year: l.execution_year })),
+        ),
+      )
+    : [];
   return (
-    <dialog
-      ref={ref}
-      className="method-dialog"
-      aria-labelledby="method-dialog-title"
-      onCancel={(e) => {
-        e.preventDefault();
-        onClose();
-      }}
-      onClick={(e) => {
-        if (e.target === ref.current) onClose();
-      }}
-    >
-      <div className="dialog-header">
-        <h2 id="method-dialog-title">判定口径与溯源规则</h2>
-        <button
-          type="button"
-          className="dialog-close"
-          aria-label="关闭判定口径说明"
-          onClick={onClose}
-        >
-          ×
+    <>
+      <div className="flex">
+        <Search />
+        <input
+          autoFocus
+          className="grow"
+          placeholder="搜索公司、代码、行业或经营目标"
+          value={query}
+          aria-label="全局搜索"
+          onChange={(e) => setQuery(e.target.value)}
+          onKeyDown={(e) => {
+            if (!e.nativeEvent.isComposing && e.key === 'Enter')
+              document.querySelector<HTMLAnchorElement>('dialog a')?.click();
+          }}
+        />
+        <button onClick={close} aria-label="关闭搜索">
+          <X />
         </button>
       </div>
-
-      <div className="dialog-body">
-        <p className="dialog-intro">
-          当前默认执行年份为 <strong>{executionYear} 年</strong>：原目标取自{' '}
-          {executionYear - 1} 年报，实际进展取自 {executionYear}{' '}
-          年报。所有引用页码均为 <strong>PDF 物理页码（封面计第 1 页）</strong>
-          ，并经过自动化脚本与原件文本逐字核验。
-        </p>
-
-        <div className="dialog-rules-list">
-          {definitions.map((def) => (
-            <div key={def.key} className="dialog-rule-row">
-              <div>
-                <StatusPill status={def.key} />
-              </div>
-              <p className="dialog-rule-desc">{def.description}</p>
+      <div className="results" key={q}>
+        {!!companies.length && <small>公司 · {companies.length}</small>}
+        {companies.map((c) => (
+          <a className="row" href={companyUrl(c)} key={c.code} onClick={close}>
+            <b>{c.name}</b>
+            <small className="grow">
+              {c.code} · {c.market} · {c.industry}
+            </small>
+            <ChevronRight />
+          </a>
+        ))}
+        {!!hits.length && <small>经营目标 · {hits.length}</small>}
+        {hits.map(({ c, i, year }) => (
+          <a
+            key={year + i.id}
+            className="row"
+            href={companyUrl(c, 'ledger', year, i.id)}
+            onClick={close}
+          >
+            <div className="grow">
+              <small>
+                {c.name} · {year} 年
+              </small>
+              <b>{i.metric}</b>
+              <p>
+                {matches([i.metric, i.target])
+                  ? i.target
+                  : matches([i.actual])
+                    ? i.actual
+                    : matches([i.plan_quote])
+                      ? i.plan_quote
+                      : i.result_quote}
+              </p>
             </div>
-          ))}
-        </div>
-
-        <div className="dialog-note">
-          <strong>关于「年度画饼值」综合评分：</strong>
-          现阶段优先保证逐条证据零幻觉、状态分布透明可查。不同公司在计划拆分粒度和量化比例上差异明显，因此暂以「承诺结构拆解」代替黑箱总分，后续扩展跨年与跨行业样本后再发布公开可复算的评分模型。
-        </div>
+            <StatusPill status={i.status} />
+          </a>
+        ))}
+        {!companies.length && !hits.length && (
+          <p className="empty">未找到匹配内容，试试公司代码或更短的关键词。</p>
+        )}
       </div>
+    </>
+  );
+}
+
+export function Dialog({ mode, close }: { mode: 'search' | 'method'; close: () => void }) {
+  const ref = useRef<HTMLDialogElement>(null);
+  useEffect(() => {
+    const dialog = ref.current!;
+    dialog.showModal();
+    dialog.querySelector('input')?.focus();
+    return () => dialog.close();
+  }, []);
+  return (
+    <dialog
+      className="popover"
+      ref={ref}
+      aria-label={mode === 'search' ? '全局搜索' : '判定口径'}
+      onCancel={close}
+      onClick={(e) => {
+        if (e.target === ref.current) {
+          const box = e.currentTarget.getBoundingClientRect();
+          if (
+            e.clientX < box.left ||
+            e.clientX > box.right ||
+            e.clientY < box.top ||
+            e.clientY > box.bottom
+          )
+            close();
+        }
+      }}
+    >
+      {mode === 'search' ? (
+        <Spotlight close={close} />
+      ) : (
+        <>
+          <div className="between">
+            <h2>判定口径</h2>
+            <button aria-label="关闭口径" onClick={close}>
+              <X />
+            </button>
+          </div>
+          <h3>硬指标兑现率</h3>
+          <p>{formulas[0]}。已判定目标包括达标、部分兑现和未达标。分母为零时显示“无量化结论”。</p>
+          <h3>量化占比</h3>
+          <p>
+            （全部目标 − 方向性口号）÷
+            全部目标。量化目标包含待核实和未到期项。跨公司汇总按目标条数计算。
+          </p>
+          <div className="group">
+            {site.status_definitions.map((s) => (
+              <div key={s.key} className="row">
+                <StatusPill status={s.key} />
+                <p>{s.description}</p>
+              </div>
+            ))}
+          </div>
+          <small>
+            执行年对照上年计划与当年实绩。PDF 从封面第 1 页起计。盘口为静态分类，不随行情更新。
+          </small>
+        </>
+      )}
     </dialog>
   );
 }

@@ -1,0 +1,30 @@
+.glass,
+.popover {
+  background: var(--glass-bg);
+  border: var(--glass-border);
+  box-shadow: var(--glass-shadow);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+}
+.popover {
+  background: var(--glass-popover-bg);
+  box-shadow: var(--glass-popover-shadow);
+  -webkit-backdrop-filter: var(--glass-popover-blur);
+  backdrop-filter: var(--glass-popover-blur);
+  border-radius: var(--radius-2xl);
+}
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.97);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0s !important;
+    animation-duration: 0s !important;
+    scroll-behavior: auto !important;
+  }
+}

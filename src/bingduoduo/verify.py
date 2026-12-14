@@ -10,7 +10,6 @@ from typing import Any
 import fitz
 
 from .config import (
-    CONFIG_PATH,
     CURATED_LEDGERS_DIR,
     CURATED_PLANS_DIR,
     SECTIONS_INDEX_PATH,
@@ -22,7 +21,7 @@ from .config import (
     normalize_text,
     pdf_path_for,
 )
-from .schemas import validate_companies_config, validate_ledger_file, validate_plan_file
+from .schemas import validate_ledger_file, validate_plan_file
 
 
 def verify_quote_in_pdf(doc: fitz.Document, page: int, quote: str, context: str) -> None:
@@ -86,11 +85,13 @@ def run_verify(skip_pdf_check: bool = False) -> int:
     print("== 饼多多 数据质量全量校验 ==")
 
     # 1. 校验公司配置
-    raw_config = load_json(CONFIG_PATH)
-    validate_companies_config(raw_config)
     cfg = load_config()
     companies_by_code = cfg.by_code()
-    print(f"[PASS] 公司配置: {len(cfg.companies)} 家公司，覆盖 {cfg.first_year}–{cfg.last_year} 年报")
+    market_count = len({c.market for c in cfg.companies})
+    print(
+        f"[PASS] 公司配置: {len(cfg.companies)} 家公司，{market_count} 个市场，"
+        f"覆盖 {cfg.first_year}–{cfg.last_year} 年报"
+    )
 
     # 2. 校验年报清单与本地 PDF 完整性
     manifest = load_manifest()

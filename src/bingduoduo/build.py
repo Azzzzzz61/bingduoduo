@@ -18,7 +18,7 @@ from .config import (
     load_sections_index,
     save_json,
 )
-from .schemas import LEDGER_STATUSES, RESOLVED_OUTCOME_STATUSES, STATUS_DEFINITIONS
+from .schemas import CAP_TIERS, MARKETS, LEDGER_STATUSES, RESOLVED_OUTCOME_STATUSES, STATUS_DEFINITIONS
 from .verify import run_verify
 
 
@@ -40,6 +40,7 @@ def compute_ledger_stats(items: list[dict[str, Any]]) -> dict[str, Any]:
     total = len(items)
     resolved = sum(counts.get(s, 0) for s in RESOLVED_OUTCOME_STATUSES)
     directional = status_counts["方向性"]
+    weighted = status_counts["达标"] + 0.5 * status_counts["部分兑现"]
     return {
         "total": total,
         "resolved": resolved,
@@ -49,6 +50,8 @@ def compute_ledger_stats(items: list[dict[str, Any]]) -> dict[str, Any]:
         "unverified": status_counts["待核实"],
         "directional": directional,
         "not_due": status_counts["未到期"],
+        "delivery_rate": round(weighted / resolved, 4) if resolved else None,
+        "quantified_rate": round((total - directional) / total, 4) if total else 0.0,
         "resolved_ratio": round(resolved / total, 4) if total else 0.0,
         "directional_ratio": round(directional / total, 4) if total else 0.0,
         "status_counts": status_counts,
@@ -166,13 +169,29 @@ def assemble_site_data() -> dict[str, Any]:
                 "name": company.name,
                 "industry": company.industry,
                 "exchange": company.exchange,
+                "market": company.market,
+                "cap_tier": company.cap_tier,
                 "reports": reports_payload,
                 "ledgers": ledgers_by_code[company.code],
                 "plans_by_year": plans_by_year,
             }
         )
 
+    markets: list[dict[str, Any]] = []
+    for market in MARKETS:
+        members = [c for c in cfg.companies if c.market == market]
+        if members or market in ("港股", "美股", "日股"):
+            markets.append({
+                "id": market,
+                "label": market,
+                "status": "active" if members else "planned",
+                "company_count": len(members),
+                "industries": sorted({c.industry for c in members}),
+            })
+
     return {
+        "markets": markets,
+        "cap_tiers": list(CAP_TIERS),
         "schema_version": "1.0",
         "as_of": manifest["as_of"],
         "report_year_range": [cfg.first_year, cfg.last_year],

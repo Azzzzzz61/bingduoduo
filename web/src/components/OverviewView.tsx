@@ -1,299 +1,309 @@
+import { useState } from 'react';
 import {
-  CompanyRecord,
-  LedgerStatus,
-  STATUS_META,
-  STATUS_ORDER,
-  SiteData,
-  formatPercent,
-} from '../types/report';
-import { PromiseBar } from './PromiseBar';
+  ArrowUpRight,
+  ChevronRight,
+  Trophy,
+  ArrowLeftRight,
+  Globe2,
+  Check,
+  Plus,
+  X,
+} from 'lucide-react';
+import {
+  site,
+  activeMarkets,
+  boards,
+  rank,
+  formulas,
+  companyUrl,
+  ledger,
+  percent,
+  aggregate,
+} from '../model';
+import type { CompanyRecord } from '../types/report';
+import { Actions, Summary, Trend, Metrics, Bar, Segments, useControls, Empty } from './Shared';
 
-interface OverviewViewProps {
-  data: SiteData;
+function Ranking({
+  companies,
+  preview = false,
+}: {
   companies: CompanyRecord[];
-  executionYear: number;
-  onSelectYear: (year: number) => void;
-  selectedIndustry: string;
-  onSelectCompany: (code: string, year?: number) => void;
-  onOpenMethod: () => void;
+  preview?: boolean;
+}) {
+  const { year } = useControls();
+  const [name, setName] = useState(boards[0]);
+  const board = boards.indexOf(name);
+  const rows = rank(companies, year, board);
+  return (
+    <section className="card ranking">
+      <div className="between">
+        <h2>
+          <Trophy />
+          红黑榜单
+        </h2>
+        {preview && (
+          <a className="more" href="#rankings">
+            全部榜单
+            <ChevronRight />
+          </a>
+        )}
+      </div>
+      <Segments options={boards} label="榜单" value={name} onChange={setName} />
+      <small>
+        {formulas[board]}
+        {!preview && ' · 按比例降序，同率并列。样本越小，单项目影响越大。'}
+      </small>
+      <div className="group">
+        {rows.map(({ c, stats, n, d, value }) => (
+          <a key={c.code} href={companyUrl(c)} className="row rank">
+            <b className="position">
+              {value === null ? '—' : rows.findIndex((r) => r.value === value) + 1}
+            </b>
+            <div className="grow">
+              <b>{c.name}</b>
+              <small>
+                {preview ? '' : c.market + ' · ' + c.cap_tier + ' · '}量化{' '}
+                {stats.total - stats.directional} 条 · 已判定 {stats.resolved} 条
+              </small>
+            </div>
+            {!preview && <Bar stats={stats} />}
+            <div className="right">
+              <b>{percent(value)}</b>
+              <small>{d ? n + ' / ' + d : '不参与排名'}</small>
+            </div>
+            <ChevronRight />
+          </a>
+        ))}
+      </div>
+    </section>
+  );
 }
 
-export function OverviewView({
-  data,
-  companies,
-  executionYear,
-  onSelectYear,
-  selectedIndustry,
-  onSelectCompany,
-  onOpenMethod,
-}: OverviewViewProps) {
-  const rows = companies
-    .map((company) => ({
-      company,
-      ledger: company.ledgers.find((l) => l.execution_year === executionYear) ?? null,
-    }))
-    .filter((entry) => entry.ledger !== null);
-
-  const aggregateCounts: Record<LedgerStatus, number> = {
-    达标: 0,
-    部分兑现: 0,
-    未达标: 0,
-    方向性: 0,
-    待核实: 0,
-    未到期: 0,
-  };
-  let aggregateTotal = 0;
-
-  for (const row of rows) {
-    if (!row.ledger) continue;
-    aggregateTotal += row.ledger.stats.total;
-    for (const status of STATUS_ORDER) {
-      aggregateCounts[status] += row.ledger.stats.status_counts[status] ?? 0;
-    }
-  }
-
-  const aggregateResolved =
-    aggregateCounts['达标'] + aggregateCounts['部分兑现'] + aggregateCounts['未达标'];
-
-  const scopeLabel =
-    selectedIndustry === 'ALL' ? `全部行业（${data.industries.join(' / ')}）` : selectedIndustry;
-
-  const chronologicalYears = [...data.execution_years].sort((a, b) => a - b);
-  const yearRangeLabel =
-    chronologicalYears.length > 1
-      ? `${chronologicalYears[0]}–${chronologicalYears[chronologicalYears.length - 1]}`
-      : String(executionYear);
-
+export function OverviewView() {
+  const { year } = useControls();
+  const companies = site.companies;
   return (
-    <div>
-      <header className="page-header">
+    <>
+      <div className="between wrap">
         <div>
-          <h1 className="page-title">{executionYear} 年度经营计划兑现总览</h1>
-          <p className="page-subtitle">
-            {scopeLabel} · 当前 {executionYear} 执行年共 {aggregateTotal} 条对账（
-            {yearRangeLabel} 累计 {data.summary.ledger_item_count} 条对账、
-            {data.summary.plan_count} 条 {data.report_year_range[0]}–{data.report_year_range[1]}{' '}
-            年历年计划），逐条锚定巨潮公开年报 PDF 原文。
+          <h1>{year} 年兑现总览</h1>
+          <p className="subtitle">
+            {companies.length} 家公司 · {aggregate(companies, year).total} 条经营目标 · 对照{' '}
+            {year - 1} 与 {year} 年报
           </p>
         </div>
-
-        {data.execution_years.length > 1 && (
-          <div className="year-pill-group" role="group" aria-label="快速切换执行年份">
-            {data.execution_years.map((year) => (
-              <button
-                key={year}
-                type="button"
-                className={`filter-pill tabular${
-                  year === executionYear ? ' filter-pill--active' : ''
-                }`}
-                onClick={() => onSelectYear(year)}
-              >
-                {year} 年
-              </button>
-            ))}
-          </div>
-        )}
-      </header>
-
-      <section className="audit-strip" aria-label="行业承诺结构汇总">
-        <div className="audit-strip-head">
-          <span className="audit-strip-title">
-            {executionYear} 年承诺结构分布（共 {aggregateTotal} 条）
-          </span>
-          <span className="audit-strip-meta tabular">
-            已有明确兑现结论 {aggregateResolved}/{aggregateTotal}（
-            {formatPercent(aggregateResolved, aggregateTotal)}） · 方向性口号{' '}
-            {formatPercent(aggregateCounts['方向性'], aggregateTotal)}
-          </span>
+        <div className="flex wrap">
+          {activeMarkets.map((m) => (
+            <a key={m.id} className="button primary" href={'#market/' + m.id}>
+              <Globe2 />
+              浏览 {m.label} 市场
+              <ArrowUpRight />
+            </a>
+          ))}
         </div>
+      </div>
+      <div className="duo">
+        <Summary companies={companies} />
+        <Trend companies={companies} />
+      </div>
+      <div className="duo lower">
+        <Ranking companies={companies} preview />
+        <section className="card shifts">
+          <div className="between">
+            <h2>
+              <ArrowLeftRight />
+              目标变脸
+            </h2>
+            <small>
+              {year} → {year + 1} 年计划
+            </small>
+          </div>
+          <div className="group">
+            {companies.map((c) => {
+              const shift = ledger(c, year)?.target_shift;
+              return (
+                shift && (
+                  <a key={c.code} className="row" href={companyUrl(c, 'shift', year)}>
+                    <div className="grow">
+                      <b>{c.name}</b> <span>{shift.topic}</span>
+                      <p>{shift.summary}</p>
+                    </div>
+                    <ChevronRight />
+                  </a>
+                )
+              );
+            })}
+          </div>
+        </section>
+      </div>
+    </>
+  );
+}
 
-        <PromiseBar counts={aggregateCounts} total={aggregateTotal} size="lg" />
+export function Browse({ market }: { market?: string }) {
+  const { year } = useControls();
+  const [tier, setTier] = useState('全部'),
+    [industry, setIndustry] = useState('全部行业'),
+    [region, setRegion] = useState(market ?? '全部市场');
+  const companies = site.companies.filter(
+    (c) =>
+      (region === '全部市场' || c.market === region) &&
+      (tier === '全部' || c.cap_tier === tier) &&
+      (industry === '全部行业' || c.industry === industry),
+  );
+  const industries = activeMarkets.find((m) => m.id === region)?.industries ?? site.industries;
+  return (
+    <>
+      <div className="between wrap">
+        <h1>{market ? market + ' 市场' : '红黑榜单'}</h1>
+        {!market && (
+          <Segments
+            label="市场"
+            options={['全部市场', ...activeMarkets.map((m) => m.id)]}
+            value={region}
+            onChange={(v) => {
+              setRegion(v);
+              setIndustry('全部行业');
+            }}
+          />
+        )}
+      </div>
+      <div className="filters">
+        <Segments
+          label="盘口"
+          value={tier}
+          options={['全部', ...site.cap_tiers]}
+          onChange={setTier}
+        />
+        <div className="flex wrap">
+          <small>行业</small>
+          {['全部行业', ...industries].map((i) => (
+            <button
+              key={i}
+              className={i === industry ? 'primary' : ''}
+              aria-pressed={industry === i}
+              onClick={() => setIndustry(i)}
+            >
+              {i}
+            </button>
+          ))}
+        </div>
+      </div>
+      {!companies.length ? (
+        <Empty>
+          当前筛选下暂无收录公司
+          <button
+            onClick={() => {
+              setTier('全部');
+              setIndustry('全部行业');
+            }}
+          >
+            清除筛选
+          </button>
+        </Empty>
+      ) : market ? (
+        <>
+          <Summary companies={companies} />
+          <section className="card">
+            <div className="between">
+              <h2>公司列表</h2>
+              <small>{companies.length} 家公司</small>
+            </div>
+            <div className="group">
+              {companies.map((c) => {
+                const s = aggregate([c], year);
+                return (
+                  <div className="row market" key={c.code}>
+                    <a href={companyUrl(c)}>
+                      <div>
+                        <b>{c.name}</b>
+                        <small>
+                          {c.code} · {c.cap_tier} · {c.industry}
+                        </small>
+                      </div>
+                      <Metrics stats={s} />
+                      <Bar stats={s} />
+                      <ChevronRight />
+                    </a>
+                    <Actions company={c} />
+                  </div>
+                );
+              })}
+            </div>
+          </section>
+        </>
+      ) : (
+        <Ranking companies={companies} />
+      )}
+    </>
+  );
+}
 
-        <div className="status-metrics-grid">
-          {STATUS_ORDER.map((status) => {
-            const count = aggregateCounts[status];
-            const meta = STATUS_META[status];
+export function Compare() {
+  const { year, compare, toggle } = useControls();
+  const selected = compare.flatMap((code) => site.companies.filter((c) => c.code === code));
+  return (
+    <>
+      <div>
+        <h1>横向对比</h1>
+        <p className="subtitle">
+          选择 2–4 家公司，比较 {year} 年的经营目标。已选 {selected.length} 家
+        </p>
+      </div>
+      <div className="flex wrap">
+        {site.companies.map((c) => {
+          const checked = compare.includes(c.code);
+          return (
+            <button
+              key={c.code}
+              className={checked ? 'primary' : 'button'}
+              aria-pressed={checked}
+              onClick={() => toggle(c.code, 'compare')}
+            >
+              {checked ? <Check /> : <Plus />}
+              {c.name}
+            </button>
+          );
+        })}
+      </div>
+      {selected.length < 2 ? (
+        <Empty>再选 {2 - selected.length} 家公司开始对比</Empty>
+      ) : (
+        <div
+          className="comparison"
+          style={{ gridTemplateColumns: 'repeat(' + selected.length + ', minmax(215px,1fr))' }}
+        >
+          {selected.map((c) => {
+            const stats = aggregate([c], year);
             return (
-              <div key={status} className="status-metric-cell">
-                <div className="status-metric-head">
-                  <span className={`status-dot status-dot--${meta.tone}`} aria-hidden="true" />
-                  <span>{meta.label}</span>
+              <section key={c.code} className="card">
+                <div className="between">
+                  <a href={companyUrl(c)}>
+                    <h2>
+                      {c.name}
+                      <ArrowUpRight />
+                    </h2>
+                  </a>
+                  <button aria-label={'移除' + c.name} onClick={() => toggle(c.code, 'compare')}>
+                    <X />
+                  </button>
                 </div>
-                <div className="status-metric-value tabular">
-                  <span className="status-metric-num">{count}</span>
-                  <span className="status-metric-pct">{formatPercent(count, aggregateTotal)}</span>
-                </div>
-              </div>
+                <small>
+                  {c.market} · {c.cap_tier} · {c.industry}
+                </small>
+                <Metrics stats={stats} />
+                <Bar stats={stats} size="lg" />
+                <Trend companies={[c]} compact />
+                <a className="more" href={companyUrl(c, 'shift', year)}>
+                  目标变脸
+                  <ChevronRight />
+                </a>
+                <p>{ledger(c, year)?.target_shift.summary}</p>
+              </section>
             );
           })}
         </div>
-      </section>
-
-      <div className="section-head">
-        <h2 className="section-title">{executionYear} 年各公司横向对账对比</h2>
-        <span className="section-hint">点击任意公司行进入逐条原文审计与历年计划</span>
-      </div>
-
-      <div className="table-frame">
-        <table className="audit-table">
-          <thead>
-            <tr>
-              <th>公司</th>
-              <th>{executionYear} 年承诺结构分布</th>
-              <th className="num-col">量化有结论</th>
-              <th className="num-col">方向性口号</th>
-              <th className="num-col">证据待核</th>
-              <th>下一年目标动向</th>
-              <th />
-            </tr>
-          </thead>
-          <tbody>
-            {rows.map(({ company, ledger }) => {
-              if (!ledger) return null;
-              const s = ledger.stats;
-              return (
-                <tr
-                  key={company.code}
-                  className="overview-row"
-                  tabIndex={0}
-                  onClick={() => onSelectCompany(company.code)}
-                  onKeyDown={(e) => {
-                    if (e.key === 'Enter' || e.key === ' ') {
-                      e.preventDefault();
-                      onSelectCompany(company.code);
-                    }
-                  }}
-                >
-                  <td>
-                    <span className="firm-cell-name">{company.name}</span>
-                    <span className="firm-cell-code mono">{company.code}</span>
-                  </td>
-                  <td className="bar-cell">
-                    <PromiseBar counts={s.status_counts} total={s.total} size="sm" />
-                    <div className="bar-cell-caption tabular">
-                      <span>达标 {s.reached}</span>
-                      <span>部分 {s.partial}</span>
-                      {s.missed > 0 && (
-                        <span style={{ color: 'var(--status-missed-ink)', fontWeight: 600 }}>
-                          未达标 {s.missed}
-                        </span>
-                      )}
-                      <span>共 {s.total} 条</span>
-                    </div>
-                  </td>
-                  <td className="num-col tabular">
-                    <strong>
-                      {s.resolved} / {s.total}
-                    </strong>
-                    <div className="firm-cell-code">{formatPercent(s.resolved, s.total)}</div>
-                  </td>
-                  <td className="num-col tabular">
-                    <strong>{formatPercent(s.directional, s.total)}</strong>
-                    <div className="firm-cell-code">{s.directional} 条</div>
-                  </td>
-                  <td className="num-col tabular">
-                    <strong>{s.unverified} 条</strong>
-                    {s.not_due > 0 && <div className="firm-cell-code">未到期 {s.not_due}</div>}
-                  </td>
-                  <td>
-                    <div className="shift-snippet">{ledger.target_shift.summary}</div>
-                  </td>
-                  <td className="num-col">
-                    <span className="row-action-link">查看审计 ›</span>
-                  </td>
-                </tr>
-              );
-            })}
-          </tbody>
-        </table>
-      </div>
-
-      {chronologicalYears.length > 1 && (
-        <section aria-label="跨年兑现趋势矩阵">
-          <div className="section-head">
-            <h2 className="section-title">{yearRangeLabel} 跨年兑现结构演变</h2>
-            <span className="section-hint">点击任意年份单元格直达该公司对应年度对账</span>
-          </div>
-
-          <div className="table-frame">
-            <table className="audit-table trend-matrix-table">
-              <thead>
-                <tr>
-                  <th>公司</th>
-                  {chronologicalYears.map((year) => (
-                    <th
-                      key={year}
-                      className={`tabular${year === executionYear ? ' trend-col-active' : ''}`}
-                    >
-                      {year} 执行年
-                    </th>
-                  ))}
-                </tr>
-              </thead>
-              <tbody>
-                {companies.map((company) => (
-                  <tr key={company.code}>
-                    <td>
-                      <span className="firm-cell-name">{company.name}</span>
-                      <span className="firm-cell-code mono">{company.code}</span>
-                    </td>
-                    {chronologicalYears.map((year) => {
-                      const yearLedger = company.ledgers.find((l) => l.execution_year === year);
-                      if (!yearLedger) {
-                        return (
-                          <td key={year} className="trend-cell-empty">
-                            —
-                          </td>
-                        );
-                      }
-                      const s = yearLedger.stats;
-                      const isActiveCol = year === executionYear;
-                      return (
-                        <td
-                          key={year}
-                          className={`trend-cell${isActiveCol ? ' trend-col-active' : ''}`}
-                        >
-                          <button
-                            type="button"
-                            className="trend-cell-btn"
-                            onClick={() => onSelectCompany(company.code, year)}
-                          >
-                            <PromiseBar counts={s.status_counts} total={s.total} size="xs" />
-                            <div className="trend-cell-stats tabular">
-                              <span>
-                                达标 {s.reached} · 部分 {s.partial}
-                                {s.missed > 0 ? (
-                                  <strong style={{ color: 'var(--status-missed-ink)' }}>
-                                    {' '}
-                                    · 未达 {s.missed}
-                                  </strong>
-                                ) : null}
-                              </span>
-                              <span className="trend-cell-total">
-                                口号 {s.directional} / 共 {s.total}
-                              </span>
-                            </div>
-                          </button>
-                        </td>
-                      );
-                    })}
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        </section>
       )}
-
-      <aside className="method-banner">
-        <span>
-          <strong>为什么暂不强行给每家公司打一个总分？</strong>
-          不同公司披露颗粒度差异极大（例如保利每年稳定 3 条硬指标，新城拆至 10–13 条子项，招商蛇口 2024 年起取消了全部量化指标）。现阶段先以「跨年承诺结构拆解 + 逐条原文证据」确保客观透明，待扩充更多行业后再发布公开可复算评分模型。
-        </span>
-        <button type="button" className="btn-outline" onClick={onOpenMethod}>
-          查看完整判定口径
-        </button>
-      </aside>
-    </div>
+    </>
   );
 }

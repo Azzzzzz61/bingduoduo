@@ -1,10 +1,4 @@
-export type LedgerStatus =
-  | '达标'
-  | '部分兑现'
-  | '未达标'
-  | '方向性'
-  | '待核实'
-  | '未到期';
+export type LedgerStatus = '达标' | '部分兑现' | '未达标' | '方向性' | '待核实' | '未到期';
 
 export const STATUS_ORDER: readonly LedgerStatus[] = [
   '达标',
@@ -15,11 +9,7 @@ export const STATUS_ORDER: readonly LedgerStatus[] = [
   '未到期',
 ];
 
-export const RESOLVED_STATUSES: ReadonlySet<LedgerStatus> = new Set([
-  '达标',
-  '部分兑现',
-  '未达标',
-]);
+export const RESOLVED_STATUSES: ReadonlySet<LedgerStatus> = new Set(['达标', '部分兑现', '未达标']);
 
 export interface StatusDefinition {
   key: LedgerStatus;
@@ -71,6 +61,8 @@ export interface TargetShift {
 }
 
 export interface LedgerStats {
+  delivery_rate: number | null;
+  quantified_rate: number;
   total: number;
   resolved: number;
   reached: number;
@@ -111,7 +103,12 @@ export interface PlanYearGroup {
   items: PlanEntry[];
 }
 
+export type Market = 'A股' | '港股' | '美股' | '日股' | '欧股';
+export type Tier = '大盘' | '中盘' | '小盘';
+
 export interface CompanyRecord {
+  market: Market;
+  cap_tier: Tier;
   code: string;
   name: string;
   industry: string;
@@ -122,6 +119,14 @@ export interface CompanyRecord {
 }
 
 export interface SiteData {
+  markets: {
+    id: Market;
+    label: string;
+    status: 'active' | 'planned';
+    company_count: number;
+    industries: string[];
+  }[];
+  cap_tiers: Tier[];
   schema_version: string;
   as_of: string;
   report_year_range: [number, number];
@@ -174,7 +179,10 @@ export function formatPercent(numerator: number, denominator: number): string {
  * 同时保留真正的多段换行与财务明细表格的逐行排版。
  */
 export function formatQuoteDisplay(raw: string): string {
-  const lines = raw.split('\n').map((l) => l.trim()).filter(Boolean);
+  const lines = raw
+    .split('\n')
+    .map((l) => l.trim())
+    .filter(Boolean);
   if (lines.length <= 1) return raw.trim();
 
   // 若包含大量短单元格行（典型财务附注/项目表），保留原始换行以便对照
@@ -193,7 +201,7 @@ export function formatQuoteDisplay(raw: string): string {
     const endsParagraph = /[。！？：；]$/.test(prev);
     const startsNewSection =
       /^(?:[一二三四五六七八九十]+[、.．]|[（(][一二三四五六七八九十0-9]+[）)]|\d+(?:[、．]|\.(?!\d)))/.test(
-        line
+        line,
       );
     if (endsParagraph || startsNewSection) {
       out.push(line);

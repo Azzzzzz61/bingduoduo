@@ -1,272 +1,224 @@
-import { useEffect, useMemo, useState } from 'react';
-import rawSiteData from './data/site-data.json';
-import { CompanyTab, CompanyView } from './components/CompanyView';
-import { MethodologyDialog } from './components/MethodologyDialog';
-import { OverviewView } from './components/OverviewView';
-import { PromiseBar } from './components/PromiseBar';
-import { SiteData } from './types/report';
+import { useState, useEffect } from 'react';
+import {
+  PanelsTopLeft,
+  Trophy,
+  Columns2,
+  Globe2,
+  Search,
+  BookOpen,
+  ChartPie,
+  Menu,
+  Star,
+} from 'lucide-react';
+import { OverviewView, Browse, Compare } from './components/OverviewView';
+import { CompanyView } from './components/CompanyView';
+import { Dialog } from './components/MethodologyDialog';
+import { ControlsContext, Bar, Segments } from './components/Shared';
+import { site, years, companyUrl, readRoute, aggregate } from './model';
 
-const siteData = rawSiteData as SiteData;
+const nav = [
+  { id: 'overview', name: '发现总览', Icon: PanelsTopLeft },
+  { id: 'rankings', name: '红黑榜单', Icon: Trophy },
+  { id: 'compare', name: '横向对比', Icon: Columns2 },
+];
 
-interface RouteState {
-  view: 'overview' | 'company';
-  code: string | null;
-  tab: CompanyTab;
-}
-
-function parseHash(companies: SiteData['companies']): RouteState {
-  const hash = window.location.hash.replace(/^#\/?/, '');
-  if (!hash || hash === 'overview') {
-    return { view: 'overview', code: null, tab: 'ledger' };
-  }
-  const parts = hash.split('/');
-  if (parts[0] === 'company' && parts[1]) {
-    const match = companies.find((c) => c.code === parts[1]);
-    if (match) {
-      const tab: CompanyTab =
-        parts[2] === 'plans' || parts[2] === 'reports' ? parts[2] : 'ledger';
-      return { view: 'company', code: match.code, tab };
+function useSaved(key: string, limit = Infinity) {
+  const [codes, setCodes] = useState<string[]>(() => {
+    try {
+      const stored: unknown = JSON.parse(localStorage.getItem(key) ?? '[]');
+      if (Array.isArray(stored))
+        return [...new Set(stored)]
+          .filter((v) => site.companies.some((c) => c.code === v))
+          .slice(0, limit);
+    } catch {
+      /* 禁用存储时仍可在当前页面使用 */
     }
-  }
-  // 兼容旧版 #000002 直链
-  const direct = companies.find((c) => c.code === hash);
-  if (direct) {
-    return { view: 'company', code: direct.code, tab: 'ledger' };
-  }
-  return { view: 'overview', code: null, tab: 'ledger' };
-}
-
-function toHash(route: RouteState): string {
-  if (route.view === 'overview' || !route.code) return '#overview';
-  if (route.tab === 'ledger') return `#company/${route.code}`;
-  return `#company/${route.code}/${route.tab}`;
+    return [];
+  });
+  useEffect(() => {
+    try {
+      localStorage.setItem(key, JSON.stringify(codes));
+    } catch {
+      /* 保留内存状态 */
+    }
+  }, [codes, key]);
+  return [codes, setCodes] as const;
 }
 
 export function App() {
-  const [route, setRoute] = useState<RouteState>(() => parseHash(siteData.companies));
-  const [executionYear, setExecutionYear] = useState<number>(
-    siteData.execution_years[0] ?? 2024
-  );
-  const [selectedIndustry, setSelectedIndustry] = useState<string>('ALL');
-  const [searchQuery, setSearchQuery] = useState('');
-  const [methodOpen, setMethodOpen] = useState(false);
+  const [route, setRoute] = useState(readRoute);
+  const [year, setYear] = useState(route.year ?? site.execution_years[0]);
+  const [watch, setWatch] = useSaved('bingduoduo.watch');
+  const [compare, setCompare] = useSaved('bingduoduo.compare', 4);
+  const [dialog, setDialog] = useState<'search' | 'method' | null>(null);
+  const [menu, setMenu] = useState(false);
+  const [notice, setNotice] = useState('');
+  const { view, company, market, tab, target } = route;
+  const title = company?.name ?? market?.label ?? nav.find((n) => n.id === view)?.name;
 
   useEffect(() => {
-    const handleHashChange = () => setRoute(parseHash(siteData.companies));
-    window.addEventListener('hashchange', handleHashChange);
-    return () => window.removeEventListener('hashchange', handleHashChange);
+    const navigate = () => {
+      const next = readRoute();
+      setRoute(next);
+      if (next.year) setYear(next.year);
+      setDialog(null);
+      setMenu(false);
+      setNotice('');
+    };
+    const keyboard = (e: KeyboardEvent) => {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        setDialog('search');
+        setMenu(false);
+      }
+      if (e.key === 'Escape') setMenu(false);
+    };
+    window.addEventListener('hashchange', navigate);
+    window.addEventListener('keydown', keyboard);
+    return () => {
+      window.removeEventListener('hashchange', navigate);
+      window.removeEventListener('keydown', keyboard);
+    };
   }, []);
-
-  const navigate = (next: RouteState) => {
-    setRoute(next);
-    const nextHash = toHash(next);
-    if (window.location.hash !== nextHash) {
-      window.location.hash = nextHash;
-    }
-    window.scrollTo({ top: 0, behavior: 'auto' });
-  };
-
-  const industryCompanies = useMemo(() => {
-    if (selectedIndustry === 'ALL') return siteData.companies;
-    return siteData.companies.filter((c) => c.industry === selectedIndustry);
-  }, [selectedIndustry]);
-
-  const filteredCompanies = useMemo(() => {
-    const q = searchQuery.trim().toLowerCase();
-    if (!q) return industryCompanies;
-    return industryCompanies.filter(
-      (c) => c.name.toLowerCase().includes(q) || c.code.toLowerCase().includes(q)
-    );
-  }, [industryCompanies, searchQuery]);
-
-  const activeCompany = useMemo(
-    () => siteData.companies.find((c) => c.code === route.code) ?? null,
-    [route.code]
-  );
-
+  useEffect(() => {
+    if (!target) scrollTo(0, 0);
+  }, [company, view, market, year]);
+  useEffect(() => {
+    if (!notice) return;
+    const id = setTimeout(() => setNotice(''), 2800);
+    return () => clearTimeout(id);
+  }, [notice]);
+  function selectYear(y: number) {
+    if (company) location.hash = companyUrl(company, tab, y);
+    else setYear(y);
+  }
+  function toggle(code: string, kind: 'watch' | 'compare') {
+    const [list, save] = kind === 'watch' ? [watch, setWatch] : [compare, setCompare];
+    if (list.includes(code)) save(list.filter((v) => v !== code));
+    else if (kind === 'compare' && list.length >= 4) setNotice('最多对比 4 家公司，请先移除一家。');
+    else save([...list, code]);
+  }
+  const favorites = site.companies.filter((c) => watch.includes(c.code));
   return (
-    <div>
-      <header className="topbar">
-        <div className="topbar-left">
-          <button
-            type="button"
-            className="brand-button"
-            onClick={() => navigate({ view: 'overview', code: null, tab: 'ledger' })}
-          >
-            <BrandMark />
-            <span className="brand-name">饼多多</span>
-          </button>
-          <span className="brand-divider" aria-hidden="true" />
-          <span className="brand-tagline">A 股年报经营计划跨年追踪与证据审计</span>
-        </div>
-
-        <div className="topbar-controls">
-          <select
-            aria-label="选择执行年份"
-            className="select-control tabular"
-            value={executionYear}
-            onChange={(e) => setExecutionYear(Number(e.target.value))}
-          >
-            {siteData.execution_years.map((year) => (
-              <option key={year} value={year}>
-                {year} 执行年
-              </option>
-            ))}
-          </select>
-
-          {siteData.industries.length > 1 && (
-            <select
-              aria-label="筛选行业"
-              className="select-control"
-              value={selectedIndustry}
-              onChange={(e) => setSelectedIndustry(e.target.value)}
+    <ControlsContext.Provider value={{ watch, compare, year, selectYear, toggle }}>
+      <nav
+        className={'glass sidebar ' + (menu ? 'open' : '')}
+        onClick={(e) => {
+          if ((e.target as Element).closest('button,a')) setMenu(false);
+        }}
+      >
+        <a className="brand flex" href="#overview">
+          <span>
+            <ChartPie size={24} />
+          </span>
+          饼多多
+        </a>
+        <small>探索</small>
+        {nav.map(({ id, name, Icon }) => (
+          <a key={id} href={'#' + id} aria-current={view === id ? 'page' : undefined}>
+            <Icon />
+            {name}
+            {id === 'compare' && <em>{compare.length}</em>}
+          </a>
+        ))}
+        <small>全球市场</small>
+        {site.markets.map((m) =>
+          m.status === 'active' ? (
+            <a
+              key={m.id}
+              href={'#market/' + m.id}
+              aria-current={market?.id === m.id ? 'page' : undefined}
             >
-              <option value="ALL">全部行业</option>
-              {siteData.industries.map((ind) => (
-                <option key={ind} value={ind}>
-                  {ind}
-                </option>
-              ))}
-            </select>
-          )}
-
-          <button type="button" className="btn-outline" onClick={() => setMethodOpen(true)}>
+              <Globe2 />
+              {m.label}
+              <em>{m.company_count}</em>
+            </a>
+          ) : (
+            <button
+              key={m.id}
+              onClick={() => setNotice(m.label + ' 正在筹备，年报核验完成后开放。')}
+            >
+              <Globe2 />
+              {m.label}
+              <small>筹备中</small>
+            </button>
+          ),
+        )}
+        <small>我的自选 · {watch.length}</small>
+        {!watch.length ? (
+          <div className="hint">
+            <Star size={16} />
+            点星标收藏公司
+          </div>
+        ) : (
+          <div className="favorites">
+            {favorites.map((c) => (
+              <a
+                key={c.code}
+                href={companyUrl(c)}
+                aria-current={company === c ? 'page' : undefined}
+              >
+                {c.name}
+                <Bar stats={aggregate([c], year)} size="xs" />
+              </a>
+            ))}
+          </div>
+        )}
+        <footer>
+          巨潮资讯 · {site.summary.report_count} 份年报
+          <br />
+          观察截至 {site.as_of}
+        </footer>
+      </nav>
+      <main>
+        <header className="glass toolbar">
+          <button
+            className="menu"
+            aria-label="导航"
+            aria-expanded={menu}
+            onClick={() => setMenu(!menu)}
+          >
+            <Menu />
+          </button>
+          <b>{title}</b>
+          <button className="search grow" onClick={() => setDialog('search')}>
+            <Search />
+            搜索<span>公司、代码或目标</span>
+            <kbd>⌘ K</kbd>
+          </button>
+          <Segments
+            label="执行年份"
+            value={String(year)}
+            options={years.map(String)}
+            onChange={(v) => selectYear(Number(v))}
+          />
+          <button onClick={() => setDialog('method')}>
+            <BookOpen />
             判定口径
           </button>
-        </div>
-      </header>
-
-      <div className="app-shell">
-        <aside className="sidebar" aria-label="公司目录导航">
-          <button
-            type="button"
-            className="nav-overview-btn"
-            aria-current={route.view === 'overview' ? 'page' : undefined}
-            onClick={() => navigate({ view: 'overview', code: null, tab: 'ledger' })}
-          >
-            <span>行业总览对比</span>
-            <span className="nav-count-badge tabular">{industryCompanies.length} 家</span>
-          </button>
-
-          <label className="search-box">
-            <span className="search-icon" aria-hidden="true">
-              <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
-                <circle cx="7" cy="7" r="5" stroke="currentColor" strokeWidth="1.5" />
-                <path
-                  d="M11 11L14 14"
-                  stroke="currentColor"
-                  strokeWidth="1.5"
-                  strokeLinecap="round"
-                />
-              </svg>
-            </span>
-            <input
-              type="search"
-              className="search-input"
-              aria-label="搜索公司简称或股票代码"
-              placeholder="搜索公司或代码"
-              value={searchQuery}
-              onChange={(e) => setSearchQuery(e.target.value)}
-            />
-          </label>
-
-          <div className="sidebar-group-label">
-            <span>{selectedIndustry === 'ALL' ? siteData.industries.join(' / ') : selectedIndustry}</span>
-            <span className="tabular">{filteredCompanies.length} 家</span>
-          </div>
-
-          <nav className="company-nav-list" aria-label="追踪公司列表">
-            {filteredCompanies.length === 0 ? (
-              <div className="sidebar-empty">未找到匹配的公司简称或代码</div>
-            ) : (
-              filteredCompanies.map((company) => {
-                const ledger = company.ledgers.find((l) => l.execution_year === executionYear);
-                const isCurrent = route.view === 'company' && route.code === company.code;
-                return (
-                  <button
-                    key={company.code}
-                    type="button"
-                    className="company-nav-item"
-                    aria-current={isCurrent ? 'page' : undefined}
-                    onClick={() =>
-                      navigate({ view: 'company', code: company.code, tab: 'ledger' })
-                    }
-                  >
-                    <div className="company-nav-top">
-                      <span className="company-nav-name">{company.name}</span>
-                      <span className="company-nav-code mono">{company.code}</span>
-                    </div>
-                    {ledger && (
-                      <PromiseBar
-                        counts={ledger.stats.status_counts}
-                        total={ledger.stats.total}
-                        size="xs"
-                      />
-                    )}
-                  </button>
-                );
-              })
-            )}
-          </nav>
-
-          <div className="sidebar-footer tabular">
-            <span>数据源：巨潮公开年报</span>
-            <span>
-              涵盖 {siteData.report_year_range[0]}–{siteData.report_year_range[1]} 年报 ·{' '}
-              {siteData.summary.report_count} 份原件
-            </span>
-            <span>观察截止：{siteData.as_of}</span>
-          </div>
-        </aside>
-
-        <main className="main-content" id="main">
-          {route.view === 'company' && activeCompany ? (
+        </header>
+        <div className="stack content">
+          {company ? (
             <CompanyView
-              key={`${activeCompany.code}-${executionYear}`}
-              company={activeCompany}
-              executionYear={executionYear}
-              onSelectYear={setExecutionYear}
-              activeTab={route.tab}
-              onTabChange={(tab) =>
-                navigate({ view: 'company', code: activeCompany.code, tab })
-              }
-              onBackOverview={() =>
-                navigate({ view: 'overview', code: null, tab: 'ledger' })
-              }
+              company={company}
+              tab={tab}
+              target={tab === 'ledger' ? target : undefined}
             />
+          ) : market || view === 'rankings' ? (
+            <Browse key={market?.id ?? view} market={market?.id} />
+          ) : view === 'compare' ? (
+            <Compare />
           ) : (
-            <OverviewView
-              data={siteData}
-              companies={industryCompanies}
-              executionYear={executionYear}
-              onSelectYear={setExecutionYear}
-              selectedIndustry={selectedIndustry}
-              onSelectCompany={(code, year) => {
-                if (year !== undefined) setExecutionYear(year);
-                navigate({ view: 'company', code, tab: 'ledger' });
-              }}
-              onOpenMethod={() => setMethodOpen(true)}
-            />
+            <OverviewView />
           )}
-        </main>
-      </div>
-
-      <MethodologyDialog
-        open={methodOpen}
-        onClose={() => setMethodOpen(false)}
-        definitions={siteData.status_definitions}
-        executionYear={executionYear}
-      />
-    </div>
-  );
-}
-
-function BrandMark() {
-  return (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-      <circle cx="11" cy="13" r="8.5" fill="var(--primary)" />
-      <path d="M11 13L11 4.5A8.5 8.5 0 0 1 19.5 13Z" fill="var(--bg)" />
-      <path d="M13 11L13 3A8 8 0 0 1 21 11Z" fill="var(--accent)" />
-    </svg>
+        </div>
+      </main>
+      {dialog && <Dialog key={dialog} mode={dialog} close={() => setDialog(null)} />}
+      {notice && (
+        <div className="popover toast" role="status">
+          {notice}
+        </div>
+      )}
+    </ControlsContext.Provider>
   );
 }

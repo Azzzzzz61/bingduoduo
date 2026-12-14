@@ -1,9 +1,4 @@
-import {
-  LedgerStatus,
-  STATUS_META,
-  STATUS_ORDER,
-  formatPercent,
-} from '../types/report';
+import { LedgerStatus, STATUS_META, STATUS_ORDER, formatPercent } from '../types/report';
 
 interface PromiseBarProps {
   counts: Record<LedgerStatus, number>;

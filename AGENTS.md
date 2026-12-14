@@ -20,6 +20,7 @@
 - `src/bingduoduo/`：Python 数据管道包（`collect` / `sections` / `verify` / `build`）。
 - `tests/`：Python 自动化测试（Schema 约束、状态边界、全量 PDF 原句核验）。
 - `web/`：全新「饼多多」前端（Vite + React + TypeScript）；`web/src/data/site-data.json` 由 `make build-data` 自动生成，勿手改。
+- `DESIGN.md`：前端唯一视觉与交互设计规范（Apple macOS 26 Liquid Glass 浅色冰透 + 石墨色体系，所有前端样式与组件改动必须遵守）。
 - `docs/architecture.md`：架构详解、数据流与扩充新公司/新年份操作指南。
 
 ## 3. 常用命令
@@ -36,4 +37,15 @@ make build       # 全链路构建（数据校验导出 + 前端 TypeScript 检�
 
 - **语言与表达**：文档、注释、终端输出和界面文案全部使用清晰、平实的中文，少用无必要的英文黑话。
 - **Python 兼容**：保持兼容 Python 3.9+（使用 `from __future__ import annotations`），所有模块带类型标注与清晰函数职责。
-- **前端设计约束**：坚持「专业财经审计风」——全量使用 OKLCH 设计变量（`web/src/styles/tokens.css`）、纯白主审计画布、tabular 等宽数字、清晰六色状态体系；避免装饰性大阴影、彩色左侧装饰条或无依据的黑箱评分。
+- **前端设计约束**：严格遵循根目录 `DESIGN.md`（Apple macOS 26 Liquid Glass 浅色冰透 + 石墨色克制体系）——悬浮导航/控件层用液态玻璃、内容卡片与表格用高对比纯白实底（Inset Grouped 去框套框）、全量 `tabular-nums` 等宽数字、清晰六色状态体系；禁止假 macOS 交通灯按钮、彩色左侧装饰条或无依据的黑箱评分。
+
+## 5. 双主力模型分工与交接约定
+
+- **Antigravity（Neon High）** 负责需求沟通、产品与视觉方向定调、编写任务书派单、浏览器截图审查与最终把关验收。
+- **Codex（Astra 6.3 High）** 负责全部代码编写、数据管道维护、样式与交互重构、Bug 修复、自动化自检与 Git 存档提交。
+
+### 交接要求
+
+1. 除纯文档修改外，Codex 提交前必须跑通 `make verify && make test && make build`，向 Antigravity 提供真实校验摘要、提交号和可操作的页面验收步骤。
+2. 扩充公司或行业时，按配置与采集、章节切片、PDF 物理页原句提取、跨年口径复核、全量验收的顺序处理。不得同时修改同一份账本或前端文件。
+3. Antigravity 根据任务书和 `DESIGN.md` 检查截图与交互，发现问题交由 Codex 修复并重新自检。
