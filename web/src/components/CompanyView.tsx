@@ -99,7 +99,7 @@ function Inspector({
     if (!item) return;
     panel.current?.scrollTo(0, 0);
     const selected = document.querySelector<HTMLElement>('.target[aria-current=true]');
-    selected?.scrollIntoView({ block: 'center' });
+    selected?.scrollIntoView({ block: 'nearest' });
   }, [item]);
   return (
     <aside ref={panel} className="popover inspector" aria-label="目标检视器" inert={!item}>
@@ -158,20 +158,27 @@ export function CompanyView({
   const { year } = useControls();
   const e = ledger(c, year);
   const index = e?.items.findIndex((i) => i.id === target) ?? -1;
-  const returnTo = useRef<HTMLButtonElement | null>(null);
+  // 宽度变化会让上方卡片或目标文字换行，展开和收起时保持当前行的位置。
+  const anchor = useRef<{ row: HTMLButtonElement; top: number } | null>(null);
   useLayoutEffect(() => {
-    if (index < 0 && returnTo.current) {
-      returnTo.current.focus({ preventScroll: true });
-      returnTo.current.scrollIntoView({ block: 'nearest' });
-      returnTo.current = null;
+    if (!anchor.current) return;
+    const { row, top } = anchor.current;
+    anchor.current = null;
+    if (!row.isConnected) return;
+    window.scrollBy(0, row.getBoundingClientRect().top - top);
+    if (index < 0) {
+      row.focus({ preventScroll: true });
+      row.scrollIntoView({ block: 'nearest' });
     }
   }, [index]);
-  function select(next: number) {
+  function select(next: number, clicked?: HTMLButtonElement) {
+    const row =
+      next < 0 ? document.querySelector<HTMLButtonElement>('.target[aria-current=true]') : clicked;
+    if (row && (index < 0 || next < 0))
+      anchor.current = { row, top: row.getBoundingClientRect().top };
     const url = companyUrl(c, 'ledger', year, e?.items[next]?.id);
     if (index >= 0) location.replace(url);
     else location.hash = url;
-    if (next < 0)
-      returnTo.current = document.querySelector<HTMLButtonElement>('.target[aria-current=true]');
   }
   return (
     <div className={'stack company ' + (index >= 0 ? 'inspecting' : '')}>
@@ -217,7 +224,7 @@ export function CompanyView({
                     key={item.id}
                     aria-current={index === i}
                     className="row target"
-                    onClick={() => select(i)}
+                    onClick={(event) => select(i, event.currentTarget)}
                   >
                     <div className="grow">
                       <b>{item.metric}</b>

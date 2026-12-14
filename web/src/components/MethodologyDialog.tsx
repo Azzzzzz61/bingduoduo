@@ -39,7 +39,7 @@ function Spotlight({ close }: { close: () => void }) {
           <X />
         </button>
       </div>
-      <div className="results" key={q}>
+      <div className="dialog-body results" key={q}>
         {!!companies.length && <small>公司 · {companies.length}</small>}
         {companies.map((c) => (
           <a className="row" href={companyUrl(c)} key={c.code} onClick={close}>
@@ -79,6 +79,14 @@ function Spotlight({ close }: { close: () => void }) {
         {!companies.length && !hits.length && (
           <p className="empty">未找到匹配内容，试试公司代码或更短的关键词。</p>
         )}
+      </div>
+      <div className="search-shortcuts">
+        <span>
+          <kbd>Enter</kbd> 打开首项
+        </span>
+        <span>
+          <kbd>Esc</kbd> 关闭
+        </span>
       </div>
     </>
   );
@@ -121,24 +129,26 @@ export function Dialog({ mode, close }: { mode: 'search' | 'method'; close: () =
               <X />
             </button>
           </div>
-          <h3>硬指标兑现率</h3>
-          <p>{formulas[0]}。已判定目标包括达标、部分兑现和未达标。分母为零时显示“无量化结论”。</p>
-          <h3>量化占比</h3>
-          <p>
-            （全部目标 − 方向性口号）÷
-            全部目标。量化目标包含待核实和未到期项。跨公司汇总按目标条数计算。
-          </p>
-          <div className="group">
-            {site.status_definitions.map((s) => (
-              <div key={s.key} className="row">
-                <StatusPill status={s.key} />
-                <p>{s.description}</p>
-              </div>
-            ))}
+          <div className="dialog-body">
+            <h3>硬指标兑现率</h3>
+            <p>{formulas[0]}。已判定目标包括达标、部分兑现和未达标。分母为零时显示“无量化结论”。</p>
+            <h3>量化占比</h3>
+            <p>
+              （全部目标 − 方向性口号）÷
+              全部目标。量化目标包含待核实和未到期项。跨公司汇总按目标条数计算。
+            </p>
+            <div className="group">
+              {site.status_definitions.map((s) => (
+                <div key={s.key} className="row">
+                  <StatusPill status={s.key} />
+                  <p>{s.description}</p>
+                </div>
+              ))}
+            </div>
+            <small>
+              执行年对照上年计划与当年实绩。PDF 从封面第 1 页起计。盘口为静态分类，不随行情更新。
+            </small>
           </div>
-          <small>
-            执行年对照上年计划与当年实绩。PDF 从封面第 1 页起计。盘口为静态分类，不随行情更新。
-          </small>
         </>
       )}
     </dialog>

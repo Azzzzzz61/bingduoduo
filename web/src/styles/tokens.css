@@ -26,6 +26,7 @@
   --font-mono: 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   /* L0 环境底景：冷浅灰 + 极克制银灰微光（不喧宾夺主，但让玻璃产生折射层次） */
   --canvas: #f2f2f7;
+  --toolbar-mist: linear-gradient(to bottom, var(--canvas) 14px, transparent);
   --canvas-ambient:
     radial-gradient(
       900px 520px at 14% -6%,
@@ -59,6 +60,9 @@
     rgba(255, 255, 255, 0.74) 100%
   );
   --glass-popover-blur: blur(32px) saturate(195%) brightness(1.02);
+  --dialog-bg: rgba(255, 255, 255, 0.95);
+  --dialog-blur: blur(28px) saturate(185%);
+  --backdrop-blur: blur(6px);
   --glass-popover-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.96), inset 0 0 0 0.5px rgba(255, 255, 255, 0.5),
     0 4px 14px rgba(0, 0, 0, 0.06), 0 20px 50px -12px rgba(0, 0, 0, 0.14);
@@ -139,6 +143,9 @@
     --glass-popover-bg: #ffffff;
     --glass-blur: none;
     --glass-popover-blur: none;
+    --dialog-bg: var(--surface);
+    --dialog-blur: none;
+    --backdrop-blur: none;
     --glass-border: 1px solid rgba(60, 60, 67, 0.18);
   }
 }
@@ -147,5 +154,6 @@
   :root {
     --glass-bg: rgba(248, 248, 250, 0.96);
     --glass-popover-bg: #ffffff;
+    --dialog-bg: var(--surface);
   }
 }
