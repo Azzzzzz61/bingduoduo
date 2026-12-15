@@ -382,7 +382,10 @@ def extract_ledger_for_company_year(
     if not prior and not engine.dry_run:
         raise ValueError("缺少该版本已核验计划，不能对账")
     original = build_plan_context(plan_report)
-    actual = build_result_context(result_report)
+    include_income = any(
+        re.search(r"营业总收入|总营业收入|总营收|净利润", p["source_quote"]) for p in prior
+    )
+    actual = build_result_context(result_report, include_income=include_income)
     upcoming = build_plan_context(result_report)
     plan_pages, result_pages, next_pages = map(_slices, (original, actual, upcoming))
 

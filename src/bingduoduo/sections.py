@@ -281,7 +281,9 @@ def build_plan_context(report_row: dict[str, Any], budget: int = 16000) -> str:
     return _pack_pages(pages, budget)
 
 
-def build_result_context(report_row: dict[str, Any], budget: int = 30000) -> str:
+def build_result_context(
+    report_row: dict[str, Any], budget: int = 30000, *, include_income: bool = False
+) -> str:
     """保留财务摘要、经营回顾和行业实绩重点页，剩余预算按正文顺序填充。"""
     path = pdf_path_for(report_row["announcement_id"])
     if compute_sha256(path) != report_row["sha256"]:
@@ -291,6 +293,25 @@ def build_result_context(report_row: dict[str, Any], budget: int = 30000) -> str
         if not management:
             raise ValueError(f"{report_row['announcement_id']} 未定位管理层讨论与分析")
         pages = {}
+        # 摘要通常只列营业收入、归母净利润。合并利润表含总收入和净利润，
+        # 也可能跨页，不能用后面的母公司利润表代替。
+        if include_income:
+            for n in range(management[-1] + 1, len(doc) + 1):
+                text = doc[n - 1].get_text()
+                if not re.search(r"合并利润表.{0,250}?一、营业总收入", normalize_text(text)):
+                    continue
+                pages[n] = text
+                for following in range(n + 1, min(n + 3, len(doc) + 1)):
+                    if re.search(r"[四五]、净(?:[（(]亏损[）)]/)?利润", normalize_text(pages[following - 1])):
+                        break
+                    continuation = re.split(
+                        r"母\s*公\s*司\s*利\s*润\s*表", doc[following - 1].get_text(), maxsplit=1
+                    )
+                    if continuation[0].strip():
+                        pages[following] = continuation[0]
+                    if len(continuation) > 1:
+                        break
+                break
         for p in range(1, management[0] + 1):
             key = normalize_text(doc[p-1].get_text())
             if "目录" not in key and re.search("主要会计数据|主要财务指标|主要财务数据", key):

@@ -136,6 +136,21 @@ class ExtractTests(unittest.TestCase):
         self.assertFalse(list(self.root.iterdir()))
         self.post.assert_not_called()
 
+    def test_consolidated_income_context(self) -> None:
+        context = build_result_context(self.after, include_income=True)
+        self.assertTrue(context.startswith("=== PDF物理第 155 页 ==="))
+        self.assertIn("一、营业总收入", context)
+        self.assertIn("四、净(亏损)/利润", "".join(context.split()))
+        self.assertNotIn("=== PDF物理第 157 页 ===", context)
+        self.assertLessEqual(len(context), 30000)
+        report = next(
+            r for r in load_manifest()["reports"] if r["code"] == "002273" and r["year"] == 2024
+        )
+        context = build_result_context(report, include_income=True)
+        self.assertIn("=== PDF物理第 107 页 ===", context)
+        self.assertIn("=== PDF物理第 108 页 ===", context)
+        self.assertIn("五、净利润", "".join(context.split()))
+
     def test_pass_and_skip_even_without_state(self) -> None:
         self.post.return_value = response({"plans": [self.plan]})
         saved = self.run_plan()

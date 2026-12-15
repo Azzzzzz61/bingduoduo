@@ -56,6 +56,87 @@
       "industry": "白酒消费",
       "market": "A股",
       "cap_tier": "大盘"
+    },
+    {
+      "code": "603369",
+      "name": "今世缘",
+      "org_id": "9900023168",
+      "exchange": "sse",
+      "industry": "白酒消费",
+      "market": "A股",
+      "cap_tier": "中盘"
+    },
+    {
+      "code": "600199",
+      "name": "金种子酒",
+      "org_id": "gssh0600199",
+      "exchange": "sse",
+      "industry": "白酒消费",
+      "market": "A股",
+      "cap_tier": "小盘"
+    },
+    {
+      "code": "300750",
+      "name": "宁德时代",
+      "org_id": "GD165627",
+      "exchange": "szse",
+      "industry": "新能源光伏",
+      "market": "A股",
+      "cap_tier": "大盘"
+    },
+    {
+      "code": "300776",
+      "name": "帝尔激光",
+      "org_id": "gfbj0835053",
+      "exchange": "szse",
+      "industry": "新能源光伏",
+      "market": "A股",
+      "cap_tier": "中盘"
+    },
+    {
+      "code": "603105",
+      "name": "芯能科技",
+      "org_id": "gfbj0833677",
+      "exchange": "sse",
+      "industry": "新能源光伏",
+      "market": "A股",
+      "cap_tier": "小盘"
+    },
+    {
+      "code": "601012",
+      "name": "隆基绿能",
+      "org_id": "9900022338",
+      "exchange": "sse",
+      "industry": "新能源光伏",
+      "market": "A股",
+      "cap_tier": "大盘"
+    },
+    {
+      "code": "002475",
+      "name": "立讯精密",
+      "org_id": "9900014448",
+      "exchange": "szse",
+      "industry": "科技制造",
+      "market": "A股",
+      "cap_tier": "大盘"
+    },
+    {
+      "code": "002273",
+      "name": "水晶光电",
+      "org_id": "9900005282",
+      "exchange": "szse",
+      "industry": "科技制造",
+      "market": "A股",
+      "cap_tier": "中盘"
+    },
+    {
+      "code": "002962",
+      "name": "五方光电",
+      "org_id": "9900037010",
+      "exchange": "szse",
+      "industry": "科技制造",
+      "market": "A股",
+      "cap_tier": "小盘"
     }
   ]
 }

@@ -494,6 +494,976 @@
     "chunks": 6
   },
   {
+    "code": "002273",
+    "company": "水晶光电",
+    "year": 2021,
+    "title": "2021年年度报告",
+    "announcement_id": "1212533829",
+    "disclosure_date": "2022-03-10",
+    "url": "https://static.cninfo.com.cn/finalpage/2022-03-10/1212533829.PDF",
+    "pages": 233,
+    "sha256": "38464c98083780b58e12656fa512732569fc0412f560f1772cf5c25b05d8c29d",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 33,
+        "last": 33
+      },
+      {
+        "kind": "outlook",
+        "title": "1、发展战略",
+        "first": 33,
+        "last": 33
+      },
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 33,
+        "last": 33
+      },
+      {
+        "kind": "plan",
+        "title": "2、经营计划",
+        "first": 33,
+        "last": 33
+      },
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 33,
+        "last": 35
+      }
+    ],
+    "chunks": 8
+  },
+  {
+    "code": "002273",
+    "company": "水晶光电",
+    "year": 2022,
+    "title": "2022年年度报告",
+    "announcement_id": "1216377741",
+    "disclosure_date": "2023-04-12",
+    "url": "https://static.cninfo.com.cn/finalpage/2023-04-12/1216377741.PDF",
+    "pages": 202,
+    "sha256": "37a7f2114bef6b3aa540337cb1ebc198493834a9507b6d2824bbaa1323b72208",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 31,
+        "last": 31
+      },
+      {
+        "kind": "outlook",
+        "title": "1、发展战略",
+        "first": 31,
+        "last": 31
+      },
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 31,
+        "last": 31
+      },
+      {
+        "kind": "plan",
+        "title": "2、经营计划",
+        "first": 31,
+        "last": 31
+      },
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 31,
+        "last": 33
+      }
+    ],
+    "chunks": 8
+  },
+  {
+    "code": "002273",
+    "company": "水晶光电",
+    "year": 2023,
+    "title": "2023年年度报告",
+    "announcement_id": "1219373237",
+    "disclosure_date": "2024-03-22",
+    "url": "https://static.cninfo.com.cn/finalpage/2024-03-22/1219373237.PDF",
+    "pages": 200,
+    "sha256": "eb0563a32902afa604b31f695867def539684619d22f2aa0e8855baaff6d90d8",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 30,
+        "last": 30
+      },
+      {
+        "kind": "outlook",
+        "title": "1、发展战略",
+        "first": 30,
+        "last": 30
+      },
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 30,
+        "last": 30
+      },
+      {
+        "kind": "plan",
+        "title": "2、经营计划",
+        "first": 30,
+        "last": 30
+      },
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 30,
+        "last": 31
+      }
+    ],
+    "chunks": 7
+  },
+  {
+    "code": "002273",
+    "company": "水晶光电",
+    "year": 2024,
+    "title": "2024年年度报告",
+    "announcement_id": "1223043452",
+    "disclosure_date": "2025-04-10",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-04-10/1223043452.PDF",
+    "pages": 200,
+    "sha256": "7120feb1392662901e6580b6e2d0b649d80b7812c04e4574348100386a30d07d",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 31,
+        "last": 31
+      },
+      {
+        "kind": "outlook",
+        "title": "2、公司发展战略",
+        "first": 31,
+        "last": 31
+      },
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 31,
+        "last": 32
+      },
+      {
+        "kind": "plan",
+        "title": "3、经营计划",
+        "first": 32,
+        "last": 32
+      },
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 32,
+        "last": 34
+      }
+    ],
+    "chunks": 9
+  },
+  {
+    "code": "002273",
+    "company": "水晶光电",
+    "year": 2025,
+    "title": "2025年年度报告",
+    "announcement_id": "1225122418",
+    "disclosure_date": "2026-04-18",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-04-18/1225122418.PDF",
+    "pages": 166,
+    "sha256": "32c721f174ff36ccf1b40e15568f54adceaaf2b690713fe5018ec4ea75c5c6e6",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 30,
+        "last": 30
+      },
+      {
+        "kind": "outlook",
+        "title": "1、公司发展战略",
+        "first": 30,
+        "last": 30
+      },
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 30,
+        "last": 32
+      },
+      {
+        "kind": "plan",
+        "title": "2、经营计划",
+        "first": 32,
+        "last": 32
+      },
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 32,
+        "last": 35
+      },
+      {
+        "kind": "plan",
+        "title": "工作计划",
+        "first": 46,
+        "last": 46
+      }
+    ],
+    "chunks": 13
+  },
+  {
+    "code": "002475",
+    "company": "立讯精密",
+    "year": 2021,
+    "title": "2021年年度报告",
+    "announcement_id": "1213171817",
+    "disclosure_date": "2022-04-28",
+    "url": "https://static.cninfo.com.cn/finalpage/2022-04-28/1213171817.PDF",
+    "pages": 270,
+    "sha256": "baa6e44aab14004b8784f76b48796161517c78ff8437d5926ca4f9cb4a76b235",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 41,
+        "last": 41
+      },
+      {
+        "kind": "outlook",
+        "title": "2、未来发展战略",
+        "first": 41,
+        "last": 41
+      },
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 41,
+        "last": 42
+      },
+      {
+        "kind": "plan",
+        "title": "3、下一年度经营计划",
+        "first": 42,
+        "last": 42
+      },
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 42,
+        "last": 43
+      }
+    ],
+    "chunks": 7
+  },
+  {
+    "code": "002475",
+    "company": "立讯精密",
+    "year": 2022,
+    "title": "2022年年度报告",
+    "announcement_id": "1216646576",
+    "disclosure_date": "2023-04-28",
+    "url": "https://static.cninfo.com.cn/finalpage/2023-04-28/1216646576.PDF",
+    "pages": 242,
+    "sha256": "49f789d08f222e16f7f3b8136c3b2885bcfdfcb0150f0ea7e0f2823851a9a078",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 33,
+        "last": 33
+      },
+      {
+        "kind": "outlook",
+        "title": "2、未来发展战略",
+        "first": 33,
+        "last": 33
+      },
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 33,
+        "last": 34
+      },
+      {
+        "kind": "plan",
+        "title": "3、下一年度经营计划",
+        "first": 34,
+        "last": 34
+      },
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 34,
+        "last": 35
+      }
+    ],
+    "chunks": 8
+  },
+  {
+    "code": "002475",
+    "company": "立讯精密",
+    "year": 2023,
+    "title": "2023年年度报告",
+    "announcement_id": "1219799516",
+    "disclosure_date": "2024-04-25",
+    "url": "https://static.cninfo.com.cn/finalpage/2024-04-25/1219799516.PDF",
+    "pages": 260,
+    "sha256": "631d4d331124b052a1c0bf9b5e2414f53866ec9c595fd8d8c9047c8dd24f6b66",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 38,
+        "last": 38
+      },
+      {
+        "kind": "outlook",
+        "title": "2、未来发展战略",
+        "first": 38,
+        "last": 38
+      },
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 38,
+        "last": 38
+      },
+      {
+        "kind": "plan",
+        "title": "3、下一年度经营计划",
+        "first": 38,
+        "last": 38
+      },
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 38,
+        "last": 40
+      }
+    ],
+    "chunks": 7
+  },
+  {
+    "code": "002475",
+    "company": "立讯精密",
+    "year": 2024,
+    "title": "2024年年度报告",
+    "announcement_id": "1223326862",
+    "disclosure_date": "2025-04-26",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-04-26/1223326862.PDF",
+    "pages": 276,
+    "sha256": "e436b5ab1775cfa05aacb4a16dd8e5c6b89e926ed18a7a55a86728bab6fcb1da",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 47,
+        "last": 48
+      }
+    ],
+    "chunks": 3
+  },
+  {
+    "code": "002475",
+    "company": "立讯精密",
+    "year": 2025,
+    "title": "2025年年度报告",
+    "announcement_id": "1225104908",
+    "disclosure_date": "2026-04-15",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225104908.PDF",
+    "pages": 309,
+    "sha256": "957556c331a237cc3235b63659e884c7e1e877b6460f06d5039159f1598e4e46",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 52,
+        "last": 53
+      }
+    ],
+    "chunks": 2
+  },
+  {
+    "code": "002962",
+    "company": "五方光电",
+    "year": 2021,
+    "title": "2021年年度报告",
+    "announcement_id": "1213021550",
+    "disclosure_date": "2022-04-22",
+    "url": "https://static.cninfo.com.cn/finalpage/2022-04-22/1213021550.PDF",
+    "pages": 177,
+    "sha256": "2b21d75cebdc1072901e7ca5736eec4d6badb0a8627d07785e1ce4ddcd27794e",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 26,
+        "last": 26
+      },
+      {
+        "kind": "outlook",
+        "title": "（二）公司发展战略",
+        "first": 26,
+        "last": 26
+      },
+      {
+        "kind": "plan",
+        "title": "（三）经营计划",
+        "first": 26,
+        "last": 26
+      },
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 26,
+        "last": 27
+      }
+    ],
+    "chunks": 5
+  },
+  {
+    "code": "002962",
+    "company": "五方光电",
+    "year": 2022,
+    "title": "2022年年度报告",
+    "announcement_id": "1216478926",
+    "disclosure_date": "2023-04-20",
+    "url": "https://static.cninfo.com.cn/finalpage/2023-04-20/1216478926.PDF",
+    "pages": 163,
+    "sha256": "1f9640f845d71cb153dc9c8acaf832c9865a9b9538ad98bc53225e7cb85e131c",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 25,
+        "last": 25
+      },
+      {
+        "kind": "outlook",
+        "title": "（二）公司发展战略",
+        "first": 25,
+        "last": 25
+      },
+      {
+        "kind": "plan",
+        "title": "（三）经营计划",
+        "first": 25,
+        "last": 26
+      },
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 26,
+        "last": 27
+      }
+    ],
+    "chunks": 6
+  },
+  {
+    "code": "002962",
+    "company": "五方光电",
+    "year": 2023,
+    "title": "2023年年度报告",
+    "announcement_id": "1219831084",
+    "disclosure_date": "2024-04-26",
+    "url": "https://static.cninfo.com.cn/finalpage/2024-04-26/1219831084.PDF",
+    "pages": 176,
+    "sha256": "a4674240cda19ca227fc05c400226adde7ad4df97b3016e91030fd35edb1e93d",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 27,
+        "last": 27
+      },
+      {
+        "kind": "outlook",
+        "title": "（二）公司发展战略",
+        "first": 27,
+        "last": 27
+      },
+      {
+        "kind": "plan",
+        "title": "（三）经营计划",
+        "first": 27,
+        "last": 28
+      },
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 28,
+        "last": 29
+      }
+    ],
+    "chunks": 6
+  },
+  {
+    "code": "002962",
+    "company": "五方光电",
+    "year": 2024,
+    "title": "2024年年度报告",
+    "announcement_id": "1223306396",
+    "disclosure_date": "2025-04-26",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-04-26/1223306396.PDF",
+    "pages": 168,
+    "sha256": "7561dbdb79706165e30d8ff03109ae2289a6d0b6357508ebb8cdb86d0ed1c175",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 23,
+        "last": 23
+      },
+      {
+        "kind": "outlook",
+        "title": "（一）公司发展战略",
+        "first": 23,
+        "last": 23
+      },
+      {
+        "kind": "plan",
+        "title": "（二）经营计划",
+        "first": 23,
+        "last": 24
+      },
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 24,
+        "last": 24
+      }
+    ],
+    "chunks": 5
+  },
+  {
+    "code": "002962",
+    "company": "五方光电",
+    "year": 2025,
+    "title": "2025年年度报告",
+    "announcement_id": "1225236106",
+    "disclosure_date": "2026-04-29",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225236106.PDF",
+    "pages": 162,
+    "sha256": "0ab0b4f3508d51d52e5869c845f1d683b1d93a2296243a2bd82e12da4d7a093b",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 24,
+        "last": 24
+      },
+      {
+        "kind": "outlook",
+        "title": "（一）发展战略",
+        "first": 24,
+        "last": 24
+      },
+      {
+        "kind": "plan",
+        "title": "（二）经营计划",
+        "first": 24,
+        "last": 24
+      },
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 24,
+        "last": 25
+      }
+    ],
+    "chunks": 5
+  },
+  {
+    "code": "300750",
+    "company": "宁德时代",
+    "year": 2021,
+    "title": "2021年年度报告",
+    "announcement_id": "1213027750",
+    "disclosure_date": "2022-04-22",
+    "url": "https://static.cninfo.com.cn/finalpage/2022-04-22/1213027750.PDF",
+    "pages": 234,
+    "sha256": "060a73fa73d896d0dce4ea2215dc4d616f92b60aed64a8c09028430def38a4ca",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 37,
+        "last": 37
+      },
+      {
+        "kind": "outlook",
+        "title": "（二）公司发展战略",
+        "first": 37,
+        "last": 38
+      },
+      {
+        "kind": "plan",
+        "title": "（三）经营计划",
+        "first": 38,
+        "last": 38
+      },
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 38,
+        "last": 39
+      }
+    ],
+    "chunks": 6
+  },
+  {
+    "code": "300750",
+    "company": "宁德时代",
+    "year": 2022,
+    "title": "2022年年度报告",
+    "announcement_id": "1216084559",
+    "disclosure_date": "2023-03-10",
+    "url": "https://static.cninfo.com.cn/finalpage/2023-03-10/1216084559.PDF",
+    "pages": 209,
+    "sha256": "ac4fa5c3b96956462054986773b0c6129189ba6dcdc257c737f1b398ca7e2a10",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 36,
+        "last": 36
+      },
+      {
+        "kind": "outlook",
+        "title": "（二）公司发展战略",
+        "first": 36,
+        "last": 37
+      },
+      {
+        "kind": "plan",
+        "title": "（三）经营计划",
+        "first": 37,
+        "last": 37
+      },
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 37,
+        "last": 39
+      }
+    ],
+    "chunks": 7
+  },
+  {
+    "code": "300750",
+    "company": "宁德时代",
+    "year": 2023,
+    "title": "2023年年度报告",
+    "announcement_id": "1219313047",
+    "disclosure_date": "2024-03-16",
+    "url": "https://static.cninfo.com.cn/finalpage/2024-03-16/1219313047.PDF",
+    "pages": 231,
+    "sha256": "6081f0377617dddb82f900569d6458c278a7ab26697b34c87684188eac083471",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 38,
+        "last": 38
+      },
+      {
+        "kind": "outlook",
+        "title": "（二）公司发展战略",
+        "first": 38,
+        "last": 39
+      },
+      {
+        "kind": "plan",
+        "title": "（三）经营计划",
+        "first": 39,
+        "last": 39
+      },
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 39,
+        "last": 41
+      }
+    ],
+    "chunks": 7
+  },
+  {
+    "code": "300750",
+    "company": "宁德时代",
+    "year": 2024,
+    "title": "2024年年度报告",
+    "announcement_id": "1222806982",
+    "disclosure_date": "2025-03-15",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-03-15/1222806982.PDF",
+    "pages": 229,
+    "sha256": "b4f1713d7b821eb076c102711d177fe942ccc2bc8dd171ae5d7a95799a65b0ad",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 37,
+        "last": 37
+      },
+      {
+        "kind": "outlook",
+        "title": "2、公司发展战略",
+        "first": 37,
+        "last": 37
+      },
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 37,
+        "last": 38
+      },
+      {
+        "kind": "plan",
+        "title": "3、经营计划",
+        "first": 38,
+        "last": 38
+      },
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 38,
+        "last": 40
+      }
+    ],
+    "chunks": 8
+  },
+  {
+    "code": "300750",
+    "company": "宁德时代",
+    "year": 2025,
+    "title": "2025年年度报告",
+    "announcement_id": "1225002214",
+    "disclosure_date": "2026-03-10",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-03-10/1225002214.PDF",
+    "pages": 232,
+    "sha256": "c15272977147dee7e6935a38ea0e4fd6855370aabb106f54cfe20f7cf6048ec9",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 37,
+        "last": 37
+      },
+      {
+        "kind": "outlook",
+        "title": "2、公司发展战略",
+        "first": 37,
+        "last": 37
+      },
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 37,
+        "last": 38
+      },
+      {
+        "kind": "plan",
+        "title": "3、经营计划",
+        "first": 38,
+        "last": 38
+      },
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 38,
+        "last": 40
+      }
+    ],
+    "chunks": 8
+  },
+  {
+    "code": "300776",
+    "company": "帝尔激光",
+    "year": 2021,
+    "title": "2021年年度报告",
+    "announcement_id": "1213134768",
+    "disclosure_date": "2022-04-27",
+    "url": "https://static.cninfo.com.cn/finalpage/2022-04-27/1213134768.PDF",
+    "pages": 235,
+    "sha256": "9585bd35cd51e15b95f76c7f5115a000e9170a8f99e09f1c59e81843653b66e8",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 30,
+        "last": 30
+      },
+      {
+        "kind": "outlook",
+        "title": "（一）公司未来发展战略",
+        "first": 30,
+        "last": 30
+      },
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 30,
+        "last": 31
+      }
+    ],
+    "chunks": 4
+  },
+  {
+    "code": "300776",
+    "company": "帝尔激光",
+    "year": 2022,
+    "title": "2022年年度报告",
+    "announcement_id": "1216620908",
+    "disclosure_date": "2023-04-27",
+    "url": "https://static.cninfo.com.cn/finalpage/2023-04-27/1216620908.PDF",
+    "pages": 224,
+    "sha256": "6891c2a7abdb6bc116742d546358d32d2f9a7b6593c64dd0a063ffecb0d3acd3",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 31,
+        "last": 31
+      },
+      {
+        "kind": "outlook",
+        "title": "（一）公司未来发展战略",
+        "first": 31,
+        "last": 31
+      },
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 31,
+        "last": 32
+      }
+    ],
+    "chunks": 4
+  },
+  {
+    "code": "300776",
+    "company": "帝尔激光",
+    "year": 2022,
+    "title": "2022年年度报告（更正后）",
+    "announcement_id": "1216993848",
+    "disclosure_date": "2023-06-05",
+    "url": "https://static.cninfo.com.cn/finalpage/2023-06-05/1216993848.PDF",
+    "pages": 224,
+    "sha256": "cc8e0258485947b61723e01c371827ab62957567223ccf252fd15bd7e2137ff2",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 31,
+        "last": 31
+      },
+      {
+        "kind": "outlook",
+        "title": "（一）公司未来发展战略",
+        "first": 31,
+        "last": 31
+      },
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 31,
+        "last": 32
+      }
+    ],
+    "chunks": 4
+  },
+  {
+    "code": "300776",
+    "company": "帝尔激光",
+    "year": 2023,
+    "title": "2023年年度报告",
+    "announcement_id": "1219825873",
+    "disclosure_date": "2024-04-26",
+    "url": "https://static.cninfo.com.cn/finalpage/2024-04-26/1219825873.PDF",
+    "pages": 233,
+    "sha256": "0f14c2a4c284e675715389d5f9677490d63d5de8b54a5dc10b09186cc1ccbb5c",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 31,
+        "last": 31
+      },
+      {
+        "kind": "outlook",
+        "title": "（一）公司未来发展战略",
+        "first": 31,
+        "last": 31
+      },
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 31,
+        "last": 33
+      }
+    ],
+    "chunks": 5
+  },
+  {
+    "code": "300776",
+    "company": "帝尔激光",
+    "year": 2024,
+    "title": "2024年年度报告",
+    "announcement_id": "1223307342",
+    "disclosure_date": "2025-04-26",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-04-26/1223307342.PDF",
+    "pages": 242,
+    "sha256": "2b6cc164a617614cc55de303687f622656e3e578b3ba94fce1a0b5bf512a2138",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 33,
+        "last": 33
+      },
+      {
+        "kind": "outlook",
+        "title": "（一）公司未来发展战略",
+        "first": 33,
+        "last": 34
+      },
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 34,
+        "last": 36
+      }
+    ],
+    "chunks": 6
+  },
+  {
+    "code": "300776",
+    "company": "帝尔激光",
+    "year": 2025,
+    "title": "2025年年度报告",
+    "announcement_id": "1225055756",
+    "disclosure_date": "2026-03-31",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225055756.PDF",
+    "pages": 239,
+    "sha256": "94b9e4b4bb74c581212f500ca680aafca2d4403619fc5add3dc3ce106702eded",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "十一、公司未来发展的展望",
+        "first": 29,
+        "last": 32
+      }
+    ],
+    "chunks": 4
+  },
+  {
     "code": "600048",
     "company": "保利发展",
     "year": 2021,
@@ -652,6 +1622,228 @@
       }
     ],
     "chunks": 3
+  },
+  {
+    "code": "600199",
+    "company": "金种子酒",
+    "year": 2021,
+    "title": "2021年年度报告",
+    "announcement_id": "1213268611",
+    "disclosure_date": "2022-04-30",
+    "url": "https://static.cninfo.com.cn/finalpage/2022-04-30/1213268611.PDF",
+    "pages": 190,
+    "sha256": "3eea9e5634ba93649d910cffe9e9ec91b0f2d2d3edbb0c2c12db413033bc14ea",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 23,
+        "last": 23
+      },
+      {
+        "kind": "outlook",
+        "title": "(二)公司发展战略",
+        "first": 23,
+        "last": 24
+      },
+      {
+        "kind": "plan",
+        "title": "(三)经营计划",
+        "first": 24,
+        "last": 24
+      },
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 24,
+        "last": 25
+      }
+    ],
+    "chunks": 6
+  },
+  {
+    "code": "600199",
+    "company": "金种子酒",
+    "year": 2021,
+    "title": "600199_2021年_年度报告（修订版）",
+    "announcement_id": "1213706916",
+    "disclosure_date": "2022-06-15",
+    "url": "https://static.cninfo.com.cn/finalpage/2022-06-15/1213706916.PDF",
+    "pages": 196,
+    "sha256": "fd6d2fe8f2bee7ecd8bd39b3da086ee94f88ba36a808b5096099aa9fda76ceda",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 24,
+        "last": 25
+      },
+      {
+        "kind": "outlook",
+        "title": "(二)公司发展战略",
+        "first": 25,
+        "last": 25
+      },
+      {
+        "kind": "plan",
+        "title": "(三)经营计划",
+        "first": 25,
+        "last": 25
+      },
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 25,
+        "last": 27
+      }
+    ],
+    "chunks": 7
+  },
+  {
+    "code": "600199",
+    "company": "金种子酒",
+    "year": 2022,
+    "title": "600199_金种子酒_2022年_年度报告",
+    "announcement_id": "1216661964",
+    "disclosure_date": "2023-04-28",
+    "url": "https://static.cninfo.com.cn/finalpage/2023-04-28/1216661964.PDF",
+    "pages": 192,
+    "sha256": "5ba6ed1c421ceeaad44da6bc576a9dfbf398632a66232f614a6ecf72a5002620",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 25,
+        "last": 26
+      },
+      {
+        "kind": "outlook",
+        "title": "(二)公司发展战略",
+        "first": 26,
+        "last": 26
+      },
+      {
+        "kind": "plan",
+        "title": "(三)经营计划",
+        "first": 26,
+        "last": 27
+      },
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 27,
+        "last": 27
+      }
+    ],
+    "chunks": 6
+  },
+  {
+    "code": "600199",
+    "company": "金种子酒",
+    "year": 2023,
+    "title": "2023年年度报告",
+    "announcement_id": "1219921926",
+    "disclosure_date": "2024-04-30",
+    "url": "https://static.cninfo.com.cn/finalpage/2024-04-30/1219921926.PDF",
+    "pages": 208,
+    "sha256": "f14fd378cac327a04e2ad1f3b128a24fa2f2809d89ec1ab57c0cc9e048cdc113",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 24,
+        "last": 24
+      },
+      {
+        "kind": "outlook",
+        "title": "(二)公司发展战略",
+        "first": 25,
+        "last": 25
+      },
+      {
+        "kind": "plan",
+        "title": "(三)经营计划",
+        "first": 25,
+        "last": 25
+      },
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 25,
+        "last": 26
+      }
+    ],
+    "chunks": 5
+  },
+  {
+    "code": "600199",
+    "company": "金种子酒",
+    "year": 2024,
+    "title": "2024年年度报告",
+    "announcement_id": "1223383407",
+    "disclosure_date": "2025-04-29",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-04-29/1223383407.PDF",
+    "pages": 216,
+    "sha256": "3e02fecdb689cb0011bedc2362dc92a397e5a45289cbf40410f8d86c27b7c1c9",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 24,
+        "last": 24
+      },
+      {
+        "kind": "outlook",
+        "title": "(二)公司发展战略",
+        "first": 24,
+        "last": 24
+      },
+      {
+        "kind": "plan",
+        "title": "(三)经营计划",
+        "first": 24,
+        "last": 24
+      },
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 24,
+        "last": 26
+      }
+    ],
+    "chunks": 6
+  },
+  {
+    "code": "600199",
+    "company": "金种子酒",
+    "year": 2025,
+    "title": "2025年年度报告",
+    "announcement_id": "1225245578",
+    "disclosure_date": "2026-04-29",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225245578.PDF",
+    "pages": 232,
+    "sha256": "1a0b913e13ca3bb14409d57853fc1ce4bb14b7450df4a177161c07e26d150e99",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 38,
+        "last": 39
+      },
+      {
+        "kind": "outlook",
+        "title": "(二)公司发展战略",
+        "first": 39,
+        "last": 39
+      },
+      {
+        "kind": "plan",
+        "title": "(三)经营计划",
+        "first": 39,
+        "last": 39
+      }
+    ],
+    "chunks": 4
   },
   {
     "code": "600519",
@@ -842,6 +2034,272 @@
       }
     ],
     "chunks": 8
+  },
+  {
+    "code": "601012",
+    "company": "隆基绿能",
+    "year": 2021,
+    "title": "隆基股份2021年年度报告",
+    "announcement_id": "1213161635",
+    "disclosure_date": "2022-04-28",
+    "url": "https://static.cninfo.com.cn/finalpage/2022-04-28/1213161635.PDF",
+    "pages": 292,
+    "sha256": "ee96f48ba24f4f83b33a5183ce56d4105d387ad32554f32dd216796dc8c4d8b5",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 33,
+        "last": 36
+      },
+      {
+        "kind": "outlook",
+        "title": "(二)公司发展战略",
+        "first": 36,
+        "last": 36
+      },
+      {
+        "kind": "plan",
+        "title": "(三)经营计划",
+        "first": 36,
+        "last": 36
+      },
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 36,
+        "last": 38
+      }
+    ],
+    "chunks": 9
+  },
+  {
+    "code": "601012",
+    "company": "隆基绿能",
+    "year": 2022,
+    "title": "2022年年度报告",
+    "announcement_id": "1216664294",
+    "disclosure_date": "2023-04-28",
+    "url": "https://static.cninfo.com.cn/finalpage/2023-04-28/1216664294.PDF",
+    "pages": 301,
+    "sha256": "af42ce857cbf45bef68e556c7e55c77e8abc86413b39242cecc32b08d1d2a004",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "六、关于公司未来发展的讨论与分析",
+        "first": 35,
+        "last": 37
+      },
+      {
+        "kind": "outlook",
+        "title": "(二)公司发展战略",
+        "first": 37,
+        "last": 38
+      },
+      {
+        "kind": "plan",
+        "title": "(三)经营计划",
+        "first": 38,
+        "last": 38
+      },
+      {
+        "kind": "outlook",
+        "title": "六、关于公司未来发展的讨论与分析",
+        "first": 38,
+        "last": 40
+      }
+    ],
+    "chunks": 9
+  },
+  {
+    "code": "601012",
+    "company": "隆基绿能",
+    "year": 2022,
+    "title": "2022年年度报告（修订版）",
+    "announcement_id": "1217282698",
+    "disclosure_date": "2023-07-13",
+    "url": "https://static.cninfo.com.cn/finalpage/2023-07-13/1217282698.PDF",
+    "pages": 301,
+    "sha256": "b1c61778cead3be2bb7162d2894c5d86ba6d6b7559cdb1431bd1af6ce2418efc",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "六、关于公司未来发展的讨论与分析",
+        "first": 35,
+        "last": 37
+      },
+      {
+        "kind": "outlook",
+        "title": "(二)公司发展战略",
+        "first": 37,
+        "last": 38
+      },
+      {
+        "kind": "plan",
+        "title": "(三)经营计划",
+        "first": 38,
+        "last": 38
+      },
+      {
+        "kind": "outlook",
+        "title": "六、关于公司未来发展的讨论与分析",
+        "first": 38,
+        "last": 40
+      }
+    ],
+    "chunks": 9
+  },
+  {
+    "code": "601012",
+    "company": "隆基绿能",
+    "year": 2023,
+    "title": "2023年年度报告",
+    "announcement_id": "1219925312",
+    "disclosure_date": "2024-04-30",
+    "url": "https://static.cninfo.com.cn/finalpage/2024-04-30/1219925312.PDF",
+    "pages": 320,
+    "sha256": "12551fe2d5dce1084ee2f7428516a825bd9fdc2c14bc1cf0ed713c242cff82be",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 39,
+        "last": 41
+      },
+      {
+        "kind": "outlook",
+        "title": "(二)公司发展战略",
+        "first": 41,
+        "last": 41
+      },
+      {
+        "kind": "plan",
+        "title": "(三)经营计划",
+        "first": 42,
+        "last": 42
+      },
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 42,
+        "last": 43
+      }
+    ],
+    "chunks": 7
+  },
+  {
+    "code": "601012",
+    "company": "隆基绿能",
+    "year": 2024,
+    "title": "2024年年度报告",
+    "announcement_id": "1223421477",
+    "disclosure_date": "2025-04-30",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-04-30/1223421477.PDF",
+    "pages": 301,
+    "sha256": "3dbaf5314ab01f44b58f58e8ad75fea0dce3ced0001db516829f2624b615a3a0",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "六、关于公司未来发展的讨论与分析",
+        "first": 39,
+        "last": 41
+      },
+      {
+        "kind": "outlook",
+        "title": "(二)公司发展战略",
+        "first": 41,
+        "last": 42
+      },
+      {
+        "kind": "plan",
+        "title": "(三)经营计划",
+        "first": 42,
+        "last": 42
+      },
+      {
+        "kind": "outlook",
+        "title": "六、关于公司未来发展的讨论与分析",
+        "first": 42,
+        "last": 43
+      }
+    ],
+    "chunks": 8
+  },
+  {
+    "code": "601012",
+    "company": "隆基绿能",
+    "year": 2024,
+    "title": "2024年年度报告（修订版）",
+    "announcement_id": "1223477802",
+    "disclosure_date": "2025-05-07",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-05-07/1223477802.PDF",
+    "pages": 301,
+    "sha256": "c9e11fc7ec92a59d7d1ccfcf8a4f1fbb35ee8ec0435df16a3e968497b5f64bb8",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "六、关于公司未来发展的讨论与分析",
+        "first": 39,
+        "last": 41
+      },
+      {
+        "kind": "outlook",
+        "title": "(二)公司发展战略",
+        "first": 41,
+        "last": 42
+      },
+      {
+        "kind": "plan",
+        "title": "(三)经营计划",
+        "first": 42,
+        "last": 42
+      },
+      {
+        "kind": "outlook",
+        "title": "六、关于公司未来发展的讨论与分析",
+        "first": 42,
+        "last": 43
+      }
+    ],
+    "chunks": 8
+  },
+  {
+    "code": "601012",
+    "company": "隆基绿能",
+    "year": 2025,
+    "title": "2025年年度报告",
+    "announcement_id": "1225251647",
+    "disclosure_date": "2026-04-29",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225251647.PDF",
+    "pages": 314,
+    "sha256": "10233740d54740b89dfd772eecac5f04d8fef639489acd3b18b1a35e81bce2c1",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 44,
+        "last": 45
+      },
+      {
+        "kind": "outlook",
+        "title": "(二)公司发展战略",
+        "first": 45,
+        "last": 46
+      },
+      {
+        "kind": "plan",
+        "title": "(三)经营计划",
+        "first": 46,
+        "last": 46
+      },
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 46,
+        "last": 47
+      }
+    ],
+    "chunks": 7
   },
   {
     "code": "601155",
@@ -1106,5 +2564,385 @@
       }
     ],
     "chunks": 13
+  },
+  {
+    "code": "603105",
+    "company": "芯能科技",
+    "year": 2021,
+    "title": "浙江芯能光伏科技股份有限公司2021年年度报告",
+    "announcement_id": "1213104873",
+    "disclosure_date": "2022-04-26",
+    "url": "https://static.cninfo.com.cn/finalpage/2022-04-26/1213104873.PDF",
+    "pages": 216,
+    "sha256": "838ccff03eeebbee1feef6787a5a090fc82d407d74610f31f713f9588a95191f",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 31,
+        "last": 32
+      },
+      {
+        "kind": "outlook",
+        "title": "(二)公司发展战略",
+        "first": 32,
+        "last": 32
+      },
+      {
+        "kind": "plan",
+        "title": "(三)经营计划",
+        "first": 32,
+        "last": 33
+      },
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 33,
+        "last": 34
+      }
+    ],
+    "chunks": 7
+  },
+  {
+    "code": "603105",
+    "company": "芯能科技",
+    "year": 2022,
+    "title": "浙江芯能光伏科技股份有限公司2022年年度报告",
+    "announcement_id": "1216128999",
+    "disclosure_date": "2023-03-16",
+    "url": "https://static.cninfo.com.cn/finalpage/2023-03-16/1216128999.PDF",
+    "pages": 188,
+    "sha256": "a5f05c83036254f9ef0ed5236ae5ffb842afbe1ef7b81e365af25eed5c45ca90",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 32,
+        "last": 33
+      },
+      {
+        "kind": "outlook",
+        "title": "(二)公司发展战略",
+        "first": 33,
+        "last": 34
+      },
+      {
+        "kind": "plan",
+        "title": "(三)经营计划",
+        "first": 34,
+        "last": 35
+      },
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 35,
+        "last": 36
+      }
+    ],
+    "chunks": 11
+  },
+  {
+    "code": "603105",
+    "company": "芯能科技",
+    "year": 2023,
+    "title": "浙江芯能光伏科技股份有限公司2023年年度报告",
+    "announcement_id": "1219470105",
+    "disclosure_date": "2024-03-30",
+    "url": "https://static.cninfo.com.cn/finalpage/2024-03-30/1219470105.PDF",
+    "pages": 202,
+    "sha256": "74b4db96f7e5406988c99c2716e5839a281190f02e10d100be3ad9ae46d4367c",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 29,
+        "last": 31
+      },
+      {
+        "kind": "outlook",
+        "title": "(二)公司发展战略",
+        "first": 31,
+        "last": 31
+      },
+      {
+        "kind": "plan",
+        "title": "(三)经营计划",
+        "first": 31,
+        "last": 32
+      },
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 32,
+        "last": 33
+      }
+    ],
+    "chunks": 10
+  },
+  {
+    "code": "603105",
+    "company": "芯能科技",
+    "year": 2024,
+    "title": "浙江芯能光伏科技股份有限公司2024年年度报告",
+    "announcement_id": "1223278867",
+    "disclosure_date": "2025-04-25",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-04-25/1223278867.PDF",
+    "pages": 210,
+    "sha256": "6c83974109c0aaf593bc706875b21ab64a3637aac5679db6879abf7ac88704d0",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 29,
+        "last": 31
+      },
+      {
+        "kind": "outlook",
+        "title": "(二)公司发展战略",
+        "first": 31,
+        "last": 31
+      },
+      {
+        "kind": "plan",
+        "title": "(三)经营计划",
+        "first": 31,
+        "last": 32
+      },
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 32,
+        "last": 34
+      }
+    ],
+    "chunks": 12
+  },
+  {
+    "code": "603105",
+    "company": "芯能科技",
+    "year": 2025,
+    "title": "浙江芯能光伏科技股份有限公司2025年年度报告",
+    "announcement_id": "1225185631",
+    "disclosure_date": "2026-04-25",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225185631.PDF",
+    "pages": 202,
+    "sha256": "7eb2af4d8f8aa277614c54f456a725287716653b3d8888dbcb9f260eccabb8a5",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 30,
+        "last": 32
+      },
+      {
+        "kind": "outlook",
+        "title": "(二)公司发展战略",
+        "first": 32,
+        "last": 32
+      },
+      {
+        "kind": "plan",
+        "title": "(三)经营计划",
+        "first": 32,
+        "last": 33
+      },
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 33,
+        "last": 36
+      }
+    ],
+    "chunks": 14
+  },
+  {
+    "code": "603369",
+    "company": "今世缘",
+    "year": 2021,
+    "title": "江苏今世缘酒业股份有限公司2021年年度报告",
+    "announcement_id": "1212941015",
+    "disclosure_date": "2022-04-16",
+    "url": "https://static.cninfo.com.cn/finalpage/2022-04-16/1212941015.PDF",
+    "pages": 211,
+    "sha256": "91777ba09afdb65e8364593fe3ed8df3dae32190bf3deac06172fd25a224155e",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 29,
+        "last": 29
+      },
+      {
+        "kind": "outlook",
+        "title": "(二)公司发展战略",
+        "first": 29,
+        "last": 29
+      },
+      {
+        "kind": "plan",
+        "title": "(三)经营计划",
+        "first": 29,
+        "last": 29
+      },
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 29,
+        "last": 31
+      }
+    ],
+    "chunks": 7
+  },
+  {
+    "code": "603369",
+    "company": "今世缘",
+    "year": 2022,
+    "title": "江苏今世缘酒业股份有限公司2022年年度报告",
+    "announcement_id": "1216694799",
+    "disclosure_date": "2023-04-29",
+    "url": "https://static.cninfo.com.cn/finalpage/2023-04-29/1216694799.PDF",
+    "pages": 176,
+    "sha256": "7f9f126b8eac9929a079a8b29b4fe661bf0e9bf934f2497b8dd457857cdbda87",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 25,
+        "last": 25
+      },
+      {
+        "kind": "outlook",
+        "title": "(二)公司发展战略",
+        "first": 25,
+        "last": 26
+      },
+      {
+        "kind": "plan",
+        "title": "(三)经营计划",
+        "first": 26,
+        "last": 26
+      },
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 26,
+        "last": 27
+      }
+    ],
+    "chunks": 6
+  },
+  {
+    "code": "603369",
+    "company": "今世缘",
+    "year": 2023,
+    "title": "江苏今世缘酒业股份有限公司2023年年度报告",
+    "announcement_id": "1219917783",
+    "disclosure_date": "2024-04-30",
+    "url": "https://static.cninfo.com.cn/finalpage/2024-04-30/1219917783.PDF",
+    "pages": 168,
+    "sha256": "93cd9322175dd47f5f243301d66197bd4f7acc8f8cea9592a7e46fffc6a14c10",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 23,
+        "last": 23
+      },
+      {
+        "kind": "outlook",
+        "title": "(二)公司发展战略",
+        "first": 23,
+        "last": 23
+      },
+      {
+        "kind": "plan",
+        "title": "(三)经营计划",
+        "first": 23,
+        "last": 23
+      },
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 23,
+        "last": 25
+      }
+    ],
+    "chunks": 7
+  },
+  {
+    "code": "603369",
+    "company": "今世缘",
+    "year": 2024,
+    "title": "江苏今世缘酒业股份有限公司2024年年度报告",
+    "announcement_id": "1223416277",
+    "disclosure_date": "2025-04-30",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-04-30/1223416277.PDF",
+    "pages": 173,
+    "sha256": "b42c8bc47bf90836eb87eeef2a715ce9d37572f52db6809c4bed34d6fabb0377",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "六、关于公司未来发展的讨论与分析",
+        "first": 25,
+        "last": 25
+      },
+      {
+        "kind": "outlook",
+        "title": "(二)公司发展战略",
+        "first": 25,
+        "last": 25
+      },
+      {
+        "kind": "plan",
+        "title": "(三)经营计划",
+        "first": 25,
+        "last": 26
+      },
+      {
+        "kind": "outlook",
+        "title": "六、关于公司未来发展的讨论与分析",
+        "first": 26,
+        "last": 27
+      }
+    ],
+    "chunks": 7
+  },
+  {
+    "code": "603369",
+    "company": "今世缘",
+    "year": 2025,
+    "title": "江苏今世缘酒业股份有限公司2025年年度报告",
+    "announcement_id": "1225245218",
+    "disclosure_date": "2026-04-29",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225245218.PDF",
+    "pages": 166,
+    "sha256": "837871f1ce9300beec0e3de41a72ba5439f53acf8193ae7927e5901baf24db5f",
+    "sections": [
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 26,
+        "last": 26
+      },
+      {
+        "kind": "outlook",
+        "title": "(二)公司发展战略",
+        "first": 26,
+        "last": 26
+      },
+      {
+        "kind": "plan",
+        "title": "(三)经营计划",
+        "first": 26,
+        "last": 26
+      },
+      {
+        "kind": "outlook",
+        "title": "六、公司关于公司未来发展的讨论与分析",
+        "first": 26,
+        "last": 28
+      }
+    ],
+    "chunks": 7
   }
 ]
