@@ -76,6 +76,7 @@ function Progress({ item }: { item: LedgerItem }) {
   return (
     <div className="progress">
       <span className="kind">{item.target_type}</span>
+      {item.due_year && <small>{item.due_year} 年到期</small>}
       {item.parent_id && <small>明细 · 不重复计入</small>}
       {ratio != null && (
         <>
@@ -86,6 +87,11 @@ function Progress({ item }: { item: LedgerItem }) {
         </>
       )}
       {item.progress?.detail && <span>{item.progress.detail}</span>}
+      {item.progress?.parts?.map((part) => (
+        <small key={part.label}>
+          {part.label} · {part.status} {part.ratio != null ? percent(part.ratio) : part.detail}
+        </small>
+      ))}
       {item.evaluation?.is_approx && <small>约数 · 平台严格基准</small>}
     </div>
   );
@@ -159,10 +165,22 @@ function Inspector({
             </section>
             <h3>计划原文</h3>
             <Evidence report={e.plan_report} page={item.plan_page} quote={item.plan_quote} />
+            {item.baseline && <Evidence report={e.plan_report} {...item.baseline} />}
             <h3>实绩原文</h3>
+            {item.supplement && <Evidence report={e.result_report} {...item.supplement} />}
             {item.table_header && <Evidence report={e.result_report} {...item.table_header} />}
             <Evidence report={e.result_report} page={item.result_page} quote={item.result_quote} />
-            {item.partial_evidence && (
+            {item.page_sums && item.table_header && (
+              <details className="carry">
+                <summary>逐页分类合计（平方米）</summary>
+                {item.page_sums.map((sum, i) => (
+                  <small key={i}>
+                    第 {item.table_header!.page + i} 页 · {sum.toLocaleString('zh-CN')}
+                  </small>
+                ))}
+              </details>
+            )}
+            {item.partial_evidence && item.partial_evidence.quote !== item.result_quote && (
               <Evidence report={e.result_report} {...item.partial_evidence} />
             )}
           </div>
@@ -265,6 +283,21 @@ export function CompanyView({
                 )}
                 <small>共 {e.items.length} 条 · 点击查看原文</small>
               </div>
+              {e.maturities.map((m) => (
+                <details className="carry" key={m.id}>
+                  <summary>
+                    跨年到期 · {m.metric} · <StatusPill status={m.status} />
+                    　已计入本年达标率
+                  </summary>
+                  <p>
+                    {m.origin_year} 年计划 · {m.target}
+                  </p>
+                  <p>{m.actual}</p>
+                  <Evidence report={m.plan_report} page={m.plan_page} quote={m.plan_quote} />
+                  <Evidence report={m.plan_report} {...m.baseline} />
+                  <Evidence report={e.result_report} {...m.result} />
+                </details>
+              ))}
               <div className="group">
                 {!e.items.length && <p>本年度没有收录数值计划</p>}
                 {e.items.map((item, i) => (

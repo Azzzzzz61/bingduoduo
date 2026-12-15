@@ -437,7 +437,7 @@ def extract_ledger_for_company_year(
                 if item["plan_page"] != plan["source_page"] or item["plan_quote"] != plan["source_quote"]:
                     errors.append(f"{item['id']} 不得改写已核验的计划原句或页码")
                 _evidence(after, result_pages, item, "result", item["id"], errors)
-                for key in ("partial_evidence", "table_header"):
+                for key in ("partial_evidence", "table_header", "supplement"):
                     if key in item and not errors:
                         extra = item[key]
                         proof = {"result_page": extra["page"], "result_quote": extra["quote"]}

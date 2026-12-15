@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "2.0",
   "execution_year": 2022,
   "plan_report_year": 2021,
   "result_report_year": 2022,
@@ -24,22 +24,46 @@
           "metric": "新开工计容面积",
           "target": "1,920.1 万平方米（现有项目）",
           "actual": "1,568.2 万平方米，同比下降 52.0%，完成 81.7%",
-          "status": "部分兑现",
+          "status": "未达标",
           "plan_page": 32,
           "plan_quote": "本集团现有项目（不含未来新获取项目）计划新开工计容面积1,920.1 万平方米",
           "result_page": 18,
-          "result_quote": "2022年开发业务新开工计容面积约1,568.2万平方米，同比下降52.0%，\n完成年初计划的81.7%"
+          "result_quote": "2022年开发业务新开工计容面积约1,568.2万平方米，同比下降52.0%，\n完成年初计划的81.7%",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">=",
+            "actual_value": 1568.2,
+            "unit": "万平方米",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 1920.1
+          }
         },
         {
           "id": "000002-2022-02",
           "metric": "竣工计容面积",
           "target": "3,899.5 万平方米（现有项目）",
           "actual": "3,629.1 万平方米，同比增长 1.6%，完成 93.1%",
-          "status": "部分兑现",
+          "status": "未达标",
           "plan_page": 32,
           "plan_quote": "本集团现有项目（不含未来新获取项目）计划新开工计容面积1,920.1 万平方米；预计项目\n竣工计容面积3,899.5 万平方米",
           "result_page": 18,
-          "result_quote": "开发业务竣工计容面积约3,629.1 万平方米，同比增长1.6%，完成年初计划的\n93.1%。"
+          "result_quote": "开发业务竣工计容面积约3,629.1 万平方米，同比增长1.6%，完成年初计划的\n93.1%。",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">=",
+            "actual_value": 3629.1,
+            "unit": "万平方米",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 3899.5
+          }
         },
         {
           "id": "000002-2022-03",
@@ -50,7 +74,11 @@
           "plan_page": 30,
           "plan_quote": "本集团将继续加强现金流管理，持续优化债务结构与融\n资成本，坚守“绿档”和行业领先的信用评级。",
           "result_page": 14,
-          "result_quote": "截至报告期末，本集团“三道红线”指标继续符合“绿档”要求；净负债率43.7%，处于行\n业低位"
+          "result_quote": "截至报告期末，本集团“三道红线”指标继续符合“绿档”要求；净负债率43.7%，处于行\n业低位",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "000002-2022-04",
@@ -61,29 +89,64 @@
           "plan_page": 30,
           "plan_quote": "坚守“绿档”和行业领先的信用评级。",
           "result_page": 24,
-          "result_quote": "报告期内，标普、惠誉维持本集团“BBB+”的信用评级，穆迪维持本集团“Baa1”的信用评级，评\n级展望均为“稳定”。国内评级机构中诚信国际信用评级有限责任公司维持本集团主体信用等级AAA，\n评级展望“稳定”。"
+          "result_quote": "报告期内，标普、惠誉维持本集团“BBB+”的信用评级，穆迪维持本集团“Baa1”的信用评级，评\n级展望均为“稳定”。国内评级机构中诚信国际信用评级有限责任公司维持本集团主体信用等级AAA，\n评级展望“稳定”。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "000002-2022-05",
           "metric": "物流仓储营业收入增速",
           "target": "保持 35% 以上增长",
           "actual": "物流业务（含非并表项目）经营收入 35.6 亿元，同比增长 17.9%（高标库 +4.6%、冷链 +46.7%），明显低于 35% 目标",
-          "status": "部分兑现",
+          "status": "未达标",
           "plan_page": 31,
           "plan_quote": "3、物流仓储 \n营业收入计划保持35%以上的增长",
           "result_page": 20,
-          "result_quote": "2022 年，物流业务（含非并表项目）实现经营收入35.6 亿元，同比增长17.9%，其中高标库营业收\n入21.6 亿元，同比增长4.6%；冷链营业收入（不含供应链业务收入）14.0 亿元，同比增长46.7%。"
+          "result_quote": "2022 年，物流业务（含非并表项目）实现经营收入35.6 亿元，同比增长17.9%，其中高标库营业收\n入21.6 亿元，同比增长4.6%；冷链营业收入（不含供应链业务收入）14.0 亿元，同比增长46.7%。",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "growth",
+            "operator": ">=",
+            "actual_value": 17.9,
+            "unit": "%",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 35
+          }
         },
         {
           "id": "000002-2022-06",
           "metric": "物流仓储新项目核心区域占比",
           "target": "北京及环京、长三角、大湾区项目占比大于 70%",
-          "actual": "2022 年新获取 10 个物流项目（规划可租赁 80.1 万平方米，权益 74.7 万平方米），其中北京、廊坊、上海、合肥、徐州合计 5 个、大湾区 0 个；即使按广义长三角计，个数占 50.0%、规划面积占 45.4%（权益面积占 48.7%），均低于 70%",
+          "actual": "按项目个数计算，徐州、廊坊、上海、合肥、北京各 1 个，合计 5 ÷ 10 = 50%。长三角按沪苏浙皖计。",
           "status": "未达标",
           "plan_page": 31,
           "plan_quote": "新项目中北京及环京、长三角和大湾区项目\n占比大于70%。",
           "result_page": 67,
-          "result_quote": "报告期内，本集团获得10 个物流地产项目，可租赁建筑面积约74.7 万平方米。 \n单位：万平方米 \n序号 \n城市 \n项目名称 \n位置 \n权益 \n比例 \n占地面积 \n规划可租赁\n建筑面积 \n权益可租赁建\n筑面积 \n项目 \n进度 \n1 \n徐州 \n徐州淮海国际陆港项目 \n淮海国际港\n务区 \n100% \n9.1 \n5.4 \n5.4 \n前期 \n2 \n廊坊 \n廊坊冷链二期项目 \n经济技术开\n发区 \n100% \n1.9 \n1.6 \n1.6 \n前期 \n3 \n郑州 \n郑州金秋项目 \n经开区 \n30% \n6.3 \n3.2 \n1.0 \n前期 \n4 \n昆明 \n昆明五华桃园小村项目 \n五华区 \n100% \n28.2 \n15.7 \n15.7 \n前期 \n5 \n上海 \n上海新浜冷链二期项目 \n松江区 \n100% \n5.9 \n5.3 \n5.3 \n前期 \n6 \n长沙 \n长沙黄兴项目 \n长沙县 \n100% \n5.1 \n5.8 \n5.8 \n前期 \n7 \n昆明 \n昆明经开项目 \n经济技术开\n发区 \n100% \n17.5 \n10.0 \n10.0 \n前期 \n8 \n青岛 \n青岛港冷链项目 \n西海岸新区 \n65% \n11.0 \n9.0 \n5.8 \n前期 \n9 \n合肥 \n肥西冷链项目 \n肥西县 \n100% \n10.7 \n11.2 \n11.2 \n前期 \n10 \n北京 \n北京三惠项目 \n通州区 \n100% \n23.4 \n12.9 \n12.9 \n运营中 \n合计 \n119.1 \n80.1 \n74.7 \n \n注：上表中权益比例为万纬物流所持比例。"
+          "result_quote": "报告期内，本集团获得10 个物流地产项目，可租赁建筑面积约74.7 万平方米。 \n单位：万平方米 \n序号 \n城市 \n项目名称 \n位置 \n权益 \n比例 \n占地面积 \n规划可租赁\n建筑面积 \n权益可租赁建\n筑面积 \n项目 \n进度 \n1 \n徐州 \n徐州淮海国际陆港项目 \n淮海国际港\n务区 \n100% \n9.1 \n5.4 \n5.4 \n前期 \n2 \n廊坊 \n廊坊冷链二期项目 \n经济技术开\n发区 \n100% \n1.9 \n1.6 \n1.6 \n前期 \n3 \n郑州 \n郑州金秋项目 \n经开区 \n30% \n6.3 \n3.2 \n1.0 \n前期 \n4 \n昆明 \n昆明五华桃园小村项目 \n五华区 \n100% \n28.2 \n15.7 \n15.7 \n前期 \n5 \n上海 \n上海新浜冷链二期项目 \n松江区 \n100% \n5.9 \n5.3 \n5.3 \n前期 \n6 \n长沙 \n长沙黄兴项目 \n长沙县 \n100% \n5.1 \n5.8 \n5.8 \n前期 \n7 \n昆明 \n昆明经开项目 \n经济技术开\n发区 \n100% \n17.5 \n10.0 \n10.0 \n前期 \n8 \n青岛 \n青岛港冷链项目 \n西海岸新区 \n65% \n11.0 \n9.0 \n5.8 \n前期 \n9 \n合肥 \n肥西冷链项目 \n肥西县 \n100% \n10.7 \n11.2 \n11.2 \n前期 \n10 \n北京 \n北京三惠项目 \n通州区 \n100% \n23.4 \n12.9 \n12.9 \n运营中 \n合计 \n119.1 \n80.1 \n74.7 \n \n注：上表中权益比例为万纬物流所持比例。",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "growth",
+            "operator": ">",
+            "actual_value": 50,
+            "unit": "%",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 70
+          },
+          "included_cities": [
+            "徐州",
+            "廊坊",
+            "上海",
+            "合肥",
+            "北京"
+          ]
         },
         {
           "id": "000002-2022-07",
@@ -94,7 +157,19 @@
           "plan_page": 31,
           "plan_quote": "计划实现住宅物业收入增长25%，万物梁行增长35%，万物为家（包括房屋租售、\n维修装修等在内的多元化资产服务业务）增长45%。",
           "result_page": 19,
-          "result_quote": "社区空间居住消费服务收入167.5 亿元，占比55%，同比增长24.4%"
+          "result_quote": "社区空间居住消费服务收入167.5 亿元，占比55%，同比增长24.4%",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "growth",
+            "operator": ">=",
+            "actual_value": null,
+            "unit": "%",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 25
+          }
         },
         {
           "id": "000002-2022-08",
@@ -105,7 +180,19 @@
           "plan_page": 31,
           "plan_quote": "计划实现住宅物业收入增长25%，万物梁行增长35%，万物为家（包括房屋租售、\n维修装修等在内的多元化资产服务业务）增长45%。",
           "result_page": 19,
-          "result_quote": "商企和城市空间综合服务收入111.8\n亿元，占比37%，同比增长28.3%"
+          "result_quote": "商企和城市空间综合服务收入111.8\n亿元，占比37%，同比增长28.3%",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "growth",
+            "operator": ">=",
+            "actual_value": null,
+            "unit": "%",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 35
+          }
         },
         {
           "id": "000002-2022-09",
@@ -116,7 +203,19 @@
           "plan_page": 31,
           "plan_quote": "万物为家（包括房屋租售、\n维修装修等在内的多元化资产服务业务）增长45%。",
           "result_page": null,
-          "result_quote": null
+          "result_quote": null,
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "growth",
+            "operator": ">=",
+            "actual_value": null,
+            "unit": "%",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 45
+          }
         },
         {
           "id": "000002-2022-10",
@@ -127,7 +226,19 @@
           "plan_page": 31,
           "plan_quote": "计划2022 年高满意度高收缴率的项目占\n比进一步提升10%。",
           "result_page": null,
-          "result_quote": null
+          "result_quote": null,
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "growth",
+            "operator": ">=",
+            "actual_value": null,
+            "unit": "%",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 10
+          }
         },
         {
           "id": "000002-2022-11",
@@ -138,18 +249,42 @@
           "plan_page": 31,
           "plan_quote": "拓展万物云城模式，计划到2022 年末累计落地100 个城市服务项目",
           "result_page": null,
-          "result_quote": null
+          "result_quote": null,
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">=",
+            "actual_value": null,
+            "unit": "个",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 100
+          }
         },
         {
           "id": "000002-2022-12",
           "metric": "冷链头部客户覆盖与份额",
-          "target": "果蔬、肉类、乳制品头部客户全覆盖；现有头部客户仓储及服务份额占比翻倍",
+          "target": "现有头部客户仓储及服务份额占比增加一倍，三类品类头部客户全覆盖",
           "actual": "2022 年报未披露上述三类品类头部客户覆盖率及现有头部客户份额变动",
           "status": "待核实",
           "plan_page": 31,
           "plan_quote": "2022 年冷链业务计划完成“果蔬、肉类、乳制品”品类头部客户全覆盖，深耕连锁餐饮、商超零售等行\n业，现有头部客户的仓储及服务份额占比增加一倍。",
           "result_page": null,
-          "result_quote": null
+          "result_quote": null,
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "growth",
+            "operator": ">=",
+            "actual_value": null,
+            "unit": "倍",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 1
+          }
         },
         {
           "id": "000002-2022-13",
@@ -160,7 +295,11 @@
           "plan_page": 31,
           "plan_quote": "以LEED 金级或绿色三星为底线标准，迭代产品设计、采购、施工以及运营体系，进\n一步获得重点客户认可；实现新建冷库项目全覆盖",
           "result_page": 20,
-          "result_quote": "截止2022 年底有44 个高标库获得国内绿色三星建筑认证；8 个冷库获得LEED 认\n证，其中6 个获得LEED 铂金级认证、2 个获得LEED 金级认证"
+          "result_quote": "截止2022 年底有44 个高标库获得国内绿色三星建筑认证；8 个冷库获得LEED 认\n证，其中6 个获得LEED 铂金级认证、2 个获得LEED 金级认证",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "000002-2022-14",
@@ -171,7 +310,11 @@
           "plan_page": 31,
           "plan_quote": "实现经营利润增速大于收入规模增速",
           "result_page": 20,
-          "result_quote": "2022 年租赁住宅业务（含非并表项目）实现营业收入32.4 亿元，同比增长12.1%。"
+          "result_quote": "2022 年租赁住宅业务（含非并表项目）实现营业收入32.4 亿元，同比增长12.1%。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "000002-2022-15",
@@ -182,7 +325,11 @@
           "plan_page": 31,
           "plan_quote": "保持收入和项目营运利润增长。",
           "result_page": 21,
-          "result_quote": "报告期内本集团商业业务(含非并表项目)营业收入87.2 亿元，同比增长14.3%。其中，印力管理的商\n业项目营业收入54.8 亿元，同比增长4.8%"
+          "result_quote": "报告期内本集团商业业务(含非并表项目)营业收入87.2 亿元，同比增长14.3%。其中，印力管理的商\n业项目营业收入54.8 亿元，同比增长4.8%",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "000002-2022-16",
@@ -193,7 +340,20 @@
           "plan_page": 31,
           "plan_quote": "未来三年轻重并举，每年高质量拓展80-100 万平方米管理面积。",
           "result_page": 21,
-          "result_quote": "2022 年本集团25 个商业项目如期开业，建筑面积91.8 万平方米"
+          "result_quote": "2022 年本集团25 个商业项目如期开业，建筑面积91.8 万平方米",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "range",
+            "operator": ">=",
+            "actual_value": null,
+            "unit": "万平方米",
+            "is_approx": false,
+            "is_expired": true,
+            "target_min": 80,
+            "target_max": 100
+          }
         },
         {
           "id": "000002-2022-17",
@@ -204,7 +364,11 @@
           "plan_page": 30,
           "plan_quote": "形成线上可视化的《投资地图》，集聚内外专业测算力量，对\n投向和测算提供专业支持。严格执行投资纪律。按照新的投资标准评议评审新项目，将操盘团队能力作\n为投前必要条件。在对直接影响投资结果的关键领域，由专业能力最强的人进行判断和把控，严防地价\n追高，严格控制非核心城市、非核心区域的经营性资产获取。",
           "result_page": null,
-          "result_quote": null
+          "result_quote": null,
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "000002-2022-18",
@@ -215,7 +379,11 @@
           "plan_page": 30,
           "plan_quote": "2022 年-2024 年集中呈现一批城市更新、\nTOD 类的城市综合体标杆项目。",
           "result_page": 18,
-          "result_quote": "此外，本集团还参与了一批旧城改造项目，按当前规划条件，总计容建筑面积约403.3 万平方米。"
+          "result_quote": "此外，本集团还参与了一批旧城改造项目，按当前规划条件，总计容建筑面积约403.3 万平方米。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "000002-2022-19",
@@ -226,7 +394,11 @@
           "plan_page": 31,
           "plan_quote": "2023 年实现成本法下（即扣\n除折旧摊销后）的会计报表盈利。",
           "result_page": 28,
-          "result_quote": "实现成\n本法下（即扣除折旧摊销后）的会计报表盈利。"
+          "result_quote": "实现成\n本法下（即扣除折旧摊销后）的会计报表盈利。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "000002-2022-20",
@@ -237,18 +409,26 @@
           "plan_page": 30,
           "plan_quote": "二是实现开发业务的止跌企稳，充分发挥开发经营本部的统筹管理作用，提升整体经营水平。",
           "result_page": 17,
-          "result_quote": "2022 年本集团实现销售面积2,630.0 万平方米，销售金额4,169.7亿元，分别下降\n30.9%和33.6%。"
+          "result_quote": "2022 年本集团实现销售面积2,630.0 万平方米，销售金额4,169.7亿元，分别下降\n30.9%和33.6%。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "000002-2022-21",
           "metric": "综合住区产品标准化与营销转化",
           "target": "统一综合住区产品研发与建设标准；整合销售团队并依托“易选房”促进转化",
           "actual": "已建立首批 17 种栋型库并应用于 13 城 15 个项目，“易选房”全年获客访问 1.57 亿人次（第 22 页）；原计划未设标准化覆盖率或转化率阈值",
-          "status": "方向性",
+          "status": "待核实",
           "plan_page": 30,
           "plan_quote": "通过流程和成果管控，统一产品研发和建设标准，分级\n分类整合内外部资源，实现上下游产业链集成，确保产品做对和稳定量产，为项目的投后兑现提供产品\n保障。",
           "result_page": 18,
-          "result_quote": "已建立首批包含17 种栋型的典型栋型库，在13个城市15 个项目中应用"
+          "result_quote": "已建立首批包含17 种栋型的典型栋型库，在13个城市15 个项目中应用",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         }
       ]
     },
@@ -276,29 +456,69 @@
           "plan_page": 47,
           "plan_quote": "全年公司计划完成房地产及相关产业直接投资3650 亿元",
           "result_page": null,
-          "result_quote": null
+          "result_quote": null,
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">=",
+            "actual_value": null,
+            "unit": "亿元",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 3650
+          }
         },
         {
           "id": "600048-2022-02",
           "metric": "新开工面积",
           "target": "4,010 万平方米",
           "actual": "2,375 万平方米，完成 59.2%",
-          "status": "部分兑现",
+          "status": "未达标",
           "plan_page": 47,
           "plan_quote": "计划新开工面积4010 万平方米",
           "result_page": 13,
-          "result_quote": "全年实现新开工面积2375 万平方米，同\n比下降54%。"
+          "result_quote": "全年实现新开工面积2375 万平方米，同\n比下降54%。",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">=",
+            "actual_value": 2375,
+            "unit": "万平方米",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 4010
+          }
         },
         {
           "id": "600048-2022-03",
           "metric": "竣工面积",
           "target": "4,231 万平方米",
-          "actual": "3,974.93 万平方米，完成 93.9%（项目表第 18 页表头、第 53 页全部项目合计 39,749,261 平方米）",
-          "status": "部分兑现",
+          "actual": "全部项目竣工 39,749,261 平方米 ÷ 10,000 = 3,974.9261 万平方米。",
+          "status": "未达标",
           "plan_page": 47,
           "plan_quote": "计划\n竣工面积4231 万平方米",
           "result_page": 53,
-          "result_quote": "全部项目合计\n102809775\n303642197\n213613356 23753574 39749261"
+          "result_quote": "全部项目合计\n102809775\n303642197\n213613356 23753574 39749261",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">=",
+            "actual_value": 3974.9261,
+            "unit": "万平方米",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 4231
+          },
+          "table_header": {
+            "page": 18,
+            "quote": "公司2022 年度房地产开发项目汇总表\n单位：平方米、万元\n序号\n楼盘名称\n地址\n类别\n项目\n状态\n项目\n权益\n项目计划\n投资\n占地面积\n总建筑\n面积\n可售容积率\n面积\n2022 年\n新开工\n2022 年\n竣工"
+          }
         }
       ]
     },
@@ -322,33 +542,85 @@
           "metric": "签约销售金额",
           "target": "力争 3,300 亿元",
           "actual": "2,926.02 亿元，完成 88.7%",
-          "status": "部分兑现",
+          "status": "未达标",
           "plan_page": 76,
           "plan_quote": "力争实现签约销售金额3,300 亿元",
           "result_page": 7,
-          "result_quote": "2022 年，招商蛇口累计实现销售面积1,193.65 万平方\n米，累计实现销售金额2,926.02 亿元，销售规模行业排名提升至第六位。"
+          "result_quote": "2022 年，招商蛇口累计实现销售面积1,193.65 万平方\n米，累计实现销售金额2,926.02 亿元，销售规模行业排名提升至第六位。",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">=",
+            "actual_value": 2926.02,
+            "unit": "亿元",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 3300
+          }
         },
         {
           "id": "001979-2022-02",
           "metric": "新开工面积",
           "target": "力争 1,400 万平方米",
-          "actual": "897.65 万平方米，完成 64.1%（主要房地产项目信息表第 15 页表头、第 43 页合计，不含零星尾盘）",
-          "status": "部分兑现",
+          "actual": "第 15 页表头未标面积单位，第 43 页仅列主要项目合计且不含零星尾盘，暂不折算全口径实绩。",
+          "status": "待核实",
           "plan_page": 76,
           "plan_quote": "新开工面积1,400 万平方米",
           "result_page": 43,
-          "result_quote": "合计\n47,890,872\n110,424,027\n112,363,656\n8,976,525\n13,141,341\n92,705,404\n60,746,078\n31,959,326\n11,487,609\n13,572,951"
+          "result_quote": "合计\n47,890,872\n110,424,027\n112,363,656\n8,976,525\n13,141,341\n92,705,404\n60,746,078\n31,959,326\n11,487,609\n13,572,951",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">=",
+            "actual_value": null,
+            "unit": "万平方米",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 1400
+          },
+          "table_header": {
+            "page": 15,
+            "quote": "主要房地产项目信息表\n序\n号\n项目名称\n项目\n地址\n项目\n业态\n项目\n状态\n权益\n比例\n占地\n面积\n规划计容\n建筑面积\n可租售\n面积\n2022 年\n开工面积\n2022 年\n竣工面积"
+          },
+          "supplement": {
+            "page": 43,
+            "quote": "注4：上表中包含了公司控股以及参股的主要尚未结转完毕的项目，未包含零星的尾盘项目。"
+          }
         },
         {
           "id": "001979-2022-03",
           "metric": "竣工面积",
           "target": "力争 1,400 万平方米",
-          "actual": "1,314.13 万平方米，完成 93.9%（主要房地产项目信息表第 15 页表头、第 43 页合计，不含零星尾盘）",
-          "status": "部分兑现",
+          "actual": "第 15 页表头未标面积单位，第 43 页仅列主要项目合计且不含零星尾盘，暂不折算全口径实绩。",
+          "status": "待核实",
           "plan_page": 76,
           "plan_quote": "竣工面积1,400 万平方米的业绩目标。",
           "result_page": 43,
-          "result_quote": "合计\n47,890,872\n110,424,027\n112,363,656\n8,976,525\n13,141,341\n92,705,404\n60,746,078\n31,959,326\n11,487,609\n13,572,951"
+          "result_quote": "合计\n47,890,872\n110,424,027\n112,363,656\n8,976,525\n13,141,341\n92,705,404\n60,746,078\n31,959,326\n11,487,609\n13,572,951",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">=",
+            "actual_value": null,
+            "unit": "万平方米",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 1400
+          },
+          "table_header": {
+            "page": 15,
+            "quote": "主要房地产项目信息表\n序\n号\n项目名称\n项目\n地址\n项目\n业态\n项目\n状态\n权益\n比例\n占地\n面积\n规划计容\n建筑面积\n可租售\n面积\n2022 年\n开工面积\n2022 年\n竣工面积"
+          },
+          "supplement": {
+            "page": 43,
+            "quote": "注4：上表中包含了公司控股以及参股的主要尚未结转完毕的项目，未包含零星的尾盘项目。"
+          }
         },
         {
           "id": "001979-2022-04",
@@ -359,7 +631,11 @@
           "plan_page": 76,
           "plan_quote": "2022 年是公司的“品质年”。“品”是持续做优产品质量，提升服务质量，夯实公司品牌",
           "result_page": 7,
-          "result_quote": "报告期内，公司全方位践行“品质年”要求，积极做优产品质量，产品力排名位列房企第八位。公司“玺系”、“臻\n系”产品分别入选2022 年克而瑞全国十大豪宅产品系和轻奢产品系。西安序、成都时代公园、武汉未来中心等项目分别\n入选2022 年克而瑞全国十大高端作品、十大轻奢作品、十大品质作品。公司不断提高服务质量，社区客户满意度近10\n年首次突破90 分，完美交付比例大幅提升28%，以优良的口碑铸造企业品牌影响力。"
+          "result_quote": "报告期内，公司全方位践行“品质年”要求，积极做优产品质量，产品力排名位列房企第八位。公司“玺系”、“臻\n系”产品分别入选2022 年克而瑞全国十大豪宅产品系和轻奢产品系。西安序、成都时代公园、武汉未来中心等项目分别\n入选2022 年克而瑞全国十大高端作品、十大轻奢作品、十大品质作品。公司不断提高服务质量，社区客户满意度近10\n年首次突破90 分，完美交付比例大幅提升28%，以优良的口碑铸造企业品牌影响力。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "001979-2022-05",
@@ -370,7 +646,11 @@
           "plan_page": 76,
           "plan_quote": "公司将坚定“三个转变”，全面提升各项经营发展能力，推进综合发展模\n式有效落地",
           "result_page": 6,
-          "result_quote": "2022 年，为匹配战略目标和转型方向，公司将原来的三大主业调整为三类业务，即开发业务、资产运营、城市服务，\n着力构建租购并举、轻重结合的业务结构，聚焦培育公司的第二成长曲线。"
+          "result_quote": "2022 年，为匹配战略目标和转型方向，公司将原来的三大主业调整为三类业务，即开发业务、资产运营、城市服务，\n着力构建租购并举、轻重结合的业务结构，聚焦培育公司的第二成长曲线。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "001979-2022-06",
@@ -381,7 +661,11 @@
           "plan_page": 76,
           "plan_quote": "进一步聚焦核心城市、核心地区发展业务",
           "result_page": 7,
-          "result_quote": "报告期内，公司在“强心30 城”和“深耕6+10 城”的投资金额占比分别达94%和90%，单城投放权益地价高达31 亿\n元，先后获取上海10 宗、深圳5 宗、合肥5 宗优质土地。"
+          "result_quote": "报告期内，公司在“强心30 城”和“深耕6+10 城”的投资金额占比分别达94%和90%，单城投放权益地价高达31 亿\n元，先后获取上海10 宗、深圳5 宗、合肥5 宗优质土地。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "001979-2022-07",
@@ -392,7 +676,11 @@
           "plan_page": 76,
           "plan_quote": "盘活存量资产、优\n化存货结构",
           "result_page": 7,
-          "result_quote": "2022 年上半年，招商局商业房托收购由公\n司持有的北京招商局航华科贸中心项目，首次布局大湾区外的核心写字楼资产。目前公司亦正在积极推动蛇口产园REIT\n扩募工作"
+          "result_quote": "2022 年上半年，招商局商业房托收购由公\n司持有的北京招商局航华科贸中心项目，首次布局大湾区外的核心写字楼资产。目前公司亦正在积极推动蛇口产园REIT\n扩募工作",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "001979-2022-08",
@@ -403,7 +691,11 @@
           "plan_page": 76,
           "plan_quote": "推动科技创新及产业转型，实施精细化运营管理，加快内生增长，实现公司高质量良性循环发展。",
           "result_page": 50,
-          "result_quote": "研发投入金额（万元）\n44,142.43\n33,215.62\n32.90%"
+          "result_quote": "研发投入金额（万元）\n44,142.43\n33,215.62\n32.90%",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         }
       ]
     },
@@ -431,40 +723,72 @@
           "plan_page": 41,
           "plan_quote": "公司将在“轻重并举”的商业开发、运营经验基础上有序推进社区商业和城市更新项目的拓展，形\n成多形态商业项目组合。",
           "result_page": 42,
-          "result_quote": "报告期内，公司商业秉持“让商业空间更\n有价值”的愿景，从“持有资产运营、轻资产运营、社区商业运营、商业内容孵化与投资”出发，灵活\n匹配商业模块"
+          "result_quote": "报告期内，公司商业秉持“让商业空间更\n有价值”的愿景，从“持有资产运营、轻资产运营、社区商业运营、商业内容孵化与投资”出发，灵活\n匹配商业模块",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "601155-2022-02",
           "metric": "绿色商业与存量节能改造",
           "target": "实现吾悦广场运维阶段低碳化，并针对存量购物中心进行节能改造",
           "actual": "年报披露打造吾悦能耗管控平台（同页另披露减少排放二氧化碳当量 2,900 吨），但未披露存量购物中心节能改造数量，原计划亦未设定量节能门槛",
-          "status": "方向性",
+          "status": "待核实",
           "plan_page": 41,
           "plan_quote": "此外，公司将致力于打造绿色商业，实现吾悦广场运维阶段低碳化，并针对存量购物中心进行节能\n改造",
           "result_page": 82,
-          "result_quote": "打造吾悦能耗管控平台，借助大数据、物联网和人工智能等创新技术科\n学管理能耗"
+          "result_quote": "打造吾悦能耗管控平台，借助大数据、物联网和人工智能等创新技术科\n学管理能耗",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "601155-2022-03",
           "metric": "商业总收入",
           "target": "105 亿元",
           "actual": "100.06 亿元，完成 95.3%（年报称商业运营总收入即含税租金收入，同比增长 15.82%；另据第 50 页注 4 因减免及扶持减少 3.13 亿元）",
-          "status": "部分兑现",
+          "status": "未达标",
           "plan_page": 42,
           "plan_quote": "公司计划2022 年实现商业总收入105 亿元",
           "result_page": 10,
-          "result_quote": "报告期内，公司实现商业运营总收\n入即含税租金收入100.06 亿元（包含：商铺、办公楼及购物中心的租金、管理费、停车场、多种经营\n及其他零星管理费收入），同比增长15.82%"
+          "result_quote": "报告期内，公司实现商业运营总收\n入即含税租金收入100.06 亿元（包含：商铺、办公楼及购物中心的租金、管理费、停车场、多种经营\n及其他零星管理费收入），同比增长15.82%",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">=",
+            "actual_value": 100.06,
+            "unit": "亿元",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 105
+          }
         },
         {
           "id": "601155-2022-04",
           "metric": "吾悦广场开业及委托管理在营项目",
           "target": "25 座",
           "actual": "15 座，完成 60.0%（期末已开业及委托管理在营达 145 座，较 2021 年末 130 座净增 15 座）",
-          "status": "部分兑现",
+          "status": "未达标",
           "plan_page": 42,
           "plan_quote": "新开业吾悦广场及委\n托管理在营项目25 座。",
           "result_page": 10,
-          "result_quote": "报告期内公司完成15 座吾\n悦广场精彩开业。截至报告期末，公司在全国140 个城市布局194 座吾悦广场，已开业及委托管理在营\n数量达145 座"
+          "result_quote": "报告期内公司完成15 座吾\n悦广场精彩开业。截至报告期末，公司在全国140 个城市布局194 座吾悦广场，已开业及委托管理在营\n数量达145 座",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">=",
+            "actual_value": 15,
+            "unit": "座",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 25
+          }
         },
         {
           "id": "601155-2022-05",
@@ -475,84 +799,312 @@
           "plan_page": 42,
           "plan_quote": "公司计划新开工项目154 个，新开工建筑面积1,502.11 万平方米，其中，住宅项目717.35\n万平方米，商业综合体项目784.76 万平方米。",
           "result_page": null,
-          "result_quote": null
+          "result_quote": null,
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">=",
+            "actual_value": null,
+            "unit": "个",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 154
+          }
         },
         {
           "id": "601155-2022-06",
           "metric": "新开工建筑面积",
           "target": "1,502.11 万平方米",
-          "actual": "533.33 万平方米，完成 35.5%（项目表第 12 页表头、第 36 页合计）",
-          "status": "部分兑现",
+          "actual": "当年新开工合计 5,333,286 平方米 ÷ 10,000 = 533.3286 万平方米。",
+          "status": "未达标",
           "plan_page": 42,
           "plan_quote": "公司计划新开工项目154 个，新开工建筑面积1,502.11 万平方米，其中，住宅项目717.35\n万平方米，商业综合体项目784.76 万平方米。",
           "result_page": 36,
-          "result_quote": "合计 \n \n \n \n 102,746,083 51,904,867 172,745,650 5,333,286 53,672,165 20,053,647"
+          "result_quote": "合计 \n \n \n \n 102,746,083 51,904,867 172,745,650 5,333,286 53,672,165 20,053,647",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">=",
+            "actual_value": 533.3286,
+            "unit": "万平方米",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 1502.11
+          },
+          "table_header": {
+            "page": 12,
+            "quote": "2022 年公司房地产项目表 \n单位：平方米、万元 \n项目 \n所在 \n城市 \n项目 \n类别 \n项目 \n状态 \n持股 \n比例 \n计划 \n投资 \n占地 \n面积 \n总建筑 \n面积 \n当年新开 \n工面积 \n期末在 \n建面积 \n当年竣 \n工面积"
+          }
         },
         {
           "id": "601155-2022-07",
           "metric": "住宅新开工面积",
           "target": "717.35 万平方米",
-          "actual": "174.17 万平方米，完成 24.3%（第 12–36 页项目表按住宅行加总）",
-          "status": "部分兑现",
+          "actual": "第 12–36 页项目表，按“住宅”行加总当年新开工面积 1,741,741 平方米 ÷ 10,000 = 174.1741 万平方米。",
+          "status": "未达标",
           "plan_page": 42,
           "plan_quote": "公司计划新开工项目154 个，新开工建筑面积1,502.11 万平方米，其中，住宅项目717.35\n万平方米，商业综合体项目784.76 万平方米。",
-          "result_page": 12,
-          "result_quote": "2022 年公司房地产项目表 \n单位：平方米、万元 \n项目 \n所在 \n城市 \n项目 \n类别 \n项目 \n状态 \n持股 \n比例 \n计划 \n投资 \n占地 \n面积 \n总建筑 \n面积 \n当年新开 \n工面积 \n期末在 \n建面积 \n当年竣 \n工面积"
+          "result_page": 36,
+          "result_quote": "合计 \n \n \n \n 102,746,083 51,904,867 172,745,650 5,333,286 53,672,165 20,053,647",
+          "target_type": "数值",
+          "counts_in_summary": false,
+          "parent_id": "601155-2022-06",
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">=",
+            "actual_value": 174.1741,
+            "unit": "万平方米",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 717.35
+          },
+          "table_header": {
+            "page": 12,
+            "quote": "2022 年公司房地产项目表 \n单位：平方米、万元 \n项目 \n所在 \n城市 \n项目 \n类别 \n项目 \n状态 \n持股 \n比例 \n计划 \n投资 \n占地 \n面积 \n总建筑 \n面积 \n当年新开 \n工面积 \n期末在 \n建面积 \n当年竣 \n工面积"
+          },
+          "table_category": "住宅",
+          "page_sums": [
+            25827,
+            68453,
+            339957,
+            168821,
+            194040,
+            41007,
+            0,
+            81112,
+            0,
+            12814,
+            0,
+            37781,
+            0,
+            191388,
+            0,
+            47805,
+            116545,
+            100619,
+            0,
+            105104,
+            0,
+            0,
+            0,
+            167009,
+            43459
+          ]
         },
         {
           "id": "601155-2022-08",
           "metric": "商业综合体新开工面积",
           "target": "784.76 万平方米",
-          "actual": "359.15 万平方米，完成 45.8%（第 12–36 页项目表按综合体行加总）",
-          "status": "部分兑现",
+          "actual": "第 12–36 页项目表，按“综合体”行加总当年新开工面积 3,591,545 平方米 ÷ 10,000 = 359.1545 万平方米。",
+          "status": "未达标",
           "plan_page": 42,
           "plan_quote": "公司计划新开工项目154 个，新开工建筑面积1,502.11 万平方米，其中，住宅项目717.35\n万平方米，商业综合体项目784.76 万平方米。",
-          "result_page": 12,
-          "result_quote": "2022 年公司房地产项目表 \n单位：平方米、万元 \n项目 \n所在 \n城市 \n项目 \n类别 \n项目 \n状态 \n持股 \n比例 \n计划 \n投资 \n占地 \n面积 \n总建筑 \n面积 \n当年新开 \n工面积 \n期末在 \n建面积 \n当年竣 \n工面积"
+          "result_page": 36,
+          "result_quote": "合计 \n \n \n \n 102,746,083 51,904,867 172,745,650 5,333,286 53,672,165 20,053,647",
+          "target_type": "数值",
+          "counts_in_summary": false,
+          "parent_id": "601155-2022-06",
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">=",
+            "actual_value": 359.1545,
+            "unit": "万平方米",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 784.76
+          },
+          "table_header": {
+            "page": 12,
+            "quote": "2022 年公司房地产项目表 \n单位：平方米、万元 \n项目 \n所在 \n城市 \n项目 \n类别 \n项目 \n状态 \n持股 \n比例 \n计划 \n投资 \n占地 \n面积 \n总建筑 \n面积 \n当年新开 \n工面积 \n期末在 \n建面积 \n当年竣 \n工面积"
+          },
+          "table_category": "综合体",
+          "page_sums": [
+            0,
+            0,
+            0,
+            0,
+            194220,
+            0,
+            283665,
+            0,
+            0,
+            0,
+            109843,
+            320745,
+            0,
+            0,
+            201695,
+            515952,
+            226709,
+            0,
+            118584,
+            305535,
+            0,
+            205142,
+            105191,
+            432326,
+            571938
+          ]
         },
         {
           "id": "601155-2022-09",
           "metric": "竣工项目数",
           "target": "247 个",
           "actual": "155 个子项目，完成 62.8%",
-          "status": "部分兑现",
+          "status": "未达标",
           "plan_page": 42,
           "plan_quote": "公司计划竣工项目247 个，预计竣工总建筑面积2,801.69\n万平方米，其中，住宅项目1,533.73 万平方米，商业综合体项目1,267.96 万平方米。",
           "result_page": 11,
-          "result_quote": "报告期内，公司共实现155 个子项目竣工交付，竣工面积为2,005.36 万平方\n米（含合联营项目）"
+          "result_quote": "报告期内，公司共实现155 个子项目竣工交付，竣工面积为2,005.36 万平方\n米（含合联营项目）",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">=",
+            "actual_value": 155,
+            "unit": "个",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 247
+          }
         },
         {
           "id": "601155-2022-10",
           "metric": "竣工总建筑面积",
           "target": "预计 2,801.69 万平方米",
           "actual": "2,005.36 万平方米（含合联营项目），完成 71.6%",
-          "status": "部分兑现",
+          "status": "未达标",
           "plan_page": 42,
           "plan_quote": "公司计划竣工项目247 个，预计竣工总建筑面积2,801.69\n万平方米，其中，住宅项目1,533.73 万平方米，商业综合体项目1,267.96 万平方米。",
           "result_page": 11,
-          "result_quote": "报告期内，公司共实现155 个子项目竣工交付，竣工面积为2,005.36 万平方\n米（含合联营项目）"
+          "result_quote": "报告期内，公司共实现155 个子项目竣工交付，竣工面积为2,005.36 万平方\n米（含合联营项目）",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">=",
+            "actual_value": 2005.36,
+            "unit": "万平方米",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 2801.69
+          }
         },
         {
           "id": "601155-2022-11",
           "metric": "住宅竣工面积",
           "target": "1,533.73 万平方米",
-          "actual": "1,183.75 万平方米，完成 77.2%（第 12–36 页项目表按住宅行加总）",
-          "status": "部分兑现",
+          "actual": "第 12–36 页项目表，按“住宅”行加总当年竣工面积 11,837,519 平方米 ÷ 10,000 = 1,183.7519 万平方米。",
+          "status": "未达标",
           "plan_page": 42,
           "plan_quote": "公司计划竣工项目247 个，预计竣工总建筑面积2,801.69\n万平方米，其中，住宅项目1,533.73 万平方米，商业综合体项目1,267.96 万平方米。",
-          "result_page": 12,
-          "result_quote": "2022 年公司房地产项目表 \n单位：平方米、万元 \n项目 \n所在 \n城市 \n项目 \n类别 \n项目 \n状态 \n持股 \n比例 \n计划 \n投资 \n占地 \n面积 \n总建筑 \n面积 \n当年新开 \n工面积 \n期末在 \n建面积 \n当年竣 \n工面积"
+          "result_page": 36,
+          "result_quote": "合计 \n \n \n \n 102,746,083 51,904,867 172,745,650 5,333,286 53,672,165 20,053,647",
+          "target_type": "数值",
+          "counts_in_summary": false,
+          "parent_id": "601155-2022-10",
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">=",
+            "actual_value": 1183.7519,
+            "unit": "万平方米",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 1533.73
+          },
+          "table_header": {
+            "page": 12,
+            "quote": "2022 年公司房地产项目表 \n单位：平方米、万元 \n项目 \n所在 \n城市 \n项目 \n类别 \n项目 \n状态 \n持股 \n比例 \n计划 \n投资 \n占地 \n面积 \n总建筑 \n面积 \n当年新开 \n工面积 \n期末在 \n建面积 \n当年竣 \n工面积"
+          },
+          "table_category": "住宅",
+          "page_sums": [
+            564710,
+            644762,
+            202713,
+            96412,
+            359009,
+            438719,
+            477296,
+            226777,
+            337395,
+            274268,
+            227705,
+            715806,
+            598485,
+            480446,
+            419746,
+            569823,
+            403715,
+            1455177,
+            789858,
+            517785,
+            531597,
+            300168,
+            764227,
+            440920,
+            0
+          ]
         },
         {
           "id": "601155-2022-12",
           "metric": "商业综合体竣工面积",
           "target": "1,267.96 万平方米",
-          "actual": "821.61 万平方米，完成 64.8%（第 12–36 页项目表按综合体行加总）",
-          "status": "部分兑现",
+          "actual": "第 12–36 页项目表，按“综合体”行加总当年竣工面积 8,216,128 平方米 ÷ 10,000 = 821.6128 万平方米。",
+          "status": "未达标",
           "plan_page": 42,
           "plan_quote": "公司计划竣工项目247 个，预计竣工总建筑面积2,801.69\n万平方米，其中，住宅项目1,533.73 万平方米，商业综合体项目1,267.96 万平方米。",
-          "result_page": 12,
-          "result_quote": "2022 年公司房地产项目表 \n单位：平方米、万元 \n项目 \n所在 \n城市 \n项目 \n类别 \n项目 \n状态 \n持股 \n比例 \n计划 \n投资 \n占地 \n面积 \n总建筑 \n面积 \n当年新开 \n工面积 \n期末在 \n建面积 \n当年竣 \n工面积"
+          "result_page": 36,
+          "result_quote": "合计 \n \n \n \n 102,746,083 51,904,867 172,745,650 5,333,286 53,672,165 20,053,647",
+          "target_type": "数值",
+          "counts_in_summary": false,
+          "parent_id": "601155-2022-10",
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">=",
+            "actual_value": 821.6128,
+            "unit": "万平方米",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 1267.96
+          },
+          "table_header": {
+            "page": 12,
+            "quote": "2022 年公司房地产项目表 \n单位：平方米、万元 \n项目 \n所在 \n城市 \n项目 \n类别 \n项目 \n状态 \n持股 \n比例 \n计划 \n投资 \n占地 \n面积 \n总建筑 \n面积 \n当年新开 \n工面积 \n期末在 \n建面积 \n当年竣 \n工面积"
+          },
+          "table_category": "综合体",
+          "page_sums": [
+            0,
+            0,
+            0,
+            377254,
+            1136693,
+            0,
+            842696,
+            512805,
+            0,
+            0,
+            0,
+            347996,
+            245831,
+            583021,
+            250341,
+            689194,
+            123765,
+            301733,
+            0,
+            297300,
+            291680,
+            957974,
+            440375,
+            673383,
+            144087
+          ]
         }
       ]
     },
@@ -580,18 +1132,35 @@
           "plan_page": 25,
           "plan_quote": "2、销售目标：1500亿元-1600亿元。",
           "result_page": 11,
-          "result_quote": "2022 年公司销售情况良好，全年实现销售额1539 亿元，位列克而瑞行业销售排名第13 位"
+          "result_quote": "2022 年公司销售情况良好，全年实现销售额1539 亿元，位列克而瑞行业销售排名第13 位",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "range",
+            "operator": "between",
+            "actual_value": 1539,
+            "unit": "亿元",
+            "is_approx": false,
+            "is_expired": true,
+            "target_min": 1500,
+            "target_max": 1600
+          }
         },
         {
           "id": "002244-2022-02",
           "metric": "区域投资比例",
           "target": "杭州 50%，浙江省内杭州外 40%，浙江省外 10%",
-          "actual": "新增 41 个土储项目全部位于浙江省内（杭州 38 个、宁波 1 个、金华 2 个，省外 0 个）；明细表杭州权益对价 337.28 亿元（占总权益土地款 374 亿元约 90.2%），显著偏离原定 50%/40%/10% 比例",
-          "status": "未达标",
+          "actual": "新增 41 个土储项目均在浙江省内。年报未直接列示按三地划分的同口径投资金额比例，不能用项目数占比替代。",
+          "status": "待核实",
           "plan_page": 25,
           "plan_quote": "1、区域布局：继续保持三省一市，即浙江省、 江苏省、 广东省和上海市的区域发展战略。投资比例\n上，杭州50%，浙江省内杭州外40%，浙江省外10%。",
           "result_page": 11,
-          "result_quote": "报告期内，公司新增土地储备项目41 个，其中宁波1 个，金华2 个，杭州38 个，进一步巩固杭州市\n场份额。报告期内新增项目土地面积合计197 万平方米，新增项目计容建筑面积合计473 万平方米，权益\n土地款374 亿元"
+          "result_quote": "报告期内，公司新增土地储备项目41 个，其中宁波1 个，金华2 个，杭州38 个，进一步巩固杭州市\n场份额。报告期内新增项目土地面积合计197 万平方米，新增项目计容建筑面积合计473 万平方米，权益\n土地款374 亿元",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "002244-2022-03",
@@ -602,7 +1171,11 @@
           "plan_page": 25,
           "plan_quote": "3、土地储备：土地储备上，在权益拿地金额占现金回款金额比例为0.6的基础上保持平衡。",
           "result_page": 11,
-          "result_quote": "全年权益销售现金回笼约690 亿元，较2021 年略有增加，资金回笼保持稳健态势。 \n3．区域深耕、土储优质 \n报告期内，公司新增土地储备项目41 个，其中宁波1 个，金华2 个，杭州38 个，进一步巩固杭州市\n场份额。报告期内新增项目土地面积合计197 万平方米，新增项目计容建筑面积合计473 万平方米，权益\n土地款374 亿元"
+          "result_quote": "全年权益销售现金回笼约690 亿元，较2021 年略有增加，资金回笼保持稳健态势。 \n3．区域深耕、土储优质 \n报告期内，公司新增土地储备项目41 个，其中宁波1 个，金华2 个，杭州38 个，进一步巩固杭州市\n场份额。报告期内新增项目土地面积合计197 万平方米，新增项目计容建筑面积合计473 万平方米，权益\n土地款374 亿元",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "002244-2022-04",
@@ -613,7 +1186,11 @@
           "plan_page": 25,
           "plan_quote": "资金上继续保持稳健，保持合理的有息负债水平。",
           "result_page": 10,
-          "result_quote": "公司坚持稳健经营，保持合理有息负债水平，“三道红线”监测指标持续保持“绿档”。截止报告期\n末，公司有息负债规模535.45 亿元，其中银行贷款占比80.37%，直接融资占比19.63%，债务结构清晰。"
+          "result_quote": "公司坚持稳健经营，保持合理有息负债水平，“三道红线”监测指标持续保持“绿档”。截止报告期\n末，公司有息负债规模535.45 亿元，其中银行贷款占比80.37%，直接融资占比19.63%，债务结构清晰。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "002244-2022-05",
@@ -624,7 +1201,19 @@
           "plan_page": 25,
           "plan_quote": "融资利率从4.9%确保下降至4.7%。",
           "result_page": 10,
-          "result_quote": "公司近年来综合融资成本不断下降，2017 年6%、2018 年5.8%、2019 年5.6%、2020 年5.2%，2021 年\n4.9%，截至报告期末公司平均融资成本为4.6%，较上年末下降0.3 个百分点。"
+          "result_quote": "公司近年来综合融资成本不断下降，2017 年6%、2018 年5.8%、2019 年5.6%、2020 年5.2%，2021 年\n4.9%，截至报告期末公司平均融资成本为4.6%，较上年末下降0.3 个百分点。",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "reduction",
+            "operator": "<=",
+            "actual_value": 4.6,
+            "unit": "%",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 4.7
+          }
         },
         {
           "id": "002244-2022-06",
@@ -635,7 +1224,11 @@
           "plan_page": 44,
           "plan_quote": "4、发展养老业务，在2018年国外学习，2019年国内学习基础上，2020年开始组建养老团队，为进军养\n老蓝海市场做准备的基础上，确保2022年完成养老产业试点。",
           "result_page": 11,
-          "result_quote": "养老业务方面，报告期内，公司旗下养老公司正式成立，并成立了高品质康养服务品牌——“滨\n江和家”，目前首个社区嵌入式精品养护机构——和家·御虹府长者之家已在试运营。"
+          "result_quote": "养老业务方面，报告期内，公司旗下养老公司正式成立，并成立了高品质康养服务品牌——“滨\n江和家”，目前首个社区嵌入式精品养护机构——和家·御虹府长者之家已在试运营。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         }
       ]
     },
@@ -653,7 +1246,19 @@
           "result_page": 7,
           "result_quote": "2022 年度，面对经济新的下行压力，公司逆势增长，实现营业总收入1,275.54 亿元，同比增长16.53%；实现归属于上市公司股东的净利润627.16 亿元，同比增长19.55%，主要指标稳中有进、再创新高。",
           "plan_page": 17,
-          "plan_quote": "今年的经营目标：一是营业总收入较上年度增长15%左右; 二是完成基本建设投资69.69 亿元。"
+          "plan_quote": "今年的经营目标：一是营业总收入较上年度增长15%左右; 二是完成基本建设投资69.69 亿元。",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "growth",
+            "operator": ">=",
+            "actual_value": 16.53,
+            "unit": "%",
+            "is_approx": true,
+            "is_expired": true,
+            "target_value": 15
+          }
         },
         {
           "id": "600519-2022-02",
@@ -664,7 +1269,19 @@
           "result_page": null,
           "result_quote": null,
           "plan_page": 17,
-          "plan_quote": "今年的经营目标：一是营业总收入较上年度增长15%左右; 二是完成基本建设投资69.69 亿元。"
+          "plan_quote": "今年的经营目标：一是营业总收入较上年度增长15%左右; 二是完成基本建设投资69.69 亿元。",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">=",
+            "actual_value": null,
+            "unit": "亿元",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 69.69
+          }
         },
         {
           "id": "600519-2022-03",
@@ -675,7 +1292,11 @@
           "result_page": 15,
           "result_quote": "公司坚持质量是生命之魂，坚持五匠质量观，坚持“崇本守道，坚守工艺，贮足陈酿，不卖新酒”，茅台酒的生产属于自然固态发酵，传统工艺酿造，成品率具有一定波动性。",
           "plan_page": 17,
-          "plan_quote": "深入践行“质量是生命之魂”理念，树牢新时代五匠质量观，构建实施“365”质量管理体系，坚守传统工艺、科学传承创新，持续推进茅台质量管理现代化；"
+          "plan_quote": "深入践行“质量是生命之魂”理念，树牢新时代五匠质量观，构建实施“365”质量管理体系，坚守传统工艺、科学传承创新，持续推进茅台质量管理现代化；",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "600519-2022-04",
@@ -686,7 +1307,11 @@
           "result_page": 8,
           "result_quote": "启动科研项目百余项，科研经费大幅增长。",
           "plan_page": 17,
-          "plan_quote": "不断优化生产过程分析判断体系，狠抓生产工艺执行和过程管理；坚持科技增能，加强科研技术攻关，构建完善全产业链和全生命周期信息化平台，用现代科学技术加持茅台品质工程，为持续优质稳产提供强大技术支撑。"
+          "plan_quote": "不断优化生产过程分析判断体系，狠抓生产工艺执行和过程管理；坚持科技增能，加强科研技术攻关，构建完善全产业链和全生命周期信息化平台，用现代科学技术加持茅台品质工程，为持续优质稳产提供强大技术支撑。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "600519-2022-05",
@@ -697,7 +1322,11 @@
           "result_page": 8,
           "result_quote": "营业收入变动原因说明：主要是本期销量增加、销售渠道及产品结构变化。",
           "plan_page": 17,
-          "plan_quote": "强化市场统筹力度，加快产品结构优化升级，精准做好产品投放，提升市场占有率。"
+          "plan_quote": "强化市场统筹力度，加快产品结构优化升级，精准做好产品投放，提升市场占有率。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "600519-2022-06",
@@ -708,7 +1337,11 @@
           "result_page": null,
           "result_quote": null,
           "plan_page": 17,
-          "plan_quote": "坚决整治假冒伪劣、囤货居奇等扰乱市场行为，维护市场秩序稳定。加快新型防伪技术落地应用，为茅台打假维权提供技术保障。"
+          "plan_quote": "坚决整治假冒伪劣、囤货居奇等扰乱市场行为，维护市场秩序稳定。加快新型防伪技术落地应用，为茅台打假维权提供技术保障。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "600519-2022-07",
@@ -719,7 +1352,11 @@
           "result_page": 7,
           "result_quote": "在2022 年度凯度BrandZ 最具价值中国品牌排行榜，茅台以1084.9 亿美元品牌价值位列榜单第三，酒类品牌第一；贵州茅台报告期末市值保持2 万亿元以上，稳居A 股榜首。",
           "plan_page": 17,
-          "plan_quote": "不断丰富品牌内涵、增强品牌特性，推动消费体验升级，着力将茅台文化体验馆打造成为文化展示店、品牌形象店、品饮体验店和客户服务店，为消费者持续提供更高质量的服务。"
+          "plan_quote": "不断丰富品牌内涵、增强品牌特性，推动消费体验升级，着力将茅台文化体验馆打造成为文化展示店、品牌形象店、品饮体验店和客户服务店，为消费者持续提供更高质量的服务。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "600519-2022-08",
@@ -730,7 +1367,11 @@
           "result_page": 8,
           "result_quote": "完成机构分设、人员分流，全面完成国企改革三年行动任务，企业治理效能明显提高。",
           "plan_page": 17,
-          "plan_quote": "深入开展对标世界一流企业管理提升行动，持续完善现代企业制度体系，系统提升企业治理能力和水平。全力推进营销体制改革，优化市场营销网络布局，着力改革发展成果惠及更多消费者。"
+          "plan_quote": "深入开展对标世界一流企业管理提升行动，持续完善现代企业制度体系，系统提升企业治理能力和水平。全力推进营销体制改革，优化市场营销网络布局，着力改革发展成果惠及更多消费者。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "600519-2022-09",
@@ -741,18 +1382,26 @@
           "result_page": 8,
           "result_quote": "启动科研项目百余项，科研经费大幅增长。",
           "plan_page": 17,
-          "plan_quote": "一体化推进“产学研”融合发展，引进专业技术人才，深化科研项目合作，加快创新成果转化，进一步提升企业自主创新能力，为高质量发展提供强有力的技术支撑和智力支持。"
+          "plan_quote": "一体化推进“产学研”融合发展，引进专业技术人才，深化科研项目合作，加快创新成果转化，进一步提升企业自主创新能力，为高质量发展提供强有力的技术支撑和智力支持。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "600519-2022-10",
           "metric": "项目建设",
           "target": "开工建设包装物流园等项目；加快推进3万吨酱香系列酒技改工程、中华片区15栋酒库等项目建设；推动历史“遗留工程”有效处置解决",
           "actual": "年报披露启动茅台酒产能扩建，处置多项久拖未决的遗留工程；3万吨酱香系列酒技改工程及其配套设施项目报告期内投资115,353.00万元，累积投资486,626.00万元；中华片区第一期茅台酒技改工程及配套设施项目已交付使用，但未披露包装物流园开工及中华片区15栋酒库建设的具体进展",
-          "status": "部分兑现",
+          "status": "待核实",
           "result_page": 8,
           "result_quote": "启动茅台酒产能扩建，处置多项久拖未决的遗留工程。",
           "plan_page": 17,
-          "plan_quote": "全力抓好全生命周期项目质量、成本和进度管理，开工建设包装物流园等项目；加快推进3 万吨酱香系列酒技改工程、中华片区15 栋酒库等项目建设；强化统筹调度和督察督办，加快推动历史“遗留工程”有效处置解决，为茅台持续稳健发展夯实根基、增强后劲。"
+          "plan_quote": "全力抓好全生命周期项目质量、成本和进度管理，开工建设包装物流园等项目；加快推进3 万吨酱香系列酒技改工程、中华片区15 栋酒库等项目建设；强化统筹调度和督察督办，加快推动历史“遗留工程”有效处置解决，为茅台持续稳健发展夯实根基、增强后劲。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "600519-2022-11",
@@ -763,29 +1412,41 @@
           "result_page": 18,
           "result_quote": "公司通过实施增水、提气、固土、护微、维护生态系统平衡“五大专项工程”，开展节能降碳增效、绿色产品设计、产业链绿色转型、绿色科技创新、绿色低碳生活“五大专项行动”，构建“山水林土河微”生命共同体，全力维护茅台酒赖以生存的生态系统平衡。",
           "plan_page": 17,
-          "plan_quote": "持续开展安全生产专项整治三年行动，健全完善安全生产管理机制，推进安全风险管控和隐患排查治理体系建设，实施智慧安全和智慧消防建设，提高安全管理专业化水平，提升事前预防和事后抢险救灾能力。坚持生态优先、绿色发展道路，扎实推进“减污”“降碳”工程，着力构建“山水林土河微”生命共同体和绿色低碳循环产业体系，推动建设“习近平生态文明思想实践示范基地”和打造“白酒行业生态环保标杆企业”，切实保护茅台赖以生存和发展的自然生态环境。"
+          "plan_quote": "持续开展安全生产专项整治三年行动，健全完善安全生产管理机制，推进安全风险管控和隐患排查治理体系建设，实施智慧安全和智慧消防建设，提高安全管理专业化水平，提升事前预防和事后抢险救灾能力。坚持生态优先、绿色发展道路，扎实推进“减污”“降碳”工程，着力构建“山水林土河微”生命共同体和绿色低碳循环产业体系，推动建设“习近平生态文明思想实践示范基地”和打造“白酒行业生态环保标杆企业”，切实保护茅台赖以生存和发展的自然生态环境。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "600519-2022-12",
           "metric": "文化建设",
           "target": "聚焦茅台文化九个方面系统梳理，策划举办国际酒文化高端活动，办好“端午祭麦”“茅台酒节”等传统文化活动，启动《中国酒文化大典》编纂工作",
           "actual": "年报披露完善形成“九大系列”文化体系，开展二十四节气系列活动，携文化出海亮相泰国APEC峰会，但未披露“端午祭麦”“茅台酒节”举办及《中国酒文化大典》编纂启动的具体实绩",
-          "status": "部分兑现",
+          "status": "待核实",
           "result_page": 18,
           "result_quote": "完善形成“九大系列”文化体系，引领中国白酒文化发展潮流，成为中国酒文化的极致。",
           "plan_page": 18,
-          "plan_quote": "午祭麦”“茅台酒节”等传统文化活动，启动《中国酒文化大典》编纂工作，力争打造国家重点文化工程。"
+          "plan_quote": "午祭麦”“茅台酒节”等传统文化活动，启动《中国酒文化大典》编纂工作，力争打造国家重点文化工程。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "600519-2022-13",
           "metric": "人才队伍建设",
           "target": "在重点领域培育引进国家级、省级高层次创新人才，优秀专业人才和经营管理人才；深化“工匠八步”培养体系，设立“茅台工匠日”，培养一批90后勾兑、品评、酿造等技能继承型人才队伍",
           "actual": "年报披露实施人才培养“四项工程”“四项计划”，打造科技创新人才高地，但未披露“工匠八步”培养体系深化、设立“茅台工匠日”及培养90后技能继承型人才的具体实绩",
-          "status": "方向性",
+          "status": "待核实",
           "result_page": 7,
           "result_quote": "坚持科技传承美、科技创新美，实施人才培养“四项工程”“四项计划”，打造科技创新人才高地。",
           "plan_page": 18,
-          "plan_quote": "围绕发展需要，在重点领域培育引进国家级、省级高层次创新人才，优秀专业人才和经营管理人才。深化“工匠八步”培养体系，设立“茅台工匠日”，通过全能匠人、茅台工匠、技能认定、师带徒、技能比武、劳动竞赛、“五小”活动等多种方式，培养一批90 后勾兑、品评、酿造等技能继承型人才队伍。"
+          "plan_quote": "围绕发展需要，在重点领域培育引进国家级、省级高层次创新人才，优秀专业人才和经营管理人才。深化“工匠八步”培养体系，设立“茅台工匠日”，通过全能匠人、茅台工匠、技能认定、师带徒、技能比武、劳动竞赛、“五小”活动等多种方式，培养一批90 后勾兑、品评、酿造等技能继承型人才队伍。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "600519-2022-14",
@@ -796,7 +1457,11 @@
           "result_page": null,
           "result_quote": null,
           "plan_page": 18,
-          "plan_quote": "持续加大员工培训力度，畅通职务技术和专业职称评聘通道，着力提升技术人员工作视野和业务水平，建立契合茅台发展的人才分类评价体系，努力营造引才育才爱才用才的良好环境。"
+          "plan_quote": "持续加大员工培训力度，畅通职务技术和专业职称评聘通道，着力提升技术人员工作视野和业务水平，建立契合茅台发展的人才分类评价体系，努力营造引才育才爱才用才的良好环境。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "600519-2022-15",
@@ -807,7 +1472,11 @@
           "result_page": null,
           "result_quote": null,
           "plan_page": 18,
-          "plan_quote": "积极开展捐资助学、扶危助困等社会公益活动，持续彰显茅台公益品牌形象。持续优化扶持方式，稳步提高基地扶持标准，切实保障农户根本利益；继续帮助道真发展优势特色产业，以产业带动发展，持续巩固脱贫攻坚成果和乡村振兴有效衔接，助力全省经济社会发展，为推动共同富裕作出担当贡献。"
+          "plan_quote": "积极开展捐资助学、扶危助困等社会公益活动，持续彰显茅台公益品牌形象。持续优化扶持方式，稳步提高基地扶持标准，切实保障农户根本利益；继续帮助道真发展优势特色产业，以产业带动发展，持续巩固脱贫攻坚成果和乡村振兴有效衔接，助力全省经济社会发展，为推动共同富裕作出担当贡献。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         }
       ],
       "target_shift": {
@@ -835,7 +1504,19 @@
           "actual": "2022年实现营业收入78.84亿元，较去年同期增加14.78亿元，增幅23.09%",
           "status": "达标",
           "result_page": 12,
-          "result_quote": "报告期内，公司实现营业收入78.84 亿元，较去年同期增加14.78 亿元，增幅23.09%；"
+          "result_quote": "报告期内，公司实现营业收入78.84 亿元，较去年同期增加14.78 亿元，增幅23.09%；",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">=",
+            "actual_value": 78.84,
+            "unit": "亿元",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 75
+          }
         },
         {
           "plan_page": 29,
@@ -843,10 +1524,26 @@
           "id": "603369-2022-02",
           "metric": "净利润",
           "target": "2022年净利润目标22.5亿元，争取23.5亿元",
-          "actual": "合并利润表列示净利润25.03亿元。",
+          "actual": "合并利润表本期净利润 2,502,789,291.38 元，折合 25.0278929138 亿元。",
           "status": "达标",
           "result_page": 75,
-          "result_quote": "五、净利润（净亏损以“－”号填列） 2,502,789,291.38 2,029,127,929.45"
+          "result_quote": "五、净利润（净亏损以“－”号填列） 2,502,789,291.38 2,029,127,929.45",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">=",
+            "actual_value": 25.0278929138,
+            "unit": "亿元",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 22.5
+          },
+          "table_header": {
+            "page": 74,
+            "quote": "合并利润表 \n2022 年1—12 月 \n单位:元  币种:人民币 \n项目 \n附注 \n2022 年度 \n2021 年度"
+          }
         },
         {
           "plan_page": 29,
@@ -857,7 +1554,11 @@
           "actual": "报告期内公司推进“三化”方略、深化“五力工程”，并完成年度经营目标；但“落实投资计划”未披露可核对的完成口径",
           "status": "待核实",
           "result_page": null,
-          "result_quote": null
+          "result_quote": null,
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 30,
@@ -868,7 +1569,11 @@
           "actual": "年报仅披露国缘V9定位“酱香新经典”及国缘V系推广中强化C端营销体系，未披露V99联盟体运营、价格体系、V3对标及放量的实绩数据",
           "status": "待核实",
           "result_page": null,
-          "result_quote": null
+          "result_quote": null,
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 30,
@@ -879,7 +1584,11 @@
           "actual": "现有证据不足以核对开系产品的完成情况。",
           "status": "待核实",
           "result_page": null,
-          "result_quote": null
+          "result_quote": null,
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 30,
@@ -888,9 +1597,13 @@
           "metric": "今世缘品牌",
           "target": "强化今世缘品牌温度，聚焦喜庆场景和主流价位，注重D20产品布局培育，做大单品规模",
           "actual": "年报披露今世缘品牌以“缘聚时刻今世缘”为传播主张、走“大众情人”路线，但未披露D20产品布局培育及单品规模实绩",
-          "status": "待核实",
+          "status": "方向性",
           "result_page": null,
-          "result_quote": null
+          "result_quote": null,
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 30,
@@ -901,7 +1614,11 @@
           "actual": "现有证据不足以核对省外市场的完成情况。",
           "status": "待核实",
           "result_page": null,
-          "result_quote": null
+          "result_quote": null,
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 30,
@@ -912,7 +1629,11 @@
           "actual": "公司荣获江苏省省长质量奖，并对公司级、部门级重点项目推进情况跟进监察、检核",
           "status": "达标",
           "result_page": 9,
-          "result_quote": "荣获江苏省省长质量奖，江苏省委、省政府“江苏制造突出贡献奖”，问鼎中国食品工业协会“科学技术奖”一等奖。"
+          "result_quote": "荣获江苏省省长质量奖，江苏省委、省政府“江苏制造突出贡献奖”，问鼎中国食品工业协会“科学技术奖”一等奖。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 30,
@@ -921,9 +1642,13 @@
           "metric": "技改与绿色工厂",
           "target": "以申报国家级绿色工厂、白酒技术标准创新基地为抓手，加速推进南厂技改项目",
           "actual": "南厂区技改项目完成智能化成品酒包装物流中心厂房土建工程，2栋自动化成品立体库投入使用；未披露国家级绿色工厂、白酒技术标准创新基地申报结果",
-          "status": "部分兑现",
+          "status": "待核实",
           "result_page": 9,
-          "result_quote": "总投资百亿的南厂区技改项目，完成智能化成品酒包装物流中心厂房土建工程，2 栋自动化成品立体库投入使用。"
+          "result_quote": "总投资百亿的南厂区技改项目，完成智能化成品酒包装物流中心厂房土建工程，2 栋自动化成品立体库投入使用。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 30,
@@ -934,7 +1659,11 @@
           "actual": "现有证据不足以核对精益管理的完成情况。",
           "status": "待核实",
           "result_page": null,
-          "result_quote": null
+          "result_quote": null,
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 30,
@@ -945,7 +1674,11 @@
           "actual": "年报披露线上喜庆家微商城和电商主流平台合作深入开展、商超系统由综合销售营销中心管理，并推进数字化营销平台建设；未披露南厂区信息化规划完成情况",
           "status": "待核实",
           "result_page": null,
-          "result_quote": null
+          "result_quote": null,
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 30,
@@ -956,7 +1689,11 @@
           "actual": "2022年入职780人，其中博士研究生2人、硕士研究生17人；开展人力资源管理体系咨询项目并完成“股票期权激励计划”授予；未披露技能大师培养、营销人员资格准入、骨干人才能力提升三项计划实施结果",
           "status": "待核实",
           "result_page": null,
-          "result_quote": null
+          "result_quote": null,
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         }
       ],
       "target_shift": {
@@ -984,7 +1721,11 @@
           "actual": "报告期确定“一体两翼”的品牌组合战略，以及12+4的产品线组合，聚焦“3+3”核心产品的细分大单品操作策略；借助华润渠道优势推进安徽以及环安徽四省一市的渠道布局，安徽省及环安徽四省一市新增经销商近100多名；线上电商销售普通白酒本期销售收入2,325.59万元，同比216.96%。但未披露“五大业务板块同频共振”的对应实绩，且公司营业收入同比下降2.11%。",
           "status": "方向性",
           "result_page": 10,
-          "result_quote": "确定“一体两翼”的品牌组合战略，以及12+4 的产品线组合，制定了底盘产品的价格细分，馥合香的品牌定位及竞争策略，醉三秋品牌高端文化名酒的定位。"
+          "result_quote": "确定“一体两翼”的品牌组合战略，以及12+4 的产品线组合，制定了底盘产品的价格细分，馥合香的品牌定位及竞争策略，醉三秋品牌高端文化名酒的定位。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 26,
@@ -995,7 +1736,11 @@
           "actual": "金太阳药业与安徽大学共同申报的“鲁索替尼原料药制备关键技术研究及产业化”项目获得省科技重大专项立项，申请发明专利3项、实用新型专利3项；但未披露“药品质量和疗效一致性评价”品种项目的具体进展。",
           "status": "待核实",
           "result_page": 11,
-          "result_quote": "金太阳药业与安徽大学共同申报的“鲁索替尼原料药制备关键技术研究及产业化”项目获得省科技重大专项立项，申报安徽省科技进步奖1 项已通过省科技厅行政审查。"
+          "result_quote": "金太阳药业与安徽大学共同申报的“鲁索替尼原料药制备关键技术研究及产业化”项目获得省科技重大专项立项，申报安徽省科技进步奖1 项已通过省科技厅行政审查。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 26,
@@ -1006,7 +1751,11 @@
           "actual": "年报未披露原料药生产基地项目建设进度及“原料+制剂”“研发+生产+销售”一体化框架的对应实绩，仅披露金太阳药业运营保持稳定发展、按计划完成全年生产销售目标。",
           "status": "待核实",
           "result_page": null,
-          "result_quote": null
+          "result_quote": null,
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 26,
@@ -1017,7 +1766,11 @@
           "actual": "优质基酒技改项目3#、4#、5#、6#、8#车间已建成达产，7#车间二期生产线及配套暖通工程完工，3#、4#酒库建成，基酒储存能力得到进一步增强；但未披露不同香型基酒产能的对应数据。",
           "status": "待核实",
           "result_page": 11,
-          "result_quote": "优质基酒技改项目3#、4#、5#、6#、8#车间已建成达产，整体运行稳定；7#车间二期生产线及配套暖通工程完工；3#、4#酒库建成，已具备原酒储存条件，公司基酒储存能力得到进一步增强。"
+          "result_quote": "优质基酒技改项目3#、4#、5#、6#、8#车间已建成达产，整体运行稳定；7#车间二期生产线及配套暖通工程完工；3#、4#酒库建成，已具备原酒储存条件，公司基酒储存能力得到进一步增强。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 26,
@@ -1026,9 +1779,13 @@
           "metric": "生产管理-安全生产",
           "target": "加强安全生产管理，守牢安全发展底线；深化双重预防机制落实安全保障措施，确保安全生产形势持续稳定。",
           "actual": "年报未披露安全生产管理、双重预防机制落实及安全生产形势的对应实绩。",
-          "status": "待核实",
+          "status": "方向性",
           "result_page": null,
-          "result_quote": null
+          "result_quote": null,
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 26,
@@ -1037,9 +1794,13 @@
           "metric": "生产管理-全面质量管理",
           "target": "深化全面质量管理。构建全过程、全要素、全流程、全员参与的质量管理体系，推动采购质量、酿造质量、产品质量、服务质量等全方位提升。",
           "actual": "年报披露公司已通过ISO9001质量管理体系等国家认证，已建立产成品追溯系统、消费者投诉应急处理机制等食品安全管控体系；但未披露采购、酿造、产品、服务质量提升的对应实绩。",
-          "status": "待核实",
+          "status": "方向性",
           "result_page": 13,
-          "result_quote": "公司已建立产成品追溯系统、消费者投诉应急处理机制等食品安全管控体系。"
+          "result_quote": "公司已建立产成品追溯系统、消费者投诉应急处理机制等食品安全管控体系。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 26,
@@ -1050,7 +1811,11 @@
           "actual": "年报披露公司能耗在线监测系统建设完成投入运行，并与省发改委、市场监管局能源监控平台联网；酿酒基地与北区污水站废气处理工程完成并实现达标排放。未披露“双碳”目标及循环经济发展的量化实绩。",
           "status": "方向性",
           "result_page": 11,
-          "result_quote": "公司能耗在线监测系统建设完成投入运行，并与省发改委、市场监管局能源监控平台联网；酿酒基地与北区污水站废气处理工程完成并实现达标排放。"
+          "result_quote": "公司能耗在线监测系统建设完成投入运行，并与省发改委、市场监管局能源监控平台联网；酿酒基地与北区污水站废气处理工程完成并实现达标排放。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 26,
@@ -1061,7 +1826,11 @@
           "actual": "灌装生产线产线改造及二维码采集装备完成；固态发酵多参数智能监测平台获中国食协科学技术奖二等奖；但未披露上甑机器人优化、自动化码曲翻曲系统研发及馥合香多跨融合、窖池微生物集群构建的对应实绩。",
           "status": "待核实",
           "result_page": 11,
-          "result_quote": "灌装生产线产线改造及二维码采集装备完成，完成赋码采集系统、WMS（仓储发货系统）、质检系统、追溯系统、经销商出入库扫码系统部署完成。"
+          "result_quote": "灌装生产线产线改造及二维码采集装备完成，完成赋码采集系统、WMS（仓储发货系统）、质检系统、追溯系统、经销商出入库扫码系统部署完成。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 26,
@@ -1072,7 +1841,11 @@
           "actual": "年报披露公司已完成ERP系统升级、移动协同管理平台建设、营销数字化系统建设，搭建了全面预算管理系统和全面绩效管理系统；但未披露全业务链数字化营销业务中台建设及营销全业务流程打通的对应实绩。",
           "status": "待核实",
           "result_page": 13,
-          "result_quote": "公司已完成ERP 系统升级、移动协同管理平台建设、营销数字化系统建设，搭建了全面预算管理系统和全面绩效管理系统，通过信息化工具进一步规范和提升了管理水平。"
+          "result_quote": "公司已完成ERP 系统升级、移动协同管理平台建设、营销数字化系统建设，搭建了全面预算管理系统和全面绩效管理系统，通过信息化工具进一步规范和提升了管理水平。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 26,
@@ -1083,7 +1856,11 @@
           "actual": "报告期公司以“组织重塑”为抓手，全面开展组织架构重塑、制度梳理完善、业务流程再造等工作，成立营销中心，完成公司部门及生产系统的组织结构重塑和人员的优化配置；完成大区总经理及业务总监的选聘确定。",
           "status": "方向性",
           "result_page": 10,
-          "result_quote": "1、组织架构重建，成立营销中心，建立起服务一线的统一的销售支持后台，完成了安徽省内以及环安徽四省一市的销售组织布局。"
+          "result_quote": "1、组织架构重建，成立营销中心，建立起服务一线的统一的销售支持后台，完成了安徽省内以及环安徽四省一市的销售组织布局。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 26,
@@ -1094,7 +1871,11 @@
           "actual": "报告期完成销售薪酬体系设计、绩效考核设计、履职能力评价设计等制度建设，构建销售队伍“职务能升能降、人员能进能出、工资能上能下”的管理机制；但未披露职工双渠道发展路径的对应实绩。",
           "status": "待核实",
           "result_page": 10,
-          "result_quote": "完成销售薪酬体系设计、绩效考核设计、履职能力评价设计等制度建设，构建销售队伍“职务能升能降、人员能进能出、工资能上能下”的管理机制。"
+          "result_quote": "完成销售薪酬体系设计、绩效考核设计、履职能力评价设计等制度建设，构建销售队伍“职务能升能降、人员能进能出、工资能上能下”的管理机制。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 26,
@@ -1105,7 +1886,11 @@
           "actual": "年报披露公司搭建了全面预算管理系统，并强化财务的业务评价分析管理职能，建立财务事前评价、事后分析评估体系；但未披露事前预算、事中考核、事后审计、先算后干相结合的内部监督机制的具体实绩。",
           "status": "待核实",
           "result_page": 13,
-          "result_quote": "公司已完成ERP 系统升级、移动协同管理平台建设、营销数字化系统建设，搭建了全面预算管理系统和全面绩效管理系统，通过信息化工具进一步规范和提升了管理水平。"
+          "result_quote": "公司已完成ERP 系统升级、移动协同管理平台建设、营销数字化系统建设，搭建了全面预算管理系统和全面绩效管理系统，通过信息化工具进一步规范和提升了管理水平。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 26,
@@ -1116,7 +1901,11 @@
           "actual": "年报披露公司搭建了全面绩效管理系统，并完成销售绩效考核设计、履职能力评价设计等制度建设；但未披露员工满意度、认可度及人才效益的对应实绩。",
           "status": "待核实",
           "result_page": 13,
-          "result_quote": "公司已完成ERP 系统升级、移动协同管理平台建设、营销数字化系统建设，搭建了全面预算管理系统和全面绩效管理系统，通过信息化工具进一步规范和提升了管理水平。"
+          "result_quote": "公司已完成ERP 系统升级、移动协同管理平台建设、营销数字化系统建设，搭建了全面预算管理系统和全面绩效管理系统，通过信息化工具进一步规范和提升了管理水平。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         }
       ],
       "target_shift": {
@@ -1144,7 +1933,11 @@
           "actual": "2022年研发费用投入达155.10亿元，同比增长101.66%；无热扩散技术电池产品已获多个国内外客户认可并量产，2.2C快充三元产品国内首家在乘用车上得到应用，AB创新成组方式批量推广。",
           "status": "方向性",
           "result_page": 15,
-          "result_quote": "公司持续加大研发投入，2022 年研发费用投入达155.10 亿元，同比增长101.66%。"
+          "result_quote": "公司持续加大研发投入，2022 年研发费用投入达155.10 亿元，同比增长101.66%。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 38,
@@ -1153,9 +1946,13 @@
           "metric": "产品推广",
           "target": "加快钠离子电池等新型材料创新商业化，推进新一代CTP产品等结构创新产品应用范围，持续提升产品竞争力",
           "actual": "已发布第一代钠离子电池，与客户推进落地中；发布第三代CTP——麒麟电池，体积利用率突破72%，与客户推进落地中。",
-          "status": "部分兑现",
+          "status": "待核实",
           "result_page": 22,
-          "result_quote": "已发布第一代钠离子电池，与客户推进落地中"
+          "result_quote": "已发布第一代钠离子电池，与客户推进落地中",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 38,
@@ -1166,7 +1963,11 @@
           "actual": "与福特开展全球战略合作，与本田加强全方位战略合作，与宝马达成圆柱电池供应框架协议；与吉利旗下极氪汽车签署长期战略合作协议，与蔚来签订五年全面战略合作协议。",
           "status": "方向性",
           "result_page": 15,
-          "result_quote": "报告期内，公司与福特开展全球战略合作，涵盖北美、欧洲及中国的动力电池供应；与本田加强全方位战略合作，覆盖动力电池共同开发、稳定供给、回收等领域；与宝马达成圆柱电池供应框架协议，继续深化双方长期伙伴关系；"
+          "result_quote": "报告期内，公司与福特开展全球战略合作，涵盖北美、欧洲及中国的动力电池供应；与本田加强全方位战略合作，覆盖动力电池共同开发、稳定供给、回收等领域；与宝马达成圆柱电池供应框架协议，继续深化双方长期伙伴关系；",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 38,
@@ -1177,7 +1978,11 @@
           "actual": "通过联合开发、技术输出等方式加强供应链技术赋能、带动供应链降本；积极践行极限制造，通过新一代拉线及高效运营管理大幅提升生产效率、提高产品质量；通过自制开采、投资入股、合资合作、回收利用等方式完善电池矿产资源和上游材料领域布局。",
           "status": "方向性",
           "result_page": 13,
-          "result_quote": "报告期内，供应链管理方面，公司通过联合开发、技术输出等方式加强供应链技术赋能、带动供应链降本；积极践行极限制造，通过新一代拉线及高效运营管理大幅提升生产效率、提高产品质量；"
+          "result_quote": "报告期内，供应链管理方面，公司通过联合开发、技术输出等方式加强供应链技术赋能、带动供应链降本；积极践行极限制造，通过新一代拉线及高效运营管理大幅提升生产效率、提高产品质量；",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 38,
@@ -1188,7 +1993,11 @@
           "actual": "位于德国图林根州的首个海外工厂实现锂电池模组及电芯的量产；宣布在匈牙利建设欧洲第二座工厂，规划产能达100GWh。",
           "status": "方向性",
           "result_page": 16,
-          "result_quote": "同时公司也进一步开展海外产能布局，位于德国图林根州的首个海外工厂实现锂电池模组及电芯的量产，增强对欧洲客户的本地生产及供货能力。"
+          "result_quote": "同时公司也进一步开展海外产能布局，位于德国图林根州的首个海外工厂实现锂电池模组及电芯的量产，增强对欧洲客户的本地生产及供货能力。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         }
       ],
       "target_shift": {
@@ -1216,7 +2025,11 @@
           "actual": "报告期内研发费用13,080.48万元，比上年同期增长26.33%；截至2022年12月31日，公司及子公司合计拥有229项境内外专利；公司在新加坡设立子公司，新设海外研发中心。",
           "status": "方向性",
           "result_page": 17,
-          "result_quote": "报告期内，研发费用13,080.48 万元，比上年同期增长26.33%。"
+          "result_quote": "报告期内，研发费用13,080.48 万元，比上年同期增长26.33%。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 30,
@@ -1227,7 +2040,11 @@
           "actual": "2022年研发人员数量298人，2021年211人，变动比例41.23%；研发人员数量占比29.07%，2021年32.81%，变动比例-3.74%。",
           "status": "方向性",
           "result_page": 22,
-          "result_quote": "研发人员数量（人） 298 211 41.23%"
+          "result_quote": "研发人员数量（人） 298 211 41.23%",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 30,
@@ -1236,9 +2053,13 @@
           "metric": "市场开发与营销计划",
           "target": "公司将紧紧抓住高效太阳能行业快速发展的机遇，以新技术、新产品不断拓展新市场；抓好现有产品的技术提升和应用开发，发挥公司竞争优势；并积极向高端消费电子、新型显示和集成电路等领域市场开拓；设立海外营销网络，为募集资金建设项目的顺利实现提供市场保障。",
           "actual": "报告期内，公司多项新技术实现突破，在TOPCON、IBC、HJT、钙钛矿等激光技术上，均有全新激光技术覆盖及订单实现；除光伏产业外，同时正在积极研发高端消费电子、新型显示和集成电路等领域的激光加工设备；在消费电子领域完成小批量订单交付。",
-          "status": "方向性",
+          "status": "待核实",
           "result_page": 17,
-          "result_quote": "报告期内，公司多项新技术实现突破，在TOPCON、IBC、HJT、钙钛矿等激光技术上，均有全新激光技术覆盖及订单实现，在电池金属化路线上，激光转印完成单站设备订单交付，应用于激光高精超细图形化设备实现量产订单。"
+          "result_quote": "报告期内，公司多项新技术实现突破，在TOPCON、IBC、HJT、钙钛矿等激光技术上，均有全新激光技术覆盖及订单实现，在电池金属化路线上，激光转印完成单站设备订单交付，应用于激光高精超细图形化设备实现量产订单。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 30,
@@ -1249,7 +2070,11 @@
           "actual": "公司客户包括隆基绿能、通威股份、爱旭股份、晶科能源、晶澳太阳能、天合光能、阿特斯太阳能、韩华新能源、东方日升等国际知名光伏企业；前五名客户合计销售金额730,933,068.10元，占年度销售总额比例55.18%。",
           "status": "方向性",
           "result_page": 14,
-          "result_quote": "目前公司客户包括隆基绿能、通威股份、爱旭股份、晶科能源、晶澳太阳能、天合光能、阿特斯太阳能、韩华新能源、东方日升等国际知名光伏企业。"
+          "result_quote": "目前公司客户包括隆基绿能、通威股份、爱旭股份、晶科能源、晶澳太阳能、天合光能、阿特斯太阳能、韩华新能源、东方日升等国际知名光伏企业。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 31,
@@ -1260,7 +2085,11 @@
           "actual": "报告期内研发费用130,804,832.69元，同比增长26.33%；研发投入占营业收入比例9.88%，2021年8.24%；公司实现营业收入132,431.11万元，比上年同期增长5.37%，归属于上市公司股东的净利润41,119.40万元，比上年同期增长7.92%。",
           "status": "方向性",
           "result_page": 17,
-          "result_quote": "报告期公司实现营业收入132,431.11 万元，比上年同期增长5.37%，归属于上市公司股东的净利润41,119.40 万元，比上年同期增长7.92%。"
+          "result_quote": "报告期公司实现营业收入132,431.11 万元，比上年同期增长5.37%，归属于上市公司股东的净利润41,119.40 万元，比上年同期增长7.92%。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         }
       ],
       "target_shift": {
@@ -1288,7 +2117,11 @@
           "actual": "截至报告期末，公司累计自持分布式光伏电站并网容量约726MW，较期初并网容量增加约121MW，另有在建、待建和拟签订合同的自持分布式光伏电站约172MW；本期自持电站实现光伏发电量约67,531万度，较上年同期56,548万度增加10,983万度；光伏发电业务收入52,871.27万元，同比增加29.72%。",
           "status": "方向性",
           "result_page": 8,
-          "result_quote": "截至本报告期末，公司累计自持分布式光伏电站并网容量约726MW，较期初并网容量增加约121MW，另有在建、待建和拟签订合同的自持分布式光伏电站约172MW,公司自持分布式光伏电站规模继续以稳定的增长态势向GW 级迈进。"
+          "result_quote": "截至本报告期末，公司累计自持分布式光伏电站并网容量约726MW，较期初并网容量增加约121MW，另有在建、待建和拟签订合同的自持分布式光伏电站约172MW,公司自持分布式光伏电站规模继续以稳定的增长态势向GW 级迈进。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 32,
@@ -1299,7 +2132,11 @@
           "actual": "报告披露自2017年至今累计已建成、并网BIPV项目装机规模超40MW，具备成熟的BIPV方案实施经验；未披露2022年新增电站项目中BIPV应用的具体规模或数量。",
           "status": "待核实",
           "result_page": 12,
-          "result_quote": "自2017 年至今，公司累计已建成、并网BIPV 项目装机规模超40MW，具备成熟的BIPV 方案实施经验。"
+          "result_quote": "自2017 年至今，公司累计已建成、并网BIPV 项目装机规模超40MW，具备成熟的BIPV 方案实施经验。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 33,
@@ -1310,7 +2147,11 @@
           "actual": "报告期内，公司陆续承接央、国企EPC项目，实现分布式光伏开发建设服务业务（开发+EPC+运维）收入2,899.44万元，同比增加194.56%，毛利率达19.90%，毛利较上年增加520.39万元。",
           "status": "方向性",
           "result_page": 9,
-          "result_quote": "报告期内，公司陆续承接央、国企EPC 项目，实现分布式光伏开发建设服务业务（开发+EPC+运维）收入2,899.44 万元，同比增加194.56%，毛利率达19.90%，毛利较上年增加520.39 万元；"
+          "result_quote": "报告期内，公司陆续承接央、国企EPC 项目，实现分布式光伏开发建设服务业务（开发+EPC+运维）收入2,899.44 万元，同比增加194.56%，毛利率达19.90%，毛利较上年增加520.39 万元；",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 33,
@@ -1319,9 +2160,13 @@
           "metric": "充电桩投资与运营业务",
           "target": "依托现有分布式客户资源，在保证充电桩有效充电小时数及投资回报率的基础上，继续增加充电桩规模和数量，扩大充电桩覆盖范围。",
           "actual": "报告期内，充电桩业务实现收入433.80万元，同比增加66.51%；已稳定运营的充电桩平均每日有效充电小时数可达2小时，投资回收期约为3-4年。未披露充电桩规模、数量及覆盖范围的具体数据。",
-          "status": "方向性",
+          "status": "待核实",
           "result_page": 9,
-          "result_quote": "报告期内，充电桩业务实现收入433.80 万元，同比增加66.51%。"
+          "result_quote": "报告期内，充电桩业务实现收入433.80 万元，同比增加66.51%。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 33,
@@ -1332,7 +2177,11 @@
           "actual": "公司前期实施的若干个工商业储能示范项目本期已陆续产生收入，由于收入规模较小，在主营业务分部里并未单独列示；成本分析显示工商业储能本期成本150,872.66元。未披露2022年度新促成落地的储能项目规模。",
           "status": "待核实",
           "result_page": 20,
-          "result_quote": "公司前期实施的若干个工商业储能示范项目本期已陆续产生收入，由于收入规模较小，在主营业务分部里并未单独列示，后续随着工商业储能落地项目数量的增加，工商业储能收入及成本将继续增加。"
+          "result_quote": "公司前期实施的若干个工商业储能示范项目本期已陆续产生收入，由于收入规模较小，在主营业务分部里并未单独列示，后续随着工商业储能落地项目数量的增加，工商业储能收入及成本将继续增加。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 33,
@@ -1343,7 +2192,11 @@
           "actual": "报告期内公司完成5KW离网储能逆变器关键技术及应用等研发项目，并在深圳成立储能产品研发中心、扩充研发队伍、加大储能逆变器等产品研发投入；未披露储能产品设计定型、批量化生产及销售的具体进展。",
           "status": "待核实",
           "result_page": 22,
-          "result_quote": "投入方面，报告期内公司研发投入较上期大幅增加，主要原因是公司全资子公司芯豪科技在深圳成立的储能产品研发中心扩充了研发队伍，加大了储能逆变器等产品的研发投入。"
+          "result_quote": "投入方面，报告期内公司研发投入较上期大幅增加，主要原因是公司全资子公司芯豪科技在深圳成立的储能产品研发中心扩充了研发队伍，加大了储能逆变器等产品的研发投入。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 33,
@@ -1354,7 +2207,11 @@
           "actual": "报告仅在行业情况中分析碳市场及CCER潜在收益，未披露公司2022年CCER注册、备案手续的准备或申请进展。",
           "status": "待核实",
           "result_page": null,
-          "result_quote": null
+          "result_quote": null,
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         }
       ],
       "target_shift": {
@@ -1382,7 +2239,52 @@
           "actual": "截至2022年底，单晶硅片产能133GW（低于150GW目标），单晶电池产能50GW（低于60GW目标），单晶组件产能85GW（达到目标）。",
           "status": "部分兑现",
           "result_page": 14,
-          "result_quote": "截至2022 年底，公司单晶硅片产能达到133GW，单晶电池产能达到50GW，单晶组件产能达到85GW。"
+          "result_quote": "截至2022 年底，公司单晶硅片产能达到133GW，单晶电池产能达到50GW，单晶组件产能达到85GW。",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "group",
+            "is_expired": true,
+            "parts": [
+              {
+                "label": "硅片",
+                "kind": "scale",
+                "operator": ">=",
+                "actual_value": 133,
+                "unit": "GW",
+                "is_approx": false,
+                "is_expired": true,
+                "target_value": 150
+              },
+              {
+                "label": "电池",
+                "kind": "scale",
+                "operator": ">=",
+                "actual_value": 50,
+                "unit": "GW",
+                "is_approx": false,
+                "is_expired": true,
+                "target_value": 60
+              },
+              {
+                "label": "组件",
+                "kind": "scale",
+                "operator": ">=",
+                "actual_value": 85,
+                "unit": "GW",
+                "is_approx": false,
+                "is_expired": true,
+                "target_value": 85
+              }
+            ]
+          },
+          "partial_evidence": {
+            "page": 14,
+            "quote": "截至2022 年底，公司单晶硅片产能达到133GW，单晶电池产能达到50GW，单晶组件产能达到85GW。",
+            "completed": "单晶组件产能达到85GW",
+            "missed": "单晶硅片产能达到133GW"
+          }
         },
         {
           "plan_page": 36,
@@ -1391,9 +2293,40 @@
           "metric": "出货量",
           "target": "2022 年度单晶硅片出货量目标90GW-100GW（含自用），组件出货量目标50GW-60GW（含自用）。",
           "actual": "2022年单晶硅片出货量85.06GW（含自用，低于90GW-100GW目标），单晶组件出货量46.76GW（含自用，低于50GW-60GW目标）。",
-          "status": "部分兑现",
+          "status": "未达标",
           "result_page": 13,
-          "result_quote": "2022年，公司实现单晶硅片出货量85.06GW，其中对外销售42.52GW，自用42.54GW；实现单晶组件出货量46.76GW，其中对外销售46.08GW，自用0.68GW。"
+          "result_quote": "2022年，公司实现单晶硅片出货量85.06GW，其中对外销售42.52GW，自用42.54GW；实现单晶组件出货量46.76GW，其中对外销售46.08GW，自用0.68GW。",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "group",
+            "is_expired": true,
+            "parts": [
+              {
+                "label": "硅片",
+                "kind": "range",
+                "operator": ">=",
+                "actual_value": 85.06,
+                "unit": "GW",
+                "is_approx": false,
+                "is_expired": true,
+                "target_min": 90,
+                "target_max": 100
+              },
+              {
+                "label": "组件",
+                "kind": "range",
+                "operator": ">=",
+                "actual_value": 46.76,
+                "unit": "GW",
+                "is_approx": false,
+                "is_expired": true,
+                "target_min": 50,
+                "target_max": 60
+              }
+            ]
+          }
         },
         {
           "plan_page": 36,
@@ -1404,7 +2337,19 @@
           "actual": "2022年实现营业收入1,289.98亿元，超过1000亿元目标。",
           "status": "达标",
           "result_page": 13,
-          "result_quote": "报告期内，公司实现营业收入1,289.98亿元，同比增长60.03%；"
+          "result_quote": "报告期内，公司实现营业收入1,289.98亿元，同比增长60.03%；",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">",
+            "actual_value": 1289.98,
+            "unit": "亿元",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 1000
+          }
         }
       ],
       "target_shift": {
@@ -1432,7 +2377,11 @@
           "actual": "2022年公司在智能移动终端、健康穿戴、声学穿戴等系统组装业务，以及智能终端显示模组、系统封装、音圈马达等核心零组件、模组产品上均实现突破；消费性电子营业收入179,666,857,997.07元，同比增长33.44%。",
           "status": "方向性",
           "result_page": 17,
-          "result_quote": "在智能移动终端、健康穿戴、声学穿戴等系统组装业务，以及智能终端显示模组、系统封装、音圈马达等核心零组件、模组产品上均实现突破，凭借扎实的产品研发能力、领先的自动化制程开发水平、高效的精益制造能力、高品质的交付标准等多方面的优秀表现，持续收获核心客户高度的评价与充分的肯定，由此实现各产品线市场份额逐年提升。"
+          "result_quote": "在智能移动终端、健康穿戴、声学穿戴等系统组装业务，以及智能终端显示模组、系统封装、音圈马达等核心零组件、模组产品上均实现突破，凭借扎实的产品研发能力、领先的自动化制程开发水平、高效的精益制造能力、高品质的交付标准等多方面的优秀表现，持续收获核心客户高度的评价与充分的肯定，由此实现各产品线市场份额逐年提升。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 42,
@@ -1441,9 +2390,13 @@
           "metric": "新并入和孵化业务协同赋能",
           "target": "对新并入和孵化的单位与业务，在客户资源、供应链资源、精益生产、自动化、数字化、智能化等方面协同赋能，实现快速培育和效益放大。",
           "actual": "年报披露报告期内新设、股权收购及合资控股多家子公司，并称对整体生产经营和业绩无明显影响；未披露协同赋能的具体量化结果。",
-          "status": "待核实",
+          "status": "方向性",
           "result_page": 32,
-          "result_quote": "报告期内取得和处置子公司的情况"
+          "result_quote": "报告期内取得和处置子公司的情况",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 42,
@@ -1454,7 +2407,11 @@
           "actual": "公司汽车业务相关产品（高/低压线束、特种线束、充电枪、汽车连接器、智能座舱域控制器、液晶仪表、AR HUD、DMS等）市场需求强劲，业绩呈现高速增长；汽车互联产品及精密组件营业收入6,149,359,869.13元，同比增长48.44%。",
           "status": "方向性",
           "result_page": 17,
-          "result_quote": "在汽车“电动化、网联化、智能化”的趋势带动下，公司汽车业务相关产品（高/低压线束、特种线束、充电枪、汽车连接器、智能座舱域控制器、液晶仪表、AR HUD、DMS等）市场需求强劲，业绩呈现高速增长。"
+          "result_quote": "在汽车“电动化、网联化、智能化”的趋势带动下，公司汽车业务相关产品（高/低压线束、特种线束、充电枪、汽车连接器、智能座舱域控制器、液晶仪表、AR HUD、DMS等）市场需求强劲，业绩呈现高速增长。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 42,
@@ -1465,7 +2422,11 @@
           "actual": "公司控股股东立讯有限公司于2022年2月11日参股奇瑞控股集团有限公司及其下属子公司，公司与奇瑞集团签署《战略合作框架协议》，快速提升公司作为Tier1厂商的核心零部件综合能力；中长期目标尚未到期。",
           "status": "未到期",
           "result_page": 17,
-          "result_quote": "此外，公司控股股东立讯有限公司于2022 年2 月11 日参股奇瑞控股集团有限公司及其下属子公司（以下简称“奇瑞集团”），与此同时，为构建公司汽车核心零部件前沿研发设计、量产平台及出海口，助力实现汽车零部件Tier1 领导厂商的中长期目标，公司与奇瑞集团签署《战略合作框架协议》，通过与奇瑞集团的优势互补，快速提升公司作为Tier1 厂商的核心零部件综合能力，并在实践中快速打磨、优化与放量。"
+          "result_quote": "此外，公司控股股东立讯有限公司于2022 年2 月11 日参股奇瑞控股集团有限公司及其下属子公司（以下简称“奇瑞集团”），与此同时，为构建公司汽车核心零部件前沿研发设计、量产平台及出海口，助力实现汽车零部件Tier1 领导厂商的中长期目标，公司与奇瑞集团签署《战略合作框架协议》，通过与奇瑞集团的优势互补，快速提升公司作为Tier1 厂商的核心零部件综合能力，并在实践中快速打磨、优化与放量。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 42,
@@ -1476,7 +2437,11 @@
           "actual": "2022年公司通信业务整体呈现快速增长态势，在电连接、光连接、光模块、风冷/液冷散热部件等核心零组件上海内外业务拓展成果丰硕；通讯互联产品及精密组件营业收入12,834,368,214.51元，同比增长292.55%。",
           "status": "方向性",
           "result_page": 18,
-          "result_quote": "2022 年，公司通信业务整体呈现快速增长态势，但受到一系列地缘政治因素影响，海外营商环境、行业准入政策等诸多限制条件对公司在北美地区的系统产品业务的持续拓展产生一定的阻挠。"
+          "result_quote": "2022 年，公司通信业务整体呈现快速增长态势，但受到一系列地缘政治因素影响，海外营商环境、行业准入政策等诸多限制条件对公司在北美地区的系统产品业务的持续拓展产生一定的阻挠。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 42,
@@ -1485,9 +2450,13 @@
           "metric": "运营管理与组织效能",
           "target": "强化运营管理能力，推进各平台建设与数字化管理穿透运营环节，并在组织管理、干部管理、绩效牵引等方面迭代优化现有管理模式，激发干部能动性、发挥组织效能。",
           "actual": "年报披露公司引入SAP、PLM、MES、WMS等系统，实现全生命周期管理流程和生产制程优化；未披露组织效能、干部能动性等可量化实绩。",
-          "status": "待核实",
+          "status": "方向性",
           "result_page": 15,
-          "result_quote": "在数字化应用方面，公司引入SAP、PLM、MES、WMS 等系统，实现从设计研发、生产到营销、采购、仓储、售后等全生命周期的管理流程和生产制程的进一步优化，做到“以客户为中心”的精准化、科学化、智能化管理，以精益求精的态度实现生产效率和良率的不断提升。"
+          "result_quote": "在数字化应用方面，公司引入SAP、PLM、MES、WMS 等系统，实现从设计研发、生产到营销、采购、仓储、售后等全生命周期的管理流程和生产制程的进一步优化，做到“以客户为中心”的精准化、科学化、智能化管理，以精益求精的态度实现生产效率和良率的不断提升。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 43,
@@ -1498,7 +2467,11 @@
           "actual": "报告期投资额1,166,241,440.00元，较上年同期下降84.70%；应收账款占总资产比例由26.23%降至17.55%，说明为客户回款优化；存货占总资产比例由17.33%升至25.18%，说明为经营规模扩大、存货储备增加。",
           "status": "方向性",
           "result_page": 27,
-          "result_quote": "应收账款 26,043,354,8 59.19 17.55% 31,623,185,9 46.25 26.23% -8.68% 客户回款优化"
+          "result_quote": "应收账款 26,043,354,8 59.19 17.55% 31,623,185,9 46.25 26.23% -8.68% 客户回款优化",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         }
       ],
       "target_shift": {
@@ -1524,9 +2497,22 @@
           "metric": "营业总收入增长目标",
           "target": "力争2022年实现营业总收入20%～50%的增长",
           "actual": "合并利润表列示营业总收入43.76亿元，同比增长14.86%，低于目标区间下限。",
-          "status": "部分兑现",
+          "status": "未达标",
           "result_page": 94,
-          "result_quote": "一、营业总收入 4,375,513,727.94 3,809,382,068.35"
+          "result_quote": "合并利润表\n单位：元\n项目\n2022 年度\n2021 年度\n一、营业总收入\n4,375,513,727.94\n3,809,382,068.35",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "range",
+            "operator": ">=",
+            "actual_value": 14.86,
+            "unit": "%",
+            "is_approx": false,
+            "is_expired": true,
+            "target_min": 20,
+            "target_max": 50
+          }
         },
         {
           "plan_page": 33,
@@ -1537,7 +2523,11 @@
           "actual": "报告期内夯实消费类电子业务基础，加大智能汽车和AR/VR产业布局，实现基础经营稳健发展、新业务战略性突破；原计划为定性表态，缺少可客观核对的数值或验收标准",
           "status": "方向性",
           "result_page": 15,
-          "result_quote": "2022 年是实现公司“十四五”战略落地的关键一年，面对经济下行、消费降级等众多不利因素影响，公司通过聚焦战略、重构组织和刷新文化等系列举措，夯实消费类电子业务基础，加大智能汽车和AR/VR 产业布局，实现基础经营稳健发展，新业务战略性突破，公司经营业绩逆势增长。"
+          "result_quote": "2022 年是实现公司“十四五”战略落地的关键一年，面对经济下行、消费降级等众多不利因素影响，公司通过聚焦战略、重构组织和刷新文化等系列举措，夯实消费类电子业务基础，加大智能汽车和AR/VR 产业布局，实现基础经营稳健发展，新业务战略性突破，公司经营业绩逆势增长。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 33,
@@ -1546,9 +2536,13 @@
           "metric": "薄膜光学面板业务延伸拓展",
           "target": "薄膜光学面板业务从中小尺寸平面产品向中大尺寸非平面产品、组件产品延伸，从手机端应用向汽车、智能穿戴、AR/VR等应用端拓展",
           "actual": "报告期内提升手机端薄膜光学面板市场份额，积极开拓智能家居、游戏办公等非手机领域产品应用，在无人机、扫地机器人、运动相机等项目扩大规模；未披露中大尺寸非平面产品、组件产品及汽车、智能穿戴、AR/VR应用端的具体进展",
-          "status": "部分兑现",
+          "status": "待核实",
           "result_page": 16,
-          "result_quote": "以手机端业务为业绩支撑，积极开拓智能家居、游戏办公等非手机领域的产品应用，在无人机、扫地机器人、运动相机等项目持续扩大规模，保持较高的市场份额，为业务持续发展打下良好基础。"
+          "result_quote": "以手机端业务为业绩支撑，积极开拓智能家居、游戏办公等非手机领域的产品应用，在无人机、扫地机器人、运动相机等项目持续扩大规模，保持较高的市场份额，为业务持续发展打下良好基础。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 33,
@@ -1559,7 +2553,11 @@
           "actual": "报告期内手机端窄带战略项目突破折射率与均匀性等技术难题，业务快速起量并占据较大市场份额；应用于智能家居等新领域的窄带滤光片顺利实现量产；持续探索DOE、超声波屏下指纹等新产品开发；原计划为定性表态，缺少可客观核对的数值或验收标准",
           "status": "方向性",
           "result_page": 16,
-          "result_quote": "报告期内，手机端窄带战略项目突破折射率与均匀性等技术难题，业务快速起量并占据较大市场份额；应用于智能家居等新领域的窄带滤光片顺利实现量产。"
+          "result_quote": "报告期内，手机端窄带战略项目突破折射率与均匀性等技术难题，业务快速起量并占据较大市场份额；应用于智能家居等新领域的窄带滤光片顺利实现量产。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 33,
@@ -1570,7 +2568,11 @@
           "actual": "报告期内以激光雷达保护罩、AR-HUD、车载摄像头产品量产为突破口实现新产业战略卡位，AR-HUD在长安新能源项目实现量产、全年交付近4万台，完成VR Pancake技术开发并实现光学模组小批量试产；原计划为定性表态，缺少可客观核对的数值或验收标准",
           "status": "方向性",
           "result_page": 16,
-          "result_quote": "以激光雷达保护罩、AR-HUD、车载摄像头产品量产为突破口，实现新产业战略卡位。"
+          "result_quote": "以激光雷达保护罩、AR-HUD、车载摄像头产品量产为突破口，实现新产业战略卡位。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 33,
@@ -1581,7 +2583,11 @@
           "actual": "报告期内通过员工持股计划、事业合伙人制度确保多层次激励，已常态化推出7期员工持股计划，并结合子公司夜视丽分拆上市计划推动事业合伙人建设；原计划为定性表态，缺少可客观核对的数值或验收标准",
           "status": "方向性",
           "result_page": 17,
-          "result_quote": "公司构建全方位激励体系，通过员工持股计划、事业合伙人制度确保多层次激励，并探索实践创新型的多元化持股方案。"
+          "result_quote": "公司构建全方位激励体系，通过员工持股计划、事业合伙人制度确保多层次激励，并探索实践创新型的多元化持股方案。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 33,
@@ -1590,9 +2596,13 @@
           "metric": "光学元器件业务规模与新品拓展",
           "target": "通过技术创新和市场开拓扩大业务规模，保持龙头地位；重点实现吸收反射复合型滤光片、微型棱镜模块等新品的业务拓展",
           "actual": "2022年光学元器件业务收入20.20亿元，同比下降4.83%；吸收反射复合型滤光片快速在智能手机中高端机型推广应用并导入国内市场全部主流终端，微型光学棱镜模块成功进入大客户供应链",
-          "status": "部分兑现",
+          "status": "待核实",
           "result_page": 16,
-          "result_quote": "在新品开发方面，吸收反射复合型滤光片快速在智能手机中高端机型中推广应用，并顺利导入国内市场全部主流终端，大幅提升市场占有率和盈利能力。"
+          "result_quote": "在新品开发方面，吸收反射复合型滤光片快速在智能手机中高端机型中推广应用，并顺利导入国内市场全部主流终端，大幅提升市场占有率和盈利能力。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 34,
@@ -1601,9 +2611,13 @@
           "metric": "薄膜光学面板业务份额提升与市场开拓",
           "target": "实现中小产品在大客户端的份额提升与产品类别扩大，做好中大尺寸业务的调研和产品储备，开拓非手机端应用的市场",
           "actual": "报告期内深化与北美大客户合作，提升手机端薄膜光学面板市场份额，积极开拓智能家居、游戏办公等非手机领域产品应用；未披露中大尺寸业务调研和产品储备的具体进展",
-          "status": "部分兑现",
+          "status": "待核实",
           "result_page": 16,
-          "result_quote": "2022 年，不断深化与北美大客户合作，提升手机端薄膜光学面板市场份额，实现公司薄膜光学面板业务规模化发展；"
+          "result_quote": "2022 年，不断深化与北美大客户合作，提升手机端薄膜光学面板市场份额，实现公司薄膜光学面板业务规模化发展；",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 34,
@@ -1612,9 +2626,13 @@
           "metric": "半导体光学DOE量产能力",
           "target": "DOE围绕半导体光学+微纳技术和制程建设，夯实水晶DOE大批量量产能力，并寻找挖掘产业发展新机会",
           "actual": "DOE项目实现小批量出货，拟达到目标为实现DOE产品市场化；未披露大批量量产能力达成情况",
-          "status": "部分兑现",
+          "status": "待核实",
           "result_page": 22,
-          "result_quote": "实现小批量出货"
+          "result_quote": "实现小批量出货",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 34,
@@ -1623,9 +2641,13 @@
           "metric": "半导体光学产品应用端延伸",
           "target": "将半导体光学产品的业务从手机端应用向汽车电子、智能穿戴、AR/VR等应用端延伸",
           "actual": "报告期内应用于智能家居等新领域的窄带滤光片顺利实现量产，窄带产品在车载激光雷达新领域实现量产；未披露智能穿戴、AR/VR应用端的具体进展",
-          "status": "部分兑现",
+          "status": "待核实",
           "result_page": 16,
-          "result_quote": "窄带产品在车载激光雷达新领域实现量产，并顺利拿到数家激光雷达厂家独家供应机会。"
+          "result_quote": "窄带产品在车载激光雷达新领域实现量产，并顺利拿到数家激光雷达厂家独家供应机会。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 34,
@@ -1634,9 +2656,13 @@
           "metric": "汽车电子AR-HUD技术攻关",
           "target": "聚焦汽车电子AR-HUD市场，对小尺寸、低成本可变焦面AR-HUD技术及基于TFT的AR-HUD光学系统中阳光倒灌问题的解决实现重大突破",
           "actual": "报告期内AR-HUD成功在长安新能源项目上实现量产，全年交付近4万台，实现AR-HUD产品单点量产突破；未披露小尺寸、低成本可变焦面AR-HUD技术及阳光倒灌问题解决的具体突破情况",
-          "status": "部分兑现",
+          "status": "待核实",
           "result_page": 16,
-          "result_quote": "AR-HUD 成功在长安新能源项目上实现量产，全年交付近4 万台，实现AR-HUD 产品的单点量产突破，是公司从光学元器件供应商向一站式光学专家转型的破局点，实现了车载光电领域的战略卡位，开启了二次成长新曲线。"
+          "result_quote": "AR-HUD 成功在长安新能源项目上实现量产，全年交付近4 万台，实现AR-HUD 产品的单点量产突破，是公司从光学元器件供应商向一站式光学专家转型的破局点，实现了车载光电领域的战略卡位，开启了二次成长新曲线。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 34,
@@ -1645,9 +2671,13 @@
           "metric": "AR-HUD算法与车外投影布局",
           "target": "投入大量资源在AR-HUD算法领域，实现AR-HUD光学、结构、硬件以及软件算法全方位布局；积极布局车外投影的智能大灯、动态迎宾灯、空气投影等相关技术",
           "actual": "报告期内迅速扩充研发力量，提升软、硬件实力，搭建量产能力，储备开发的多个HUD定点项目齐头并进；抓住车载迎宾灯增量市场机会，车载迎宾灯业务全年增长明显；未披露AR-HUD算法全方位布局及智能大灯、空气投影的具体进展",
-          "status": "部分兑现",
+          "status": "待核实",
           "result_page": 16,
-          "result_quote": "报告期内，公司抓住新能源汽车起势的窗口期，迅速扩充研发力量，提升软、硬件实力，搭建量产能力，储备开发的多个HUD 定点项目齐头并进，为持续发展奠定基础。"
+          "result_quote": "报告期内，公司抓住新能源汽车起势的窗口期，迅速扩充研发力量，提升软、硬件实力，搭建量产能力，储备开发的多个HUD 定点项目齐头并进，为持续发展奠定基础。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 34,
@@ -1658,7 +2688,11 @@
           "actual": "报告期内消化吸收各种光波导技术并储备量产能力，完成VR Pancake技术开发并实现光学模组小批量试产；持续开拓车载激光雷达视窗片业务，实现多家车载雷达视窗片头部客户量产交付；原计划为定性表态，缺少可客观核对的数值或验收标准",
           "status": "方向性",
           "result_page": 16,
-          "result_quote": "公司与AR/VR 领域等行业巨头保持信息互动，时刻关注前沿技术，消化吸收各种光波导技术并储备量产能力，完成VR Pancake 技术开发并实现光学模组小批量试产。"
+          "result_quote": "公司与AR/VR 领域等行业巨头保持信息互动，时刻关注前沿技术，消化吸收各种光波导技术并储备量产能力，完成VR Pancake 技术开发并实现光学模组小批量试产。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 34,
@@ -1667,9 +2701,13 @@
           "metric": "反光材料业务新厂区建设与IPO目标",
           "target": "完成新厂区建设和投用，加强技术研发投入，构建完整的市场体系，以IPO为目标，全力保障经营目标的达成",
           "actual": "2022年随着全面搬迁至新厂区，夜视丽发展正式迈入反光材料滨海新时代；车牌膜业务已批量供货实现千万级销售，微棱镜产品正式推广市场；未披露IPO进展",
-          "status": "部分兑现",
+          "status": "待核实",
           "result_page": 16,
-          "result_quote": "2022 年随着全面搬迁至新厂区，夜视丽发展正式迈入反光材料滨海新时代。"
+          "result_quote": "2022 年随着全面搬迁至新厂区，夜视丽发展正式迈入反光材料滨海新时代。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 34,
@@ -1680,7 +2718,11 @@
           "actual": "报告期内结合子公司夜视丽分拆上市计划推动事业合伙人建设；未披露战略投资寻找优质标的及夜视丽分拆上市的具体进展",
           "status": "待核实",
           "result_page": null,
-          "result_quote": null
+          "result_quote": null,
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 34,
@@ -1691,7 +2733,11 @@
           "actual": "报告期内经营活动产生的现金流量净额8.42亿元，同比增长18.71%；原计划为定性表态，缺少可客观核对的数值或验收标准",
           "status": "方向性",
           "result_page": 24,
-          "result_quote": "经营活动产生的现金流量净额\n841,576,169.42\n708,944,374.55\n18.71%"
+          "result_quote": "经营活动产生的现金流量净额\n841,576,169.42\n708,944,374.55\n18.71%",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         }
       ],
       "target_shift": {
@@ -1719,7 +2765,11 @@
           "actual": "2022年营业收入102,942.16万元，同比增加30.64%；红外截止滤光片收入同比增长28.44%，生物识别滤光片收入同比增长69.42%；海外业务收入同比增长112.14%，国内业务收入同比下降60.02%；新客户项目下半年实现量产。原计划未设定市场份额数值目标。",
           "status": "方向性",
           "result_page": 12,
-          "result_quote": "报告期内，公司实现营业收入102,942.16 万元，同比增加30.64%；实现归属于上市公司股东的净利润8,885.85 万元，同比增加5.06%。"
+          "result_quote": "报告期内，公司实现营业收入102,942.16 万元，同比增加30.64%；实现归属于上市公司股东的净利润8,885.85 万元，同比增加5.06%。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 26,
@@ -1730,7 +2780,11 @@
           "actual": "2022年研发费用4,755.77万元，同比增加19.16%；新增专利18项，累计拥有151项专利；开展了旋涂项目等研发项目；研发人员数量130人，较上年143人减少9.09%。原计划未设定研发投入或项目落地的量化目标。",
           "status": "方向性",
           "result_page": 13,
-          "result_quote": "报告期内，公司研发费用为4,755.77 万元，较上年同期增加19.16%；公司新增专利18 项，公司累计已拥有151 项专利，其中，发明专利17 项。"
+          "result_quote": "报告期内，公司研发费用为4,755.77 万元，较上年同期增加19.16%；公司新增专利18 项，公司累计已拥有151 项专利，其中，发明专利17 项。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 26,
@@ -1741,7 +2795,11 @@
           "actual": "公司持续开展降本增效专项工作，通过工艺流程优化创新、设备改造升级、导入新物料、生产自动化建设及人员配置优化等举措提升产品良率及生产效率，并加强与OA、ERP、MES等信息化管理平台深度融合；销售费用同比下降21.05%，管理费用同比下降17.41%。原计划未设定量化目标。",
           "status": "方向性",
           "result_page": 13,
-          "result_quote": "公司以夯实主业为基础，持续开展降本增效专项工作。"
+          "result_quote": "公司以夯实主业为基础，持续开展降本增效专项工作。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 26,
@@ -1752,7 +2810,11 @@
           "actual": "公司优化部门及岗位结构，继续加大人才引进力度，完善人才培养体系，实行分层次、分专业培训机制，通过内部培训与外部培训相结合加强人才培养；研发人员数量由143人降至130人。原计划未设定量化目标。",
           "status": "方向性",
           "result_page": 13,
-          "result_quote": "公司坚持以人为本，重视人才团队建设。"
+          "result_quote": "公司坚持以人为本，重视人才团队建设。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 26,
@@ -1763,7 +2825,11 @@
           "actual": "公司修订完善《对外投资管理办法》《对外担保管理办法》《关联交易管理制度》等内控制度，设立战略规划部并优化组织架构；报告期内未发生接待调研、沟通、采访等活动；报告期投资额36,090,458.28元，同比下降75.55%。原计划未设定量化目标。",
           "status": "方向性",
           "result_page": 13,
-          "result_quote": "报告期内，根据中国证监会、深交所等监管部门的最新法规要求，结合公司实际情况，公司对《对外投资管理办法》、《对外担保管理办法》、《关联交易管理制度》等内控制度进行了修订完善，进一步健全公司内控制度；同时，为适应公司不断发展的需要，公司设立了战略规划部，并进一步梳理优化公司组织架构及管理体系，促进公司规范运作水平和经营管理水平进一步提升。"
+          "result_quote": "报告期内，根据中国证监会、深交所等监管部门的最新法规要求，结合公司实际情况，公司对《对外投资管理办法》、《对外担保管理办法》、《关联交易管理制度》等内控制度进行了修订完善，进一步健全公司内控制度；同时，为适应公司不断发展的需要，公司设立了战略规划部，并进一步梳理优化公司组织架构及管理体系，促进公司规范运作水平和经营管理水平进一步提升。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 27,
@@ -1774,7 +2840,11 @@
           "actual": "2022年年报披露公司报告期不存在衍生品投资；未披露远期外汇套期保值业务开展情况。",
           "status": "待核实",
           "result_page": 21,
-          "result_quote": "公司报告期不存在衍生品投资。"
+          "result_quote": "公司报告期不存在衍生品投资。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 27,
@@ -1785,7 +2855,11 @@
           "actual": "公司强化产品品质和服务水平，主动选择高价值订单，围绕“新客户+新产品”策略拓展车载、安防、医疗等应用领域；研发费用同比增长19.16%。原计划未设定量化目标。",
           "status": "方向性",
           "result_page": 12,
-          "result_quote": "公司坚持以客户需求和市场技术为导向，进一步强化产品品质和服务水平，主动选择高价值订单，以保障公司业务的良性发展；同时，公司围绕“新客户+新产品”策略，持续深耕智能手机领域，并积极拓展车载、安防、医疗等应用领域，为公司探索新的业务契机和利润增长点。"
+          "result_quote": "公司坚持以客户需求和市场技术为导向，进一步强化产品品质和服务水平，主动选择高价值订单，以保障公司业务的良性发展；同时，公司围绕“新客户+新产品”策略，持续深耕智能手机领域，并积极拓展车载、安防、医疗等应用领域，为公司探索新的业务契机和利润增长点。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 27,
@@ -1796,7 +2870,11 @@
           "actual": "公司巩固与重点客户合作关系，积极拓展新项目、新客户，下半年新客户项目实现量产；前五名客户合计销售金额占年度销售总额比例91.17%，其中第一名客户占78.11%。原计划未设定量化目标。",
           "status": "方向性",
           "result_page": 13,
-          "result_quote": "另一方面，公司积极拓展新项目、新客户，下半年，新客户项目实现量产，为公司海外业务进一步增长注入新动能。"
+          "result_quote": "另一方面，公司积极拓展新项目、新客户，下半年，新客户项目实现量产，为公司海外业务进一步增长注入新动能。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 27,
@@ -1807,7 +2885,11 @@
           "actual": "公司通过设备改造升级、生产自动化建设及人员配置优化等举措提升产品良率及生产效率；2022年直接人工成本58,286,932.98元，同比下降17.83%。原计划未设定量化目标。",
           "status": "方向性",
           "result_page": 13,
-          "result_quote": "在生产方面，坚定执行提案改善制度，通过工艺流程优化创新、设备改造升级、导入新物料、生产自动化建设及人员配置优化等举措，巩固提升公司产品良率及生产效率；"
+          "result_quote": "在生产方面，坚定执行提案改善制度，通过工艺流程优化创新、设备改造升级、导入新物料、生产自动化建设及人员配置优化等举措，巩固提升公司产品良率及生产效率；",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 27,
@@ -1818,7 +2900,11 @@
           "actual": "公司修订完善内控制度，设立战略规划部并优化组织架构及管理体系，继续加大人才引进力度。原计划未设定量化目标。",
           "status": "方向性",
           "result_page": 13,
-          "result_quote": "同时，为适应公司不断发展的需要，公司设立了战略规划部，并进一步梳理优化公司组织架构及管理体系，促进公司规范运作水平和经营管理水平进一步提升。"
+          "result_quote": "同时，为适应公司不断发展的需要，公司设立了战略规划部，并进一步梳理优化公司组织架构及管理体系，促进公司规范运作水平和经营管理水平进一步提升。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         }
       ],
       "target_shift": {

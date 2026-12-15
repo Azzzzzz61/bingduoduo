@@ -14,7 +14,6 @@ import {
   activeMarkets,
   boards,
   rank,
-  legacy,
   companyUrl,
   ledger,
   percent,
@@ -93,19 +92,13 @@ function Ranking({
           </a>
         )}
       </div>
-      {!site.annual[year] ? (
-        <p>{legacy}，本年暂不排名。</p>
-      ) : (
+      <Segments options={boards} label="榜单" value={name} onChange={setName} />
+      <small>至少核验 2 项数值目标才入榜，同率并列。</small>
+      {main.length ? list(main, true) : <p>暂无符合门槛的公司</p>}
+      {!preview && rest.length > 0 && (
         <>
-          <Segments options={boards} label="榜单" value={name} onChange={setName} />
-          <small>至少核验 2 项数值目标才入榜，同率并列。</small>
-          {main.length ? list(main, true) : <p>暂无符合门槛的公司</p>}
-          {!preview && rest.length > 0 && (
-            <>
-              <h3>样本不足 / 无到期数值目标（不参与排名）</h3>
-              {list(rest, false)}
-            </>
-          )}
+          <h3>样本不足 / 无到期数值目标（不参与排名）</h3>
+          {list(rest, false)}
         </>
       )}
     </section>

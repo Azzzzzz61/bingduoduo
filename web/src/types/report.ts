@@ -42,18 +42,33 @@ export interface LedgerItem {
   target_type?: '数值' | '可验事项' | '方向表述';
   counts_in_summary?: boolean;
   parent_id?: string | null;
-  evaluation?: {
-    kind: 'scale' | 'range' | 'growth' | 'reduction' | 'rank';
-    operator: '>=' | '<=' | '<' | '>' | 'between';
-    target_value?: number;
-    target_min?: number;
-    target_max?: number;
-    unit: string;
-    actual_value: number | null;
-    is_approx: boolean;
-    is_expired: boolean;
-  } | null;
-  progress?: { ratio?: number | null; detail?: string };
+  evaluation?:
+    | {
+        kind: 'group';
+        is_approx?: never;
+        is_expired: boolean;
+      }
+    | {
+        kind: 'scale' | 'range' | 'growth' | 'reduction' | 'rank';
+        operator: '>=' | '<=' | '<' | '>' | 'between';
+        target_value?: number;
+        target_min?: number;
+        target_max?: number;
+        unit: string;
+        actual_value: number | null;
+        is_approx: boolean;
+        is_expired: boolean;
+      }
+    | null;
+  progress?: {
+    ratio?: number | null;
+    detail?: string;
+    parts?: { label: string; ratio: number | null; detail: string; status: LedgerStatus }[];
+  };
+  baseline?: { page: number; quote: string };
+  page_sums?: number[];
+  supplement?: { page: number; quote: string };
+  due_year?: number;
   table_header?: { page: number; quote: string };
   partial_evidence?: { page: number; quote: string };
   id: string;
@@ -78,7 +93,7 @@ export interface TargetShift {
 }
 
 export interface LedgerStats {
-  schema_version: '1.0' | '2.0';
+  schema_version: '2.0';
   H?: number;
   D?: number;
   Q?: number;
@@ -105,7 +120,7 @@ export interface LedgerStats {
 }
 
 export interface CompanyLedger {
-  schema_version: '1.0' | '2.0';
+  schema_version: '2.0';
   execution_year: number;
   plan_report_year: number;
   result_report_year: number;
@@ -115,6 +130,19 @@ export interface CompanyLedger {
   stats: LedgerStats;
   target_shift: TargetShift;
   items: LedgerItem[];
+  maturities: {
+    id: string;
+    metric: string;
+    target: string;
+    origin_year: number;
+    status: LedgerStatus;
+    actual: string;
+    plan_report: ReportRef;
+    plan_page: number;
+    plan_quote: string;
+    baseline: { page: number; quote: string };
+    result: { page: number; quote: string };
+  }[];
 }
 
 export interface PlanEntry {
@@ -200,7 +228,7 @@ export function buildPdfPageUrl(url: string, page: number | null): string | null
 export function formatPercent(numerator: number, denominator: number): string {
   if (!denominator) return '—';
   const pct = (numerator / denominator) * 100;
-  const rounded = Math.round(pct * 10) / 10;
+  const rounded = Math.round(pct * 10 + Number.EPSILON * 1000) / 10;
   return `${Number.isInteger(rounded) ? rounded : rounded.toFixed(1)}%`;
 }
 

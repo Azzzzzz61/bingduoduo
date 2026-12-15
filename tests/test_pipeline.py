@@ -52,14 +52,89 @@ class SchemaAndDataTests(unittest.TestCase):
                 validate_companies_config(raw)
             company[key] = values[0]
 
-    def test_dual_versions(self) -> None:
+    def test_four_years_v2(self) -> None:
         data = assemble_site_data()
+        self.assertTrue({"2022", "2023", "2024", "2025"} <= data["annual"].keys())
+        self.assertEqual(sum(data["annual"][str(y)]["total_plan_count"] for y in range(2022, 2025)), 423)
         for c in data["companies"]:
             for entry in c["ledgers"]:
                 stats = entry["stats"]
                 self.assertNotIn("delivery_rate", stats)
                 self.assertNotIn("quantified_rate", stats)
-                self.assertEqual("hit_rate" in stats, entry["schema_version"] == "2.0")
+                self.assertEqual(entry["schema_version"], "2.0")
+                self.assertEqual(stats["ranking_eligible"], stats["D"] >= 2)
+                self.assertEqual(stats["hit_rate"], stats["H"] / stats["D"] if stats["D"] else None)
+                for item in entry["items"]:
+                    rule = item["evaluation"]
+                    if rule and rule["kind"] != "group":
+                        self.assertNotEqual(item["status"], "部分兑现")
+                        self.assertEqual(rule["is_expired"], item["status"] != "未到期")
+
+    def test_project_breakdown_counts_only_totals(self) -> None:
+        for year in (2022, 2023, 2024):
+            ledger = load_json(CURATED_LEDGERS_DIR / f"{year}.json")
+            rows = next(c["items"] for c in ledger["companies"] if c["code"] == "601155")
+            children = [x for x in rows if not x["counts_in_summary"]]
+            self.assertEqual(len(children), 4)
+            for child in children:
+                parent = next(x for x in rows if x["id"] == child["parent_id"])
+                self.assertTrue(parent["counts_in_summary"])
+                self.assertEqual(parent["plan_quote"], child["plan_quote"])
+                self.assertEqual("竣工" in parent["metric"], "竣工" in child["metric"])
+                self.assertTrue(child["result_quote"].startswith("合计"))
+            stats = compute_ledger_stats(rows, "2.0")
+            self.assertEqual((stats["Q"], stats["D"], stats["H"]), (6, 5, 0 if year == 2022 else 3))
+            children[0]["page_sums"][0] += 1
+            with self.assertRaises(ValueError):
+                validate_items(rows)
+            children[0]["page_sums"][0] -= 1
+            children[0].update(parent_id=None, counts_in_summary=True)
+            with self.assertRaises(ValueError):
+                validate_items(rows)
+
+    def test_cross_year_due_once(self) -> None:
+        company = next(c for c in assemble_site_data()["companies"] if c["code"] == "000002")
+        by_year = {e["execution_year"]: e for e in company["ledgers"]}
+        origin, due = by_year[2024], by_year[2025]
+        item = next(x for x in origin["items"] if x.get("due_year") == 2025)
+        self.assertFalse(item["evaluation"]["is_expired"])
+        self.assertIsNone(item["evaluation"]["actual_value"])
+        self.assertEqual(origin["stats"]["Q"], 3)
+        self.assertEqual([m["id"] for m in due["maturities"]], [item["id"]])
+        self.assertEqual(due["maturities"][0]["status"], "未达标")
+        self.assertEqual((due["stats"]["D"], due["stats"]["numeric_plan_count"]), (3, 2))
+        raw = load_json(CURATED_LEDGERS_DIR / "2024.json")
+        debt = next(x for c in raw["companies"] for x in c["items"] if "maturity" in x)
+        debt["maturity"]["actual_value"] = 384.3
+        with self.assertRaises(ValueError):
+            validate_ledger_file(raw)
+
+    def test_partial_table_is_not_full_year(self) -> None:
+        ledger = load_json(CURATED_LEDGERS_DIR / "2023.json")
+        rows = next(c["items"] for c in ledger["companies"] if c["code"] == "001979")
+        for x in rows[1:3]:
+            self.assertEqual(x["status"], "待核实")
+            self.assertIsNone(x["evaluation"]["actual_value"])
+            x["evaluation"]["actual_value"] = x["reference_area"]
+            with self.assertRaises(ValueError):
+                evaluate(x)
+
+    def test_products_and_financing_units(self) -> None:
+        ledger = load_json(CURATED_LEDGERS_DIR / "2022.json")
+        rows = next(c["items"] for c in ledger["companies"] if c["code"] == "601012")
+        self.assertEqual([x["status"] for x in rows], ["部分兑现", "未达标", "达标"])
+        self.assertEqual([p["status"] for p in evaluate(rows[0])["parts"]], ["未达标", "未达标", "达标"])
+        self.assertEqual(compute_ledger_stats(rows, "2.0")["hit_rate"], 2/6)
+        rows[0]["evaluation"]["parts"][0]["actual_value"] = 85
+        with self.assertRaises(ValueError):
+            validate_items(rows)
+        ledger = load_json(CURATED_LEDGERS_DIR / "2023.json")
+        cost = next(c["items"] for c in ledger["companies"] if c["code"] == "002244")[7]
+        self.assertEqual(cost["evaluation"]["unit"], "%")
+        self.assertIn("0.4 个百分点", cost["result_quote"])
+        cost["evaluation"]["actual_value"] = 0.4
+        with self.assertRaises(ValueError):
+            validate_items([cost])
 
     def test_numeric_rules_and_classification(self) -> None:
         data = assemble_site_data()
@@ -82,7 +157,7 @@ class SchemaAndDataTests(unittest.TestCase):
         self.assertFalse(entries["002273"]["stats"]["ranking_eligible"])
         self.assertTrue(vanke["stats"]["ranking_eligible"])
         self.assertEqual(data["annual"]["2025"]["equal_weight_rate"], 0.45)
-        self.assertAlmostEqual(data["annual"]["2025"]["hit_rate"], 10/19)
+        self.assertAlmostEqual(data["annual"]["2025"]["hit_rate"], 10/20)
 
     def test_v2_rejects_false_status_values_and_evidence(self) -> None:
         raw = load_json(CURATED_LEDGERS_DIR / "2025.json")

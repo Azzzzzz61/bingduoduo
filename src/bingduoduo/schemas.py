@@ -5,7 +5,7 @@ from __future__ import annotations
 from copy import deepcopy
 from typing import Any
 
-from .evaluation import validate_items
+from .evaluation import maturity_result, validate_items
 
 from jsonschema import validate
 
@@ -282,13 +282,33 @@ _rule = {
     "then": {"required": ["target_min", "target_max"], "not": {"required": ["target_value"]}},
     "else": {"required": ["target_value"], "properties": {"target_min": False, "target_max": False}},
 }
+_part = deepcopy(_rule)
+_part["required"].append("label")
+_part["properties"].update(label=_NON_EMPTY_STR)
+_group = {
+    "type": "object", "additionalProperties": False, "required": ["kind", "parts", "is_expired"],
+    "properties": {"kind": {"const": "group"}, "is_expired": {"type": "boolean"},
+                   "parts": {"type": "array", "minItems": 2, "items": _part}},
+}
 _item["required"].extend(["target_type", "counts_in_summary", "parent_id", "evaluation"])
 _item["properties"].update(
     target_type={"enum": ["数值", "可验事项", "方向表述"]},
     counts_in_summary={"type": "boolean", "default": True},
     parent_id={"anyOf": [_NON_EMPTY_STR, {"type": "null"}]},
-    evaluation={"anyOf": [_rule, {"type": "null"}]},
-    partial_evidence=_partial, table_header=_evidence,
+    evaluation={"anyOf": [_rule, _group, {"type": "null"}]},
+    partial_evidence=_partial, table_header=_evidence, supplement=_evidence,
+    baseline=_evidence, reference_area={"type": "number", "minimum": 0},
+    page_sums={"type": "array", "minItems": 1, "items": {"type": "integer", "minimum": 0}},
+    table_category={"enum": ["住宅", "综合体"]},
+    calculation={"enum": ["share", "sum", "relative_decline"]},
+    included_cities={"type": "array", "items": _NON_EMPTY_STR, "minItems": 1, "uniqueItems": True},
+    due_year={"type": "integer"},
+    maturity={
+        "type": "object", "additionalProperties": False,
+        "required": ["baseline", "result", "actual", "actual_value", "status"],
+        "properties": {"baseline": _evidence, "result": _evidence, "actual": _NON_EMPTY_STR,
+                       "actual_value": {"type": "number"}, "status": {"enum": ["达标", "未达标"]}},
+    },
 )
 
 
@@ -335,6 +355,12 @@ def validate_ledger_file(data: dict[str, Any]) -> None:
             validate_items(comp["items"])
 
         for item in comp["items"]:
+            if "due_year" in item or "maturity" in item:
+                if (item.get("due_year", 0) <= exec_year or item["status"] != "未到期"
+                        or not item["evaluation"] or item["evaluation"]["is_expired"]):
+                    raise ValueError("跨年挂账须保留原执行年未到期状态")
+                if "maturity" in item:
+                    maturity_result(item)
             item_id = item["id"]
             if item_id in seen_item_ids:
                 raise ValueError(f"账本 {exec_year} 存在重复条目 ID：{item_id}")

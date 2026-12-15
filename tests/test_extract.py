@@ -220,7 +220,8 @@ class ExtractTests(unittest.TestCase):
         self.post.return_value = response({"plans": [self.plan]})
         plans = self.run_plan()
         item = self.entry["items"][0]
-        old = load_json(CURATED_LEDGERS_DIR / "2024.json")["companies"][0]["items"][0]
+        old = {k: v for k, v in item.items()
+               if k not in ("target_type", "counts_in_summary", "parent_id", "evaluation")}
         self.post.side_effect = [
             response({"items": [x], "target_shift": self.entry["target_shift"]})
             for x in (old, dict(item, ratio=0.95), item)

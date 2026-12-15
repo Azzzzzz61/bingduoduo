@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "2.0",
   "execution_year": 2024,
   "plan_report_year": 2023,
   "result_report_year": 2024,
@@ -24,11 +24,23 @@
           "metric": "开复工计容面积",
           "target": "1,071.8 万平方米（现有项目）",
           "actual": "1,022.7 万平方米，完成 95.4%",
-          "status": "部分兑现",
+          "status": "未达标",
           "plan_page": 30,
           "plan_quote": "本集团现有项目（不含未来新获取项目）计划新开工及复工计容面积1,071.8 万平方米",
           "result_page": 20,
-          "result_quote": "开发业务开复工计容面积约1,022.7 万平方米，同比下降40.1%，完成年初计划的\n95.4%"
+          "result_quote": "开发业务开复工计容面积约1,022.7 万平方米，同比下降40.1%，完成年初计划的\n95.4%",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">=",
+            "actual_value": 1022.7,
+            "unit": "万平方米",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 1071.8
+          }
         },
         {
           "id": "000002-2024-02",
@@ -39,7 +51,19 @@
           "plan_page": 30,
           "plan_quote": "本集团现有项目（不含未来新获取项目）计划新开工及复工计容面积1,071.8 万平方米；\n预计项目竣工计容面积2,205.7 万平方米",
           "result_page": 20,
-          "result_quote": "开发业务竣工计容面积约2,374.5 万平方米，同比下降24.2%，完成年初计划的\n107.7%。"
+          "result_quote": "开发业务竣工计容面积约2,374.5 万平方米，同比下降24.2%，完成年初计划的\n107.7%。",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">=",
+            "actual_value": 2374.5,
+            "unit": "万平方米",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 2205.7
+          }
         },
         {
           "id": "000002-2024-03",
@@ -50,7 +74,19 @@
           "plan_page": 30,
           "plan_quote": "加强大宗交易和股权交易工作，回款300 亿元以上",
           "result_page": 13,
-          "result_quote": "大宗资产\n交易完成54 个项目交易，合计签约259 亿元"
+          "result_quote": "大宗资产\n交易完成54 个项目交易，合计签约259 亿元",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">=",
+            "actual_value": null,
+            "unit": "亿元",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 300
+          }
         },
         {
           "id": "000002-2024-04",
@@ -61,18 +97,48 @@
           "plan_page": 30,
           "plan_quote": "开发业务坚持跑赢大势，经营层面现金流为正。",
           "result_page": 32,
-          "result_quote": "全年实现经营性现金净流入38.0 亿元，连续16 年为正。"
+          "result_quote": "全年实现经营性现金净流入38.0 亿元，连续16 年为正。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "000002-2024-05",
           "metric": "付息债务",
           "target": "未来两年削减 1,000 亿元",
-          "actual": "截至 2024 年末仅经过第一年",
+          "actual": "2024 年末仍在两年承诺期内，2025 年末到期。",
           "status": "未到期",
           "plan_page": 30,
           "plan_quote": "未来两年削减付息债务1000 亿元。",
           "result_page": 31,
-          "result_quote": "截至报告期末，本集团有息负债合计3,612.8 亿元"
+          "result_quote": "截至报告期末，本集团有息负债合计3,612.8 亿元",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">=",
+            "actual_value": null,
+            "unit": "亿元",
+            "is_approx": false,
+            "is_expired": false,
+            "target_value": 1000
+          },
+          "due_year": 2025,
+          "maturity": {
+            "baseline": {
+              "page": 25,
+              "quote": "截至报告期末，本集团有息负债合计3,200.5 亿元"
+            },
+            "result": {
+              "page": 30,
+              "quote": "截至报告期末，本集团有息负债合计3,584.8 亿元"
+            },
+            "actual_value": -384.3,
+            "status": "未达标",
+            "actual": "按集团年末有息负债余额比较，2023 年末 3,200.5 亿元减去 2025 年末 3,584.8 亿元，净削减 -384.3 亿元，即增加 384.3 亿元。"
+          }
         },
         {
           "id": "000002-2024-06",
@@ -83,7 +149,11 @@
           "plan_page": 30,
           "plan_quote": "节衣缩食，压降管理费用。",
           "result_page": 254,
-          "result_quote": "45 \n管理费用 \n \n \n2024 年 \n2023 年 \n人工与行政费用 \n5,427,735,400.65 \n4,521,379,953.77 \n财产费用 \n721,762,446.78 \n829,847,733.84 \n其他 \n244,708,064.92 \n415,719,922.60 \n合计 \n6,394,205,912.35 \n5,766,947,610.21"
+          "result_quote": "45 \n管理费用 \n \n \n2024 年 \n2023 年 \n人工与行政费用 \n5,427,735,400.65 \n4,521,379,953.77 \n财产费用 \n721,762,446.78 \n829,847,733.84 \n其他 \n244,708,064.92 \n415,719,922.60 \n合计 \n6,394,205,912.35 \n5,766,947,610.21",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "000002-2024-07",
@@ -94,7 +164,11 @@
           "plan_page": 30,
           "plan_quote": "积极利用经营性物业贷等融资工具，全面融入城市房地产融资协\n调机制，推动融资模式转型。",
           "result_page": 13,
-          "result_quote": "经营性物业贷落地293 亿元；白名单项目申报178 个。"
+          "result_quote": "经营性物业贷落地293 亿元；白名单项目申报178 个。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "000002-2024-08",
@@ -105,7 +179,11 @@
           "plan_page": 30,
           "plan_quote": "保障项目高品质交付。",
           "result_page": 13,
-          "result_quote": "全年高品质交付超过18 万套房子"
+          "result_quote": "全年高品质交付超过18 万套房子",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "000002-2024-09",
@@ -116,7 +194,11 @@
           "plan_page": 30,
           "plan_quote": "保持骨干员工稳定，支持业务发展。",
           "result_page": null,
-          "result_quote": null
+          "result_quote": null,
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "000002-2024-10",
@@ -127,7 +209,11 @@
           "plan_page": 30,
           "plan_quote": "开发业务坚持跑赢大势",
           "result_page": 13,
-          "result_quote": "销售面积位居行业第一，销售回款率保持100%以上"
+          "result_quote": "销售面积位居行业第一，销售回款率保持100%以上",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         }
       ]
     },
@@ -155,29 +241,65 @@
           "plan_page": 40,
           "plan_quote": "全年公司计划完成房地产及相关产业直接投资3350 亿元",
           "result_page": null,
-          "result_quote": null
+          "result_quote": null,
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">=",
+            "actual_value": null,
+            "unit": "亿元",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 3350
+          }
         },
         {
           "id": "600048-2024-02",
           "metric": "新开工面积",
           "target": "1,800 万平方米",
           "actual": "1,276 万平方米",
-          "status": "部分兑现",
+          "status": "未达标",
           "plan_page": 40,
           "plan_quote": "计划新开工面积1800 万平方米",
           "result_page": 12,
-          "result_quote": "公司全年新开工面积1276 万平方米，同比下降\n24%"
+          "result_quote": "公司全年新开工面积1276 万平方米，同比下降\n24%",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">=",
+            "actual_value": 1276,
+            "unit": "万平方米",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 1800
+          }
         },
         {
           "id": "600048-2024-03",
           "metric": "竣工面积",
           "target": "3,400 万平方米",
           "actual": "3,257 万平方米",
-          "status": "部分兑现",
+          "status": "未达标",
           "plan_page": 40,
           "plan_quote": "计划\n竣工面积3400 万平方米",
           "result_page": 13,
-          "result_quote": "2024 年，公司竣工面积3257 万平方米"
+          "result_quote": "2024 年，公司竣工面积3257 万平方米",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">=",
+            "actual_value": 3257,
+            "unit": "万平方米",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 3400
+          }
         }
       ]
     },
@@ -205,7 +327,19 @@
           "plan_page": 53,
           "plan_quote": "招商蛇口将继续瞄准行业“五强”",
           "result_page": 7,
-          "result_quote": "销售排名站稳行业五强，产品力跃居中国房企排行榜第四"
+          "result_quote": "销售排名站稳行业五强，产品力跃居中国房企排行榜第四",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "rank",
+            "operator": "<=",
+            "actual_value": null,
+            "unit": "名",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 5
+          }
         },
         {
           "id": "001979-2024-02",
@@ -216,7 +350,11 @@
           "plan_page": 53,
           "plan_quote": "聚焦核心优质城市和项目",
           "result_page": 7,
-          "result_quote": "资源投放聚焦强心城市。2024 年，公司累计获取26\n宗地块"
+          "result_quote": "资源投放聚焦强心城市。2024 年，公司累计获取26\n宗地块",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "001979-2024-03",
@@ -227,7 +365,11 @@
           "plan_page": 53,
           "plan_quote": "资产运营方面，践行轻重结合发展战略",
           "result_page": 8,
-          "result_quote": "其中重资产项目6 个，轻资产管理项目4 个。"
+          "result_quote": "其中重资产项目6 个，轻资产管理项目4 个。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "001979-2024-04",
@@ -238,7 +380,11 @@
           "plan_page": 53,
           "plan_quote": "城市服务方面，加快发展输出管理和品牌的业务，培育轻资产服务能力",
           "result_page": 172,
-          "result_quote": "将上年包含在城市服务业务分部中的代建业务调整至开发业务分部，将上\n年包含在城市服务业务分部中的邮轮及会展业务调整至资产运营业务分部"
+          "result_quote": "将上年包含在城市服务业务分部中的代建业务调整至开发业务分部，将上\n年包含在城市服务业务分部中的邮轮及会展业务调整至资产运营业务分部",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "001979-2024-05",
@@ -249,7 +395,11 @@
           "plan_page": 53,
           "plan_quote": "深化迭代“三个一”工程管理动作（“一城一模板”、“一业态一模板”、“一园一\n策”）",
           "result_page": null,
-          "result_quote": null
+          "result_quote": null,
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         }
       ]
     },
@@ -277,7 +427,11 @@
           "plan_page": 42,
           "plan_quote": "确保2024 年所有批次平稳交付",
           "result_page": 10,
-          "result_quote": "有力保\n障全年交付目标及吾悦广场开业100%达成"
+          "result_quote": "有力保\n障全年交付目标及吾悦广场开业100%达成",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "601155-2024-02",
@@ -288,7 +442,11 @@
           "plan_page": 42,
           "plan_quote": "分类分策化解运营负债，保护所有投资人一致性的利益；在行业转入轻资产的背景下，不断建立健全轻\n资产能力",
           "result_page": null,
-          "result_quote": null
+          "result_quote": null,
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "601155-2024-03",
@@ -299,7 +457,11 @@
           "plan_page": 43,
           "plan_quote": "成立专注于轻资产代建代管的业务平台",
           "result_page": 37,
-          "result_quote": "公司已于2022 年\n正式成立新城建管轻资产平台"
+          "result_quote": "公司已于2022 年\n正式成立新城建管轻资产平台",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "601155-2024-04",
@@ -310,7 +472,19 @@
           "plan_page": 43,
           "plan_quote": "公司计划2024 年实现商业运营总收入125 亿元",
           "result_page": 10,
-          "result_quote": "公司实现商业运营总收入128.08 亿元，同比增长13.10%"
+          "result_quote": "公司实现商业运营总收入128.08 亿元，同比增长13.10%",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">=",
+            "actual_value": 128.08,
+            "unit": "亿元",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 125
+          }
         },
         {
           "id": "601155-2024-05",
@@ -321,7 +495,20 @@
           "plan_page": 43,
           "plan_quote": "新\n开业吾悦广场及委托管理在营项目12 座",
           "result_page": 10,
-          "result_quote": "7 座公司持有项目的隆重揭幕兑现了公司对于政府\n的承诺，8 座管理输出项目的精彩焕新不辜负委托方的信任"
+          "result_quote": "7 座公司持有项目的隆重揭幕兑现了公司对于政府\n的承诺，8 座管理输出项目的精彩焕新不辜负委托方的信任",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">=",
+            "actual_value": 15,
+            "unit": "座",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 12
+          },
+          "calculation": "sum"
         },
         {
           "id": "601155-2024-06",
@@ -332,29 +519,69 @@
           "plan_page": 43,
           "plan_quote": "公司计划新开工51 个子项目，新开工建筑面积408.19 万平方米，其中，住宅项目169.66\n万平方米，商业综合体项目238.53 万平方米。",
           "result_page": null,
-          "result_quote": null
+          "result_quote": null,
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">=",
+            "actual_value": null,
+            "unit": "个",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 51
+          }
         },
         {
           "id": "601155-2024-07",
           "metric": "新开工建筑面积",
           "target": "408.19 万平方米",
-          "actual": "275.86 万平方米（项目表第 12 页表头、第 19 页合计）",
-          "status": "部分兑现",
+          "actual": "当年新开工合计 2,758,554 平方米 ÷ 10,000 = 275.8554 万平方米。",
+          "status": "未达标",
           "plan_page": 43,
           "plan_quote": "公司计划新开工51 个子项目，新开工建筑面积408.19 万平方米，其中，住宅项目169.66\n万平方米，商业综合体项目238.53 万平方米。",
           "result_page": 19,
-          "result_quote": "合计 \n \n \n \n \n70,482,871 37,611,125 132,719,423 2,758,554 19,684,590 15,291,397"
+          "result_quote": "合计 \n \n \n \n \n70,482,871 37,611,125 132,719,423 2,758,554 19,684,590 15,291,397",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">=",
+            "actual_value": 275.8554,
+            "unit": "万平方米",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 408.19
+          },
+          "table_header": {
+            "page": 12,
+            "quote": "2024 年公司房地产项目表 \n单位：平方米、万元 \n项目 \n所在城市 \n项目 \n类别 \n项目 \n状态 \n持股 \n比例 \n计划 \n投资 \n占地 \n面积 \n总建筑 \n面积 \n当年新开工 \n面积 \n期末在建 \n面积 \n当年竣工 \n面积"
+          }
         },
         {
           "id": "601155-2024-08",
           "metric": "竣工子项目数",
           "target": "177 个",
           "actual": "126 个",
-          "status": "部分兑现",
+          "status": "未达标",
           "plan_page": 43,
           "plan_quote": "公司计划竣工177 个子项目，预计竣工总建筑面积\n1,358.85 万平方米，其中，住宅项目659.36 万平方米，商业综合体项目699.49 万平方米。",
           "result_page": 11,
-          "result_quote": "公司共实现126 个子项目竣工交付，竣工面积为1,529.14 万平方米\n（含合联营项目）"
+          "result_quote": "公司共实现126 个子项目竣工交付，竣工面积为1,529.14 万平方米\n（含合联营项目）",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">=",
+            "actual_value": 126,
+            "unit": "个",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 177
+          }
         },
         {
           "id": "601155-2024-09",
@@ -365,51 +592,171 @@
           "plan_page": 43,
           "plan_quote": "公司计划竣工177 个子项目，预计竣工总建筑面积\n1,358.85 万平方米，其中，住宅项目659.36 万平方米，商业综合体项目699.49 万平方米。",
           "result_page": 11,
-          "result_quote": "公司共实现126 个子项目竣工交付，竣工面积为1,529.14 万平方米\n（含合联营项目）"
+          "result_quote": "公司共实现126 个子项目竣工交付，竣工面积为1,529.14 万平方米\n（含合联营项目）",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">=",
+            "actual_value": 1529.14,
+            "unit": "万平方米",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 1358.85
+          }
         },
         {
           "id": "601155-2024-10",
           "metric": "住宅新开工面积",
           "target": "169.66 万平方米",
-          "actual": "53.42 万平方米（第 12–19 页项目表按住宅行加总）",
-          "status": "部分兑现",
+          "actual": "第 12–19 页项目表，按“住宅”行加总当年新开工面积 534,176 平方米 ÷ 10,000 = 53.4176 万平方米。",
+          "status": "未达标",
           "plan_page": 43,
           "plan_quote": "公司计划新开工51 个子项目，新开工建筑面积408.19 万平方米，其中，住宅项目169.66\n万平方米，商业综合体项目238.53 万平方米。",
-          "result_page": 12,
-          "result_quote": "2024 年公司房地产项目表 \n单位：平方米、万元 \n项目 \n所在城市 \n项目 \n类别 \n项目 \n状态 \n持股 \n比例 \n计划 \n投资 \n占地 \n面积 \n总建筑 \n面积 \n当年新开工 \n面积 \n期末在建 \n面积 \n当年竣工 \n面积"
+          "result_page": 19,
+          "result_quote": "合计 \n \n \n \n \n70,482,871 37,611,125 132,719,423 2,758,554 19,684,590 15,291,397",
+          "target_type": "数值",
+          "counts_in_summary": false,
+          "parent_id": "601155-2024-07",
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">=",
+            "actual_value": 53.4176,
+            "unit": "万平方米",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 169.66
+          },
+          "table_header": {
+            "page": 12,
+            "quote": "2024 年公司房地产项目表 \n单位：平方米、万元 \n项目 \n所在城市 \n项目 \n类别 \n项目 \n状态 \n持股 \n比例 \n计划 \n投资 \n占地 \n面积 \n总建筑 \n面积 \n当年新开工 \n面积 \n期末在建 \n面积 \n当年竣工 \n面积"
+          },
+          "table_category": "住宅",
+          "page_sums": [
+            0,
+            38305,
+            0,
+            224924,
+            0,
+            270947,
+            0,
+            0
+          ]
         },
         {
           "id": "601155-2024-11",
           "metric": "商业综合体新开工面积",
           "target": "238.53 万平方米",
-          "actual": "222.44 万平方米（第 12–19 页项目表按综合体行加总）",
-          "status": "部分兑现",
+          "actual": "第 12–19 页项目表，按“综合体”行加总当年新开工面积 2,224,376 平方米 ÷ 10,000 = 222.4376 万平方米。",
+          "status": "未达标",
           "plan_page": 43,
           "plan_quote": "公司计划新开工51 个子项目，新开工建筑面积408.19 万平方米，其中，住宅项目169.66\n万平方米，商业综合体项目238.53 万平方米。",
-          "result_page": 12,
-          "result_quote": "2024 年公司房地产项目表 \n单位：平方米、万元 \n项目 \n所在城市 \n项目 \n类别 \n项目 \n状态 \n持股 \n比例 \n计划 \n投资 \n占地 \n面积 \n总建筑 \n面积 \n当年新开工 \n面积 \n期末在建 \n面积 \n当年竣工 \n面积"
+          "result_page": 19,
+          "result_quote": "合计 \n \n \n \n \n70,482,871 37,611,125 132,719,423 2,758,554 19,684,590 15,291,397",
+          "target_type": "数值",
+          "counts_in_summary": false,
+          "parent_id": "601155-2024-07",
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">=",
+            "actual_value": 222.4376,
+            "unit": "万平方米",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 238.53
+          },
+          "table_header": {
+            "page": 12,
+            "quote": "2024 年公司房地产项目表 \n单位：平方米、万元 \n项目 \n所在城市 \n项目 \n类别 \n项目 \n状态 \n持股 \n比例 \n计划 \n投资 \n占地 \n面积 \n总建筑 \n面积 \n当年新开工 \n面积 \n期末在建 \n面积 \n当年竣工 \n面积"
+          },
+          "table_category": "综合体",
+          "page_sums": [
+            13768,
+            356041,
+            402613,
+            227364,
+            291337,
+            272377,
+            623998,
+            36878
+          ]
         },
         {
           "id": "601155-2024-12",
           "metric": "住宅竣工面积",
           "target": "659.36 万平方米",
-          "actual": "893.29 万平方米（第 12–19 页项目表按住宅行加总）",
+          "actual": "第 12–19 页项目表，按“住宅”行加总当年竣工面积 8,932,869 平方米 ÷ 10,000 = 893.2869 万平方米。",
           "status": "达标",
           "plan_page": 43,
           "plan_quote": "公司计划竣工177 个子项目，预计竣工总建筑面积\n1,358.85 万平方米，其中，住宅项目659.36 万平方米，商业综合体项目699.49 万平方米。",
-          "result_page": 12,
-          "result_quote": "2024 年公司房地产项目表 \n单位：平方米、万元 \n项目 \n所在城市 \n项目 \n类别 \n项目 \n状态 \n持股 \n比例 \n计划 \n投资 \n占地 \n面积 \n总建筑 \n面积 \n当年新开工 \n面积 \n期末在建 \n面积 \n当年竣工 \n面积"
+          "result_page": 19,
+          "result_quote": "合计 \n \n \n \n \n70,482,871 37,611,125 132,719,423 2,758,554 19,684,590 15,291,397",
+          "target_type": "数值",
+          "counts_in_summary": false,
+          "parent_id": "601155-2024-09",
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">=",
+            "actual_value": 893.2869,
+            "unit": "万平方米",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 659.36
+          },
+          "table_header": {
+            "page": 12,
+            "quote": "2024 年公司房地产项目表 \n单位：平方米、万元 \n项目 \n所在城市 \n项目 \n类别 \n项目 \n状态 \n持股 \n比例 \n计划 \n投资 \n占地 \n面积 \n总建筑 \n面积 \n当年新开工 \n面积 \n期末在建 \n面积 \n当年竣工 \n面积"
+          },
+          "table_category": "住宅",
+          "page_sums": [
+            1158552,
+            1107577,
+            2333061,
+            702071,
+            1343503,
+            1652012,
+            480450,
+            155643
+          ]
         },
         {
           "id": "601155-2024-13",
           "metric": "商业综合体竣工面积",
           "target": "699.49 万平方米",
-          "actual": "625.32 万平方米（第 12–19 页项目表按综合体行加总）",
-          "status": "部分兑现",
+          "actual": "第 12–19 页项目表，按“综合体”行加总当年竣工面积 6,253,163 平方米 ÷ 10,000 = 625.3163 万平方米。",
+          "status": "未达标",
           "plan_page": 43,
           "plan_quote": "公司计划竣工177 个子项目，预计竣工总建筑面积\n1,358.85 万平方米，其中，住宅项目659.36 万平方米，商业综合体项目699.49 万平方米。",
-          "result_page": 12,
-          "result_quote": "2024 年公司房地产项目表 \n单位：平方米、万元 \n项目 \n所在城市 \n项目 \n类别 \n项目 \n状态 \n持股 \n比例 \n计划 \n投资 \n占地 \n面积 \n总建筑 \n面积 \n当年新开工 \n面积 \n期末在建 \n面积 \n当年竣工 \n面积"
+          "result_page": 19,
+          "result_quote": "合计 \n \n \n \n \n70,482,871 37,611,125 132,719,423 2,758,554 19,684,590 15,291,397",
+          "target_type": "数值",
+          "counts_in_summary": false,
+          "parent_id": "601155-2024-09",
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">=",
+            "actual_value": 625.3163,
+            "unit": "万平方米",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 699.49
+          },
+          "table_header": {
+            "page": 12,
+            "quote": "2024 年公司房地产项目表 \n单位：平方米、万元 \n项目 \n所在城市 \n项目 \n类别 \n项目 \n状态 \n持股 \n比例 \n计划 \n投资 \n占地 \n面积 \n总建筑 \n面积 \n当年新开工 \n面积 \n期末在建 \n面积 \n当年竣工 \n面积"
+          },
+          "table_category": "综合体",
+          "page_sums": [
+            782742,
+            118174,
+            1199931,
+            623545,
+            994495,
+            898312,
+            1072354,
+            563610
+          ]
         }
       ]
     },
@@ -437,7 +784,19 @@
           "plan_page": 23,
           "plan_quote": "销售额1000 亿元以上",
           "result_page": 10,
-          "result_quote": "2024 年公司实现销售额1116.3 亿元，位列克而瑞行业销售排名第9 位"
+          "result_quote": "2024 年公司实现销售额1116.3 亿元，位列克而瑞行业销售排名第9 位",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">=",
+            "actual_value": 1116.3,
+            "unit": "亿元",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 1000
+          }
         },
         {
           "id": "002244-2024-02",
@@ -448,7 +807,19 @@
           "plan_page": 23,
           "plan_quote": "占行业总规模的1%",
           "result_page": 10,
-          "result_quote": "新建商品房销售额\n96750 亿元，下降17.1%"
+          "result_quote": "新建商品房销售额\n96750 亿元，下降17.1%",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "growth",
+            "operator": ">=",
+            "actual_value": null,
+            "unit": "%",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 1
+          }
         },
         {
           "id": "002244-2024-03",
@@ -459,7 +830,19 @@
           "plan_page": 23,
           "plan_quote": "全国排名在15 名以内",
           "result_page": 10,
-          "result_quote": "2024 年公司实现销售额1116.3 亿元，位列克而瑞行业销售排名第9 位"
+          "result_quote": "2024 年公司实现销售额1116.3 亿元，位列克而瑞行业销售排名第9 位",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "rank",
+            "operator": "<=",
+            "actual_value": 9,
+            "unit": "名",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 15
+          }
         },
         {
           "id": "002244-2024-04",
@@ -470,7 +853,19 @@
           "plan_page": 23,
           "plan_quote": "投资金额控制在权益销售回款40%以内",
           "result_page": 11,
-          "result_quote": "权\n益土地款224.4 亿元"
+          "result_quote": "权\n益土地款224.4 亿元",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "reduction",
+            "operator": "<=",
+            "actual_value": null,
+            "unit": "%",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 40
+          }
         },
         {
           "id": "002244-2024-05",
@@ -481,18 +876,26 @@
           "plan_page": 23,
           "plan_quote": "区域布局上，聚焦杭州、深耕浙江、浙江\n省外重点关注上海",
           "result_page": 11,
-          "result_quote": "截止报告期末，公司土地储备中杭州占70%"
+          "result_quote": "截止报告期末，公司土地储备中杭州占70%",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "002244-2024-06",
           "metric": "权益有息负债",
           "target": "规模保持平稳",
           "actual": "期末 305 亿元，较年初下降 55 亿元；“平稳”未设容差",
-          "status": "待核实",
+          "status": "方向性",
           "plan_page": 23,
           "plan_quote": "权益有息负债规模保持平稳",
           "result_page": 11,
-          "result_quote": "公司权益有息负债305 亿元，较年初下降55 亿元"
+          "result_quote": "公司权益有息负债305 亿元，较年初下降55 亿元",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "002244-2024-07",
@@ -503,7 +906,19 @@
           "plan_page": 23,
           "plan_quote": "将一年期的直接融资规模控制在40 亿\n元以内",
           "result_page": 21,
-          "result_quote": "融资途径 \n期末融资余额 \n融资成本区间/平均融\n资成本 \n期限结构 \n1 年之内 \n1-2 年 \n2-3 年 \n3 年以上"
+          "result_quote": "融资途径 \n期末融资余额 \n融资成本区间/平均融\n资成本 \n期限结构 \n1 年之内 \n1-2 年 \n2-3 年 \n3 年以上",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "reduction",
+            "operator": "<=",
+            "actual_value": null,
+            "unit": "亿元",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 40
+          }
         },
         {
           "id": "002244-2024-08",
@@ -514,7 +929,19 @@
           "plan_page": 23,
           "plan_quote": "综合融资成本从2023 年底的4.2%确保下降至4%，争取下降至4%以内",
           "result_page": 11,
-          "result_quote": "截\n至报告期末公司平均融资成本为3.4%，较上年末下降0.8 个百分点"
+          "result_quote": "截\n至报告期末公司平均融资成本为3.4%，较上年末下降0.8 个百分点",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "reduction",
+            "operator": "<=",
+            "actual_value": 3.4,
+            "unit": "%",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 4
+          }
         },
         {
           "id": "002244-2024-09",
@@ -525,7 +952,20 @@
           "plan_page": 23,
           "plan_quote": "争取新增5 至10 个代建项目",
           "result_page": 11,
-          "result_quote": "共获取代建项目6 个"
+          "result_quote": "共获取代建项目6 个",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "range",
+            "operator": ">=",
+            "actual_value": 6,
+            "unit": "个",
+            "is_approx": false,
+            "is_expired": true,
+            "target_min": 5,
+            "target_max": 10
+          }
         }
       ]
     },
@@ -543,7 +983,19 @@
           "result_page": 8,
           "result_quote": "年度内公司实现营业总收入1,741.44 亿元，同比增长15.66%；归属于上市公司股东的净利润862.28 亿元，同比增长15.38%，主要经济指标持续保持两位数增长，高质量完成年度战略目标。",
           "plan_page": 20,
-          "plan_quote": "2024 年主要目标是：实现营业总收入较上年度增长15%左右，完成固定资产投资61.79 亿元。"
+          "plan_quote": "2024 年主要目标是：实现营业总收入较上年度增长15%左右，完成固定资产投资61.79 亿元。",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "growth",
+            "operator": ">=",
+            "actual_value": 15.66,
+            "unit": "%",
+            "is_approx": true,
+            "is_expired": true,
+            "target_value": 15
+          }
         },
         {
           "id": "600519-2024-02",
@@ -554,7 +1006,19 @@
           "result_page": null,
           "result_quote": null,
           "plan_page": 20,
-          "plan_quote": "2024 年主要目标是：实现营业总收入较上年度增长15%左右，完成固定资产投资61.79 亿元。"
+          "plan_quote": "2024 年主要目标是：实现营业总收入较上年度增长15%左右，完成固定资产投资61.79 亿元。",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">=",
+            "actual_value": null,
+            "unit": "亿元",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 61.79
+          }
         },
         {
           "id": "600519-2024-03",
@@ -565,7 +1029,11 @@
           "result_page": 8,
           "result_quote": "贵州茅台酒在成为千亿级单品后，前三季度营收首次突破千亿，出口营收首次突破50 亿元大关，继续彰显世界级大单品的独特魅力，系列酒营收站稳200 亿元台阶。",
           "plan_page": 20,
-          "plan_quote": "一是着力聚焦行业引领力、品牌影响力、渠道管控力提升，持续巩固茅台酒千亿级大单品地位，持续增强高端市场“领导力”；强化酱香系列酒企业品牌塑造，巩固大单品品牌培育和推广。"
+          "plan_quote": "一是着力聚焦行业引领力、品牌影响力、渠道管控力提升，持续巩固茅台酒千亿级大单品地位，持续增强高端市场“领导力”；强化酱香系列酒企业品牌塑造，巩固大单品品牌培育和推广。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "600519-2024-04",
@@ -576,7 +1044,11 @@
           "result_page": null,
           "result_quote": null,
           "plan_page": 20,
-          "plan_quote": "二是坚持质量是生命之魂，持续践行“五匠”质量观，健全完善“365”质量管理体系，深化实施“时空法”匠心质量管理模式，持续提升从原料供应到生产质量全链条、各环节“茅台标准”的先进性和适用性。"
+          "plan_quote": "二是坚持质量是生命之魂，持续践行“五匠”质量观，健全完善“365”质量管理体系，深化实施“时空法”匠心质量管理模式，持续提升从原料供应到生产质量全链条、各环节“茅台标准”的先进性和适用性。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "600519-2024-05",
@@ -587,40 +1059,56 @@
           "result_page": 8,
           "result_quote": "贵州茅台酒在成为千亿级单品后，前三季度营收首次突破千亿，出口营收首次突破50 亿元大关，继续彰显世界级大单品的独特魅力，系列酒营收站稳200 亿元台阶。",
           "plan_page": 20,
-          "plan_quote": "三是持续践行“五合营销法”，坚持产品、渠道、品牌、终端“四端”齐抓，终端形态、业态、生态“三态”共建，以我无止境的奋斗努力，开拓美无止境的市场新篇。深化国际市场机构改革和加强国际化人才队伍建设，坚持“一国一策”，提升国际化水平。"
+          "plan_quote": "三是持续践行“五合营销法”，坚持产品、渠道、品牌、终端“四端”齐抓，终端形态、业态、生态“三态”共建，以我无止境的奋斗努力，开拓美无止境的市场新篇。深化国际市场机构改革和加强国际化人才队伍建设，坚持“一国一策”，提升国际化水平。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "600519-2024-06",
           "metric": "重大项目建设",
           "target": "加快推进茅台酒“十四五”中华技改建设项目、坛厂包装物流园、习水同民等重大项目建设，强化项目全生命周期管理",
           "actual": "茅台酒“十四五”技改建设项目报告期内投资56,143.54万元、累积投资176,431.54万元；“十四五”酱香酒习水同民坝一期建设项目报告期内投资83,325.28万元、累积投资171,485.28万元；未披露坛厂包装物流园进展",
-          "status": "部分兑现",
+          "status": "待核实",
           "result_page": 14,
           "result_quote": "“十四五”酱香酒习水同民坝一期建设项目411,000.0083,325.28171,485.28茅台酒“十四五”技改建设项目1,551,600.0056,143.54176,431.54",
           "plan_page": 20,
-          "plan_quote": "四是坚持高起点规划、高标准设计、高质量建设、高水平管理，加快推进茅台酒“十四五”中华技改建设项目、坛厂包装物流园、习水同民等重大项目建设，强化项目全生命周期管理。"
+          "plan_quote": "四是坚持高起点规划、高标准设计、高质量建设、高水平管理，加快推进茅台酒“十四五”中华技改建设项目、坛厂包装物流园、习水同民等重大项目建设，强化项目全生命周期管理。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "600519-2024-07",
           "metric": "ESG与可持续发展",
           "target": "发挥ESG推进委员会职责和功能，制定总体规划，努力提升整体评价等级；环境方面聚焦“双碳”目标，强化节水、排水、治水和中水回用，抓好节能和能源结构调整，高质量建好国家级“两山”实践创新基地",
           "actual": "ESG评级位列当前中国白酒行业最高评级，荣获“中国ESG 榜样企业”；未披露节水、中水回用及“两山”实践创新基地建设的具体结果",
-          "status": "部分兑现",
+          "status": "待核实",
           "result_page": 8,
           "result_quote": "深度践行ESG 理念，ESG 评级位列当前中国白酒行业最高评级，荣获“中国ESG 榜样企业”；获得EFQM 全球奖（七钻）暨“鼓舞人心的文化”杰出成就奖。",
           "plan_page": 20,
-          "plan_quote": "充分发挥ESG 推进委员会职责和功能，制定总体规划，努力提升整体评价等级。环境方面。深入践行“山水林土河微”生命共同体理念，聚焦“双碳”目标，持续优化园区“三生空间”布局，强化节水、排水、治水和中水回用，抓好节能和能源结构调整，推进先进绿色低碳节能技术研究应用推广，高质量建好国家级“两山”实践创新基地。"
+          "plan_quote": "充分发挥ESG 推进委员会职责和功能，制定总体规划，努力提升整体评价等级。环境方面。深入践行“山水林土河微”生命共同体理念，聚焦“双碳”目标，持续优化园区“三生空间”布局，强化节水、排水、治水和中水回用，抓好节能和能源结构调整，推进先进绿色低碳节能技术研究应用推广，高质量建好国家级“两山”实践创新基地。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "600519-2024-08",
           "metric": "社会与治理安排",
           "target": "社会方面围绕产品质量与安全、职业健康安全、相关方利益、负责任营销等引领行业提升技术标准水平，投身社会公益、文化保护和乡村振兴，倡导理性饮酒；治理方面以“三会一层”为视角完善公司治理，健全“六大风险”管理机制，推进业财一体化、三重一大运行决策、审计监督、智慧园区等数字化转型",
           "actual": "有效落实董事会“六大职权”，持续推进全面风险管理体系建设；未披露职业健康安全、乡村振兴及业财一体化、智慧园区等数字化转型的具体结果",
-          "status": "部分兑现",
+          "status": "待核实",
           "result_page": 8,
           "result_quote": "有效落实董事会“六大职权”，全年董事会召集召开2 次股东大会，审议通过16 项议案，召开13 次董事会会议，审议通过39 项议案。持续推进全面风险管理体系建设，实现风险防控效能全面提升。",
           "plan_page": 20,
-          "plan_quote": "社会方面。围绕产品质量与安全、职业健康安全、相关方利益、负责任营销等重点方面，引领行业提升技术标准水平，推进全员职业健康安全入脑入心入行；积极投身社会公益、文化保护和乡村振兴，大力倡导理性饮酒，守正创新讲好中国酒文化故事。治理方面。重点聚焦公司治理、商业道德、风险管理等内容，以“三会一层”为视角完善公司治理，健全完善“六大风险”管理机制。深入推进业财一体化、三重一大运行决策、审计监督、智慧园区等方面数字化转型，带动合作方共同践行ESG 理念，全面提升价值创造能力。"
+          "plan_quote": "社会方面。围绕产品质量与安全、职业健康安全、相关方利益、负责任营销等重点方面，引领行业提升技术标准水平，推进全员职业健康安全入脑入心入行；积极投身社会公益、文化保护和乡村振兴，大力倡导理性饮酒，守正创新讲好中国酒文化故事。治理方面。重点聚焦公司治理、商业道德、风险管理等内容，以“三会一层”为视角完善公司治理，健全完善“六大风险”管理机制。深入推进业财一体化、三重一大运行决策、审计监督、智慧园区等方面数字化转型，带动合作方共同践行ESG 理念，全面提升价值创造能力。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "600519-2024-09",
@@ -631,7 +1119,11 @@
           "result_page": 11,
           "result_quote": "研发投入合计 695,376,735.81",
           "plan_page": 20,
-          "plan_quote": "科技创新方面，深入践行“科学传承美、科技创新美”，围绕“让传承的越来越传统，让创新的越来越现代”，持续强化“两室两中心一站”建设，大力推动技术中心法人化，加强高层次人才引进，完善人才培养和激励机制体制，打造高素质科创人才队伍。"
+          "plan_quote": "科技创新方面，深入践行“科学传承美、科技创新美”，围绕“让传承的越来越传统，让创新的越来越现代”，持续强化“两室两中心一站”建设，大力推动技术中心法人化，加强高层次人才引进，完善人才培养和激励机制体制，打造高素质科创人才队伍。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "600519-2024-10",
@@ -642,29 +1134,41 @@
           "result_page": null,
           "result_quote": null,
           "plan_page": 20,
-          "plan_quote": "数字赋能方面，按照“智慧茅台2.0”顶层规划，实施营销数字化系统、供应链管理系统、全面质量管理系统等项目，进一步拉通集成供应链体系，推进工业互联网示范场景规模应用，推动“一码通管”，融合防伪溯源、产业链协同等场景应用，提升上下游产业链接能力。"
+          "plan_quote": "数字赋能方面，按照“智慧茅台2.0”顶层规划，实施营销数字化系统、供应链管理系统、全面质量管理系统等项目，进一步拉通集成供应链体系，推进工业互联网示范场景规模应用，推动“一码通管”，融合防伪溯源、产业链协同等场景应用，提升上下游产业链接能力。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "600519-2024-11",
           "metric": "深化改革",
           "target": "把握新一轮国企改革深化提升行动机遇，坚持对标世界一流，优化完善战略管理体系，全面强化流程管理，运行组织绩效指标测量分析和全新绩效考核体系，实施薪酬体制改革",
           "actual": "构建完善预算、绩效管理体系并顺利运行；未披露薪酬体制改革及流程管理的具体结果",
-          "status": "部分兑现",
+          "status": "待核实",
           "result_page": 8,
           "result_quote": "深化创奖成果运用，构建完善预算、绩效管理体系并顺利运行；深度践行ESG 理念，ESG 评级位列当前中国白酒行业最高评级，荣获“中国ESG 榜样企业”；获得EFQM 全球奖（七钻）暨“鼓舞人心的文化”杰出成就奖。",
           "plan_page": 21,
-          "plan_quote": "完善战略管理体系，全面强化流程管理，运行组织绩效指标测量分析和全新绩效考核体系，实施薪酬体制改革，进一步提升现代企业治理能力和水平。"
+          "plan_quote": "完善战略管理体系，全面强化流程管理，运行组织绩效指标测量分析和全新绩效考核体系，实施薪酬体制改革，进一步提升现代企业治理能力和水平。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "600519-2024-12",
           "metric": "人才队伍建设",
           "target": "统筹制定公司人力资源规划，拓宽引人选人渠道、加大人才培训教育力度、突出用人效果、完善人才留用机制，提高专业人才当量密度",
           "actual": "年报未披露人力资源规划制定及专业人才当量密度的年度结果",
-          "status": "待核实",
+          "status": "方向性",
           "result_page": null,
           "result_quote": null,
           "plan_page": 21,
-          "plan_quote": "人才队伍建设方面，统筹制定公司人力资源规划，围绕拓宽引人选人渠道、加大人才培训教育力度、突出用人效果、完善人才留用机制等方面，努力提高专业人才当量密度，推动人才强企、人企共进。"
+          "plan_quote": "人才队伍建设方面，统筹制定公司人力资源规划，围绕拓宽引人选人渠道、加大人才培训教育力度、突出用人效果、完善人才留用机制等方面，努力提高专业人才当量密度，推动人才强企、人企共进。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "600519-2024-13",
@@ -675,7 +1179,11 @@
           "result_page": 8,
           "result_quote": "深入挖掘茅台文化内涵，优化提升茅台文化体系，发布《茅台玖章》，以“酿造高品质生活”的使命、“让世界爱上茅台、让茅台香飘世界”的愿景、“顺天敬人、明理厚德”的企业核心价值观、“爱我茅台，为国争光”的企业精神、“质量是生命之魂”的质量信仰，共同构筑茅台人团结奋进的精神纽带，汇聚推动茅台持续稳定健康发展的内在动力。",
           "plan_page": 21,
-          "plan_quote": "坚持以“茅台美学”为企业哲学，深入挖掘企业文化和品牌文化，持续推动茅台文化“九大系列”建设，不断丰富茅台文化的表达形态、价值内涵与体验场景，积蓄强劲文化动能。持续挖掘二十四节气、生肖、传统节日等中国传统文化精髓，推动企业文化、产品文化与传统文化、茅台文化有机融合，高标准办好清明感恩、端午敬麦、重阳祭酒等传统活动，用好甲辰年主题色，持续开展东方美学色彩体系研究工作，推动中国传统文化、酒文化和茅台文化创造性转化、创新性发展。"
+          "plan_quote": "坚持以“茅台美学”为企业哲学，深入挖掘企业文化和品牌文化，持续推动茅台文化“九大系列”建设，不断丰富茅台文化的表达形态、价值内涵与体验场景，积蓄强劲文化动能。持续挖掘二十四节气、生肖、传统节日等中国传统文化精髓，推动企业文化、产品文化与传统文化、茅台文化有机融合，高标准办好清明感恩、端午敬麦、重阳祭酒等传统活动，用好甲辰年主题色，持续开展东方美学色彩体系研究工作，推动中国传统文化、酒文化和茅台文化创造性转化、创新性发展。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "600519-2024-14",
@@ -686,7 +1194,11 @@
           "result_page": null,
           "result_quote": null,
           "plan_page": 21,
-          "plan_quote": "持续办好“茅粉嘉年华”“美馔之夜”等文化IP 活动，讲好茅台故事。积极融入国家“一带一路”倡议和“品牌强国工程”，主动亮相国内外重要会议、活动平台，参与全球对话，输出茅台观点，传递茅台声音。"
+          "plan_quote": "持续办好“茅粉嘉年华”“美馔之夜”等文化IP 活动，讲好茅台故事。积极融入国家“一带一路”倡议和“品牌强国工程”，主动亮相国内外重要会议、活动平台，参与全球对话，输出茅台观点，传递茅台声音。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "600519-2024-15",
@@ -697,7 +1209,11 @@
           "result_page": 8,
           "result_quote": "持续推进全面风险管理体系建设，实现风险防控效能全面提升。",
           "plan_page": 21,
-          "plan_quote": "聚焦“六大风险”，全力推动全面风险管理体系建设，从顶层设计到岗位末端开展全面风险管理，确保生产经营安全稳定运行。"
+          "plan_quote": "聚焦“六大风险”，全力推动全面风险管理体系建设，从顶层设计到岗位末端开展全面风险管理，确保生产经营安全稳定运行。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "600519-2024-16",
@@ -708,7 +1224,11 @@
           "result_page": null,
           "result_quote": null,
           "plan_page": 21,
-          "plan_quote": "安全生产方面，围绕“火、电、土、房、水、车、物”七大领域，深入开展安全生产风险分级管控、动态管理，持续巩固安全生产专项排查整治成果。实施“智慧安全”“智慧消防”工程，一体化推进人防、物防、技防建设，全面提升安全管理专业水平。"
+          "plan_quote": "安全生产方面，围绕“火、电、土、房、水、车、物”七大领域，深入开展安全生产风险分级管控、动态管理，持续巩固安全生产专项排查整治成果。实施“智慧安全”“智慧消防”工程，一体化推进人防、物防、技防建设，全面提升安全管理专业水平。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "id": "600519-2024-17",
@@ -719,7 +1239,11 @@
           "result_page": null,
           "result_quote": null,
           "plan_page": 21,
-          "plan_quote": "合规经营方面，聚焦依法治理、风险防范、合规管理、权益维护、队伍建设等重点任务，进一步完善法治建设五大体系，持续提升依法治企五大能力。持续健全风险管理体系，完善重点领域风险库建设，及时有效防范化解各类风险挑战。"
+          "plan_quote": "合规经营方面，聚焦依法治理、风险防范、合规管理、权益维护、队伍建设等重点任务，进一步完善法治建设五大体系，持续提升依法治企五大能力。持续健全风险管理体系，完善重点领域风险库建设，及时有效防范化解各类风险挑战。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         }
       ],
       "target_shift": {
@@ -744,10 +1268,26 @@
           "id": "603369-2024-01",
           "metric": "2024年总营收目标",
           "target": "2024年经营目标为总营收122亿元左右",
-          "actual": "合并利润表列示营业总收入115.46亿元。",
-          "status": "部分兑现",
+          "actual": "合并利润表本期营业总收入 11,545,705,180.80 元，折合 115.457051808 亿元。",
+          "status": "未达标",
           "result_page": 65,
-          "result_quote": "一、营业总收入 11,545,705,180.80 10,100,377,815.28"
+          "result_quote": "一、营业总收入 11,545,705,180.80 10,100,377,815.28",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">=",
+            "actual_value": 115.457051808,
+            "unit": "亿元",
+            "is_approx": true,
+            "is_expired": true,
+            "target_value": 122
+          },
+          "table_header": {
+            "page": 65,
+            "quote": "合并利润表\n2024 年1—12 月\n单位：元\n币种：人民币\n项目\n附\n注\n2024 年度\n2023 年度"
+          }
         },
         {
           "plan_page": 23,
@@ -755,10 +1295,26 @@
           "id": "603369-2024-02",
           "metric": "2024年净利润目标",
           "target": "2024年经营目标为净利润37亿元左右",
-          "actual": "合并利润表列示净利润34.12亿元。",
-          "status": "部分兑现",
+          "actual": "合并利润表本期净利润 3,411,925,268.61 元，折合 34.1192526861 亿元。",
+          "status": "未达标",
           "result_page": 66,
-          "result_quote": "五、净利润（净亏损以“－”号填列） 3,411,925,268.61 3,136,042,999.78"
+          "result_quote": "五、净利润（净亏损以“－”号填列） 3,411,925,268.61 3,136,042,999.78",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">=",
+            "actual_value": 34.1192526861,
+            "unit": "亿元",
+            "is_approx": true,
+            "is_expired": true,
+            "target_value": 37
+          },
+          "table_header": {
+            "page": 65,
+            "quote": "合并利润表\n2024 年1—12 月\n单位：元\n币种：人民币\n项目\n附\n注\n2024 年度\n2023 年度"
+          }
         },
         {
           "plan_page": 23,
@@ -767,9 +1323,13 @@
           "metric": "大事件营销与高端产品上市",
           "target": "将党费建厂80周年、国缘品牌创立20周年、A股主板上市10周年系列活动作为2024年大事件营销头版头条，与党建文化馆建设、千元价格带高端浓香产品上市等重点项目一体规划推进",
           "actual": "报告披露“党费建厂”80周年、国缘品牌创牌20周年、企业上市10周年叠加，新派高端浓香国缘2049重磅问世；未披露党建文化馆建设完成情况",
-          "status": "部分兑现",
+          "status": "待核实",
           "result_page": 8,
-          "result_quote": "2024 年，今世缘奏响了百亿再出发、勇攀新高峰的集结号，“党费建厂”80 周年、国缘品牌创牌20 周年、企业上市10 周年叠加的宏大叙事，为这一年赋予了特别的意义。"
+          "result_quote": "2024 年，今世缘奏响了百亿再出发、勇攀新高峰的集结号，“党费建厂”80 周年、国缘品牌创牌20 周年、企业上市10 周年叠加的宏大叙事，为这一年赋予了特别的意义。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 23,
@@ -780,7 +1340,11 @@
           "actual": "开展“品牌价值提升年”“经销商主体优化提升年”，构建“大营销”管控体系；经销商总数由1061个增至1228个",
           "status": "方向性",
           "result_page": 8,
-          "result_quote": "开展“品牌价值提升年”“经销商主体优化提升年”，构建“大营销”管控体系，赋能市场营销。"
+          "result_quote": "开展“品牌价值提升年”“经销商主体优化提升年”，构建“大营销”管控体系，赋能市场营销。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 23,
@@ -791,7 +1355,11 @@
           "actual": "省内实现全区域、全品系增长，省外板块市场实现重大突破；省外主营业务收入9.26亿元，同比增长27.37%",
           "status": "方向性",
           "result_page": 8,
-          "result_quote": "省内竞争优势不断放大，实现了全区域、全品系增长。"
+          "result_quote": "省内竞争优势不断放大，实现了全区域、全品系增长。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 23,
@@ -800,9 +1368,13 @@
           "metric": "全员能力素质评估与岗位任期制",
           "target": "开展全员能力素质评估，实行岗位任期制和契约化管理，努力实现人岗匹配",
           "actual": "通过“全员岗位价值评估，全员竞聘上岗，全员绩效管理，全员素质提升”四项改革；未披露岗位任期制和契约化管理实施情况",
-          "status": "部分兑现",
+          "status": "待核实",
           "result_page": 9,
-          "result_quote": "通过“全员岗位价值评估，全员竞聘上岗，全员绩效管理，全员素质提升”四项改革，持续打造有狼性、有血性、有理性、有悟性的人才队伍。"
+          "result_quote": "通过“全员岗位价值评估，全员竞聘上岗，全员绩效管理，全员素质提升”四项改革，持续打造有狼性、有血性、有理性、有悟性的人才队伍。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 23,
@@ -811,9 +1383,13 @@
           "metric": "全面实行绩效管理",
           "target": "做实绩效考核，打破部门内外部考核均衡性，合理拉开收入差距，实现付出与薪酬匹配",
           "actual": "聚焦22个公司级重点项目，量化绩效考核，提升了组织治理效能；未披露收入差距拉开情况",
-          "status": "部分兑现",
+          "status": "待核实",
           "result_page": 9,
-          "result_quote": "聚焦22 个公司级重点项目，量化绩效考核，提升了组织治理效能。"
+          "result_quote": "聚焦22 个公司级重点项目，量化绩效考核，提升了组织治理效能。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 23,
@@ -822,9 +1398,13 @@
           "metric": "岗位竞争机制",
           "target": "开展岗位胜任力评价和岗位竞争活动，让能者上、庸者下、劣者汰",
           "actual": "全员竞聘上岗",
-          "status": "部分兑现",
+          "status": "待核实",
           "result_page": 9,
-          "result_quote": "通过“全员岗位价值评估，全员竞聘上岗，全员绩效管理，全员素质提升”四项改革，持续打造有狼性、有血性、有理性、有悟性的人才队伍。"
+          "result_quote": "通过“全员岗位价值评估，全员竞聘上岗，全员绩效管理，全员素质提升”四项改革，持续打造有狼性、有血性、有理性、有悟性的人才队伍。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 23,
@@ -833,9 +1413,13 @@
           "metric": "人才提升与一院三校平台",
           "target": "以管理团队党校、营销团队军校、技术团队技校为目标，全面启动一院三校平台建设，统筹提升老人、招引能人、培育新人",
           "actual": "启动“3333”战略性人才工程，打造三级人才梯队；未披露“一院三校”平台建设情况",
-          "status": "部分兑现",
+          "status": "待核实",
           "result_page": 9,
-          "result_quote": "启动“3333”战略性人才工程，打造三级人才梯队。"
+          "result_quote": "启动“3333”战略性人才工程，打造三级人才梯队。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 24,
@@ -846,7 +1430,11 @@
           "actual": "未披露文化改革实施及党建文化馆建设情况",
           "status": "待核实",
           "result_page": null,
-          "result_quote": null
+          "result_quote": null,
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 24,
@@ -857,7 +1445,11 @@
           "actual": "获批江苏省院士专家（企业）创新中心；全年申请发明专利16项、获授权发明专利5项、实用新型专利3项；研发投入4878.16万元，同比增长13.56%",
           "status": "方向性",
           "result_page": 9,
-          "result_quote": "获批江苏省院士专家（企业）创新中心；全年申请发明专利16 项、获授权发明专利5 项、实用新型专利3 项。"
+          "result_quote": "获批江苏省院士专家（企业）创新中心；全年申请发明专利16 项、获授权发明专利5 项、实用新型专利3 项。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 24,
@@ -868,7 +1460,11 @@
           "actual": "建设供应商关系管理平台，实现供应链互联互通协同发展；推动数字化与供应链、产品研发、品牌运营、渠道建设、营销服务等领域深度融合",
           "status": "方向性",
           "result_page": 9,
-          "result_quote": "建设供应商关系管理平台，实现供应链互联互通协同发展。"
+          "result_quote": "建设供应商关系管理平台，实现供应链互联互通协同发展。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 24,
@@ -879,7 +1475,11 @@
           "actual": "梳理制度体系，评审修订77项制度；强化供应链管理，优化准入机制，搭建质量溯源体系",
           "status": "方向性",
           "result_page": 9,
-          "result_quote": "加强制度建设，围绕“制度管人、流程管事、文化管心”要求，梳理制度体系，评审修订77 项制度。"
+          "result_quote": "加强制度建设，围绕“制度管人、流程管事、文化管心”要求，梳理制度体系，评审修订77 项制度。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 24,
@@ -890,7 +1490,11 @@
           "actual": "未披露资本赋能市场可行方案及实施情况",
           "status": "待核实",
           "result_page": null,
-          "result_quote": null
+          "result_quote": null,
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         }
       ],
       "target_shift": {
@@ -918,7 +1522,11 @@
           "actual": "继续坚持“聚焦阜阳市场，深耕安徽，环皖布局”的区域策略；安徽市场馥合香、底盘产品渠道布局基本完成，底盘产品覆盖保持在近20万+家网点，馥合香TOP烟酒店数量和质量持续突破24年底实现9000+网点；报告期末省内经销商385个、省外257个，报告期内省内增加170个、减少61个，省外增加109个、减少48个。",
           "status": "方向性",
           "result_page": 10,
-          "result_quote": "2、继续坚持“聚焦阜阳市场，深耕安徽，环皖布局”的区域策略。"
+          "result_quote": "2、继续坚持“聚焦阜阳市场，深耕安徽，环皖布局”的区域策略。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 25,
@@ -929,7 +1537,11 @@
           "actual": "年报披露馥合香TOP烟酒店24年底实现9000+网点、底盘产品覆盖保持在近20万+家网点，但未披露三场战役的完成情况或验收标准。",
           "status": "方向性",
           "result_page": 10,
-          "result_quote": "安徽市场馥合香、底盘产品渠道布局基本完成，底盘产品覆盖保持在近20 万+家网点，底盘核心店掌控力也得到进一步提升，馥合香TOP 烟酒店数量和质量持续突破24 年底实现9000+网点。"
+          "result_quote": "安徽市场馥合香、底盘产品渠道布局基本完成，底盘产品覆盖保持在近20 万+家网点，底盘核心店掌控力也得到进一步提升，馥合香TOP 烟酒店数量和质量持续突破24 年底实现9000+网点。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 25,
@@ -940,7 +1552,11 @@
           "actual": "电商销售普通白酒本期销售收入18,992,815.46元，上期10,833,322.93元，同比75.32%，毛利率51.18%；线上销售重点在产品推广。",
           "status": "方向性",
           "result_page": 21,
-          "result_quote": "电商销售\n普通白酒\n18,992,815.46\n10,833,322.93\n75.32\n51.18"
+          "result_quote": "电商销售\n普通白酒\n18,992,815.46\n10,833,322.93\n75.32\n51.18",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 25,
@@ -948,10 +1564,22 @@
           "id": "600199-2024-04",
           "metric": "产品结构优化与新品上市",
           "target": "开展市场调研，全面优化产品结构，对“8+5+2”主线产品中的12支已上市产品细节优化，推动3支新品上市推广。",
-          "actual": "完成馥合香16、馥合香30两支新品上市，馥合香系列产品全部完成；完成醉三秋1507两款产品上市；除了电商产品及文创产品外，已完成全部主线产品开发上市。",
-          "status": "部分兑现",
+          "actual": "年报披露馥合香两支新品和醉三秋两款产品上市，未明确哪些属于计划中的三支主线新品，也未逐项说明 12 支老品优化情况。",
+          "status": "待核实",
           "result_page": 10,
-          "result_quote": "完成馥合香16、馥合香30 两支新品上市，馥合香系列产品全部完成；完成醉三秋1507 两款产品上市；除了电商产品及文创产品外，已完成全部主线产品开发上市。"
+          "result_quote": "完成馥合香16、馥合香30 两支新品上市，馥合香系列产品全部完成；完成醉三秋1507 两款产品上市；除了电商产品及文创产品外，已完成全部主线产品开发上市。",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">=",
+            "actual_value": null,
+            "unit": "支",
+            "is_approx": false,
+            "is_expired": true,
+            "target_value": 3
+          }
         },
         {
           "plan_page": 25,
@@ -962,7 +1590,11 @@
           "actual": "聚焦金种子馥合香IP打造，与凤凰网联合举办第二季中国力量年度人物评选活动，成功举办第五届金种子馥合香开窖节暨建厂75周年群星演唱会，开展29场政商活动，品牌知名度和影响力进一步提升。",
           "status": "方向性",
           "result_page": 10,
-          "result_quote": "3、品牌推广声量持续提升。聚焦阜阳、合肥等重点市场，聚焦金种子馥合香IP 打造，与凤凰网联合举办第二季中国力量年度人物评选活动，成功举办第五届金种子馥合香开窖节暨建厂75周年群星演唱会，开展阜阳马拉松、2024 阜阳投资贸易洽谈会、首届RCEP 企业家合作会议、万人回厂游、万人品鉴等29 场政商活动，品牌知名度和影响力进一步提升。"
+          "result_quote": "3、品牌推广声量持续提升。聚焦阜阳、合肥等重点市场，聚焦金种子馥合香IP 打造，与凤凰网联合举办第二季中国力量年度人物评选活动，成功举办第五届金种子馥合香开窖节暨建厂75周年群星演唱会，开展阜阳马拉松、2024 阜阳投资贸易洽谈会、首届RCEP 企业家合作会议、万人回厂游、万人品鉴等29 场政商活动，品牌知名度和影响力进一步提升。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 25,
@@ -973,7 +1605,11 @@
           "actual": "年报未披露头号种子品牌推广的对应实绩。",
           "status": "待核实",
           "result_page": null,
-          "result_quote": null
+          "result_quote": null,
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 25,
@@ -982,9 +1618,13 @@
           "metric": "质量管理与基酒产能",
           "target": "建立“从一粒粮到一瓶好酒”的全流程质量管理体系，完善产学研技术创新体系，加快推进优质基酒技术改造及配套工程项目，不断提升基酒产能和质量。",
           "actual": "设置金种子馥合香白酒技术研究院，与江南大学签约开展产学研合作；万吨陶坛老酒库项目建成投产，2千吨馥合香生产线项目设备正在进场；现有设计产能40,000.00千升，实际产能16,283.42千升。",
-          "status": "方向性",
+          "status": "待核实",
           "result_page": 10,
-          "result_quote": "万吨陶坛老酒库项目建成投产，2 千吨馥合香生产线项目设备正在进场。"
+          "result_quote": "万吨陶坛老酒库项目建成投产，2 千吨馥合香生产线项目设备正在进场。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 25,
@@ -995,7 +1635,11 @@
           "actual": "全面优化人力资源管理机制，完善全员绩效考核；建立部门总监挂点市场销售、职能部门全员服务销售一线的联动机制；推出“超级酿酒师”“超级品酒师”等七大培训项目；开展组织能力诊断提升行动。",
           "status": "方向性",
           "result_page": 10,
-          "result_quote": "全面优化人力资源管理机制，完善全员绩效考核，确保科学、公正、精准。"
+          "result_quote": "全面优化人力资源管理机制，完善全员绩效考核，确保科学、公正、精准。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 26,
@@ -1006,7 +1650,11 @@
           "actual": "年报披露修订定岗定编标准、科学配置人力资源，推出七大培训项目，但未披露经理层任期制和契约化管理、公开竞聘常态化机制及员工职级评定标准和双通道晋升体系的落实情况。",
           "status": "待核实",
           "result_page": null,
-          "result_quote": null
+          "result_quote": null,
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 26,
@@ -1017,7 +1665,11 @@
           "actual": "生产成本较上年同期比下降约0.36元/瓶，全年降本节约3000万元；成品酒订单保供率约99.81%；污水治理全年节省费用约218万元；充分利用华润在“战略规划、组织建设、市场化理念、专业化管理经验”等诸多方面优势，实施精益生产、精优采购和精益销售。",
           "status": "方向性",
           "result_page": 10,
-          "result_quote": "1、精益生产挖潜增效。扎实推进黄带项目、啤白双赋能、微小改善、5S 管理，生产成本较上年同期比下降约0.36 元/瓶，全年降本节约3000 万元。"
+          "result_quote": "1、精益生产挖潜增效。扎实推进黄带项目、啤白双赋能、微小改善、5S 管理，生产成本较上年同期比下降约0.36 元/瓶，全年降本节约3000 万元。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 26,
@@ -1028,7 +1680,11 @@
           "actual": "报告期内公司严格按照《公司法》、《证券法》、《上市公司治理准则》、《公司章程》及中国证监会和上海证券交易所的有关规章的规定运作，不断完善公司内部控制制度。",
           "status": "方向性",
           "result_page": 26,
-          "result_quote": "报告期内，公司严格按照《公司法》、《证券法》、《上市公司治理准则》、《公司章程》及中国证监会和上海证券交易所的有关规章的规定运作，不断完善公司内部控制制度，股东大会、董事会、监事会和经理层形成科学、规范的决策机制。"
+          "result_quote": "报告期内，公司严格按照《公司法》、《证券法》、《上市公司治理准则》、《公司章程》及中国证监会和上海证券交易所的有关规章的规定运作，不断完善公司内部控制制度，股东大会、董事会、监事会和经理层形成科学、规范的决策机制。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 26,
@@ -1039,7 +1695,11 @@
           "actual": "营销数字化改造基本完成，营销费用管理线上化、馥合香五码关联全面使用；公司已完成ERP系统升级、移动协同管理平台建设、营销数字化系统建设等数字化改造。",
           "status": "方向性",
           "result_page": 10,
-          "result_quote": "5、营销管理持续加强。销售队伍结构优化，核心岗位培训系统开展；营销数字化改造基本完成，营销费用管理线上化、馥合香五码关联全面使用；价格管控、库存管理、窜货治理、打假维权等管理机制及管理工具有效使用，整体营销管控能力得到提升。"
+          "result_quote": "5、营销管理持续加强。销售队伍结构优化，核心岗位培训系统开展；营销数字化改造基本完成，营销费用管理线上化、馥合香五码关联全面使用；价格管控、库存管理、窜货治理、打假维权等管理机制及管理工具有效使用，整体营销管控能力得到提升。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         }
       ],
       "target_shift": {
@@ -1067,7 +1727,11 @@
           "actual": "年报披露公司自主研发了高通量材料集成计算、智能化电芯设计、智能化工艺设计等高效研发平台，并形成正向良性循环；但未披露数字化、智能化在各运营环节的量化进展或验收标准。",
           "status": "方向性",
           "result_page": 16,
-          "result_quote": "公司将安全、质量、成本贯穿全流程管理，自主研发了高通量材料集成计算、智能化电芯设计、智能化工艺设计等高效研发平台，并基于海量、多场景的客户及终端用户需求反哺研发设计，针对性地提升产品性能，优化产品方案，形成正向良性循环，打造全方位的研发优势。"
+          "result_quote": "公司将安全、质量、成本贯穿全流程管理，自主研发了高通量材料集成计算、智能化电芯设计、智能化工艺设计等高效研发平台，并基于海量、多场景的客户及终端用户需求反哺研发设计，针对性地提升产品性能，优化产品方案，形成正向良性循环，打造全方位的研发优势。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 39,
@@ -1078,7 +1742,11 @@
           "actual": "年报披露德国工厂产能逐渐提升，并积极推进匈牙利工厂、与Stellantis合资的西班牙工厂以及印尼电池产业链项目的建设或筹建；境外收入110,335,509千元，占本期营业收入30.48%。未披露海外供应链、海外资源及回收布局、国际化人才的量化进展。",
           "status": "方向性",
           "result_page": 18,
-          "result_quote": "此外，公司积极推进匈牙利工厂、与Stellantis 合资的西班牙工厂以及印尼电池产业链项目的建设或筹建。"
+          "result_quote": "此外，公司积极推进匈牙利工厂、与Stellantis 合资的西班牙工厂以及印尼电池产业链项目的建设或筹建。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 39,
@@ -1089,7 +1757,11 @@
           "actual": "截至报告期末，公司核心运营零碳电力比例提升至74.51%，已拥有9座“零碳工厂”，单位产品温室气体排放强度下降20.97%；并在多地开展零碳试点示范。原计划未设定具体数值目标。",
           "status": "方向性",
           "result_page": 17,
-          "result_quote": "截至报告期末，公司核心运营零碳电力比例提升至74.51%，已拥有9 座“零碳工厂”，单位产品温室气体排放强度下降20.97%。"
+          "result_quote": "截至报告期末，公司核心运营零碳电力比例提升至74.51%，已拥有9 座“零碳工厂”，单位产品温室气体排放强度下降20.97%。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 39,
@@ -1098,9 +1770,13 @@
           "metric": "绿色极限制造",
           "target": "将电芯单体安全失效率从ppm级别降到ppb级别，保障电池产品全生命周期可靠性，大幅提高生产效率，打造TWh级别超大规模高质量交付能力。",
           "actual": "年报披露公司已推出超级拉线并推广至各生产基地，实现了电芯单体失效率达行业内领先的DPPB级；电池系统产能676GWh、产量516GWh、产能利用率76.33%。原计划未设定具体数值目标。",
-          "status": "方向性",
+          "status": "待核实",
           "result_page": 38,
-          "result_quote": "通过持续不断的研发投入和经验积累，公司已推出超级拉线并推广至各生产基地，实现了电芯单体失效率达行业内领先的DPPB 级。"
+          "result_quote": "通过持续不断的研发投入和经验积累，公司已推出超级拉线并推广至各生产基地，实现了电芯单体失效率达行业内领先的DPPB 级。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 39,
@@ -1111,7 +1787,11 @@
           "actual": "年报披露公司与山东东营市、江苏南京市、天津市、澳门特别行政区、横琴粤澳深度合作区等城市或地区签署战略合作协议，并在海南、盐城、鄂尔多斯、宁德等地开展零碳试点示范。原计划为定性表态，无量化验收标准。",
           "status": "方向性",
           "result_page": 18,
-          "result_quote": "报告期内，公司与山东东营市、江苏南京市、天津市、澳门特别行政区、横琴粤澳深度合作区等城市或地区签署战略合作协议，同时在海南、盐城、鄂尔多斯、宁德等地开展零碳试点示范，推动公司绿电直供、源网荷储微电网以及构网型储能等相关创新和示范项目落地。"
+          "result_quote": "报告期内，公司与山东东营市、江苏南京市、天津市、澳门特别行政区、横琴粤澳深度合作区等城市或地区签署战略合作协议，同时在海南、盐城、鄂尔多斯、宁德等地开展零碳试点示范，推动公司绿电直供、源网荷储微电网以及构网型储能等相关创新和示范项目落地。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 40,
@@ -1122,7 +1802,11 @@
           "actual": "年报披露境外收入110,335,509千元，占本期营业收入30.48%，同比下降15.77%；销售费用3,562,797千元，同比增长17.09%。原计划未设定量化目标。",
           "status": "方向性",
           "result_page": 19,
-          "result_quote": "公司境外收入110,335,509 千元，占本期营业收入30.48%。"
+          "result_quote": "公司境外收入110,335,509 千元，占本期营业收入30.48%。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 40,
@@ -1133,7 +1817,11 @@
           "actual": "年报披露研发投入18,606,756千元，占营业收入5.14%；推出神行Plus、麒麟高功率、骁遥增混、天行系列、天恒储能系统等产品；动力电池系统毛利率23.94%，同比提升5.81个百分点。原计划未设定量化目标。",
           "status": "方向性",
           "result_page": 25,
-          "result_quote": "研发投入金额（千元） 18,606,756 18,356,108 15,510,453 研发投入占营业收入比例 5.14% 4.58% 4.72%"
+          "result_quote": "研发投入金额（千元） 18,606,756 18,356,108 15,510,453 研发投入占营业收入比例 5.14% 4.58% 4.72%",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 40,
@@ -1144,7 +1832,11 @@
           "actual": "年报披露公司通过严格的评估和考核程序遴选合格供应商，并通过技术授权、长期协议、合资合作等方式与供应商紧密合作，以保证原料、设备的技术先进性、产品可靠性以及成本竞争力；未披露原材料供应保障或采购成本优化的量化结果。",
           "status": "方向性",
           "result_page": 15,
-          "result_quote": "采购方面，公司通过严格的评估和考核程序遴选合格供应商，并通过技术授权、长期协议、合资合作等方式与供应商紧密合作，以保证原料、设备的技术先进性、产品可靠性以及成本竞争力。"
+          "result_quote": "采购方面，公司通过严格的评估和考核程序遴选合格供应商，并通过技术授权、长期协议、合资合作等方式与供应商紧密合作，以保证原料、设备的技术先进性、产品可靠性以及成本竞争力。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 41,
@@ -1155,7 +1847,11 @@
           "actual": "年报披露公司通过自建、参股、合资等多种方式参与锂、镍、钴、磷等电池矿产资源及相关产品的投资、建设及运营；已建立覆盖全球的回收基地，具备27万吨废旧电池年处理能力。原计划未设定量化目标。",
           "status": "方向性",
           "result_page": 15,
-          "result_quote": "此外，为进一步保障电池生产所需的上游关键资源及材料供应，公司通过自建、参股、合资等多种方式参与锂、镍、钴、磷等电池矿产资源及相关产品的投资、建设及运营。"
+          "result_quote": "此外，为进一步保障电池生产所需的上游关键资源及材料供应，公司通过自建、参股、合资等多种方式参与锂、镍、钴、磷等电池矿产资源及相关产品的投资、建设及运营。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         }
       ],
       "target_shift": {
@@ -1183,7 +1879,11 @@
           "actual": "报告期内研发费用28,261.67万元，同比增长12.73%，占营业收入比重14.03%；研发人员553人，占公司总人数36.26%；截至2024年12月31日共拥有363项境内外专利；在TOPCon、IBC、HJT、钙钛矿等工艺上均有全新激光技术覆盖。",
           "status": "方向性",
           "result_page": 18,
-          "result_quote": "报告期内，公司持续加大研发创新投入，研发人员增加到553 人，占公司总人数的36.26%；研发费用28,261.67 万元，比上年同期增长12.73%，占营业收入比重14.03%。"
+          "result_quote": "报告期内，公司持续加大研发创新投入，研发人员增加到553 人，占公司总人数的36.26%；研发费用28,261.67 万元，比上年同期增长12.73%，占营业收入比重14.03%。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 31,
@@ -1194,7 +1894,11 @@
           "actual": "公司在武汉、无锡、以色列亚夫内、新加坡设有研发中心，构建国际化研发人才团队；研发人员553人，同比增长5.33%，其中硕士143人、博士及以上12人；研发费用28,261.67万元，同比增长12.73%。",
           "status": "方向性",
           "result_page": 17,
-          "result_quote": "公司聚集国家众多行业优秀人才，在武汉、无锡、以色列亚夫内、新加坡设有研发中心，构建了一支专业度高、创新能力强的国际化研发人才团队，公司始终将技术创新作为公司发展的核心驱动力，多年来均保持较高比例的研发投入，构建起全方位、多层次的技术储备体系，形成了深厚的技术积淀和研发实力。"
+          "result_quote": "公司聚集国家众多行业优秀人才，在武汉、无锡、以色列亚夫内、新加坡设有研发中心，构建了一支专业度高、创新能力强的国际化研发人才团队，公司始终将技术创新作为公司发展的核心驱动力，多年来均保持较高比例的研发投入，构建起全方位、多层次的技术储备体系，形成了深厚的技术积淀和研发实力。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 32,
@@ -1205,7 +1909,11 @@
           "actual": "研发人员数量553人，较2023年525人增长5.33%，研发人员占比36.26%；其中硕士143人（同比增长22.22%）、博士及以上12人（与上年持平）。",
           "status": "方向性",
           "result_page": 25,
-          "result_quote": "研发人员数量（人） 553 525 5.33% 研发人员数量占比 36.26% 30.52% 5.74% 研发人员学历 本科 309 312 -0.96% 硕士 143 117 22.22% 本科以下 89 84 5.95% 博士及以上 12 12 0.00% 合计 553 525 5.33%"
+          "result_quote": "研发人员数量（人） 553 525 5.33% 研发人员数量占比 36.26% 30.52% 5.74% 研发人员学历 本科 309 312 -0.96% 硕士 143 117 22.22% 本科以下 89 84 5.95% 博士及以上 12 12 0.00% 合计 553 525 5.33%",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 32,
@@ -1216,7 +1924,11 @@
           "actual": "报告期末在职员工合计1,525人，低于上年末的1,720人（2023年报物理第50页）。",
           "status": "未达标",
           "result_page": 54,
-          "result_quote": "报告期末在职员工的数量合计（人） 1,525"
+          "result_quote": "报告期末在职员工的数量合计（人） 1,525",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 32,
@@ -1227,7 +1939,11 @@
           "actual": "2024年营业收入201,435.15万元，同比增长25.20%，其中光伏行业收入2,013,618,392.02元（占99.96%，同比增长25.76%）；消费电子行业收入733,106.20元，同比下降90.56%；TGV设备已完成面板级玻璃基板通孔设备出货；中国大陆以外地区收入191,311,881.11元，同比增长25.17%。",
           "status": "方向性",
           "result_page": 18,
-          "result_quote": "报告期公司实现营业收入201,435.15 万元，比上年同期增长25.20%，归属于上市公司股东的净利润52,761.13 万元，比上年同期增长14.40%。"
+          "result_quote": "报告期公司实现营业收入201,435.15 万元，比上年同期增长25.20%，归属于上市公司股东的净利润52,761.13 万元，比上年同期增长14.40%。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 32,
@@ -1236,9 +1952,13 @@
           "metric": "市场开发与营销计划",
           "target": "公司将进一步加强销售团队建设，提升市场营销水平。",
           "actual": "现有证据不足以核对市场开发与营销计划的完成情况。",
-          "status": "待核实",
+          "status": "方向性",
           "result_page": null,
-          "result_quote": null
+          "result_quote": null,
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 32,
@@ -1249,7 +1969,11 @@
           "actual": "年报披露公司建立了一支技术过硬、服务到位的专业售后服务队伍，在部分区域配备了专门的技术支持人员；未披露销售管理和激励制度完善情况。",
           "status": "方向性",
           "result_page": 16,
-          "result_quote": "公司建立了一支技术过硬、服务到位的专业售后服务队伍，在部分区域配备了专门的技术支持人员，及时了解并满足客户的需求。"
+          "result_quote": "公司建立了一支技术过硬、服务到位的专业售后服务队伍，在部分区域配备了专门的技术支持人员，及时了解并满足客户的需求。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 32,
@@ -1260,7 +1984,11 @@
           "actual": "年报未披露成立项目组及研发、市场、采购部门内部沟通合作的具体情况；仅披露公司形成了能够对客户需求专业、快速响应的解决方案知识库，以及自动化设备的设计能力。",
           "status": "待核实",
           "result_page": null,
-          "result_quote": null
+          "result_quote": null,
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         }
       ],
       "target_shift": {
@@ -1288,7 +2016,11 @@
           "actual": "光伏发电量同比增长10.84%（物理第20页），光伏发电毛利同比增加749.20万元。",
           "status": "达标",
           "result_page": 9,
-          "result_quote": "本年公司实现光伏发电收入62,248.91 万元，占主营业务收入90.93%，较上年同期59,594.96 万元增加2,653.95 万元；光伏发电毛利达39,879.55 万元，同比增加749.20 万元。"
+          "result_quote": "本年公司实现光伏发电收入62,248.91 万元，占主营业务收入90.93%，较上年同期59,594.96 万元增加2,653.95 万元；光伏发电毛利达39,879.55 万元，同比增加749.20 万元。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 31,
@@ -1299,7 +2031,11 @@
           "actual": "报告期末省外自持电站累计装机190MW，占总装机比重20.86%，较上年末省外累计装机134MW、占比16.21%提升。",
           "status": "达标",
           "result_page": 31,
-          "result_quote": "报告期末，省外自持电站累计装机已达190MW，占总装机比重为20.86%，形成以江苏、广东为开拓重点，辐射江西、安徽、天津、湖北、上海等潜力市场的全国化布局。"
+          "result_quote": "报告期末，省外自持电站累计装机已达190MW，占总装机比重为20.86%，形成以江苏、广东为开拓重点，辐射江西、安徽、天津、湖北、上海等潜力市场的全国化布局。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 31,
@@ -1310,7 +2046,11 @@
           "actual": "2024年工商业储能业务（投资运营、EPC服务）收入331.69万元，较上年增加281.58万元，收入开始明显增加；原计划未界定“一定规模”的量化标准。",
           "status": "方向性",
           "result_page": 32,
-          "result_quote": "本年工商业储能业务（投资运营、EPC 服务）收入331.69 万元，较上年增加281.58 万元，收入开始明显增加。"
+          "result_quote": "本年工商业储能业务（投资运营、EPC 服务）收入331.69 万元，较上年增加281.58 万元，收入开始明显增加。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 32,
@@ -1321,7 +2061,11 @@
           "actual": "三大产品线已完成核心功率段的技术、功能、外观升级迭代和产品定型，已通过美国FCC、欧盟CE、澳洲SAA等关键市场认证，具备规模化销售条件；但年报未披露并离网储能逆变器是否实现批量生产及全功率段覆盖的具体进展。",
           "status": "待核实",
           "result_page": 32,
-          "result_quote": "目前三大产品线已完成核心功率段的技术、功能、外观升级迭代和产品定型，已通过美国FCC、欧盟CE、澳洲SAA 等关键市场认证，具备规模化销售条件。"
+          "result_quote": "目前三大产品线已完成核心功率段的技术、功能、外观升级迭代和产品定型，已通过美国FCC、欧盟CE、澳洲SAA 等关键市场认证，具备规模化销售条件。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 32,
@@ -1330,9 +2074,13 @@
           "metric": "户用储能产品销售",
           "target": "在持续优化、打磨产品的基础上，大力完善供应链，加快搭建销售渠道，力争2024年取得一定销售成绩。",
           "actual": "2024年完成海外渠道首单突破，实现171.60万元的产品销售收入；原计划未界定“一定销售成绩”的量化标准。",
-          "status": "方向性",
+          "status": "待核实",
           "result_page": 32,
-          "result_quote": "2024 年，公司完成海外渠道首单突破，实现171.60 万元的产品销售收入。"
+          "result_quote": "2024 年，公司完成海外渠道首单突破，实现171.60 万元的产品销售收入。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         }
       ],
       "target_shift": {
@@ -1353,36 +2101,92 @@
       "items": [
         {
           "plan_page": 42,
-          "plan_quote": "未来三年，公司预计单晶硅片年产能将达到200GW，其中“泰睿”硅片产能占比超80%；",
+          "plan_quote": "未来三年，公司预计单晶硅片年产能将达到200GW，其中“泰睿”硅片产能占比超80%；BC\n电池年产能将达到100GW；单晶组件年产能将达到150GW。",
           "id": "601012-2024-01",
           "metric": "单晶硅片产能",
           "target": "未来三年，公司预计单晶硅片年产能将达到200GW，其中“泰睿”硅片产能占比超80%",
-          "actual": "该项产能规划覆盖未来三年，2024年末尚未到验收期。",
+          "actual": "硅片年产能与其中的泰睿占比均为未来三年目标，2026 年末到期。",
           "status": "未到期",
           "result_page": null,
-          "result_quote": null
+          "result_quote": null,
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "group",
+            "is_expired": false,
+            "parts": [
+              {
+                "label": "硅片",
+                "kind": "scale",
+                "operator": ">=",
+                "actual_value": null,
+                "unit": "GW",
+                "is_approx": false,
+                "is_expired": false,
+                "target_value": 200
+              },
+              {
+                "label": "泰睿",
+                "kind": "growth",
+                "operator": ">",
+                "actual_value": null,
+                "unit": "%",
+                "is_approx": false,
+                "is_expired": false,
+                "target_value": 80
+              }
+            ]
+          },
+          "due_year": 2026
         },
         {
           "plan_page": 42,
-          "plan_quote": "BC电池年产能将达到100GW；",
+          "plan_quote": "未来三年，公司预计单晶硅片年产能将达到200GW，其中“泰睿”硅片产能占比超80%；BC\n电池年产能将达到100GW；单晶组件年产能将达到150GW。",
           "id": "601012-2024-02",
           "metric": "BC电池产能",
           "target": "未来三年BC电池年产能达到100GW",
           "actual": "该项产能规划覆盖未来三年，2024年末尚未到验收期。",
           "status": "未到期",
           "result_page": null,
-          "result_quote": null
+          "result_quote": null,
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">=",
+            "actual_value": null,
+            "unit": "GW",
+            "is_approx": false,
+            "is_expired": false,
+            "target_value": 100
+          },
+          "due_year": 2026
         },
         {
           "plan_page": 42,
-          "plan_quote": "单晶组件年产能将达到150GW。",
+          "plan_quote": "未来三年，公司预计单晶硅片年产能将达到200GW，其中“泰睿”硅片产能占比超80%；BC\n电池年产能将达到100GW；单晶组件年产能将达到150GW。",
           "id": "601012-2024-03",
           "metric": "单晶组件产能",
           "target": "未来三年单晶组件年产能达到150GW",
           "actual": "该项产能规划覆盖未来三年，2024年末尚未到验收期。",
           "status": "未到期",
           "result_page": null,
-          "result_quote": null
+          "result_quote": null,
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">=",
+            "actual_value": null,
+            "unit": "GW",
+            "is_approx": false,
+            "is_expired": false,
+            "target_value": 150
+          },
+          "due_year": 2026
         },
         {
           "plan_page": 42,
@@ -1391,9 +2195,21 @@
           "metric": "2024年硅片出货量",
           "target": "2024年力争实现硅片出货量目标135GW左右",
           "actual": "2024年实现硅片出货量108.46GW（对外销售46.55GW），低于135GW左右的目标。",
-          "status": "部分兑现",
+          "status": "未达标",
           "result_page": 19,
-          "result_quote": "实现硅片出货量108.46GW（对外销售46.55GW），电池组件出货量82.32GW，革新性产品泰睿硅片、HPBC 2.0 组件产品上市以来高效价值广受认可。"
+          "result_quote": "实现硅片出货量108.46GW（对外销售46.55GW），电池组件出货量82.32GW，革新性产品泰睿硅片、HPBC 2.0 组件产品上市以来高效价值广受认可。",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "scale",
+            "operator": ">=",
+            "actual_value": 108.46,
+            "unit": "GW",
+            "is_approx": true,
+            "is_expired": true,
+            "target_value": 135
+          }
         },
         {
           "plan_page": 42,
@@ -1402,9 +2218,22 @@
           "metric": "2024年电池加组件出货量",
           "target": "2024年力争实现电池加组件出货量目标90-100GW",
           "actual": "2024年电池组件出货量82.32GW，低于90-100GW的目标。",
-          "status": "部分兑现",
+          "status": "未达标",
           "result_page": 19,
-          "result_quote": "实现硅片出货量108.46GW（对外销售46.55GW），电池组件出货量82.32GW，革新性产品泰睿硅片、HPBC 2.0 组件产品上市以来高效价值广受认可。"
+          "result_quote": "实现硅片出货量108.46GW（对外销售46.55GW），电池组件出货量82.32GW，革新性产品泰睿硅片、HPBC 2.0 组件产品上市以来高效价值广受认可。",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "range",
+            "operator": ">=",
+            "actual_value": 82.32,
+            "unit": "GW",
+            "is_approx": false,
+            "is_expired": true,
+            "target_min": 90,
+            "target_max": 100
+          }
         },
         {
           "plan_page": 41,
@@ -1415,7 +2244,11 @@
           "actual": "报告期内实现BC产品出货量超17GW，HPBC 2.0电池技术成功量产，HPBC 1.0产线正在全部升级为N型HPBC 2.0技术；集中资源开展HPBC 2.0电池、组件产能改造升级并推进西咸新区、铜川、渭北HPBC 2.0电池新建项目。",
           "status": "方向性",
           "result_page": 19,
-          "result_quote": "报告期内，公司实现BC 产品出货量超17GW。"
+          "result_quote": "报告期内，公司实现BC 产品出货量超17GW。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 41,
@@ -1426,7 +2259,11 @@
           "actual": "报告期内深入推动先进数智技术导入和“灯塔工厂”标杆裂变，嘉兴基地成为全球唯一的光伏“灯塔工厂”，以30余项数字化用例成为“数字化制造”和“工业4.0”的典范，并不断复制到公司各基地制造体系升级。",
           "status": "方向性",
           "result_page": 21,
-          "result_quote": "深入推动先进数智技术导入和“灯塔工厂”标杆裂变，赋能产品自动化、柔性化、智能化生产，推动核心业务流程变革，持续深挖精益制造降本空间，硅片、组件产品成本持续处于行业领先水平，组织效能提升显著。"
+          "result_quote": "深入推动先进数智技术导入和“灯塔工厂”标杆裂变，赋能产品自动化、柔性化、智能化生产，推动核心业务流程变革，持续深挖精益制造降本空间，硅片、组件产品成本持续处于行业领先水平，组织效能提升显著。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 41,
@@ -1437,7 +2274,11 @@
           "actual": "报告期内组件业务渠道下沉与价值推广取得重要成果，中国、欧洲集中式市场占有率居首，中东非地区组件销量大幅增长76%，巴基斯坦销量同比激增136%；但原计划未界定可客观核对的数值或验收标准。",
           "status": "方向性",
           "result_page": 19,
-          "result_quote": "组件业务渠道下沉与价值推广取得重要成果，中国、欧洲集中式市场占有率居首；美国合资组件工厂满产满销，带动美国高价值市场出货强势增长；新兴市场塑造品牌、渠道优势卓有成效，中东非地区组件销量大幅增长76%，亚太新兴重点市场巴基斯坦销量同比激增136%。"
+          "result_quote": "组件业务渠道下沉与价值推广取得重要成果，中国、欧洲集中式市场占有率居首；美国合资组件工厂满产满销，带动美国高价值市场出货强势增长；新兴市场塑造品牌、渠道优势卓有成效，中东非地区组件销量大幅增长76%，亚太新兴重点市场巴基斯坦销量同比激增136%。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 41,
@@ -1448,7 +2289,11 @@
           "actual": "报告期内优化调整海外布局，重点推动美国5GW组件项目全面投产，美国合资组件工厂满产满销；但原计划未界定可客观核对的数值或验收标准。",
           "status": "方向性",
           "result_page": 35,
-          "result_quote": "优化调整海外布局，重点推动美国5GW 组件项目全面投产，不断提升供应链抗风险能力。"
+          "result_quote": "优化调整海外布局，重点推动美国5GW 组件项目全面投产，不断提升供应链抗风险能力。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         }
       ],
       "target_shift": {
@@ -1476,7 +2321,11 @@
           "actual": "公司持续稳固并深化OEM业务，通过垂直整合策略构建了从零组件、模组到系统集成的全产业链生态；同时大力拓展ODM业务版图，产品涵盖智能AR/VR眼镜、智能声学类产品、智能办公设备、智能家居产品及户外智能设备等多个品类。",
           "status": "方向性",
           "result_page": 15,
-          "result_quote": "在消费电子领域，一方面，公司持续稳固并深化OEM 业务，通过垂直整合策略，构建了从零组件、模组到系统集成的全产业链生态。"
+          "result_quote": "在消费电子领域，一方面，公司持续稳固并深化OEM 业务，通过垂直整合策略，构建了从零组件、模组到系统集成的全产业链生态。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 39,
@@ -1487,7 +2336,11 @@
           "actual": "公司前瞻性布局数据中心零组件，打造面向AI整机柜的核心零组件整体解决方案，涵盖铜缆高速互连、光高速互联、热管理及电源管理四大模块；报告期内推出224G KOOLIO CPC、Intrepid Cable Cartridge、1.6T OSFP DR8光模块、800G OSFP光模块、1.6T OSFP ACC有源铜缆等创新产品，并布局4G/5G基站等通信射频类产品。",
           "status": "方向性",
           "result_page": 15,
-          "result_quote": "该方案涵盖铜缆高速互连、光高速互联、热管理及电源管理四大模块，核心产品囊括Cable Cartridge 高速背板互连系统、Koolio 共封装铜互连架构、1.6T OSFP DAC 和AOC、冷板液冷系统、120kW 液液交换CDU、27.5kW Power Shelf 等。"
+          "result_quote": "该方案涵盖铜缆高速互连、光高速互联、热管理及电源管理四大模块，核心产品囊括Cable Cartridge 高速背板互连系统、Koolio 共封装铜互连架构、1.6T OSFP DAC 和AOC、冷板液冷系统、120kW 液液交换CDU、27.5kW Power Shelf 等。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 39,
@@ -1498,7 +2351,11 @@
           "actual": "公司成为海内外头部通信运营商、AI智算中心客户的核心合作伙伴，并为其提供定制化解决方案；800G OSFP光模块通过头部AI智算中心客户测试验证并实现多家国际头部客户量产交付。",
           "status": "方向性",
           "result_page": 15,
-          "result_quote": "凭借在多项关键技术的突破性成果，公司成为海内外头部通信运营商、AI 智算中心客户的核心合作伙伴，并为其提供定制化解决方案以精准匹配不同场景下的复杂需求，市场竞争力得到进一步的提升。"
+          "result_quote": "凭借在多项关键技术的突破性成果，公司成为海内外头部通信运营商、AI 智算中心客户的核心合作伙伴，并为其提供定制化解决方案以精准匹配不同场景下的复杂需求，市场竞争力得到进一步的提升。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 39,
@@ -1507,9 +2364,13 @@
           "metric": "汽车业务客户覆盖与Tier1竞争力",
           "target": "持续夯实既有能力基础，提升优势产品在海内外多元客户的覆盖率，借助平台化优势和出海口资源提升Tier 1产品竞争力，为未来三个五年实现成为全球汽车零部件Tier1领导厂商的中长期目标奠定基础。",
           "actual": "公司汽车业务客户矩阵已成功覆盖国内外多家头部车企；2024年9月正式启动对德国百年汽车线束厂商Leoni集团的收购行动，有望在产品开发、市场拓展、客户准入、产能布局、物料采购等方面实现深度资源互通与战略协同。",
-          "status": "方向性",
+          "status": "未到期",
           "result_page": 16,
-          "result_quote": "当前，公司汽车业务布局广泛，具体包含汽车线束、汽车连接器、汽车智能座舱、智能辅助驾驶、智能底盘、动力总成等电子电器产品，目前客户矩阵已成功覆盖国内外多家头部车企。"
+          "result_quote": "当前，公司汽车业务布局广泛，具体包含汽车线束、汽车连接器、汽车智能座舱、智能辅助驾驶、智能底盘、动力总成等电子电器产品，目前客户矩阵已成功覆盖国内外多家头部车企。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 39,
@@ -1518,9 +2379,13 @@
           "metric": "资金与资本支出管理",
           "target": "通过专案管控方式严格控制资本支出，定期分析检讨资本支出投资回报情况；持续深度优化应收账款和库存管理，最大程度提高资金使用效率。",
           "actual": "2024年投资活动现金流出小计96,913,229,574.80元，同比增长158.89%；投资活动产生的现金流量净额-35,656,071,949.11元，同比减少82.29%。年报未披露专案管控资本支出及应收账款、库存管理优化的具体执行数据。",
-          "status": "待核实",
+          "status": "方向性",
           "result_page": 38,
-          "result_quote": "投资活动现金流出小计 96,913,229,574.80 37,434,186,876.09 158.89%"
+          "result_quote": "投资活动现金流出小计 96,913,229,574.80 37,434,186,876.09 158.89%",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 39,
@@ -1531,7 +2396,11 @@
           "actual": "2024年财务费用为-503,176,648.23元，同比变动-204.21%，主要系利息支出增加及汇率收益增加；年报未披露外币净资产比例及外汇衍生品交易的具体规模数据。",
           "status": "待核实",
           "result_page": 19,
-          "result_quote": "财务费用 -503,176,648.23 482,869,327.02 -204.21% 利息支出增加及汇率收益增加"
+          "result_quote": "财务费用 -503,176,648.23 482,869,327.02 -204.21% 利息支出增加及汇率收益增加",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 40,
@@ -1542,7 +2411,11 @@
           "actual": "2024年前五名客户合计销售金额占年度销售总额比例78.50%，其中客户1占比70.74%；公司通过内生外延在声、光、电、热、磁、射频、结构件等底层技术领域建立能力拼图，并搭建面向多场景应用的通用技术平台。",
           "status": "方向性",
           "result_page": 19,
-          "result_quote": "前五名客户合计销售金额占年度销售总额比例 78.50%"
+          "result_quote": "前五名客户合计销售金额占年度销售总额比例 78.50%",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         }
       ],
       "target_shift": {
@@ -1570,7 +2443,20 @@
           "actual": "合并利润表列示营业总收入62.78亿元，同比增长23.67%，处于目标区间内。",
           "status": "达标",
           "result_page": 107,
-          "result_quote": "一、营业总收入 6,277,688,431.84 5,076,246,217.02"
+          "result_quote": "合并利润表\n单位：元\n项目\n2024 年度\n2023 年度\n一、营业总收入\n6,277,688,431.84\n5,076,246,217.02",
+          "target_type": "数值",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": {
+            "kind": "range",
+            "operator": ">=",
+            "actual_value": 23.67,
+            "unit": "%",
+            "is_approx": false,
+            "is_expired": true,
+            "target_min": 10,
+            "target_max": 30
+          }
         },
         {
           "plan_page": 30,
@@ -1581,7 +2467,11 @@
           "actual": "报告期内公司围绕消费电子、车载光学、AR/VR三大赛道布局，各业务板块均有进展",
           "status": "方向性",
           "result_page": 20,
-          "result_quote": "公司坚定不移地聚焦消费电子、车载光学、AR/VR 三大赛道布局产业版图，积累了丰富且优质的客户群体，并与产业链上的龙头企业建立了紧密的合作关系。"
+          "result_quote": "公司坚定不移地聚焦消费电子、车载光学、AR/VR 三大赛道布局产业版图，积累了丰富且优质的客户群体，并与产业链上的龙头企业建立了紧密的合作关系。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 30,
@@ -1592,7 +2482,11 @@
           "actual": "涂布滤光片产品成功导入新技术，持续扩大市场份额；微棱镜模块项目顺利实现迭代项目量产，产品份额提升显著；光学元器件营业收入同比增长17.92%，毛利率36.31%",
           "status": "方向性",
           "result_page": 19,
-          "result_quote": "公司加快产品开发和新品推广，涂布滤光片产品成功导入新技术，持续扩大市场份额。"
+          "result_quote": "公司加快产品开发和新品推广，涂布滤光片产品成功导入新技术，持续扩大市场份额。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 30,
@@ -1603,7 +2497,11 @@
           "actual": "HUD出货量逼近30万台，市场份额稳步增长，成功斩获国内外十余个重点项目定点；通过技术革新、降本增效等举措有效实施成本管控",
           "status": "方向性",
           "result_page": 19,
-          "result_quote": "报告期内，HUD 出货量逼近30 万台，市场份额稳步增长。同时，成功斩获国内外十余个重点项目定点，彰显了公司强大的业务拓展能力。"
+          "result_quote": "报告期内，HUD 出货量逼近30 万台，市场份额稳步增长。同时，成功斩获国内外十余个重点项目定点，彰显了公司强大的业务拓展能力。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 30,
@@ -1614,7 +2512,11 @@
           "actual": "反射光波导已打通核心工艺，建设初步的NPI产线；衍射光波导升级体全息产线，实现小批量商业级应用出货",
           "status": "方向性",
           "result_page": 20,
-          "result_quote": "反射光波导作为公司一号工程，与头部企业保持深度合作，公司坚定地投入并着力解决量产性难题，目前已打通核心工艺，建设初步的NPI 产线；衍射光波导深化与Digilens 的合作，升级体全息产线，实现小批量商业级应用出货；"
+          "result_quote": "反射光波导作为公司一号工程，与头部企业保持深度合作，公司坚定地投入并着力解决量产性难题，目前已打通核心工艺，建设初步的NPI 产线；衍射光波导深化与Digilens 的合作，升级体全息产线，实现小批量商业级应用出货；",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 30,
@@ -1624,8 +2526,18 @@
           "target": "稳定消费类电子业务发展，提升车载光电业务比重，争取AR/VR客户机会",
           "actual": "消费电子板块市场份额稳步提升；汽车电子（AR+）营业收入3.00亿元，占比4.78%，较上年5.74%下降；AR/VR与国内外行业龙头展开深入合作",
           "status": "部分兑现",
-          "result_page": 21,
-          "result_quote": "汽车电子（AR+）\n300,258,918.71\n4.78%\n291,410,255.84\n5.74%\n3.04%"
+          "result_page": 19,
+          "result_quote": "作为公司业务中流砥柱的消费电子板块表现出色，市场份额稳步提升",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null,
+          "partial_evidence": {
+            "page": 21,
+            "quote": "汽车电子（AR+）\n300,258,918.71\n4.78%\n291,410,255.84\n5.74%\n3.04%",
+            "completed": "市场份额稳步提升",
+            "missed": "4.78%"
+          }
         },
         {
           "plan_page": 30,
@@ -1634,9 +2546,13 @@
           "metric": "消费类电子产品",
           "target": "围绕微型光学棱镜模块项目迭代，确保业务稳定增长",
           "actual": "微棱镜模块项目顺利实现迭代项目的量产，产品份额提升显著；光学元器件营业收入同比增长17.92%",
-          "status": "方向性",
+          "status": "待核实",
           "result_page": 19,
-          "result_quote": "在微棱镜模块项目上，顺利实现迭代项目的量产，主动面对市场竞争，积极争夺市场份额，产品份额提升显著，进一步巩固在客户端的核心地位；"
+          "result_quote": "在微棱镜模块项目上，顺利实现迭代项目的量产，主动面对市场竞争，积极争夺市场份额，产品份额提升显著，进一步巩固在客户端的核心地位；",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 30,
@@ -1647,7 +2563,11 @@
           "actual": "现有证据不足以核对车载光电产品的完成情况。",
           "status": "待核实",
           "result_page": null,
-          "result_quote": null
+          "result_quote": null,
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 30,
@@ -1658,7 +2578,11 @@
           "actual": "与国内外行业龙头展开深入合作，反射光波导建设初步NPI产线，衍射光波导实现小批量商业级应用出货；未披露产品开发和送样的具体完成情况",
           "status": "待核实",
           "result_page": null,
-          "result_quote": null
+          "result_quote": null,
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 30,
@@ -1669,7 +2593,11 @@
           "actual": "外销收入46.30亿元，占比73.75%，较上年77.47%下降；内销收入15.50亿元，占比24.68%，较上年20.67%上升，同比增长47.70%",
           "status": "方向性",
           "result_page": 21,
-          "result_quote": "外销\n4,629,952,861.92\n73.75%\n3,932,617,911.15\n77.47%\n17.73%\n内销\n1,549,585,481.45\n24.68%\n1,049,137,342.49\n20.67%\n47.70%"
+          "result_quote": "外销\n4,629,952,861.92\n73.75%\n3,932,617,911.15\n77.47%\n17.73%\n内销\n1,549,585,481.45\n24.68%\n1,049,137,342.49\n20.67%\n47.70%",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 30,
@@ -1680,7 +2608,11 @@
           "actual": "稳步推进与北美、韩系大客户的业务合作，越南产品线成功取得多家大客户的合格供应商认证；启动海外项目黄金线战略规划，布局海外交付能力",
           "status": "方向性",
           "result_page": 19,
-          "result_quote": "报告期内，积极开拓海外市场，稳步推进与北美、韩系大客户的业务合作，越南产品线成功取得多家大客户的合格供应商认证，为公司深化国际化布局、实现大规模全球化交付奠定基础。"
+          "result_quote": "报告期内，积极开拓海外市场，稳步推进与北美、韩系大客户的业务合作，越南产品线成功取得多家大客户的合格供应商认证，为公司深化国际化布局、实现大规模全球化交付奠定基础。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 30,
@@ -1691,7 +2623,11 @@
           "actual": "在台湾、日本、韩国、新加坡、美国、德国等多地设立子公司或办事处；HUD成功斩获国内外十余个重点项目定点，但未单独披露欧洲车载业务重点客户突破情况",
           "status": "待核实",
           "result_page": null,
-          "result_quote": null
+          "result_quote": null,
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 30,
@@ -1702,7 +2638,11 @@
           "actual": "涂布滤光片产品成功导入新技术，持续扩大市场份额；半导体光学窄带产品抓住国内安卓系大客户的量产机会，实现销售业绩翻番，市占率大幅上升",
           "status": "方向性",
           "result_page": 19,
-          "result_quote": "报告期内，窄带产品抓住国内安卓系大客户的量产机会，实现销售业绩翻番，市占率大幅上升。"
+          "result_quote": "报告期内，窄带产品抓住国内安卓系大客户的量产机会，实现销售业绩翻番，市占率大幅上升。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 30,
@@ -1711,9 +2651,13 @@
           "metric": "客户结构优化",
           "target": "丰富北美客户群体，避免一家独大格局；拓展亚太客户业务品类，获得欧洲汽车OEM厂家客户认证，实现大客户突破",
           "actual": "现有证据不足以核对客户结构优化的完成情况。",
-          "status": "待核实",
+          "status": "方向性",
           "result_page": null,
-          "result_quote": null
+          "result_quote": null,
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 30,
@@ -1724,7 +2668,11 @@
           "actual": "报告期投资额10.66亿元，上年同期12.52亿元，变动幅度-14.83%",
           "status": "方向性",
           "result_page": 27,
-          "result_quote": "报告期投资额（元）\n上年同期投资额（元）\n变动幅度\n1,066,202,800.69\n1,251,876,222.91\n-14.83%"
+          "result_quote": "报告期投资额（元）\n上年同期投资额（元）\n变动幅度\n1,066,202,800.69\n1,251,876,222.91\n-14.83%",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 30,
@@ -1735,7 +2683,11 @@
           "actual": "通过目标牵引、组织整合、编制管理与精益管理深度融合，创造了人均销售利润的历史新高；薄膜光学面板业务实现全年人均销售创新高",
           "status": "方向性",
           "result_page": 20,
-          "result_quote": "在人效提升方面，通过目标牵引、组织整合、编制管理与精益管理深度融合，创造了人均销售利润的历史新高；"
+          "result_quote": "在人效提升方面，通过目标牵引、组织整合、编制管理与精益管理深度融合，创造了人均销售利润的历史新高；",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 30,
@@ -1746,7 +2698,11 @@
           "actual": "2024年研发投入4.08亿元，占营业收入6.50%；截至2024年12月31日拥有国内外有效专利525项，其中发明专利92项",
           "status": "方向性",
           "result_page": 18,
-          "result_quote": "截至2024 年12 月31 日，公司拥有国内外有效专利525 项，其中发明专利92 项，实用新型专利377 项，外观设计专利56 项。"
+          "result_quote": "截至2024 年12 月31 日，公司拥有国内外有效专利525 项，其中发明专利92 项，实用新型专利377 项，外观设计专利56 项。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 30,
@@ -1757,7 +2713,11 @@
           "actual": "通过目标牵引、组织整合、编制管理与精益管理深度融合，创造了人均销售利润的历史新高",
           "status": "方向性",
           "result_page": 20,
-          "result_quote": "在人效提升方面，通过目标牵引、组织整合、编制管理与精益管理深度融合，创造了人均销售利润的历史新高；"
+          "result_quote": "在人效提升方面，通过目标牵引、组织整合、编制管理与精益管理深度融合，创造了人均销售利润的历史新高；",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 30,
@@ -1766,9 +2726,13 @@
           "metric": "关键人才与干部梯队",
           "target": "关注关键人才充足率和大学生留存率，稳定关键核心人才团队，打造干部梯队",
           "actual": "未披露关键人才充足率和大学生留存率的具体数据",
-          "status": "待核实",
+          "status": "方向性",
           "result_page": null,
-          "result_quote": null
+          "result_quote": null,
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 31,
@@ -1779,7 +2743,11 @@
           "actual": "销售费用同比增长20.28%，管理费用同比增长3.19%，研发费用同比下降3.80%；通过集中采购、招标及材料替代等举措实现采购降本",
           "status": "方向性",
           "result_page": 23,
-          "result_quote": "销售费用\n85,466,338.86\n71,054,239.34\n20.28%\n管理费用\n365,037,507.06\n353,762,024.48\n3.19%\n财务费用\n-86,192,380.89\n-69,812,132.25\n23.46%\n研发费用\n407,794,770.43\n423,886,712.96\n-3.80%"
+          "result_quote": "销售费用\n85,466,338.86\n71,054,239.34\n20.28%\n管理费用\n365,037,507.06\n353,762,024.48\n3.19%\n财务费用\n-86,192,380.89\n-69,812,132.25\n23.46%\n研发费用\n407,794,770.43\n423,886,712.96\n-3.80%",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 31,
@@ -1790,7 +2758,11 @@
           "actual": "通过与供应商进行新一轮谈判，并通过集中采购、招标以及材料替代等多元化举措实现采购降本；积极推动设备与物料的标准化工作",
           "status": "方向性",
           "result_page": 20,
-          "result_quote": "在采购成本控制上，通过与供应商进行新一轮谈判，争取更优惠的价格条件，并通过集中采购、招标，以及材料替代等多元化举措实现采购降本。"
+          "result_quote": "在采购成本控制上，通过与供应商进行新一轮谈判，争取更优惠的价格条件，并通过集中采购、招标，以及材料替代等多元化举措实现采购降本。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 31,
@@ -1799,9 +2771,13 @@
           "metric": "风险管理",
           "target": "加大审计力度，支撑资源聚焦、人效提升、三费管理、采购降本目标达成，强化关键环节事前事中监督与整改",
           "actual": "未披露审计力度及支撑资源聚焦、人效提升、三费管理、采购降本目标达成的具体实绩",
-          "status": "待核实",
+          "status": "方向性",
           "result_page": null,
-          "result_quote": null
+          "result_quote": null,
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 31,
@@ -1810,9 +2786,13 @@
           "metric": "法律风险防控",
           "target": "完善法务规章制度和管理流程，推进重点部门风险排查及整改，建立闭环法律风险防控体系",
           "actual": "未披露法务规章制度完善、重点部门风险排查及整改的具体实绩",
-          "status": "待核实",
+          "status": "方向性",
           "result_page": null,
-          "result_quote": null
+          "result_quote": null,
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         }
       ],
       "target_shift": {
@@ -1840,7 +2820,11 @@
           "actual": "报告期内，公司红外截止滤光片实现销售收入99,293.47万元，同比增长31.25%；公司生物识别滤光片实现销售收入8,026.04万元，同比增长4.30%。公司国内业务实现销售收入16,526.17万元，同比增长40.08%；海外业务实现销售收入91,873.79万元，同比增长27.05%。棱镜产品获得客户订单，半导体光学产品实现小批量出货。",
           "status": "方向性",
           "result_page": 12,
-          "result_quote": "报告期内，公司红外截止滤光片实现销售收入99,293.47 万元，同比增长31.25%；公司生物识别滤光片实现销售收入8,026.04 万元，同比增长4.30%。"
+          "result_quote": "报告期内，公司红外截止滤光片实现销售收入99,293.47 万元，同比增长31.25%；公司生物识别滤光片实现销售收入8,026.04 万元，同比增长4.30%。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 28,
@@ -1849,9 +2833,13 @@
           "metric": "研发创新",
           "target": "加大研发投入，加强研发创新人才引进和培养，加快推进客户定点项目和新技术、新产品研发，着力推进微纳光学半导体光刻项目、TGV项目、镜头盖板项目等研发进度及成果转化。",
           "actual": "报告期内，公司研发投入7,389.80万元，同比增长60.12%。微纳光学半导体光刻项目、TGV（玻璃通孔）项目量产线建设完成，相关产品已开始量产；光学盖板项目量产线建设完成，持续扩产中，部分产品已量产。研发人员数量259人，同比增长94.74%。",
-          "status": "方向性",
+          "status": "待核实",
           "result_page": 12,
-          "result_quote": "面对行业竞争和市场需求的不断变化，公司持续加强技术创新及研发体系建设，报告期内，公司研发投入7,389.80 万元，同比增长60.12%。"
+          "result_quote": "面对行业竞争和市场需求的不断变化，公司持续加强技术创新及研发体系建设，报告期内，公司研发投入7,389.80 万元，同比增长60.12%。",
+          "target_type": "可验事项",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 28,
@@ -1862,7 +2850,11 @@
           "actual": "公司围绕提升效率和效益、强化成本控制的总体要求，不断强化生产经营全业务流程的精细化管理，持续推进生产线智能化、自动化改造建设，进一步深化信息化平台运用。但营业成本同比增长27.26%，管理费用同比增长34.19%，直接人工成本同比增长42.43%。",
           "status": "方向性",
           "result_page": 12,
-          "result_quote": "公司围绕提升效率和效益、强化成本控制的总体要求，不断强化生产经营全业务流程的精细化管理。"
+          "result_quote": "公司围绕提升效率和效益、强化成本控制的总体要求，不断强化生产经营全业务流程的精细化管理。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 28,
@@ -1873,7 +2865,11 @@
           "actual": "公司不断健全人才引进和培养机制，加大重要岗位的人才引进与培养力度，积极引进技术、管理等方面人才；持续开展具有针对性和实用性的员工职业素养提升培训，鼓励支持员工学历提升和职业技能水平提升。研发人员数量259人，同比增长94.74%。",
           "status": "方向性",
           "result_page": 13,
-          "result_quote": "公司坚持以人为本，围绕战略规划布局人才战略，不断健全人才引进和培养机制，加大重要岗位的人才引进与培养力度。"
+          "result_quote": "公司坚持以人为本，围绕战略规划布局人才战略，不断健全人才引进和培养机制，加大重要岗位的人才引进与培养力度。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 28,
@@ -1884,7 +2880,11 @@
           "actual": "报告期内公司未发生接待调研、沟通、采访等活动；公司未制定市值管理制度，未披露估值提升计划。",
           "status": "方向性",
           "result_page": 25,
-          "result_quote": "公司报告期内未发生接待调研、沟通、采访等活动。"
+          "result_quote": "公司报告期内未发生接待调研、沟通、采访等活动。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 28,
@@ -1895,7 +2895,11 @@
           "actual": "报告期内开展远期结售汇业务，报告期内购入金额3,514.8万元，售出金额3,034.07万元，期末金额480.73万元；报告期内外汇衍生品交易损失31.47万元，尚未结算外汇衍生品计提损失0.51万元。",
           "status": "方向性",
           "result_page": 21,
-          "result_quote": "公司开展外汇套期保值业务用于降低或规避汇率波动风险，减少汇兑损失，控制经营风险。"
+          "result_quote": "公司开展外汇套期保值业务用于降低或规避汇率波动风险，减少汇兑损失，控制经营风险。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 28,
@@ -1906,7 +2910,11 @@
           "actual": "报告期内，公司研发投入7,389.80万元，同比增长60.12%；营业收入108,399.96万元，同比增长28.88%；归属于上市公司股东的净利润6,512.21万元，同比下降3.94%。",
           "status": "方向性",
           "result_page": 12,
-          "result_quote": "报告期内，公司实现营业收入108,399.96 万元，同比增长28.88%；实现归属于上市公司股东的净利润6,512.21 万元，同比下降3.94%；实现归属于上市公司股东的扣除非经常性损益的净利润5,816.48 万元，同比增长0.88%。"
+          "result_quote": "报告期内，公司实现营业收入108,399.96 万元，同比增长28.88%；实现归属于上市公司股东的净利润6,512.21 万元，同比下降3.94%；实现归属于上市公司股东的扣除非经常性损益的净利润5,816.48 万元，同比增长0.88%。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 29,
@@ -1917,7 +2925,11 @@
           "actual": "公司持续稳固深化现有客户关系和促进新客户关系建立；棱镜产品获得客户订单，半导体光学产品实现小批量出货。前五名客户合计销售金额占年度销售总额比例90.07%，其中第一名客户占78.04%。",
           "status": "方向性",
           "result_page": 12,
-          "result_quote": "公司不断加强新客户开发、新领域拓展及存量客户需求挖掘力度，积极争取新项目、新客户合作机会，致力于推动公司业务规模增长和业务结构优化。"
+          "result_quote": "公司不断加强新客户开发、新领域拓展及存量客户需求挖掘力度，积极争取新项目、新客户合作机会，致力于推动公司业务规模增长和业务结构优化。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 29,
@@ -1928,7 +2940,11 @@
           "actual": "公司持续推进生产线智能化、自动化改造建设，持续改进、优化生产流程和工艺。但直接人工成本65,050,705.75元，同比增长42.43%。",
           "status": "方向性",
           "result_page": 12,
-          "result_quote": "在生产管理方面，公司持续加强对生产各个环节规范化和标准化的管控，持续推进生产线智能化、自动化改造建设，持续改进、优化生产流程和工艺，同时进一步深化信息化平台运用，强化对生产活动的量化管理，不断夯实质量管理基础，促进生产效"
+          "result_quote": "在生产管理方面，公司持续加强对生产各个环节规范化和标准化的管控，持续推进生产线智能化、自动化改造建设，持续改进、优化生产流程和工艺，同时进一步深化信息化平台运用，强化对生产活动的量化管理，不断夯实质量管理基础，促进生产效",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         },
         {
           "plan_page": 29,
@@ -1939,7 +2955,11 @@
           "actual": "公司围绕战略规划布局人才战略，不断健全人才引进和培养机制，加大重要岗位的人才引进与培养力度，积极引进技术、管理等方面人才。",
           "status": "方向性",
           "result_page": 13,
-          "result_quote": "公司坚持以人为本，围绕战略规划布局人才战略，不断健全人才引进和培养机制，加大重要岗位的人才引进与培养力度。"
+          "result_quote": "公司坚持以人为本，围绕战略规划布局人才战略，不断健全人才引进和培养机制，加大重要岗位的人才引进与培养力度。",
+          "target_type": "方向表述",
+          "counts_in_summary": true,
+          "parent_id": null,
+          "evaluation": null
         }
       ],
       "target_shift": {

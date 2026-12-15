@@ -19,7 +19,7 @@ from .config import (
     save_json,
 )
 from .schemas import CAP_TIERS, MARKETS, LEDGER_STATUSES, RESOLVED_OUTCOME_STATUSES, STATUS_DEFINITIONS
-from .evaluation import evaluate
+from .evaluation import evaluate, maturity_result
 from .verify import run_verify
 
 
@@ -34,7 +34,8 @@ def _report_ref(report: dict[str, Any]) -> dict[str, Any]:
     }
 
 
-def compute_ledger_stats(items: list[dict[str, Any]], version: str = "1.0") -> dict[str, Any]:
+def compute_ledger_stats(items: list[dict[str, Any]], version: str = "1.0",
+                         maturities: tuple[str, ...] = ()) -> dict[str, Any]:
     """统计单家公司在单个执行年度的收录计划结构分布。"""
     counts = Counter(item["status"] for item in items)
     status_counts = {status: counts.get(status, 0) for status in LEDGER_STATUSES}
@@ -60,9 +61,15 @@ def compute_ledger_stats(items: list[dict[str, Any]], version: str = "1.0") -> d
     numeric = [x for x in items if x["target_type"] == "数值"]
     due = [x for x in numeric if x["counts_in_summary"] and x["evaluation"]
            and x["evaluation"]["is_expired"]]
-    q = len(due)
-    d = sum(x["status"] in ("达标", "未达标") for x in due)
-    h = sum(x["status"] == "达标" for x in due)
+    outcomes = list(maturities)
+    for item in due:
+        if item["evaluation"]["kind"] == "group":
+            outcomes.extend(p["status"] for p in evaluate(item)["parts"])
+        else:
+            outcomes.append(item["status"])
+    q = len(outcomes)
+    d = sum(status in ("达标", "未达标") for status in outcomes)
+    h = outcomes.count("达标")
     return dict(stats, Q=q, D=d, H=h, total_plan_count=total, numeric_plan_count=len(numeric),
                 numeric_plan_rate=len(numeric) / total if total else None,
                 hit_rate=h / d if d else None, coverage_rate=d / q if q else None,
@@ -110,8 +117,20 @@ def assemble_site_data() -> dict[str, Any]:
     total_ledger_items = 0
     annual = {}
 
-    for ledger_path in sorted(CURATED_LEDGERS_DIR.glob("*.json"), reverse=True):
-        ledger = load_json(ledger_path)
+    ledgers = [load_json(p) for p in sorted(CURATED_LEDGERS_DIR.glob("*.json"), reverse=True)]
+    # 到期年按独立项考核，计划结构仍归原收录年，不复制原计划条目。
+    carry: dict[tuple[str, int], list[dict[str, Any]]] = {}
+    for ledger in ledgers:
+        for company in ledger["companies"]:
+            for x in company["items"]:
+                if "maturity" in x:
+                    carry.setdefault((company["code"], x["due_year"]), []).append(dict(
+                        **maturity_result(x), metric=x["metric"], target=x["target"], id=x["id"],
+                        origin_year=ledger["execution_year"], plan_page=x["plan_page"],
+                        plan_quote=x["plan_quote"],
+                        plan_report=_report_ref(reports_by_id[company["plan_report_id"]]),
+                    ))
+    for ledger in ledgers:
         exec_year = ledger["execution_year"]
         execution_years.append(exec_year)
         version = ledger["schema_version"]
@@ -121,7 +140,8 @@ def assemble_site_data() -> dict[str, Any]:
             if code not in ledgers_by_code:
                 continue
             items = comp["items"]
-            stats = compute_ledger_stats(items, version)
+            maturities = carry.get((code, exec_year), [])
+            stats = compute_ledger_stats(items, version, tuple(m["status"] for m in maturities))
             rows.append(stats)
             for item in items:
                 if item.get("evaluation"):
@@ -140,6 +160,7 @@ def assemble_site_data() -> dict[str, Any]:
                     "schema_version": version,
                     "target_shift": comp["target_shift"],
                     "items": items,
+                    "maturities": maturities,
                 }
             )
 

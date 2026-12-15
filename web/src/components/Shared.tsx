@@ -1,6 +1,6 @@
-import { createContext, useContext, type ReactNode } from 'react';
+import { useState, createContext, useContext, type ReactNode } from 'react';
 import { Star, Check, Plus, ChartSpline, ChartPie, SearchX } from 'lucide-react';
-import { aggregate, percent, years, legacy } from '../model';
+import { aggregate, percent, years } from '../model';
 import { STATUS_META, STATUS_ORDER, type CompanyRecord, type LedgerStats } from '../types/report';
 import { PromiseBar } from './PromiseBar';
 
@@ -85,7 +85,6 @@ export function Bar({ stats: s, size }: { stats: LedgerStats; size?: 'xs' | 'sm'
 }
 
 export function Metrics({ stats: s }: { stats: LedgerStats }) {
-  if (s.schema_version === '1.0') return <small>{legacy}</small>;
   const group = s.company_count != null;
   return (
     <div className="metrics">
@@ -108,7 +107,7 @@ export function Metrics({ stats: s }: { stats: LedgerStats }) {
           {!!s.Q && (
             <>
               {' '}
-              · 核验覆盖 {s.D}/{s.Q}
+              <span className="coverage">核验覆盖 {s.D}/{s.Q}</span>
             </>
           )}
         </small>
@@ -116,8 +115,8 @@ export function Metrics({ stats: s }: { stats: LedgerStats }) {
       <div>
         <span>数值计划占比</span>
         <strong>{percent(s.numeric_plan_rate)}</strong>
-        <small>
-          {s.numeric_plan_count} 数值 / {s.total} 条收录计划
+        <small className="numeric-count">
+          {s.numeric_plan_count} 数值 / {s.total} 条计划
         </small>
       </div>
     </div>
@@ -160,30 +159,103 @@ export function Trend({
 }) {
   const { year, selectYear } = useControls();
   const series = years.map((y) => aggregate(companies, y));
+  const [mode, setMode] = useState('达标率');
+  const group = companies.length !== 1;
+  const rates = series.map((s) => (group ? s.equal_weight_rate : s.hit_rate));
+  const x = (i: number) => (100 * i) / Math.max(1, years.length - 1);
+  const y = (v: number) => 100 - 100 * v;
   return (
     <section className={compact ? 'compact' : 'card trend'}>
-      <div className="between">
+      <div className="between wrap">
         <h2>
           <ChartSpline />
-          历年计划分布
+          {mode === '达标率' ? '兑现趋势' : '历年计划分布'}
         </h2>
-        {!compact && <small>按收录条目 · 点击切换年份</small>}
+        {!compact && (
+          <Segments
+            options={['达标率', '计划分布']}
+            label="历年视角"
+            value={mode}
+            onChange={setMode}
+          />
+        )}
       </div>
-      {series.map((s, i) => (
-        <button
-          className="year-line"
-          key={years[i]}
-          aria-pressed={years[i] === year}
-          onClick={() => selectYear(years[i])}
-        >
-          <b>{years[i]}</b>
-          <Bar stats={s} />
-          <small>
-            {s.total} 条 · {s.schema_version === '1.0' ? 'v1' : 'v2'}
-          </small>
-        </button>
-      ))}
-      {!compact && series.some((s) => s.schema_version === '1.0') && <small>{legacy}</small>}
+      {mode === '达标率' ? (
+        <>
+          {!compact && (
+            <small className="plot-label">
+              数值达标率 · {group ? '公司等权' : '已达标 / 已核验'} · 点击切换年份
+            </small>
+          )}
+          <div className="plot">
+            {[0, 50, 100].map((v) => (
+              <div className="guide" key={v} style={{ bottom: v + '%' }}>
+                {!compact && <span>{v}%</span>}
+              </div>
+            ))}
+            <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+              {rates.map((rate, i) => {
+                const prev = rates[i - 1];
+                if (rate == null || prev == null) return null;
+                return (
+                  <line
+                    key={i}
+                    x1={x(i - 1)}
+                    x2={x(i)}
+                    y1={y(prev)}
+                    y2={y(rate)}
+                    stroke="currentColor"
+                    strokeWidth="2"
+                    vectorEffect="non-scaling-stroke"
+                  />
+                );
+              })}
+            </svg>
+            {years.map((v, i) => {
+              const rate = rates[i],
+                s = series[i];
+              const note = group
+                ? `覆盖 ${s.covered_companies} 家`
+                : s.D
+                  ? `${s.H}/${s.D}`
+                  : s.Q
+                    ? '待核验'
+                    : '无样本';
+              return (
+                <button
+                  key={v}
+                  aria-pressed={v === year}
+                  style={{ left: x(i) + '%' }}
+                  title={v + ' 年 · ' + percent(rate) + ' · ' + note}
+                  onClick={() => selectYear(v)}
+                >
+                  <span
+                    className={rate == null ? 'gap' : 'point'}
+                    style={{ top: y(rate ?? 0.5) + '%' }}
+                  >
+                    <b>{rate == null ? '—' : percent(rate)}</b>
+                  </span>
+                  <span className="axis">{v}</span>
+                  {!compact && <small className="plot-note">{note}</small>}
+                </button>
+              );
+            })}
+          </div>
+        </>
+      ) : (
+        series.map((s, i) => (
+          <button
+            className="year-line"
+            key={years[i]}
+            aria-pressed={years[i] === year}
+            onClick={() => selectYear(years[i])}
+          >
+            <b>{years[i]}</b>
+            <Bar stats={s} />
+            <small>{s.total} 条</small>
+          </button>
+        ))
+      )}
     </section>
   );
 }

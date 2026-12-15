@@ -36,6 +36,28 @@ def verify_quote_in_pdf(doc: fitz.Document, page: int, quote: str, context: str)
         raise ValueError(f"{context}：PDF 第 {page} 页未命中原句「{quote[:40]}…」")
 
 
+def verify_category(doc: fitz.Document, item: dict[str, Any]) -> None:
+    """按项目表类别与列逐页相加，不能把商业行并入综合体。"""
+    start, end = item["table_header"]["page"], item["result_page"]
+    if not start <= end <= len(doc):
+        raise ValueError("项目表页码范围无效")
+    for page in range(start, end + 1):
+        text = doc[page - 1].get_text().split("合计")[0]
+        rows = re.split(r"(住宅|商业|综合体)\s*(?:在建|竣工|拟建)\s*\d+\.\d+%", text)
+        if len(rows) == 1 or len(rows) // 2 != len(re.findall(r"\d+\.\d+%", text)):
+            raise ValueError("项目表存在未识别行")
+        total = 0
+        index = 5 if "竣工" in item["metric"] else 3
+        for category, line in zip(rows[1::2], rows[2::2]):
+            cells = line.replace(",", "").split()[:6]
+            if len(cells) < 6 or not all(v == "-" or v.isdigit() for v in cells):
+                raise ValueError("项目表数值列无法识别")
+            if category == item["table_category"] and cells[index] != "-":
+                total += int(cells[index])
+        if item["page_sums"][page - start] != total:
+            raise ValueError(f"{item['id']} 第 {page} 页分类合计与 PDF 的 {total} 平方米不符")
+
+
 def _verify_vanke_benchmark(reports_by_id: dict[str, dict[str, Any]]) -> list[str]:
     """保留第一阶段核心端到端复算样例：验证万科 2024 开复工与竣工完成率计算一致。"""
     vanke_2023 = next(
@@ -191,6 +213,9 @@ def run_verify(skip_pdf_check: bool = False, *, config: Path = CONFIG_PATH,
             errors.append("data/curated/ledgers/ 中没有任何对账账本")
 
         total_ledger_items = 0
+        ledger_years = {int(p.stem) for p in ledger_files}
+        result_ids = {(c["code"], int(p.stem)): c["result_report_id"]
+                      for p in ledger_files for c in load_json(p)["companies"]}
         for ledger_path in ledger_files:
             ledger = load_json(ledger_path)
             validate_ledger_file(ledger)
@@ -242,6 +267,12 @@ def run_verify(skip_pdf_check: bool = False, *, config: Path = CONFIG_PATH,
 
                 for item in comp["items"]:
                     total_ledger_items += 1
+                    due = item.get("due_year")
+                    if due in ledger_years and "maturity" not in item:
+                        errors.append(f"{item['id']} 跨年目标已到期，缺到期年记录")
+                    if "maturity" in item and (code, due) not in result_ids:
+                        errors.append(f"{item['id']} 到期年度缺公司账本")
+                        continue
                     if not skip_pdf_check:
                         try:
                             verify_quote_in_pdf(
@@ -250,7 +281,18 @@ def run_verify(skip_pdf_check: bool = False, *, config: Path = CONFIG_PATH,
                                 item["plan_quote"],
                                 f"对账原计划 {item['id']}「{item['metric']}」",
                             )
-                            for key in ("table_header", "partial_evidence"):
+                            if "baseline" in item:
+                                base = item["baseline"]
+                                verify_quote_in_pdf(plan_doc, base["page"], base["quote"], item["id"])
+                            if "table_category" in item:
+                                verify_category(result_doc, item)
+                            if "maturity" in item:
+                                for key, source in (("baseline", plan_doc),
+                                                    ("result", get_doc(result_ids[code, due]))):
+                                    evidence = item["maturity"][key]
+                                    verify_quote_in_pdf(source, evidence["page"], evidence["quote"],
+                                                        f"跨年核验 {item['id']}")
+                            for key in ("table_header", "partial_evidence", "supplement"):
                                 if key in item:
                                     extra = item[key]
                                     verify_quote_in_pdf(result_doc, extra["page"], extra["quote"],

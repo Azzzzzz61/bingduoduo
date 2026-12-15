@@ -1,6 +1,6 @@
 import { useState, useRef, useEffect } from 'react';
 import { Search, ChevronRight, X } from 'lucide-react';
-import { site, companyUrl, legacy } from '../model';
+import { site, companyUrl } from '../model';
 import { StatusPill } from './PromiseBar';
 
 function Spotlight({ close }: { close: () => void }) {
@@ -148,7 +148,9 @@ export function Dialog({ mode, close }: { mode: 'search' | 'method'; close: () =
             <p>
               <b>总览与榜单</b>　有核验结果的公司等权平均。至少核验两项才排名。
             </p>
-            <small>{legacy}。以下为 v2 判定规则。</small>
+            <p>
+              同一条计划中，互相独立的产品目标分开核验。跨年目标到期时计入达标率，计划条数只在首次收录年统计。
+            </p>
             <div className="group">
               {site.status_definitions.map((s) => (
                 <div key={s.key} className="row">

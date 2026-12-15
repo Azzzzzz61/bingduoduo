@@ -61,7 +61,7 @@ export function aggregate(companies: CompanyRecord[], year: number): LedgerStats
   } = counts;
   const resolved = reached + partial + missed;
   const stats: LedgerStats = {
-    schema_version: rows[0]?.schema_version ?? '1.0',
+    schema_version: '2.0',
     total,
     resolved,
     reached,
@@ -74,7 +74,6 @@ export function aggregate(companies: CompanyRecord[], year: number): LedgerStats
     resolved_ratio: total ? resolved / total : 0,
     directional_ratio: total ? directional / total : 0,
   };
-  if (stats.schema_version === '1.0') return stats;
   if (companies === site.companies) return { ...stats, ...site.annual[year] };
   const rates = rows.flatMap((s) => s.hit_rate ?? []);
   const sum = (key: 'H' | 'D' | 'Q' | 'numeric_plan_count') =>
@@ -99,7 +98,6 @@ export function aggregate(companies: CompanyRecord[], year: number): LedgerStats
 }
 
 export const percent = (rate?: number | null) => (rate == null ? '—' : formatPercent(rate, 1));
-export const legacy = '2022–2024 沿用 v1 历史口径，待第二步回填';
 export const boards = ['达标率从高到低', '达标率从低到高'];
 export function rank(companies: CompanyRecord[], year: number, board: number) {
   return companies
