@@ -438,7 +438,7 @@ main::before {
 .plot {
   position: relative;
   flex: 1;
-  margin: 49px 32px 42px 66px;
+  margin: 49px 32px 42px 72px;
   min-height: 135px;
 }
 .plot svg,
@@ -456,7 +456,7 @@ main::before {
 .guide span {
   white-space: nowrap;
   position: absolute;
-  right: calc(100% + 26px);
+  right: calc(100% + 32px);
   transform: translateY(-50%);
   color: var(--ink-tertiary);
   font-size: var(--text-xs);
@@ -736,11 +736,8 @@ blockquote .more {
   .inspecting .metrics > div + div {
     padding-left: 10px;
   }
-  .inspecting .plot {
-    margin-inline: 54px 24px;
-  }
-  .inspecting .guide span {
-    right: calc(100% + 18px);
+  .inspecting .trend .plot {
+    margin-inline: 68px 24px;
   }
 }
 @media (min-width: 881px) and (max-width: 1320px) {
@@ -758,6 +755,9 @@ dialog {
   max-height: 82dvh;
   overflow: hidden;
   animation: pop var(--dur-normal) var(--spring-pop);
+}
+dialog.methodology {
+  width: min(700px, 94vw);
 }
 dialog[open] {
   display: flex;
@@ -963,11 +963,8 @@ input:focus {
     padding-left: 10px;
   }
   .plot {
-    margin-left: 52px;
+    margin-left: 68px;
     margin-right: 22px;
-  }
-  .guide span {
-    right: calc(100% + 17px);
   }
   .market > a {
     grid-template-columns: 1fr auto;

@@ -102,7 +102,7 @@ export function Dialog({ mode, close }: { mode: 'search' | 'method'; close: () =
   }, []);
   return (
     <dialog
-      className="popover"
+      className={mode === 'method' ? 'popover methodology' : 'popover'}
       ref={ref}
       aria-label={mode === 'search' ? '全局搜索' : '判定口径'}
       onCancel={close}
@@ -131,11 +131,14 @@ export function Dialog({ mode, close }: { mode: 'search' | 'method'; close: () =
           </div>
           <div className="dialog-body">
             <h3>硬指标兑现率</h3>
-            <p>{formulas[0]}。已判定目标包括达标、部分兑现和未达标。分母为零时显示“无量化结论”。</p>
+            <p>
+              {formulas[0]}。
+              <br />
+              已判定目标包括达标、部分兑现和未达标。三类均为零时显示“无量化结论”。
+            </p>
             <h3>量化占比</h3>
             <p>
-              （全部目标 − 方向性口号）÷
-              全部目标。量化目标包含待核实和未到期项。跨公司汇总按目标条数计算。
+              量化目标 ÷ 全部目标。除方向性口号外均计入量化目标。跨公司按目标条数汇总。
             </p>
             <div className="group">
               {site.status_definitions.map((s) => (
