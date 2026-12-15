@@ -52,12 +52,12 @@ def _retry(fn: Callable[[], T], attempts: int = 3) -> T:
 def discover_reports(company: CompanyConfig, cfg: ProjectConfig) -> list[dict[str, Any]]:
     """查询单家公司在配置年份区间内的全部公开年报公告记录。"""
     title_pattern = re.compile(
-        rf"(?:(?:[^：:]*股份有限公司|{re.escape(company.name)})[：:]?)?\s*(20\d{{2}})\s*"
-        r"年(?:度|年度)报告(?:全文)?(?:[（(](?:更新前|更新后|修订版|更正版|修订稿|更新版)[)）])?"
+        rf"(?:{company.code}_)?(?:(?:[^：:]*股份有限公司|[\u4e00-\u9fffA-Za-z*]{{2,8}}|{re.escape(company.name)})[：:_]?)?"
+        r"\s*(20\d{2})\s*年_?年?度报告(?:全文)?(?:[（(](?:更新前|更新后|修订版|更正版|修订稿|更新版|更正后)[)）])?"
     )
     form = {
         "stock": f"{company.code},{company.org_id}",
-        "column": company.exchange,
+        "column": "szse" if company.exchange == "bse" else company.exchange,
         "tabName": "fulltext",
         "pageSize": 30,
         "searchkey": "年度报告",
@@ -67,7 +67,7 @@ def discover_reports(company: CompanyConfig, cfg: ProjectConfig) -> list[dict[st
     rows: dict[str, dict[str, Any]] = {}
     page = 1
     while True:
-        def fetch() -> dict[str, Any]:
+        def fetch(page: int = page) -> dict[str, Any]:
             resp = requests.post(
                 CNINFO_QUERY_URL,
                 headers=HEADERS,
@@ -91,6 +91,8 @@ def discover_reports(company: CompanyConfig, cfg: ProjectConfig) -> list[dict[st
                 raise ValueError(f"异常 PDF 路径格式：{adjunct_url}")
 
             announcement_id = str(item["announcementId"])
+            if not announcement_id.isascii() or not announcement_id.isdigit():
+                raise ValueError("巨潮公告 ID 格式异常")
             disclosure_dt = datetime.fromtimestamp(item["announcementTime"] / 1000, SHANGHAI_TZ)
             rows[announcement_id] = {
                 "code": company.code,
@@ -234,3 +236,34 @@ def run_collect(locked: bool = False, refresh: bool = False) -> int:
         save_json(target, {"as_of": cfg.disclosures_until, "reports": results, "query_errors": errors})
 
     return int(failed)
+
+
+def lookup_company(code: str, industry: str, cap_tier: str, market: str = "A股") -> CompanyConfig:
+    """精确匹配在市 A 股，并从公告所属板块核对交易所。"""
+    if not re.fullmatch("[0-9]{6}", code) or market != "A股":
+        raise ValueError("仅支持六位 A 股代码")
+
+    def query(url: str, form: dict[str, Any]) -> Any:
+        response = requests.post(url, headers=HEADERS, data=form, timeout=(10, 30))
+        response.raise_for_status()
+        return response.json()
+
+    hits = _retry(lambda: query("https://www.cninfo.com.cn/new/information/topSearch/query",
+                                {"keyWord": code, "maxNum": 10}))
+    exact = [x for x in hits if x["code"] == code and x["category"] == market
+             and str(x["delisted"]).lower() == "false"]
+    if len(exact) != 1:
+        raise ValueError(f"巨潮未唯一匹配在市 A 股 {code}")
+    item = exact[0]
+    org = item["orgId"]
+    exchange = "sse" if code.startswith("6") else "szse" if code.startswith(("0", "3")) else "bse"
+    result = _retry(lambda: query(CNINFO_QUERY_URL, {
+        "stock": f"{code},{org}", "column": "sse" if exchange == "sse" else "szse",
+        "tabName": "fulltext", "pageNum": 1, "pageSize": 10,
+    }))
+    prefix = {"sse": "SH", "szse": "SZ", "bse": "BJ"}[exchange]
+    if not any(x["secCode"] == code and x["orgId"] == org and
+               (x.get("pageColumn") or "").startswith(prefix)
+               for x in result.get("announcements") or []):
+        raise ValueError(f"巨潮公告无法确认 {code} 的交易所和机构 ID")
+    return CompanyConfig(code, item["zwjc"].strip(), org, exchange, industry.strip(), market, cap_tier)

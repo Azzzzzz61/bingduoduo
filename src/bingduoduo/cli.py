@@ -3,11 +3,18 @@
 from __future__ import annotations
 
 import argparse
+import subprocess
 import sys
 
+import requests
+from jsonschema import ValidationError
+
 from .build import run_build
-from .collect import run_collect
+from .collect import lookup_company, run_collect
+from .config import PILOT_PATH, load_config
+from .schemas import CAP_TIERS
 from .sections import run_sections
+from .sync import merge_companies, run_sync
 from .verify import run_verify
 
 
@@ -39,11 +46,35 @@ def build_parser() -> argparse.ArgumentParser:
         help="跳过本地 PDF 文件读取与原文匹配",
     )
 
+    add = sub.add_parser("add-company", help="核对巨潮公司身份并登记")
+    add.add_argument("code")
+    add.add_argument("--industry", required=True)
+    add.add_argument("--cap-tier", choices=CAP_TIERS, required=True)
+    add.add_argument("--market", default="A股", choices=["A股"])
+    sub.add_parser("add-pilot", help="仅登记试点公司")
+    sync = sub.add_parser("sync", help="增量下载、抽取、核验并发布")
+    sync.add_argument("--pilot", action="store_true", help="仅同步试点名单，核验后合并")
+    sync.add_argument("--dry-run", action="store_true", help="免费切片估算，不发布")
+    sync.add_argument("--limit", type=int, help="最多处理几家公司")
+    sync.add_argument("--force", action="store_true", help="重新抽取选中公司，允许覆盖人工数据")
     return parser
 
 
 def main(argv: list[str] | None = None) -> int:
     args = build_parser().parse_args(argv)
+    try:
+        if args.command == "sync":
+            return run_sync(pilot=args.pilot, dry_run=args.dry_run, limit=args.limit, force=args.force)
+        if args.command in ("add-company", "add-pilot"):
+            companies = (load_config(PILOT_PATH).companies if args.command == "add-pilot" else
+                         (lookup_company(args.code, args.industry, args.cap_tier, args.market),))
+            merge_companies(companies)
+            print("已登记，请运行 make sync 补齐年报并核验。")
+            return 0
+    except (ValueError, RuntimeError, OSError, KeyError, ValidationError,
+            requests.RequestException, subprocess.CalledProcessError) as exc:
+        print(f"执行失败：{exc}", file=sys.stderr)
+        return 1
     if args.command == "collect":
         return run_collect(locked=args.locked, refresh=args.refresh)
     if args.command == "sections":

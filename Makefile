@@ -12,6 +12,10 @@ help:
 	@echo "  make test           运行 Python 自动化单元测试"
 	@echo "  make collect-locked 按锁定清单补下或校验本地 PDF 缓存"
 	@echo "  make sections       重新提取年报展望与经营计划章节索引"
+	@echo "  make sync-pilot-dry 免费下载试点年报并估费（可加 LIMIT=1）"
+	@echo "  make sync-pilot     同步试点公司，核验后发布（可加 LIMIT=1）"
+	@echo "  make sync           增量更新已登记公司"
+	@echo "  make schedule-install / schedule-uninstall  开启或关闭周日巡检"
 
 collect-locked:
 	PYTHONPATH=$(PYTHONPATH) $(PYTHON) -m bingduoduo collect --locked
@@ -43,3 +47,13 @@ build: build-data
 
 test:
 	PYTHONPATH=$(PYTHONPATH) $(PYTHON) -m unittest discover -s tests -v
+
+.PHONY: sync sync-pilot sync-pilot-dry schedule-install schedule-uninstall
+sync sync-pilot sync-pilot-dry:
+	PYTHONPATH=$(PYTHONPATH) $(PYTHON) -m bingduoduo sync $(if $(findstring pilot,$@),--pilot) $(if $(findstring dry,$@),--dry-run) $(if $(LIMIT),--limit $(LIMIT)) $(ARGS)
+
+schedule-install:
+	bash scripts/install_launchd.sh
+
+schedule-uninstall:
+	bash scripts/uninstall_launchd.sh

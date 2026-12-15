@@ -10,8 +10,10 @@ from typing import Any
 import fitz
 
 from .config import (
+    CONFIG_PATH,
     CURATED_LEDGERS_DIR,
     CURATED_PLANS_DIR,
+    MANIFEST_PATH,
     SECTIONS_INDEX_PATH,
     compute_sha256,
     load_config,
@@ -30,7 +32,7 @@ def verify_quote_in_pdf(doc: fitz.Document, page: int, quote: str, context: str)
         raise ValueError(f"{context}：页码越界（第 {page} 页，总页数 {len(doc)}）")
     page_text = normalize_text(doc[page - 1].get_text())
     expected = normalize_text(quote)
-    if expected not in page_text:
+    if not expected or expected not in page_text:
         raise ValueError(f"{context}：PDF 第 {page} 页未命中原句「{quote[:40]}…」")
 
 
@@ -79,13 +81,15 @@ def _verify_vanke_benchmark(reports_by_id: dict[str, dict[str, Any]]) -> list[st
     return notes
 
 
-def run_verify(skip_pdf_check: bool = False) -> int:
+def run_verify(skip_pdf_check: bool = False, *, config: Path = CONFIG_PATH,
+               manifest_path: Path = MANIFEST_PATH, index: Path = SECTIONS_INDEX_PATH,
+               plans: Path = CURATED_PLANS_DIR, ledgers: Path = CURATED_LEDGERS_DIR) -> int:
     """执行全链路 QA 质量校验，打印可读报告并返回退出码。"""
     errors: list[str] = []
     print("== 饼多多 数据质量全量校验 ==")
 
     # 1. 校验公司配置
-    cfg = load_config()
+    cfg = load_config(config)
     companies_by_code = cfg.by_code()
     market_count = len({c.market for c in cfg.companies})
     print(
@@ -94,7 +98,7 @@ def run_verify(skip_pdf_check: bool = False) -> int:
     )
 
     # 2. 校验年报清单与本地 PDF 完整性
-    manifest = load_manifest()
+    manifest = load_manifest(manifest_path)
     reports = manifest["reports"]
     reports_by_id = {r["announcement_id"]: r for r in reports}
     covered_pairs = {(r["code"], r["year"]) for r in reports if "error" not in r}
@@ -119,8 +123,12 @@ def run_verify(skip_pdf_check: bool = False) -> int:
         print(f"[SKIP] 跳过本地 PDF 原件哈希与原文匹配（共 {len(reports)} 份清单记录）")
 
     # 3. 校验章节切片索引
-    if SECTIONS_INDEX_PATH.exists():
-        sections_index = load_sections_index()
+    if index.exists():
+        sections_index = load_sections_index(index)
+        if {(s["announcement_id"], s["sha256"]) for s in sections_index} != {
+            (r["announcement_id"], r["sha256"]) for r in reports
+        }:
+            errors.append("章节索引与年报清单不一致")
         section_errors = [s for s in sections_index if "error" in s]
         if section_errors:
             errors.append(f"章节索引存在 {len(section_errors)} 份失败记录")
@@ -130,7 +138,7 @@ def run_verify(skip_pdf_check: bool = False) -> int:
         errors.append(f"缺少章节索引文件：{SECTIONS_INDEX_PATH}")
 
     # 4. 校验所有公司历年经营计划文件
-    plan_files = sorted(CURATED_PLANS_DIR.glob("*.json"))
+    plan_files = sorted(plans.glob("*.json"))
     if not plan_files:
         errors.append("data/curated/plans/ 中没有任何计划文件")
 
@@ -178,7 +186,7 @@ def run_verify(skip_pdf_check: bool = False) -> int:
         print(f"[PASS] 历年经营计划: {len(plan_files)} 家公司共 {total_plans} 条，Schema 与原句核验完成")
 
         # 5. 校验所有年度对账账本文件
-        ledger_files = sorted(CURATED_LEDGERS_DIR.glob("*.json"))
+        ledger_files = sorted(ledgers.glob("*.json"))
         if not ledger_files:
             errors.append("data/curated/ledgers/ 中没有任何对账账本")
 
@@ -199,6 +207,9 @@ def run_verify(skip_pdf_check: bool = False) -> int:
                 result_report = reports_by_id.get(comp["result_report_id"])
                 if not plan_report or not result_report:
                     errors.append(f"账本 {exec_year} 公司 {code} 引用了未知公告 ID")
+                    continue
+                if plan_report["code"] != code or result_report["code"] != code:
+                    errors.append(f"账本 {exec_year} 公司 {code} 引用了其他公司的公告")
                     continue
                 if plan_report["year"] != ledger["plan_report_year"] or result_report["year"] != ledger["result_report_year"]:
                     errors.append(f"账本 {exec_year} 公司 {code} 的年报年份与账本年份不匹配")

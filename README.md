@@ -15,6 +15,32 @@
 
 自选和对比名单保存在当前浏览器中。如果浏览器禁止本地存储，名单只在本次打开期间有效。
 
+## 免费估算，再试一家公司
+
+先按下文装好依赖。新名单放在 [试点清单](config/pilot_companies.json)，10 家公司覆盖白酒消费、新能源光伏和科技制造，三个行业都有大中小盘。免费试跑会联网下载巨潮年报、检查 PDF 和切片，不需要密钥，也不会改变正式名单或离线网页。
+
+```sh
+make sync-pilot-dry
+cp -n .env.example .env
+open -e .env
+```
+
+在打开的文件里把密钥填到 `DEEPSEEK_API_KEY=` 后面，保存。不要把密钥发到聊天或提交到 Git。进程环境变量优先于根目录的 `.env`。官方地址会把示例中的旧名 `deepseek-chat` 转成当前的 `deepseek-flash`，也可以直接填新名。切换服务地址会把密钥和年报切片发往该地址，请只用可信服务。
+
+```sh
+make sync-pilot LIMIT=1  # 首次只处理贵州茅台，会调用付费接口
+make sync-pilot          # 处理全部试点，已成功且版本相同的跳过
+make sync                # 之后只需这个命令，巡检所有已登记公司
+```
+
+等到“已生成饼多多.html”后，重新打开根目录的 **饼多多.html**。第一次试一家时，点「A 股」→「白酒消费」应看到贵州茅台。全部通过后，点「小盘」→「科技制造」应看到五方光电。打开公司年度对账，点一项目标，对照检视器里的年报链接和物理页原句。机器核验能确认引文位置，指标是否同口径、模型判断是否合理仍值得抽查。
+
+- 只预估一家可用 `make sync-pilot-dry LIMIT=1`。分批时优先处理还没有计划的公司。也可用 `PYTHONPATH=src python3 -m bingduoduo sync --pilot --dry-run --limit 1`。
+- 失败看 `data/cache/review_queue/`。有条目隔离时本批不发布，重新执行可复用已验证批次。不要直接复制模型回复到正式数据里。
+- `make schedule-install` 开启 macOS 用户级每周日 09:00 巡检，日志在 `data/cache/sync.log`。请先配置根目录 `.env`，后台不会继承终端里临时设置的密钥。登录后运行，有新增抽取时会产生费用。用 `make schedule-uninstall` 关闭，保留日志和缓存。默认没有安装。
+
+详见[自动更新、估价与复核](docs/architecture.md#4-自动更新与复核)。
+
 ## 开发与构建
 
 环境要求：Python 3.9+、Node.js 20+、`pnpm`。

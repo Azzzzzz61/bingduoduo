@@ -1,0 +1,247 @@
+"""模拟付费接口，证据取自本地真实年报。写入范围仅限临时目录。"""
+
+from __future__ import annotations
+
+import json
+import os
+import unittest
+from collections import Counter
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from unittest.mock import Mock, patch
+
+import requests
+
+from bingduoduo.collect import lookup_company
+from bingduoduo.config import (
+    CURATED_LEDGERS_DIR,
+    PILOT_PATH,
+    deepseek_settings,
+    load_config,
+    load_json,
+    load_manifest,
+    pdf_path_for,
+)
+from bingduoduo.extract import (
+    Engine,
+    Row,
+    extract_ledger_for_company_year,
+    extract_plans_for_company,
+)
+from bingduoduo.sections import (
+    build_plan_context,
+    build_result_context,
+    classify_heading,
+)
+from bingduoduo.sync import _process, merge_companies
+
+
+def response(data: Row) -> Mock:
+    result = Mock(status_code=200)
+    result.json.return_value = {
+        "usage": {"prompt_tokens": 100, "completion_tokens": 50},
+        "choices": [{"message": {"content": json.dumps(data, ensure_ascii=False)}}],
+    }
+    return result
+
+
+class ExtractTests(unittest.TestCase):
+    def setUp(self) -> None:
+        tmp = TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.root = Path(tmp.name)
+        env = patch.dict(
+            os.environ,
+            DEEPSEEK_API_KEY="test-key",
+            DEEPSEEK_MODEL="deepseek-chat",
+            DEEPSEEK_BASE_URL="https://api.deepseek.com",
+        )
+        env.start()
+        self.addCleanup(env.stop)
+        post = patch("bingduoduo.extract.requests.post")
+        self.post = post.start()
+        self.addCleanup(post.stop)
+        self.engine = Engine(cache=self.root, plans=self.root / "plans", ledgers=self.root / "ledgers")
+        data = load_json(CURATED_LEDGERS_DIR / "2024.json")
+        self.entry = next(c for c in data["companies"] if c["code"] == "000002")
+        self.company = load_config().by_code()[self.entry["code"]]
+        by_id = {r["announcement_id"]: r for r in load_manifest()["reports"]}
+        self.before = by_id[self.entry["plan_report_id"]]
+        self.after = by_id[self.entry["result_report_id"]]
+        item = self.entry["items"][0]
+        self.plan = {
+            "topic": item["metric"],
+            "plan_summary": item["target"],
+            "source_page": item["plan_page"],
+            "source_quote": item["plan_quote"],
+        }
+
+    def run_plan(self) -> list[Row]:
+        return extract_plans_for_company(self.engine, self.company, [self.before])
+
+    def test_env(self) -> None:
+        path = self.root / ".env"
+        path.write_text('# 测试\nDEEPSEEK_API_KEY="file-key"\n', encoding="utf-8")
+        self.assertEqual(deepseek_settings(path)["DEEPSEEK_API_KEY"], "test-key")
+        del os.environ["DEEPSEEK_API_KEY"]
+        self.assertEqual(deepseek_settings(path)["DEEPSEEK_API_KEY"], "file-key")
+        path.unlink()
+        with self.assertRaisesRegex(ValueError, "缺少 DEEPSEEK_API_KEY"):
+            deepseek_settings(path)
+        self.assertNotIn("test-key", repr(self.engine))
+
+    def test_pilot_coverage_and_deduplication(self) -> None:
+        companies = load_config(PILOT_PATH).companies
+        self.assertEqual(
+            Counter(c.industry for c in companies), {"白酒消费": 3, "新能源光伏": 4, "科技制造": 3}
+        )
+        for industry in {c.industry for c in companies}:
+            self.assertEqual(
+                {c.cap_tier for c in companies if c.industry == industry}, {"大盘", "中盘", "小盘"}
+            )
+        dest = self.root / "companies.json"
+        merge_companies(companies * 2, dest)
+        self.assertEqual(
+            set(load_config(dest).by_code()), set(load_config().by_code()) | {c.code for c in companies}
+        )
+
+    def test_exchange_confirmation(self) -> None:
+        stock = Mock()
+        stock.json.return_value = [
+            {
+                "category": "A股",
+                "code": "920001",
+                "zwjc": "纬达光电",
+                "orgId": "9900037542",
+                "delisted": "false",
+            }
+        ]
+        ann = Mock()
+        ann.json.return_value = {
+            "announcements": [{"secCode": "920001", "orgId": "9900037542", "pageColumn": "BJS"}]
+        }
+        self.post.side_effect = [stock, ann]
+        self.assertEqual(lookup_company("920001", "科技制造", "小盘").exchange, "bse")
+
+    def test_context_and_dry_run(self) -> None:
+        for title in ("（2）下年度工作安排", "经营计划", "公司未来发展的展望", "一、发展战略"):
+            self.assertIsNotNone(classify_heading(title))
+        self.assertIn("=== PDF物理第 30 页 ===", build_plan_context(self.before))
+        actual = build_result_context(self.after)
+        self.assertIn("=== PDF物理第 20 页 ===", actual)
+        self.assertLessEqual(len(actual), 30000)
+        self.engine.dry_run = True
+        _process(self.engine, self.company, [self.before, self.after])
+        self.assertGreater(self.engine.inputs, 0)
+        self.assertFalse(list(self.root.iterdir()))
+        self.post.assert_not_called()
+
+    def test_pass_and_skip_even_without_state(self) -> None:
+        self.post.return_value = response({"plans": [self.plan]})
+        saved = self.run_plan()
+        self.assertEqual(saved, load_json(self.engine.plans / "000002.json")["plans"])
+        self.assertEqual(saved[0]["report_id"], self.before["announcement_id"])
+        args = self.post.call_args.kwargs["json"]
+        self.assertEqual(args["temperature"], 0)
+        self.assertEqual(args["response_format"], {"type": "json_object"})
+        self.post.reset_mock()
+        self.engine.state.clear()
+        self.assertEqual(self.run_plan(), saved)
+        self.assertTrue(self.engine.skip("plan-000002-2023", ["123"], ["456"]))
+        self.post.assert_not_called()
+
+    def test_quote_repair_and_usage(self) -> None:
+        self.post.side_effect = [
+            response({"plans": [dict(self.plan, source_quote="错引")]}),
+            response({"plans": [self.plan]}),
+        ]
+        self.assertTrue(self.run_plan())
+        self.assertIn("未命中", self.post.call_args.kwargs["json"]["messages"][-1]["content"])
+        self.assertEqual((self.engine.repaired, self.engine.inputs, self.engine.outputs), (1, 200, 100))
+
+    def test_resume_and_revision(self) -> None:
+        self.post.return_value = response({"plans": [self.plan]})
+        original = self.run_plan()
+        self.engine.plans = self.root / "restart"
+        self.assertEqual(self.run_plan(), original)
+        self.assertEqual(self.post.call_count, 1)
+        # 模拟同一份内容由新的公告 ID 重新披露。
+        revised = dict(self.before, announcement_id="999")
+        with (
+            patch("bingduoduo.extract.build_plan_context", return_value="修订版"),
+            patch(
+                "bingduoduo.extract.pdf_path_for",
+                return_value=pdf_path_for(self.before["announcement_id"]),
+            ),
+        ):
+            updated = extract_plans_for_company(self.engine, self.company, [revised])
+        self.assertEqual(self.post.call_count, 2)
+        self.assertEqual([p["report_id"] for p in updated], ["999"])
+
+    def test_isolate_bad_page_empty_quote_and_schema(self) -> None:
+        self.post.side_effect = [
+            response({"plans": [{}]}),
+            response({"plans": [dict(self.plan, source_quote="  ")]}),
+            response({"plans": [dict(self.plan, source_page=9999)]}),
+        ]
+        self.assertFalse(self.run_plan())
+        queue = load_json(self.root / "review_queue/plan-000002-2023.json")
+        self.assertEqual(len(queue["attempts"]), 3)
+        self.assertIn("越界", queue["attempts"][-1]["error"])
+        self.assertFalse(self.engine.plans.exists())
+        self.assertFalse(self.engine.state)
+
+    def test_ledger_repair_both_versions_and_skip(self) -> None:
+        self.post.return_value = response({"plans": [self.plan]})
+        plans = self.run_plan()
+        valid = {"items": self.entry["items"][:1], "target_shift": self.entry["target_shift"]}
+        self.post.side_effect = [
+            response(dict(valid, target_shift=dict(valid["target_shift"], next_page=9999))),
+            response(dict(valid, items=[dict(valid["items"][0], result_quote="错引")])),
+            response(valid),
+        ]
+        for _ in range(2):
+            extract_ledger_for_company_year(self.engine, self.before, self.after, plans)
+        self.assertEqual(self.post.call_count, 4)
+        self.assertEqual(
+            load_json(self.engine.ledgers / "2024.json")["companies"][0]["items"], valid["items"]
+        )
+        self.assertEqual(self.engine.repaired, 1)
+        self.assertFalse(
+            self.engine.skip(
+                "ledger-000002-2024",
+                self.engine.state["ledger-000002-2024"],
+                [self.entry["plan_report_id"], "999"],
+            )
+        )
+
+    @patch("bingduoduo.extract.time.sleep")
+    def test_timeout_backoff_and_secret(self, sleep: Mock) -> None:
+        self.post.side_effect = requests.Timeout("test-key")
+        with self.assertRaises(RuntimeError) as error:
+            self.engine.chat([])
+        self.assertNotIn("test-key", str(error.exception))
+        self.assertEqual([c.args[0] for c in sleep.call_args_list], [1, 2])
+
+    def test_company_batch_rejects_misaligned_ledger(self) -> None:
+        shift = self.entry["target_shift"]
+        next_plan = dict(self.plan, source_page=shift["next_page"], source_quote=shift["next_quote"])
+        invalid = {"items": [dict(self.entry["items"][0], id="错序")], "target_shift": shift}
+        self.post.side_effect = [
+            response({"plans": [self.plan]}),
+            response({"plans": [next_plan]}),
+            *[response(invalid) for _ in range(3)],
+        ]
+        _process(self.engine, self.company, [self.before, self.after])
+        self.assertEqual((self.engine.passed, self.engine.isolated), (2, 1))
+        self.assertTrue((self.root / "review_queue/ledger-000002-2024.json").exists())
+        self.assertFalse(self.engine.ledgers.exists())
+
+    def test_force_failure_preserves_existing_file(self) -> None:
+        self.post.return_value = response({"plans": [self.plan]})
+        previous = self.run_plan()
+        self.engine.force = True
+        self.post.return_value = response({"plans": []})
+        self.assertEqual(self.run_plan(), previous)
+        self.assertEqual(load_json(self.engine.plans / "000002.json")["plans"], previous)
+        self.assertEqual(self.engine.isolated, 1)

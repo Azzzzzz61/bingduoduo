@@ -8,7 +8,14 @@ import unittest
 from jsonschema import ValidationError
 
 from bingduoduo.build import assemble_site_data, compute_ledger_stats
-from bingduoduo.config import CONFIG_PATH, CURATED_LEDGERS_DIR, CURATED_PLANS_DIR, load_json
+from bingduoduo.config import (
+    CONFIG_PATH,
+    CURATED_LEDGERS_DIR,
+    CURATED_PLANS_DIR,
+    load_config,
+    load_json,
+    load_manifest,
+)
 from bingduoduo.schemas import (
     LEDGER_STATUSES,
     validate_companies_config,
@@ -17,12 +24,14 @@ from bingduoduo.schemas import (
 )
 from bingduoduo.verify import run_verify
 
+BASELINE = {"000002", "600048", "001979", "601155", "002244"}
+
 
 class SchemaAndDataTests(unittest.TestCase):
     def test_companies_config_is_valid(self) -> None:
         raw = load_json(CONFIG_PATH)
         validate_companies_config(raw)
-        self.assertEqual(len(raw["companies"]), 5)
+        self.assertTrue(BASELINE <= {c["code"] for c in raw["companies"]})
 
     def test_market_and_cap_tier(self) -> None:
         raw = load_json(CONFIG_PATH)
@@ -55,23 +64,25 @@ class SchemaAndDataTests(unittest.TestCase):
 
     def test_all_plan_files_are_valid(self) -> None:
         plan_files = sorted(CURATED_PLANS_DIR.glob("*.json"))
-        self.assertEqual(len(plan_files), 5)
+        self.assertEqual({p.stem for p in plan_files}, set(load_config().by_code()))
         total = 0
         for path in plan_files:
             data = load_json(path)
             validate_plan_file(data)
-            total += len(data["plans"])
+            if path.stem in BASELINE:
+                total += sum(p["report_year"] <= 2025 for p in data["plans"])
         self.assertEqual(total, 81)
 
     def test_all_ledgers_are_valid(self) -> None:
         ledger_files = sorted(CURATED_LEDGERS_DIR.glob("*.json"))
-        self.assertEqual([p.stem for p in ledger_files], ["2022", "2023", "2024", "2025"])
+        self.assertEqual([p.stem for p in ledger_files[:4]], ["2022", "2023", "2024", "2025"])
         total = 0
         for path in ledger_files:
             ledger = load_json(path)
             validate_ledger_file(ledger)
-            self.assertEqual(len(ledger["companies"]), 5)
-            total += sum(len(c["items"]) for c in ledger["companies"])
+            if ledger["execution_year"] <= 2025:
+                self.assertEqual({c["code"] for c in ledger["companies"]}, set(load_config().by_code()))
+                total += sum(len(c["items"]) for c in ledger["companies"] if c["code"] in BASELINE)
         self.assertEqual(total, 180)
 
     def test_ledger_rejects_unknown_status(self) -> None:
@@ -115,15 +126,18 @@ class SchemaAndDataTests(unittest.TestCase):
 
     def test_assemble_site_data_matches_expected_totals(self) -> None:
         payload = assemble_site_data()
-        self.assertEqual(payload["summary"]["company_count"], 5)
-        self.assertEqual(payload["summary"]["report_count"], 27)
-        self.assertEqual(payload["summary"]["plan_count"], 81)
-        self.assertEqual(payload["summary"]["ledger_item_count"], 180)
-        self.assertEqual(payload["execution_years"], [2025, 2024, 2023, 2022])
+        cfg = load_config()
+        self.assertEqual(payload["summary"]["company_count"], len(cfg.companies))
+        self.assertEqual(payload["summary"]["report_count"], len(load_manifest()["reports"]))
+        self.assertEqual(payload["summary"]["plan_count"], sum(
+            len(load_json(p)["plans"]) for p in CURATED_PLANS_DIR.glob("*.json")))
+        self.assertEqual(payload["summary"]["ledger_item_count"], sum(
+            len(c["items"]) for p in CURATED_LEDGERS_DIR.glob("*.json") for c in load_json(p)["companies"]))
+        self.assertEqual(payload["execution_years"][-4:], [2025, 2024, 2023, 2022])
         self.assertEqual(payload["cap_tiers"], ["大盘", "中盘", "小盘"])
         self.assertEqual(payload["markets"][0], {
             "id": "A股", "label": "A股", "status": "active",
-            "company_count": 5, "industries": ["房地产开发"],
+            "company_count": len(cfg.companies), "industries": sorted({c.industry for c in cfg.companies}),
         })
         self.assertEqual(payload["markets"][1:], [
             {"id": name, "label": name, "status": "planned", "company_count": 0, "industries": []}
@@ -131,7 +145,7 @@ class SchemaAndDataTests(unittest.TestCase):
         ])
         self.assertEqual(payload, assemble_site_data())
         for comp in payload["companies"]:
-            self.assertEqual(len(comp["ledgers"]), 4)
+            self.assertGreaterEqual(len(comp["ledgers"]), 4)
             self.assertGreaterEqual(len(comp["plans_by_year"]), 5)
 
     def test_full_pdf_verify_passes(self) -> None:

@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import re
 from itertools import groupby
+from pathlib import Path
 from typing import Any, Iterator
 
 import fitz
@@ -20,7 +21,7 @@ from .config import (
 )
 
 # 章节切片格式版本（与本地缓存兼容）
-SECTION_CACHE_VERSION = "3"
+SECTION_CACHE_VERSION = "4"
 
 _CN_NUM = "一二三四五六七八九十百"
 _HEADING_LEVELS = [
@@ -31,10 +32,12 @@ _HEADING_LEVELS = [
 _HEADING_PREFIX_RE = re.compile("|".join(_HEADING_LEVELS))
 
 _OUTLOOK_RE = re.compile(
-    r"(?:公司(?:关于公司)?)?未来发展(?:的)?(?:展望|讨论与分析)|发展战略和未来一年经营计划"
+    r"(?:公司)?(?:对|关于)?(?:公司)?(?:未来发展(?:的)?(?:展望|讨论与分析)|"
+    r"(?:未来)?发展战略(?:和未来一年经营计划)?|未来展望)"
 )
 _PLAN_RE = re.compile(
-    r"(?:公司)?(?:20\d\d年(?:度)?)?(?:公司)?(?:未来一年)?(?:经营计划|(?:重点)?工作计划)"
+    r"(?:公司)?(?:20\d\d年度?|下年度?|下一年度?|未来一年|明年)?(?:公司)?"
+    r"(?:主要|重点)?(?:生产经营计划|经营计划|经营目标|工作计划|工作安排)"
 )
 _PROJECT_TABLE_RE = re.compile(
     r"(?:境内|境外|海外)主要项目.{2,35}开发计划|(?:20\d\d年)?(?:公司)?(?:主要)?计划.{1,16}(?:项目|一览表)"
@@ -104,7 +107,8 @@ def iter_management_lines(doc: fitz.Document) -> Iterator[tuple[int, str, list[f
 
 def classify_heading(line: str) -> str | None:
     """判断正文行是否属于「未来展望」「经营计划」或「项目计划表」标题。"""
-    body = _HEADING_PREFIX_RE.sub("", normalize_text(line))
+    body = _HEADING_PREFIX_RE.sub("", normalize_text(line)).rstrip("：:")
+    body = re.sub(r"^(?:[（(]\d+[）)]|\d+[、.．])", "", body)
     if _OUTLOOK_RE.fullmatch(body):
         return "outlook"
     if _PLAN_RE.fullmatch(body):
@@ -216,9 +220,10 @@ def extract_sections(report_row: dict[str, Any]) -> dict[str, Any]:
     return payload
 
 
-def run_sections() -> int:
+def run_sections(records: list[dict[str, Any]] | None = None, output: Path = SECTIONS_INDEX_PATH) -> int:
     """对 manifest 中所有年报执行章节定位并生成 data/processed/sections.json。"""
-    records = load_manifest()["reports"]
+    if records is None:
+        records = load_manifest()["reports"]
     index: list[dict[str, Any]] = []
 
     for row in records:
@@ -247,5 +252,55 @@ def run_sections() -> int:
         )
         print(f"  {row['company']} {row['year']}: {summary}", flush=True)
 
-    save_json(SECTIONS_INDEX_PATH, index)
+    save_json(output, index)
     return int(any("error" in item for item in index))
+
+
+def _pack_pages(pages: dict[int, str], budget: int) -> str:
+    blocks = []
+    for page, text in pages.items():
+        block = f"=== PDF物理第 {page} 页 ===\n{text.strip()}\n"
+        if budget < 80:
+            break
+        blocks.append(block[:budget])
+        budget -= len(block)
+    return "".join(blocks)
+
+
+def build_plan_context(report_row: dict[str, Any], budget: int = 16000) -> str:
+    """优先读计划，再补展望，避免过长行业分析挤掉经营目标。"""
+    chunks = extract_sections(report_row)["chunks"]
+    pages: dict[int, str] = {}
+    for chunk in sorted(chunks, key=lambda c: c["kind"] != "plan"):
+        page = chunk["source_page"]
+        pages.setdefault(page, "")
+    for chunk in chunks:
+        pages[chunk["source_page"]] += "".join(line[0] + "\n" for line in chunk["lines"])
+    if not pages:
+        raise ValueError(f"{report_row['announcement_id']} 未找到经营计划或展望")
+    return _pack_pages(pages, budget)
+
+
+def build_result_context(report_row: dict[str, Any], budget: int = 30000) -> str:
+    """保留财务摘要、经营回顾和行业实绩重点页，剩余预算按正文顺序填充。"""
+    path = pdf_path_for(report_row["announcement_id"])
+    if compute_sha256(path) != report_row["sha256"]:
+        raise ValueError("实绩 PDF 哈希不匹配")
+    with fitz.open(path) as doc:
+        management = list(dict.fromkeys(row[0] for row in iter_management_lines(doc)))
+        if not management:
+            raise ValueError(f"{report_row['announcement_id']} 未定位管理层讨论与分析")
+        pages = {}
+        for p in range(1, management[0] + 1):
+            key = normalize_text(doc[p-1].get_text())
+            if "目录" not in key and re.search("主要会计数据|主要财务指标|主要财务数据", key):
+                for n in range(p, min(p+2, len(doc)+1)):
+                    pages[n] = doc[n-1].get_text()
+                break
+        texts = {n: doc[n-1].get_text() for n in management}
+        priority = [n for n, t in texts.items() if re.search(
+            "产销量|销售量|生产量|在建项目|项目进展|主营业务分析|经营情况讨论|经营情况回顾|实物销售量|完成年初",
+            normalize_text(t))]
+        for n in management[:4] + priority[:10] + management:
+            pages[n] = texts[n]
+    return _pack_pages(pages, budget)

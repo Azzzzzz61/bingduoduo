@@ -127,3 +127,27 @@ def load_manifest(path: Path = MANIFEST_PATH) -> dict[str, Any]:
 def load_sections_index(path: Path = SECTIONS_INDEX_PATH) -> list[dict[str, Any]]:
     """读取年报章节切分索引（data/processed/sections.json）。"""
     return load_json(path)
+
+
+PILOT_PATH = ROOT / "config/pilot_companies.json"
+
+
+def deepseek_settings(path: Path = ROOT / ".env", *, require_key: bool = True) -> dict[str, str]:
+    """仅解析需要的键值，不执行 shell，也不修改进程环境。"""
+    values = {}
+    if path.is_file():
+        for line in path.read_text(encoding="utf-8-sig").splitlines():
+            name, sep, value = line.strip().removeprefix("export ").partition("=")
+            if sep and name.strip().startswith("DEEPSEEK_"):
+                values[name.strip()] = value.strip().strip("\"'")
+    settings = {
+        key: os.environ.get(key, values.get(key, default)).strip()
+        for key, default in (
+            ("DEEPSEEK_API_KEY", ""),
+            ("DEEPSEEK_BASE_URL", "https://api.deepseek.com"),
+            ("DEEPSEEK_MODEL", "deepseek-chat"),
+        )
+    }
+    if require_key and not settings["DEEPSEEK_API_KEY"]:
+        raise ValueError("缺少 DEEPSEEK_API_KEY，请在项目根目录 .env 中填写密钥，或使用 --dry-run 免费估算。")
+    return settings
