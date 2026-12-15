@@ -4,14 +4,17 @@ from __future__ import annotations
 
 import hashlib
 import json
+import re
 import time
 from dataclasses import dataclass, field
+from difflib import SequenceMatcher
 from pathlib import Path
 from typing import Any, Callable
 
 import fitz
 import requests
 from jsonschema import ValidationError
+from jsonschema.validators import validator_for
 
 from .config import (
     CACHE_DIR,
@@ -21,12 +24,18 @@ from .config import (
     compute_sha256,
     deepseek_settings,
     load_json,
+    normalize_text,
     pdf_path_for,
     save_json,
 )
-from .schemas import STATUS_DEFINITIONS, validate_ledger_file, validate_plan_file
+from .schemas import (
+    LEDGER_FILE_SCHEMA,
+    PLAN_FILE_SCHEMA,
+    STATUS_DEFINITIONS,
+    validate_ledger_file,
+    validate_plan_file,
+)
 from .sections import build_plan_context, build_result_context
-from .verify import verify_quote_in_pdf
 
 Row = dict[str, Any]
 SYSTEM = (
@@ -34,6 +43,10 @@ SYSTEM = (
     "只使用所给年报，保留指标范围、单位、期间与条件。不得猜测、补数字或编造。"
     "引用必须是同一物理页的有意义的连续原句，保留标点和数字，不得拼接或省略。"
     "页码填 === PDF物理第 N 页 === 中的整数 N，禁止使用印刷页码。"
+    "计划抽取和对账聚焦实质经营目标，如收入、利润、产销量、投资、产能、研发、核心业务、渠道、成本和风险。"
+    "忽略纯党建、企业文化活动、社会责任公益等非经营指标，不新增此类条目。已给定的计划仍须逐条对账。"
+    "每条引用优先截取包含关键目标或实绩的精炼单句（约20–100字），避免整段照抄。"
+    "营业收入和营业总收入不可混用。仅有相关活动、没有对应目标的进展证据时，不能判部分兑现。"
 )
 PLAN = (
     "提取公司下一年度的经营目标，量化优先，一项一条，兼顾明确的定性安排，排除行业预测和历史实绩。"
@@ -88,10 +101,10 @@ class Engine:
             f"输入 {self.inputs} / 输出 {self.outputs} Token，按每百万 {pin}/{pout} 元估算 ¥{cost:.4f}"
         )
 
-    def chat(self, messages: list[Row]) -> str:
+    def chat(self, messages: list[Row], *, retry: bool = False) -> str:
         payload = {
             "model": self.model,
-            "temperature": 0,
+            "temperature": 0.15 if retry else 0,
             "response_format": {"type": "json_object"},
             "messages": messages,
             "max_tokens": 8192,
@@ -176,7 +189,7 @@ class Engine:
                     pass
         history = []
         for attempt in range(3):
-            raw = self.chat(messages)
+            raw = self.chat(messages, retry=attempt > 0)
             try:
                 response = json.loads(raw)
                 result = validate(response)
@@ -210,15 +223,70 @@ class Engine:
         return None
 
 
-def _evidence(doc: fitz.Document, row: Row, prefix: str) -> None:
-    page, quote = row[prefix + "_page"], row[prefix + "_quote"]
-    if type(page) is not int:
-        raise ValueError(f"{prefix} 物理页须为整数")
-    try:
-        verify_quote_in_pdf(doc, page, quote, prefix)
-    except ValueError as exc:
-        nearby = min(max(page, 1), len(doc))
-        raise ValueError(f"{exc}。物理第 {nearby} 页片段：{doc[nearby - 1].get_text()[:1200]}") from None
+def _slices(context: str) -> dict[int, str]:
+    """只允许向本次实际提供的切片纠偏，包括预算截断后的最后一页。"""
+    parts = re.split(r"(?m)^=== PDF物理第 (\d+) 页 ===\n", context)
+    return {int(n): normalize_text(t) for n, t in zip(parts[1::2], parts[2::2])}
+
+
+def _difference(quote: str, pages: dict[int, str]) -> str:
+    """从最长公共片段定位候选句，再逐字比较。相似度仅用于反馈。"""
+    best = 0.0
+    hint = f"模型「{quote}」，未找到相似片段，请重新选句"
+    for page, text in pages.items():
+        anchor = SequenceMatcher(None, quote, text, autojunk=False).find_longest_match()
+        if not anchor.size:
+            continue
+        start = anchor.b - anchor.a
+        candidate = text[max(0, start - 10):start + len(quote) + 10]
+        matches = SequenceMatcher(None, quote, candidate, autojunk=False).get_matching_blocks()[:-1]
+        if not matches:
+            continue
+        first, last = matches[0], matches[-1]
+        fragment = candidate[max(0, first.b - first.a):last.b + len(quote) - last.a]
+        diff = SequenceMatcher(None, quote, fragment, autojunk=False)
+        if diff.ratio() <= best:
+            continue
+        best = diff.ratio()
+        changes = [
+            f"第{i+1}字处：模型「{quote[max(0, i-8):j+8]}」→PDF「{fragment[max(0, k-8):l+8]}」"
+            for tag, i, j, k, l in diff.get_opcodes() if tag != "equal"
+        ]
+        hint = f"物理第{page}页，" + "；".join(changes)
+    return hint
+
+
+def _schema_errors(data: Row, schema: Row) -> list[str]:
+    return [f"{e.json_path} {e.message}" for e in validator_for(schema)(schema).iter_errors(data)]
+
+
+def _evidence(
+    doc: fitz.Document, slices: dict[int, str], row: Row, prefix: str, label: str, errors: list[str]
+) -> None:
+    # 缺字段、类型错误由结构检查统一反馈，仍继续检查其他可读的引用。
+    if not isinstance(row, dict) or not isinstance(row.get(prefix + "_quote"), str):
+        return
+    page = row.get(prefix + "_page")
+    quote = normalize_text(row[prefix + "_quote"])
+    name = f"{label}.{prefix}_quote"
+    if type(page) is not int or not 1 <= page <= len(doc):
+        errors.append(f"{name} 物理页须为整数且不能越界（收到 {page}，共 {len(doc)} 页）")
+        return
+    if not quote:
+        errors.append(f"{name} 原句不能为空")
+        return
+    text = normalize_text(doc[page - 1].get_text())
+    if quote in text:
+        return
+    pages = {page: text}
+    for n in (page - 1, page + 1):
+        if n in slices and 1 <= n <= len(doc):
+            pages[n] = normalize_text(doc[n - 1].get_text())
+            if quote in slices[n] and quote in pages[n]:
+                row[prefix + "_page"] = n
+                print(f"{name} 相邻页原句完全命中，物理页 {page} → {n}")
+                return
+    errors.append(f"{name} 第{page}页未命中，{_difference(quote, pages)}")
 
 
 def _open(row: Row) -> fitz.Document:
@@ -247,6 +315,8 @@ def extract_plans_for_company(engine: Engine, company: CompanyConfig, reports: l
         if engine.skip(f"plan-{code}-{year}", current, [rid]):
             continue
         other = [p for p in data["plans"] if p["report_year"] != year]
+        context = build_plan_context(report)
+        slices = _slices(context)
 
         def validate(
             response: Row,
@@ -255,21 +325,25 @@ def extract_plans_for_company(engine: Engine, company: CompanyConfig, reports: l
             data: Row = data,
             report: Row = report,
             other: list[Row] = other,
+            slices: dict[int, str] = slices,
         ) -> Row:
             plans = [
                 {**p, "report_year": year, "planning_year": year + 1, "report_id": rid}
+                if isinstance(p, dict) else p
                 for p in response["plans"]
             ]
             result = {**data, "plans": plans}
-            validate_plan_file(result)
+            errors = _schema_errors(result, PLAN_FILE_SCHEMA)
             with _open(report) as doc:
-                for p in plans:
-                    _evidence(doc, p, "source")
+                for i, p in enumerate(plans, 1):
+                    _evidence(doc, slices, p, "source", f"计划第{i}条", errors)
+            if errors:
+                raise ValueError("\n".join(errors))
             result["plans"] = other + plans
             validate_plan_file(result)
             return result
 
-        prompt = f"{company.name} {year} 年报，执行年 {year + 1}。\n{PLAN}\n{build_plan_context(report)}"
+        prompt = f"{company.name} {year} 年报，执行年 {year + 1}。\n{PLAN}\n{context}"
         checked = engine.batch("plan", code, year, [rid], prompt, validate)
         if checked:
             save_json(path, checked)
@@ -307,19 +381,24 @@ def extract_ledger_for_company_year(
     prior = [dict(p, id=f"{code}-{year}-{i:02d}") for i, p in enumerate(relevant, 1)]
     if not prior and not engine.dry_run:
         raise ValueError("缺少该版本已核验计划，不能对账")
+    original = build_plan_context(plan_report)
+    actual = build_result_context(result_report)
+    upcoming = build_plan_context(result_report)
+    plan_pages, result_pages, next_pages = map(_slices, (original, actual, upcoming))
 
     def validate(response: Row) -> Row:
+        errors: list[str] = []
         if len(response["items"]) != len(prior):
-            raise ValueError(f"须按顺序返回 {len(prior)} 条对账")
+            errors.append(f"须按顺序返回 {len(prior)} 条对账")
         items = []
         for plan, item in zip(prior, response["items"]):
             if not isinstance(item, dict) or item.get("id") != plan["id"]:
-                raise ValueError(f"计划对应错误，应按序返回 {plan['id']}")
+                errors.append(f"计划对应错误，应按序返回 {plan['id']}")
+                if not isinstance(item, dict):
+                    continue
             evidence = {"plan_page": plan["source_page"], "plan_quote": plan["source_quote"]}
-            if any(item.get(k, v) != v for k, v in evidence.items()):
-                raise ValueError(f"{plan['id']} 不得改写已核验的计划原句或页码")
-            items.append({**item, **evidence})
-        shift = response["target_shift"]
+            items.append({**evidence, **item, "id": plan["id"]})
+        shift = response.get("target_shift")
         company = {
             "code": code,
             "plan_report_id": ids[0],
@@ -329,21 +408,27 @@ def extract_ledger_for_company_year(
             "score": None,
         }
         result = {**data, "companies": [c for c in data["companies"] if c["code"] != code] + [company]}
-        validate_ledger_file(result)
+        errors.extend(_schema_errors(company, LEDGER_FILE_SCHEMA["properties"]["companies"]["items"]))
         with _open(plan_report) as before, _open(result_report) as after:
-            _evidence(before, shift, "before")
-            _evidence(after, shift, "next")
+            _evidence(before, plan_pages, shift, "before", "目标变化", errors)
+            _evidence(after, next_pages, shift, "next", "目标变化", errors)
+            by_id = {p["id"]: p for p in prior}
             for item in items:
-                _evidence(before, item, "plan")
-                if item["result_page"] is not None:
-                    _evidence(after, item, "result")
+                _evidence(before, plan_pages, item, "plan", item["id"], errors)
+                plan = by_id[item["id"]]
+                if item["plan_page"] != plan["source_page"] or item["plan_quote"] != plan["source_quote"]:
+                    errors.append(f"{item['id']} 不得改写已核验的计划原句或页码")
+                _evidence(after, result_pages, item, "result", item["id"], errors)
+        if errors:
+            raise ValueError("\n".join(errors))
+        validate_ledger_file(result)
         return result
 
     prompt = (
-        f"{code} 执行年 {year}。\n{LEDGER}\n原计划：\n{build_plan_context(plan_report)}"
+        f"{code} 执行年 {year}。\n{LEDGER}\n原计划：\n{original}"
         f"\n已核验计划：{json.dumps(prior, ensure_ascii=False)}"
-        f"\n实绩：\n{build_result_context(result_report)}"
-        f"\n次年计划：\n{build_plan_context(result_report)}"
+        f"\n实绩：\n{actual}"
+        f"\n次年计划：\n{upcoming}"
     )
     if engine.dry_run and not prior:
         engine.inputs += 1500

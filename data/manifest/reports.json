@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-15",
   "reports": [
     {
       "code": "000002",
@@ -231,6 +231,61 @@
       "url": "https://static.cninfo.com.cn/finalpage/2026-04-18/1225123569.PDF",
       "pages": 349,
       "sha256": "830b11815f1d493465a8913335c5937b06d6221797a59e9256db00a4746c59c8"
+    },
+    {
+      "code": "600519",
+      "company": "贵州茅台",
+      "year": 2021,
+      "title": "贵州茅台2021年年度报告",
+      "announcement_id": "1212755849",
+      "disclosure_date": "2022-03-31",
+      "url": "https://static.cninfo.com.cn/finalpage/2022-03-31/1212755849.PDF",
+      "pages": 124,
+      "sha256": "f65effdde58bcea99fd6bdb53f61b31d5c432e6dfb2661e5caf05156a433ea5a"
+    },
+    {
+      "code": "600519",
+      "company": "贵州茅台",
+      "year": 2022,
+      "title": "贵州茅台2022年年度报告",
+      "announcement_id": "1216281757",
+      "disclosure_date": "2023-03-31",
+      "url": "https://static.cninfo.com.cn/finalpage/2023-03-31/1216281757.PDF",
+      "pages": 127,
+      "sha256": "de394171306b9f2c7d79f54990de2a9e9c99feb54413150180179e24f0d83358"
+    },
+    {
+      "code": "600519",
+      "company": "贵州茅台",
+      "year": 2023,
+      "title": "贵州茅台2023年年度报告",
+      "announcement_id": "1219506510",
+      "disclosure_date": "2024-04-03",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-04-03/1219506510.PDF",
+      "pages": 143,
+      "sha256": "2125ff97a452ea79b0d784e2432f7d224b6aecc330b644b593477d69e22f4ed1"
+    },
+    {
+      "code": "600519",
+      "company": "贵州茅台",
+      "year": 2024,
+      "title": "贵州茅台2024年年度报告",
+      "announcement_id": "1222993920",
+      "disclosure_date": "2025-04-03",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993920.PDF",
+      "pages": 143,
+      "sha256": "5299f4940e2ce4e91084b73dc457d558b9d335fa76fbfee6227e4254eb7f4a30"
+    },
+    {
+      "code": "600519",
+      "company": "贵州茅台",
+      "year": 2025,
+      "title": "贵州茅台2025年年度报告",
+      "announcement_id": "1225114741",
+      "disclosure_date": "2026-04-17",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-17/1225114741.PDF",
+      "pages": 143,
+      "sha256": "474905deeaf0f875fc0a1b097a626c0c7852c427faadc5d7fc7816cbf45ea288"
     },
     {
       "code": "601155",

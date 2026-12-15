@@ -1,7 +1,7 @@
 {
   "first_year": 2021,
   "last_year": 2025,
-  "disclosures_until": "2026-12-07",
+  "disclosures_until": "2026-12-15",
   "companies": [
     {
       "code": "000002",
@@ -47,6 +47,15 @@
       "industry": "房地产开发",
       "market": "A股",
       "cap_tier": "中盘"
+    },
+    {
+      "code": "600519",
+      "name": "贵州茅台",
+      "org_id": "gssh0600519",
+      "exchange": "sse",
+      "industry": "白酒消费",
+      "market": "A股",
+      "cap_tier": "大盘"
     }
   ]
 }

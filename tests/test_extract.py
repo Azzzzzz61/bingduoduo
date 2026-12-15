@@ -159,6 +159,61 @@ class ExtractTests(unittest.TestCase):
         self.assertIn("未命中", self.post.call_args.kwargs["json"]["messages"][-1]["content"])
         self.assertEqual((self.engine.repaired, self.engine.inputs, self.engine.outputs), (1, 200, 100))
 
+    def test_retry_reports_all_quote_differences(self) -> None:
+        quote = self.plan["source_quote"]
+        self.post.side_effect = [
+            response({"plans": [
+                dict(self.plan, source_quote=quote.replace("万平方米", "万平方千米")),
+                dict(self.plan, source_quote=quote.replace("集团", "集体")),
+                {},
+            ]}),
+            response({"plans": [self.plan]}),
+        ]
+        self.assertTrue(self.run_plan())
+        retry = self.post.call_args.kwargs["json"]
+        self.assertEqual(retry["temperature"], 0.15)
+        feedback = retry["messages"][-1]["content"]
+        for text in ("计划第1条", "计划第2条", "万平方千米", "万平方米", "第41字处", "集体", "集团", "plans[2]"):
+            self.assertIn(text, feedback)
+
+    def test_correct_adjacent_pages_without_retry(self) -> None:
+        page = self.plan["source_page"]
+        self.post.return_value = response({"plans": [
+            dict(self.plan, source_page=page + delta,
+                 source_quote=self.plan["source_quote"].replace("集团", "集\n团"))
+            for delta in (-1, 1)
+        ]})
+        self.assertEqual([p["source_page"] for p in self.run_plan()], [page, page])
+        self.assertEqual(self.post.call_count, 1)
+
+    def test_no_repair_outside_slice_or_two_pages_away(self) -> None:
+        page = self.plan["source_page"]
+        self.post.return_value = response({"plans": [
+            dict(self.plan, source_page=page - 1), dict(self.plan, source_page=page - 2)
+        ]})
+        with patch("bingduoduo.extract.build_plan_context", return_value="无对应切片"):
+            self.assertFalse(self.run_plan())
+        self.assertEqual(self.engine.isolated, 1)
+        feedback = self.post.call_args.kwargs["json"]["messages"][-1]["content"]
+        self.assertIn("计划第1条", feedback)
+        self.assertIn("计划第2条", feedback)
+
+    def test_ledger_adjacent_pages_use_separate_reports(self) -> None:
+        self.post.return_value = response({"plans": [self.plan]})
+        plans = self.run_plan()
+        item = self.entry["items"][0]
+        shift = self.entry["target_shift"]
+        self.post.return_value = response({
+            "items": [dict(item, plan_page=item["plan_page"] - 1, result_page=item["result_page"] + 1)],
+            "target_shift": dict(shift, before_page=shift["before_page"] - 1,
+                                 next_page=shift["next_page"] + 1),
+        })
+        extract_ledger_for_company_year(self.engine, self.before, self.after, plans)
+        self.assertEqual(self.post.call_count, 2)
+        saved = load_json(self.engine.ledgers / "2024.json")["companies"][0]
+        self.assertEqual(saved["items"], [item])
+        self.assertEqual(saved["target_shift"], shift)
+
     def test_resume_and_revision(self) -> None:
         self.post.return_value = response({"plans": [self.plan]})
         original = self.run_plan()
