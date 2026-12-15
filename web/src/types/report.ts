@@ -39,6 +39,23 @@ export interface CompanyReport extends ReportRef {
 }
 
 export interface LedgerItem {
+  target_type?: '数值' | '可验事项' | '方向表述';
+  counts_in_summary?: boolean;
+  parent_id?: string | null;
+  evaluation?: {
+    kind: 'scale' | 'range' | 'growth' | 'reduction' | 'rank';
+    operator: '>=' | '<=' | '<' | '>' | 'between';
+    target_value?: number;
+    target_min?: number;
+    target_max?: number;
+    unit: string;
+    actual_value: number | null;
+    is_approx: boolean;
+    is_expired: boolean;
+  } | null;
+  progress?: { ratio?: number | null; detail?: string };
+  table_header?: { page: number; quote: string };
+  partial_evidence?: { page: number; quote: string };
   id: string;
   metric: string;
   target: string;
@@ -61,8 +78,19 @@ export interface TargetShift {
 }
 
 export interface LedgerStats {
-  delivery_rate: number | null;
-  quantified_rate: number;
+  schema_version: '1.0' | '2.0';
+  H?: number;
+  D?: number;
+  Q?: number;
+  ranking_eligible?: boolean;
+  hit_rate?: number | null;
+  coverage_rate?: number | null;
+  numeric_plan_rate?: number | null;
+  numeric_plan_count?: number;
+  total_plan_count?: number;
+  equal_weight_rate?: number | null;
+  covered_companies?: number;
+  company_count?: number;
   total: number;
   resolved: number;
   reached: number;
@@ -77,6 +105,7 @@ export interface LedgerStats {
 }
 
 export interface CompanyLedger {
+  schema_version: '1.0' | '2.0';
   execution_year: number;
   plan_report_year: number;
   result_report_year: number;
@@ -119,6 +148,7 @@ export interface CompanyRecord {
 }
 
 export interface SiteData {
+  annual: Record<number, Partial<LedgerStats>>;
   markets: {
     id: Market;
     label: string;

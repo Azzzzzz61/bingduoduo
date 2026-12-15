@@ -1,9 +1,10 @@
-import { useEffect, useRef, useLayoutEffect } from 'react';
+import { useState, useEffect, useRef, useLayoutEffect } from 'react';
 import { ArrowUpRight, ChevronRight, ChevronUp, ChevronDown, FileText, X } from 'lucide-react';
-import { companyUrl, ledger } from '../model';
+import { companyUrl, ledger, percent } from '../model';
 import {
   formatQuoteDisplay,
   buildPdfPageUrl,
+  type LedgerItem,
   type CompanyRecord,
   type CompanyLedger,
   type ReportRef,
@@ -69,6 +70,27 @@ function Shift({ entry: e }: { entry: CompanyLedger }) {
   );
 }
 
+function Progress({ item }: { item: LedgerItem }) {
+  const ratio = item.progress?.ratio;
+  if (!item.target_type) return null;
+  return (
+    <div className="progress">
+      <span className="kind">{item.target_type}</span>
+      {item.parent_id && <small>明细 · 不重复计入</small>}
+      {ratio != null && (
+        <>
+          <span className="meter">
+            <i style={{ width: Math.min(100, ratio * 100) + '%' }} />
+          </span>
+          <b>完成 {percent(ratio)}</b>
+        </>
+      )}
+      {item.progress?.detail && <span>{item.progress.detail}</span>}
+      {item.evaluation?.is_approx && <small>约数 · 平台严格基准</small>}
+    </div>
+  );
+}
+
 function Inspector({
   entry: e,
   index,
@@ -128,6 +150,7 @@ function Inspector({
           <div aria-live="polite">
             <h2>{item.metric}</h2>
             <StatusPill status={item.status} />
+            <Progress item={item} />
             <section className="pair">
               <h3>原定目标</h3>
               <p>{item.target}</p>
@@ -137,7 +160,11 @@ function Inspector({
             <h3>计划原文</h3>
             <Evidence report={e.plan_report} page={item.plan_page} quote={item.plan_quote} />
             <h3>实绩原文</h3>
+            {item.table_header && <Evidence report={e.result_report} {...item.table_header} />}
             <Evidence report={e.result_report} page={item.result_page} quote={item.result_quote} />
+            {item.partial_evidence && (
+              <Evidence report={e.result_report} {...item.partial_evidence} />
+            )}
           </div>
           <small>↑ ↓ 切换目标　Esc 关闭</small>
         </>
@@ -156,7 +183,16 @@ export function CompanyView({
   target?: string;
 }) {
   const { year } = useControls();
-  const e = ledger(c, year);
+  const source = ledger(c, year);
+  const [numeric, setNumeric] = useState(false);
+  const filtered =
+    numeric &&
+    source?.schema_version === '2.0' &&
+    (!target || source.items.some((i) => i.id === target && i.target_type === '数值'));
+  const e =
+    filtered && source
+      ? { ...source, items: source.items.filter((i) => i.target_type === '数值') }
+      : source;
   const index = e?.items.findIndex((i) => i.id === target) ?? -1;
   // 宽度变化会让上方卡片或目标文字换行，展开和收起时保持当前行的位置。
   const anchor = useRef<{ row: HTMLButtonElement; top: number } | null>(null);
@@ -214,11 +250,23 @@ export function CompanyView({
         {tab === 'ledger' &&
           (e ? (
             <section className="card">
-              <div className="between">
+              <div className="between wrap">
                 <h2>{year} 年经营目标</h2>
+                {source?.schema_version === '2.0' && (
+                  <Segments
+                    label="计划筛选"
+                    options={['全部', '数值计划']}
+                    value={filtered ? '数值计划' : '全部'}
+                    onChange={(v) => {
+                      if (index >= 0) select(-1);
+                      setNumeric(v === '数值计划');
+                    }}
+                  />
+                )}
                 <small>共 {e.items.length} 条 · 点击查看原文</small>
               </div>
               <div className="group">
+                {!e.items.length && <p>本年度没有收录数值计划</p>}
                 {e.items.map((item, i) => (
                   <button
                     key={item.id}
@@ -229,6 +277,7 @@ export function CompanyView({
                     <div className="grow">
                       <b>{item.metric}</b>
                       <p>{item.target}</p>
+                      <Progress item={item} />
                     </div>
                     <StatusPill status={item.status} />
                     <ChevronRight />

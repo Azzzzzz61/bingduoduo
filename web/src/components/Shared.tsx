@@ -1,6 +1,6 @@
 import { createContext, useContext, type ReactNode } from 'react';
 import { Star, Check, Plus, ChartSpline, ChartPie, SearchX } from 'lucide-react';
-import { aggregate, percent, years } from '../model';
+import { aggregate, percent, years, legacy } from '../model';
 import { STATUS_META, STATUS_ORDER, type CompanyRecord, type LedgerStats } from '../types/report';
 import { PromiseBar } from './PromiseBar';
 
@@ -85,28 +85,39 @@ export function Bar({ stats: s, size }: { stats: LedgerStats; size?: 'xs' | 'sm'
 }
 
 export function Metrics({ stats: s }: { stats: LedgerStats }) {
+  if (s.schema_version === '1.0') return <small>{legacy}</small>;
+  const group = s.company_count != null;
   return (
     <div className="metrics">
-      <div title="（达标 + 部分兑现 × 0.5）÷ 已判定目标">
-        <span>硬指标兑现率</span>
-        <strong className={s.delivery_rate === null ? 'unknown' : ''}>
-          {percent(s.delivery_rate)}
-        </strong>
+      <div>
+        <span>数值达标率{group && ' · 公司等权'}</span>
+        <strong>{percent(group ? s.equal_weight_rate : s.hit_rate)}</strong>
+        {group && (
+          <small>
+            覆盖 {s.covered_companies} / {s.company_count} 家公司
+          </small>
+        )}
         <small>
-          {s.resolved ? (
+          {s.D
+            ? group
+              ? `合计 ${s.H} / ${s.D}（${percent(s.hit_rate)}）`
+              : `已达标 ${s.H} / 已核验 ${s.D}`
+            : s.Q
+              ? '有目标待核验'
+              : '无到期数值目标'}
+          {!!s.Q && (
             <>
-              ({s.reached} + {s.partial} × 0.5) ÷ {s.resolved} 已判定
+              {' '}
+              · 核验覆盖 {s.D}/{s.Q}
             </>
-          ) : (
-            '已判定 0 条'
           )}
         </small>
       </div>
-      <div title="（全部目标 − 方向性口号）÷ 全部目标">
-        <span>量化占比</span>
-        <strong>{s.total ? percent(s.quantified_rate) : '—'}</strong>
+      <div>
+        <span>数值计划占比</span>
+        <strong>{percent(s.numeric_plan_rate)}</strong>
         <small>
-          {s.total - s.directional} 量化 ／ {s.total} 条目标
+          {s.numeric_plan_count} 数值 / {s.total} 条收录计划
         </small>
       </div>
     </div>
@@ -121,9 +132,9 @@ export function Summary({ companies }: { companies: CompanyRecord[] }) {
       <div className="between">
         <h2>
           <ChartPie />
-          承诺结构
+          收录计划结构
         </h2>
-        <small>共 {s.total} 条目标</small>
+        <small>共 {s.total} 条计划</small>
       </div>
       <Metrics stats={s} />
       <Bar stats={s} size="lg" />
@@ -149,64 +160,30 @@ export function Trend({
 }) {
   const { year, selectYear } = useControls();
   const series = years.map((y) => aggregate(companies, y));
-  const rates = series.map((s) => s.delivery_rate);
-  const x = (i: number) => (100 * i) / (years.length - 1);
-  const y = (v: number) => 100 - 100 * v;
   return (
     <section className={compact ? 'compact' : 'card trend'}>
       <div className="between">
         <h2>
           <ChartSpline />
-          兑现趋势
+          历年计划分布
         </h2>
-        {!compact && <small>硬指标兑现率</small>}
+        {!compact && <small>按收录条目 · 点击切换年份</small>}
       </div>
-      <div className="plot">
-        {[0, 50, 100].map((v) => (
-          <div className="guide" key={v} style={{ bottom: v + '%' }}>
-            {!compact && <span>{v}%</span>}
-          </div>
-        ))}
-        <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
-          {rates.map((rate, i) => {
-            const prev = rates[i - 1];
-            if (rate == null || prev == null) return null;
-            return (
-              <line
-                key={i}
-                x1={x(i - 1)}
-                x2={x(i)}
-                y1={y(prev)}
-                y2={y(rate)}
-                stroke="currentColor"
-                strokeWidth="2"
-                vectorEffect="non-scaling-stroke"
-              />
-            );
-          })}
-        </svg>
-        {years.map((v, i) => {
-          const rate = rates[i],
-            s = series[i];
-          return (
-            <button
-              key={v}
-              aria-pressed={v === year}
-              style={{ left: x(i) + '%' }}
-              title={v + ' 年 · ' + percent(rate) + ' · 已判定 ' + s.resolved + ' 条'}
-              onClick={() => selectYear(v)}
-            >
-              <span
-                className={rate === null ? 'gap' : 'point'}
-                style={{ top: y(rate ?? 0.5) + '%' }}
-              >
-                <b>{rate === null ? '—' : percent(rate)}</b>
-              </span>
-              <span className="axis">{v}</span>
-            </button>
-          );
-        })}
-      </div>
+      {series.map((s, i) => (
+        <button
+          className="year-line"
+          key={years[i]}
+          aria-pressed={years[i] === year}
+          onClick={() => selectYear(years[i])}
+        >
+          <b>{years[i]}</b>
+          <Bar stats={s} />
+          <small>
+            {s.total} 条 · {s.schema_version === '1.0' ? 'v1' : 'v2'}
+          </small>
+        </button>
+      ))}
+      {!compact && series.some((s) => s.schema_version === '1.0') && <small>{legacy}</small>}
     </section>
   );
 }

@@ -195,6 +195,11 @@ def run_verify(skip_pdf_check: bool = False, *, config: Path = CONFIG_PATH,
             ledger = load_json(ledger_path)
             validate_ledger_file(ledger)
             exec_year = ledger["execution_year"]
+            if ledger["schema_version"] == "2.0":
+                entries = [x for c in ledger["companies"] for x in c["items"]]
+                rules = sum(x["evaluation"] is not None for x in entries)
+                print(f"[PASS] {exec_year} v2 结构与复算：{len(ledger['companies'])} 家，"
+                      f"{len(entries)} 条，{rules} 条数值规则")
             if ledger_path.stem != str(exec_year):
                 errors.append(f"账本文件名与 execution_year 不一致：{ledger_path.name}")
 
@@ -245,6 +250,11 @@ def run_verify(skip_pdf_check: bool = False, *, config: Path = CONFIG_PATH,
                                 item["plan_quote"],
                                 f"对账原计划 {item['id']}「{item['metric']}」",
                             )
+                            for key in ("table_header", "partial_evidence"):
+                                if key in item:
+                                    extra = item[key]
+                                    verify_quote_in_pdf(result_doc, extra["page"], extra["quote"],
+                                                        f"补充证据 {item['id']}")
                             if item["result_page"] is not None and item["result_quote"] is not None:
                                 verify_quote_in_pdf(
                                     result_doc,

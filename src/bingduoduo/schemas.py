@@ -2,7 +2,10 @@
 
 from __future__ import annotations
 
+from copy import deepcopy
 from typing import Any
+
+from .evaluation import validate_items
 
 from jsonschema import validate
 
@@ -29,21 +32,21 @@ STATUS_DEFINITIONS: list[dict[str, str]] = [
         "label": "达标",
         "group": "resolved",
         "short_desc": "达到或超过原定目标",
-        "description": "实际披露结果达到或超过上年所提年度目标。",
+        "description": "同口径实绩满足目标条件。",
     },
     {
         "key": "部分兑现",
         "label": "部分兑现",
         "group": "resolved",
-        "short_desc": "方向一致但低于目标，或仅完成部分计划",
-        "description": "实际方向一致但低于目标值，或仅完成了多项计划中的一部分（如完成率 85%）。",
+        "short_desc": "多项或分阶段目标有成有败",
+        "description": "多项或分阶段目标中，有证据确认部分完成、部分未完成。",
     },
     {
         "key": "未达标",
         "label": "未达标",
         "group": "resolved",
-        "short_desc": "方向相反或核心量化目标明显落空",
-        "description": "实际结果与目标方向相反，或核心量化目标明显落空（如预期增长却下滑）。",
+        "short_desc": "未通过原定验收线",
+        "description": "实绩未通过验收线，单项差一点也记未达标。",
     },
     {
         "key": "方向性",
@@ -252,6 +255,43 @@ LEDGER_FILE_SCHEMA: dict[str, Any] = {
 }
 
 
+LEDGER_V2_SCHEMA = deepcopy(LEDGER_FILE_SCHEMA)
+LEDGER_V2_SCHEMA["properties"]["schema_version"]["const"] = "2.0"
+_company = LEDGER_V2_SCHEMA["properties"]["companies"]["items"]["properties"]
+_company["score"] = {"type": "null"}
+_item = _company["items"]["items"]
+_evidence = {
+    "type": "object", "additionalProperties": False, "required": ["page", "quote"],
+    "properties": {"page": _PAGE_NUM, "quote": _NON_EMPTY_STR},
+}
+_partial = deepcopy(_evidence)
+_partial["properties"].update(completed=_NON_EMPTY_STR, missed=_NON_EMPTY_STR)
+_partial["required"].extend(["completed", "missed"])
+_rule = {
+    "type": "object", "additionalProperties": False,
+    "required": ["kind", "operator", "actual_value", "unit", "is_approx", "is_expired"],
+    "properties": {
+        "kind": {"enum": ["scale", "range", "growth", "reduction", "rank"]},
+        "operator": {"enum": [">=", ">", "<=", "<", "between"]},
+        "actual_value": {"type": ["number", "null"]},
+        "target_value": {"type": "number"}, "target_min": {"type": "number"},
+        "target_max": {"type": "number"}, "unit": _NON_EMPTY_STR,
+        "is_approx": {"type": "boolean"}, "is_expired": {"type": "boolean"},
+    },
+    "if": {"properties": {"kind": {"const": "range"}}},
+    "then": {"required": ["target_min", "target_max"], "not": {"required": ["target_value"]}},
+    "else": {"required": ["target_value"], "properties": {"target_min": False, "target_max": False}},
+}
+_item["required"].extend(["target_type", "counts_in_summary", "parent_id", "evaluation"])
+_item["properties"].update(
+    target_type={"enum": ["数值", "可验事项", "方向表述"]},
+    counts_in_summary={"type": "boolean", "default": True},
+    parent_id={"anyOf": [_NON_EMPTY_STR, {"type": "null"}]},
+    evaluation={"anyOf": [_rule, {"type": "null"}]},
+    partial_evidence=_partial, table_header=_evidence,
+)
+
+
 def validate_companies_config(data: dict[str, Any]) -> None:
     """校验 config/companies.json 结构与年份逻辑。"""
     validate(instance=data, schema=COMPANIES_CONFIG_SCHEMA)
@@ -275,7 +315,8 @@ def validate_plan_file(data: dict[str, Any]) -> None:
 
 def validate_ledger_file(data: dict[str, Any]) -> None:
     """校验年度对账文件（data/curated/ledgers/{year}.json）及业务一致性约束。"""
-    validate(instance=data, schema=LEDGER_FILE_SCHEMA)
+    v2 = data.get("schema_version") == "2.0"
+    validate(instance=data, schema=LEDGER_V2_SCHEMA if v2 else LEDGER_FILE_SCHEMA)
     exec_year = data["execution_year"]
     if data["plan_report_year"] != exec_year - 1 or data["result_report_year"] != exec_year:
         raise ValueError(
@@ -290,6 +331,8 @@ def validate_ledger_file(data: dict[str, Any]) -> None:
         if code in seen_codes:
             raise ValueError(f"账本 {exec_year} 存在重复公司代码：{code}")
         seen_codes.add(code)
+        if v2:
+            validate_items(comp["items"])
 
         for item in comp["items"]:
             item_id = item["id"]

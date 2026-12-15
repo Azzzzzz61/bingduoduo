@@ -19,6 +19,7 @@ from .config import (
     save_json,
 )
 from .schemas import CAP_TIERS, MARKETS, LEDGER_STATUSES, RESOLVED_OUTCOME_STATUSES, STATUS_DEFINITIONS
+from .evaluation import evaluate
 from .verify import run_verify
 
 
@@ -33,15 +34,15 @@ def _report_ref(report: dict[str, Any]) -> dict[str, Any]:
     }
 
 
-def compute_ledger_stats(items: list[dict[str, Any]]) -> dict[str, Any]:
-    """统计单家公司在单个执行年度的承诺结构分布。"""
+def compute_ledger_stats(items: list[dict[str, Any]], version: str = "1.0") -> dict[str, Any]:
+    """统计单家公司在单个执行年度的收录计划结构分布。"""
     counts = Counter(item["status"] for item in items)
     status_counts = {status: counts.get(status, 0) for status in LEDGER_STATUSES}
     total = len(items)
     resolved = sum(counts.get(s, 0) for s in RESOLVED_OUTCOME_STATUSES)
     directional = status_counts["方向性"]
-    weighted = status_counts["达标"] + 0.5 * status_counts["部分兑现"]
-    return {
+    stats = {
+        "schema_version": version,
         "total": total,
         "resolved": resolved,
         "reached": status_counts["达标"],
@@ -50,12 +51,34 @@ def compute_ledger_stats(items: list[dict[str, Any]]) -> dict[str, Any]:
         "unverified": status_counts["待核实"],
         "directional": directional,
         "not_due": status_counts["未到期"],
-        "delivery_rate": round(weighted / resolved, 4) if resolved else None,
-        "quantified_rate": round((total - directional) / total, 4) if total else 0.0,
         "resolved_ratio": round(resolved / total, 4) if total else 0.0,
         "directional_ratio": round(directional / total, 4) if total else 0.0,
         "status_counts": status_counts,
     }
+    if version == "1.0":
+        return stats
+    numeric = [x for x in items if x["target_type"] == "数值"]
+    due = [x for x in numeric if x["counts_in_summary"] and x["evaluation"]
+           and x["evaluation"]["is_expired"]]
+    q = len(due)
+    d = sum(x["status"] in ("达标", "未达标") for x in due)
+    h = sum(x["status"] == "达标" for x in due)
+    return dict(stats, Q=q, D=d, H=h, total_plan_count=total, numeric_plan_count=len(numeric),
+                numeric_plan_rate=len(numeric) / total if total else None,
+                hit_rate=h / d if d else None, coverage_rate=d / q if q else None,
+                ranking_eligible=d >= 2)
+
+
+def annual_summary(rows: list[dict[str, Any]]) -> dict[str, Any]:
+    """入榜门槛不影响公司等权统计。"""
+    rates = [r["hit_rate"] for r in rows if r["D"]]
+    totals = {k: sum(r[k] for r in rows) for k in ("H", "D", "Q", "numeric_plan_count", "total_plan_count")}
+    return dict(totals, company_count=len(rows), covered_companies=len(rates),
+                equal_weight_rate=sum(rates) / len(rates) if rates else None,
+                hit_rate=totals["H"] / totals["D"] if totals["D"] else None,
+                coverage_rate=totals["D"] / totals["Q"] if totals["Q"] else None,
+                numeric_plan_rate=totals["numeric_plan_count"] / totals["total_plan_count"] if rows else None,
+                status_counts={k: sum(r["status_counts"][k] for r in rows) for k in LEDGER_STATUSES})
 
 
 def assemble_site_data() -> dict[str, Any]:
@@ -85,16 +108,24 @@ def assemble_site_data() -> dict[str, Any]:
     execution_years: list[int] = []
     ledger_status_counter: Counter[str] = Counter()
     total_ledger_items = 0
+    annual = {}
 
     for ledger_path in sorted(CURATED_LEDGERS_DIR.glob("*.json"), reverse=True):
         ledger = load_json(ledger_path)
         exec_year = ledger["execution_year"]
         execution_years.append(exec_year)
+        version = ledger["schema_version"]
+        rows = []
         for comp in ledger["companies"]:
             code = comp["code"]
             if code not in ledgers_by_code:
                 continue
             items = comp["items"]
+            stats = compute_ledger_stats(items, version)
+            rows.append(stats)
+            for item in items:
+                if item.get("evaluation"):
+                    item["progress"] = evaluate(item)
             total_ledger_items += len(items)
             ledger_status_counter.update(item["status"] for item in items)
             ledgers_by_code[code].append(
@@ -105,11 +136,15 @@ def assemble_site_data() -> dict[str, Any]:
                     "plan_report": _report_ref(reports_by_id[comp["plan_report_id"]]),
                     "result_report": _report_ref(reports_by_id[comp["result_report_id"]]),
                     "score": comp["score"],
-                    "stats": compute_ledger_stats(items),
+                    "stats": stats,
+                    "schema_version": version,
                     "target_shift": comp["target_shift"],
                     "items": items,
                 }
             )
+
+        if version == "2.0":
+            annual[str(exec_year)] = annual_summary(rows)
 
     # 加载每家公司历年经营计划并组装最终公司列表
     industries = list(dict.fromkeys(c.industry for c in cfg.companies))
@@ -192,7 +227,8 @@ def assemble_site_data() -> dict[str, Any]:
     return {
         "markets": markets,
         "cap_tiers": list(CAP_TIERS),
-        "schema_version": "1.0",
+        "schema_version": "2.0",
+        "annual": annual,
         "as_of": manifest["as_of"],
         "report_year_range": [cfg.first_year, cfg.last_year],
         "industries": industries,

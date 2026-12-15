@@ -69,6 +69,9 @@ class ExtractTests(unittest.TestCase):
         self.before = by_id[self.entry["plan_report_id"]]
         self.after = by_id[self.entry["result_report_id"]]
         item = self.entry["items"][0]
+        item.update(target_type="数值", counts_in_summary=True, parent_id=None, status="未达标",
+                    evaluation=dict(kind="scale", operator=">=", target_value=1071.8,
+                                    actual_value=1022.7, unit="万平方米", is_approx=False, is_expired=True))
         self.plan = {
             "topic": item["metric"],
             "plan_summary": item["target"],
@@ -212,6 +215,29 @@ class ExtractTests(unittest.TestCase):
         feedback = self.post.call_args.kwargs["json"]["messages"][-1]["content"]
         self.assertIn("计划第1条", feedback)
         self.assertIn("计划第2条", feedback)
+
+    def test_v2_rejects_old_fields_and_model_progress(self) -> None:
+        self.post.return_value = response({"plans": [self.plan]})
+        plans = self.run_plan()
+        item = self.entry["items"][0]
+        old = load_json(CURATED_LEDGERS_DIR / "2024.json")["companies"][0]["items"][0]
+        self.post.side_effect = [
+            response({"items": [x], "target_shift": self.entry["target_shift"]})
+            for x in (old, dict(item, ratio=0.95), item)
+        ]
+        extract_ledger_for_company_year(self.engine, self.before, self.after, plans)
+        saved = load_json(self.engine.ledgers / "2024.json")
+        self.assertEqual(saved["schema_version"], "2.0")
+        self.assertEqual(self.engine.repaired, 1)
+        self.assertIn("target_type", self.post.call_args.kwargs["json"]["messages"][1]["content"])
+
+    def test_cache_rechecks_model_fingerprint(self) -> None:
+        self.post.return_value = response({"plans": [self.plan]})
+        self.run_plan()
+        self.engine.model = "另一个模型"
+        self.engine.plans = self.root / "new_version"
+        self.run_plan()
+        self.assertEqual(self.post.call_count, 2)
 
     def test_ledger_adjacent_pages_use_separate_reports(self) -> None:
         self.post.return_value = response({"plans": [self.plan]})

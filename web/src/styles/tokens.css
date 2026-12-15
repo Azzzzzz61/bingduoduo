@@ -90,6 +90,7 @@
   --bg: rgba(40, 167, 69, 0.11);
   --text: #186a2e;
 }
+.incomplete,
 .status-pill--partial,
 .status-dot--partial,
 .promise-bar-seg--partial {

@@ -7,7 +7,8 @@ import unittest
 
 from jsonschema import ValidationError
 
-from bingduoduo.build import assemble_site_data, compute_ledger_stats
+from bingduoduo.build import assemble_site_data, compute_ledger_stats, annual_summary
+from bingduoduo.evaluation import evaluate, validate_items
 from bingduoduo.config import (
     CONFIG_PATH,
     CURATED_LEDGERS_DIR,
@@ -51,16 +52,91 @@ class SchemaAndDataTests(unittest.TestCase):
                 validate_companies_config(raw)
             company[key] = values[0]
 
-    def test_rates(self) -> None:
-        for statuses, delivery, quantified in [
-            ([], None, 0.0),
-            (["方向性", "未到期", "待核实"], None, 0.6667),
-            (["达标", "达标", "部分兑现", "方向性"], 0.8333, 0.75),
-            (["未达标"], 0.0, 1.0),
+    def test_dual_versions(self) -> None:
+        data = assemble_site_data()
+        for c in data["companies"]:
+            for entry in c["ledgers"]:
+                stats = entry["stats"]
+                self.assertNotIn("delivery_rate", stats)
+                self.assertNotIn("quantified_rate", stats)
+                self.assertEqual("hit_rate" in stats, entry["schema_version"] == "2.0")
+
+    def test_numeric_rules_and_classification(self) -> None:
+        data = assemble_site_data()
+        entries = {c["code"]: next(l for l in c["ledgers"] if l["execution_year"] == 2025)
+                   for c in data["companies"]}
+        self.assertEqual(sum(len(l["items"]) for l in entries.values()), 163)
+        vanke = entries["000002"]
+        self.assertEqual(vanke["stats"]["numeric_plan_rate"], 2/15)
+        self.assertEqual([f"{x['progress']['ratio']:.1%}" for x in vanke["items"][:2]],
+                         ["88.5%", "91.3%"])
+        self.assertEqual(vanke["stats"]["hit_rate"], 0)
+        liquor = entries["600519"]["items"]
+        self.assertEqual(liquor[5]["target_type"], "方向表述")
+        self.assertEqual(liquor[0]["progress"]["detail"], "低于中心值约 10.2 个百分点")
+        self.assertEqual(entries["603369"]["items"][0]["progress"]["detail"], "低于下沿 16.81 个百分点")
+        fraction = entries["601012"]["items"][3]
+        self.assertEqual(fraction["evaluation"]["target_value"], 25)
+        self.assertEqual(fraction["status"], "待核实")
+        self.assertEqual(entries["601012"]["stats"]["coverage_rate"], 0.5)
+        self.assertFalse(entries["002273"]["stats"]["ranking_eligible"])
+        self.assertTrue(vanke["stats"]["ranking_eligible"])
+        self.assertEqual(data["annual"]["2025"]["equal_weight_rate"], 0.45)
+        self.assertAlmostEqual(data["annual"]["2025"]["hit_rate"], 10/19)
+
+    def test_v2_rejects_false_status_values_and_evidence(self) -> None:
+        raw = load_json(CURATED_LEDGERS_DIR / "2025.json")
+        for code, idx, key, value in [
+            ("000002", 0, "actual_value", 591.71), ("000002", 0, "target_value", 1),
+            ("000002", 0, "unit", "平方米"), ("600519", 0, "actual_value", -1.19),
+            ("601155", 5, "actual_value", 78.15), ("601012", 3, "actual_value", 22.87),
         ]:
-            stats = compute_ledger_stats([{"status": s} for s in statuses])
-            self.assertEqual(stats["delivery_rate"], delivery)
-            self.assertEqual(stats["quantified_rate"], quantified)
+            ledger = copy.deepcopy(raw)
+            x = next(c for c in ledger["companies"] if c["code"] == code)["items"][idx]
+            x["evaluation"][key] = value
+            with self.subTest(code=code, key=key), self.assertRaises(ValueError):
+                validate_ledger_file(ledger)
+        item = raw["companies"][0]["items"][0]
+        for status in ("部分兑现", "达标", "待核实"):
+            with self.assertRaises(ValueError):
+                validate_items([dict(item, status=status)])
+
+    def test_v2_deduplication_and_boundary(self) -> None:
+        data = load_json(CURATED_LEDGERS_DIR / "2025.json")
+        root = data["companies"][0]["items"][0]
+        child = dict(root, id="明细", counts_in_summary=False, parent_id=root["id"])
+        validate_items([root, child])
+        s = compute_ledger_stats([root, child], "2.0")
+        self.assertEqual((s["Q"], s["D"], s["numeric_plan_count"]), (1, 1, 2))
+        with self.assertRaises(ValueError):
+            validate_items([root, dict(child, counts_in_summary=True)])
+        with self.assertRaises(ValueError):
+            validate_items([root, dict(child, parent_id="其他公司")])
+        future = dict(root, evaluation=dict(root["evaluation"], is_expired=False, actual_value=None),
+                      status="未到期")
+        validate_items([future])
+        self.assertIsNone(compute_ledger_stats([future], "2.0")["hit_rate"])
+        self.assertIsNone(annual_summary([compute_ledger_stats([future], "2.0")])["equal_weight_rate"])
+        for op, expected in ((">", "未达标"), (">=", "达标")):
+            e = dict(root["evaluation"], operator=op, actual_value=668.8)
+            self.assertEqual(evaluate(dict(root, evaluation=e, result_quote=root["plan_quote"], actual=root["target"]))["status"], expected)
+
+    def test_bounds_and_project_name(self) -> None:
+        raw = load_json(CURATED_LEDGERS_DIR / "2025.json")
+        companies = {c["code"]: c["items"] for c in raw["companies"]}
+        project = companies["600519"][5]
+        with self.assertRaises(ValueError):
+            validate_items([dict(project, target_type="数值", status="待核实")])
+        shipment = companies["601012"][2]
+        rule = dict(shipment["evaluation"], actual_value=111.56)
+        sample = dict(shipment, actual="111.56 GW", result_quote="111.56 GW", evaluation=rule)
+        self.assertEqual(evaluate(sample)["status"], "达标")
+        rule["operator"] = "between"
+        self.assertEqual(evaluate(sample)["status"], "未达标")
+        self.assertEqual(evaluate(sample)["detail"], "高于上沿 21.56 GW")
+        self.assertIsNone(evaluate(companies["002244"][1])["ratio"])
+        self.assertIsNone(evaluate(companies["002244"][6])["ratio"])
+        self.assertGreater(evaluate(companies["601155"][2])["ratio"], 1)
 
     def test_all_plan_files_are_valid(self) -> None:
         plan_files = sorted(CURATED_PLANS_DIR.glob("*.json"))

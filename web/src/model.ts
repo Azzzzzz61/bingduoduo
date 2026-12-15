@@ -7,7 +7,7 @@ import {
   type SiteData,
 } from './types/report';
 
-export const site = data as SiteData;
+export const site = data as unknown as SiteData;
 export const activeMarkets = site.markets.filter((m) => m.status === 'active');
 export const years = [...site.execution_years].reverse();
 export const ledger = (company: CompanyRecord, year: number) =>
@@ -44,7 +44,7 @@ export function readRoute() {
   };
 }
 
-// 先合并目标数量，再计算比率，避免把大小不同的样本等权平均。
+// 汇总按公司等权，另保留全部已判定项的合计。
 export function aggregate(companies: CompanyRecord[], year: number): LedgerStats {
   const rows = companies.flatMap((c) => ledger(c, year)?.stats ?? []);
   if (rows.length === 1) return rows[0];
@@ -60,7 +60,8 @@ export function aggregate(companies: CompanyRecord[], year: number): LedgerStats
     未到期: not_due,
   } = counts;
   const resolved = reached + partial + missed;
-  return {
+  const stats: LedgerStats = {
+    schema_version: rows[0]?.schema_version ?? '1.0',
     total,
     resolved,
     reached,
@@ -70,29 +71,43 @@ export function aggregate(companies: CompanyRecord[], year: number): LedgerStats
     unverified,
     not_due,
     status_counts: counts,
-    delivery_rate: resolved ? (reached + partial / 2) / resolved : null,
-    quantified_rate: total ? (total - directional) / total : 0,
     resolved_ratio: total ? resolved / total : 0,
     directional_ratio: total ? directional / total : 0,
   };
+  if (stats.schema_version === '1.0') return stats;
+  if (companies === site.companies) return { ...stats, ...site.annual[year] };
+  const rates = rows.flatMap((s) => s.hit_rate ?? []);
+  const sum = (key: 'H' | 'D' | 'Q' | 'numeric_plan_count') =>
+    rows.reduce((n, s) => n + (s[key] ?? 0), 0);
+  const H = sum('H'),
+    D = sum('D'),
+    Q = sum('Q');
+  return {
+    ...stats,
+    H,
+    D,
+    Q,
+    company_count: companies.length,
+    covered_companies: rates.length,
+    equal_weight_rate: rates.length ? rates.reduce((a, b) => a + b, 0) / rates.length : null,
+    hit_rate: D ? H / D : null,
+    coverage_rate: Q ? D / Q : null,
+    numeric_plan_count: sum('numeric_plan_count'),
+    total_plan_count: total,
+    numeric_plan_rate: total ? sum('numeric_plan_count') / total : null,
+  };
 }
 
-export const percent = (rate: number | null) =>
-  rate === null ? '无量化结论' : formatPercent(rate, 1);
-export const boards = ['最稳兑现榜', '口号大王榜', '未达标高发榜'];
-export const formulas = [
-  '（达标 + 部分兑现 × 0.5）÷ 已判定目标',
-  '方向性口号 ÷ 全部目标',
-  '未达标 ÷ 已判定目标',
-];
+export const percent = (rate?: number | null) => (rate == null ? '—' : formatPercent(rate, 1));
+export const legacy = '2022–2024 沿用 v1 历史口径，待第二步回填';
+export const boards = ['达标率从高到低', '达标率从低到高'];
 export function rank(companies: CompanyRecord[], year: number, board: number) {
   return companies
-    .map((c) => {
-      const stats = aggregate([c], year);
-      const { reached, partial, directional, total, missed, resolved } = stats;
-      const n = [reached + partial / 2, directional, missed][board],
-        d = board === 1 ? total : resolved;
-      return { c, stats, n, d, value: d ? n / d : null };
-    })
-    .sort((a, b) => (b.value ?? -1) - (a.value ?? -1) || b.d - a.d);
+    .map((c) => ({ c, stats: aggregate([c], year) }))
+    .sort(
+      ({ stats: a, c }, { stats: b, c: next }) =>
+        ((a.hit_rate ?? -1) - (b.hit_rate ?? -1)) * (board ? 1 : -1) ||
+        (b.D ?? 0) - (a.D ?? 0) ||
+        c.code.localeCompare(next.code),
+    );
 }

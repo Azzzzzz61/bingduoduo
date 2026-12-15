@@ -200,6 +200,7 @@ export function App() {
         <div className="stack content">
           {company ? (
             <CompanyView
+              key={company.code + year + tab}
               company={company}
               tab={tab}
               target={tab === 'ledger' ? target : undefined}

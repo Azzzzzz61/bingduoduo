@@ -1,6 +1,6 @@
 import { useState, useRef, useEffect } from 'react';
 import { Search, ChevronRight, X } from 'lucide-react';
-import { site, companyUrl, formulas } from '../model';
+import { site, companyUrl, legacy } from '../model';
 import { StatusPill } from './PromiseBar';
 
 function Spotlight({ close }: { close: () => void }) {
@@ -130,16 +130,25 @@ export function Dialog({ mode, close }: { mode: 'search' | 'method'; close: () =
             </button>
           </div>
           <div className="dialog-body">
-            <h3>硬指标兑现率</h3>
             <p>
-              {formulas[0]}。
-              <br />
-              已判定目标包括达标、部分兑现和未达标。三类均为零时显示“无量化结论”。
+              <b>数值达标率</b>　已达标 ÷ 已核验。没有可判结果时显示 —。
             </p>
-            <h3>量化占比</h3>
             <p>
-              量化目标 ÷ 全部目标。除方向性口号外均计入量化目标。跨公司按目标条数汇总。
+              <b>核验覆盖</b>　已核验 ÷ 到期且有比较规则的独立数值目标。总量和明细只计一次。
             </p>
+            <p>
+              <b>数值计划占比</b>　含数值目标的条目 ÷ 全部收录计划，含约数及远期目标。
+            </p>
+            <p>
+              <b>比较规则</b>　约数看中心值，增长区间看下沿，压降看上限，明确双限看两端。
+            </p>
+            <p>
+              <b>单项进度</b>　仅正向规模显示实绩 ÷ 目标。部分兑现不计半分。
+            </p>
+            <p>
+              <b>总览与榜单</b>　有核验结果的公司等权平均。至少核验两项才排名。
+            </p>
+            <small>{legacy}。以下为 v2 判定规则。</small>
             <div className="group">
               {site.status_definitions.map((s) => (
                 <div key={s.key} className="row">

@@ -14,7 +14,7 @@ import {
   activeMarkets,
   boards,
   rank,
-  formulas,
+  legacy,
   companyUrl,
   ledger,
   percent,
@@ -34,12 +34,57 @@ function Ranking({
   const [name, setName] = useState(boards[0]);
   const board = boards.indexOf(name);
   const rows = rank(companies, year, board);
+  const main = rows.filter((r) => r.stats.ranking_eligible);
+  const rest = rows.filter((r) => !r.stats.ranking_eligible);
+  function list(entries: typeof rows, ranked: boolean) {
+    return (
+      <div className="group">
+        {entries.map(({ c, stats: s }) => (
+          <a key={c.code} href={companyUrl(c, 'ledger', year)} className="row rank">
+            {ranked && (
+              <b className="position">
+                {main.findIndex((r) => r.stats.hit_rate === s.hit_rate) + 1}
+              </b>
+            )}
+            <div className="grow">
+              <b>{c.name}</b>
+              <small>
+                {ranked
+                  ? c.industry
+                  : s.D
+                    ? '仅有 1 项已核验'
+                    : s.Q
+                      ? '有数值目标待核验'
+                      : '无到期数值目标'}
+              </small>
+            </div>
+            <div className="rank-data">
+              <div>
+                <small>数值达标率</small>
+                <b>{percent(s.hit_rate)}</b> {s.D ? `${s.H}/${s.D}` : ''}
+              </div>
+              <div className={(s.D ?? 0) < (s.Q ?? 0) ? 'incomplete' : ''}>
+                <small>核验覆盖</small>
+                <b>{s.Q ? `${s.D}/${s.Q}` : '—'}</b>
+                {(s.D ?? 0) < (s.Q ?? 0) && ` 缺${(s.Q ?? 0) - (s.D ?? 0)}`}
+              </div>
+              <div>
+                <small>数值计划占比</small>
+                <b>{percent(s.numeric_plan_rate)}</b>
+              </div>
+            </div>
+            <ChevronRight />
+          </a>
+        ))}
+      </div>
+    );
+  }
   return (
     <section className="card ranking">
       <div className="between">
         <h2>
           <Trophy />
-          红黑榜单
+          红黑榜单 · 试行
         </h2>
         {preview && (
           <a className="more" href="#rankings">
@@ -48,33 +93,21 @@ function Ranking({
           </a>
         )}
       </div>
-      <Segments options={boards} label="榜单" value={name} onChange={setName} />
-      <small>
-        {formulas[board]}
-        {!preview && ' · 按比例降序，同率并列。样本越小，单项目影响越大。'}
-      </small>
-      <div className="group">
-        {rows.map(({ c, stats, n, d, value }) => (
-          <a key={c.code} href={companyUrl(c)} className="row rank">
-            <b className="position">
-              {value === null ? '—' : rows.findIndex((r) => r.value === value) + 1}
-            </b>
-            <div className="grow">
-              <b>{c.name}</b>
-              <small>
-                {preview ? '' : c.market + ' · ' + c.cap_tier + ' · '}量化{' '}
-                {stats.total - stats.directional} 条 · 已判定 {stats.resolved} 条
-              </small>
-            </div>
-            {!preview && <Bar stats={stats} />}
-            <div className="right">
-              <b>{percent(value)}</b>
-              <small>{d ? n + ' / ' + d : '不参与排名'}</small>
-            </div>
-            <ChevronRight />
-          </a>
-        ))}
-      </div>
+      {!site.annual[year] ? (
+        <p>{legacy}，本年暂不排名。</p>
+      ) : (
+        <>
+          <Segments options={boards} label="榜单" value={name} onChange={setName} />
+          <small>至少核验 2 项数值目标才入榜，同率并列。</small>
+          {main.length ? list(main, true) : <p>暂无符合门槛的公司</p>}
+          {!preview && rest.length > 0 && (
+            <>
+              <h3>样本不足 / 无到期数值目标（不参与排名）</h3>
+              {list(rest, false)}
+            </>
+          )}
+        </>
+      )}
     </section>
   );
 }

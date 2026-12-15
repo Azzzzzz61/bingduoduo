@@ -29,7 +29,7 @@ from .config import (
     save_json,
 )
 from .schemas import (
-    LEDGER_FILE_SCHEMA,
+    LEDGER_V2_SCHEMA,
     PLAN_FILE_SCHEMA,
     STATUS_DEFINITIONS,
     validate_ledger_file,
@@ -53,10 +53,21 @@ PLAN = (
     '格式 {"plans":[{"topic":"主题","plan_summary":"简要概括","source_page":整数,"source_quote":"逐字原句"}]}'
 )
 LEDGER = (
+    "v2 按本条计划子句先定规则再看结果。target_type 选数值、可验事项、方向表述。"
+    "中文分数、约数、远期数值算数值，年份、型号、项目名称、背景基数不算。无验收线用方向性。"
+    "总量优先，独立项 counts_in_summary=true、parent_id=null，细分项为 false 并指向主项 id。"
+    "数值且比较明确才填 evaluation 对象，其余 null。kind 用 scale 规模、growth 增速或比例、"
+    "range 区间、reduction 上限、rank 排名。operator 选 >=、>、<=、<、between。"
+    "填 target_value（区间改填 target_min 和 target_max）、actual_value（同口径原数，缺失或未到期为 null）、"
+    "unit 原单位、is_approx 和 is_expired 布尔值。增长区间按下沿，明确双限才用 between。"
+    "约数严格比中心值，确保与争取只计确保档。单一数值只判达标或未达标，禁止填完成率和差额。"
+    "部分兑现仅限组合事项，另附 partial_evidence，其 completed 是 result_quote 内已完成原文，"
+    "page 和 quote 引用未完成证据，missed 是 quote 内未完成原文。"
     "按已核验计划的原顺序逐一对账，每条只返回一次并原样复制 id。实绩只能取自实绩部分。"
     "口径不同或证据不足用待核实，缺证据时 result_page 和 result_quote 同填 null，actual 说明限制。"
     "target_shift 必须用前后两份计划原句对照，不可推断撤销，证据不足说明无法比较。"
     '格式 {"items":[{"id":"计划id","metric":"指标","target":"原目标","actual":"实绩","status":"状态",'
+    '"target_type":"分型","counts_in_summary":布尔值,"parent_id":主项id或null,"evaluation":对象或null,'
     '"result_page":整数或null,"result_quote":"原句或null"}],"target_shift":{"topic":"主题",'
     '"summary":"变化","question":"追问","before_page":整数,"before_quote":"原句",'
     '"next_page":整数,"next_quote":"原句"}}。状态如下：'
@@ -177,7 +188,8 @@ class Engine:
         messages = [{"role": "system", "content": SYSTEM}, {"role": "user", "content": prompt}]
         queue = self.cache / "review_queue" / f"{key}.json"
         checkpoint = self.cache / "verified" / f"{key}.json"
-        digest = hashlib.sha256(prompt.encode()).hexdigest()
+        fingerprint = json.dumps(["v2", SYSTEM, self.model, prompt], ensure_ascii=False)
+        digest = hashlib.sha256(fingerprint.encode()).hexdigest()
         if not self.force and checkpoint.exists():
             saved = load_json(checkpoint)
             if saved["ids"] == ids and saved.get("digest") == digest:
@@ -364,7 +376,7 @@ def extract_ledger_for_company_year(
         load_json(path)
         if path.exists()
         else {
-            "schema_version": "1.0",
+            "schema_version": "2.0",
             "execution_year": year,
             "plan_report_year": year - 1,
             "result_report_year": year,
@@ -376,6 +388,9 @@ def extract_ledger_for_company_year(
     existing = next((c for c in data["companies"] if c["code"] == code), None)
     current = [existing["plan_report_id"], existing["result_report_id"]] if existing else []
     if engine.skip(f"ledger-{code}-{year}", current, ids):
+        return
+    if data["schema_version"] != "2.0":
+        print(f"{year} 年为 v1 锁定账本，待整体迁移后再增补")
         return
     relevant = [p for p in plans if p["report_id"] == ids[0] and p["planning_year"] == year]
     prior = [dict(p, id=f"{code}-{year}-{i:02d}") for i, p in enumerate(relevant, 1)]
@@ -411,7 +426,7 @@ def extract_ledger_for_company_year(
             "score": None,
         }
         result = {**data, "companies": [c for c in data["companies"] if c["code"] != code] + [company]}
-        errors.extend(_schema_errors(company, LEDGER_FILE_SCHEMA["properties"]["companies"]["items"]))
+        errors.extend(_schema_errors(company, LEDGER_V2_SCHEMA["properties"]["companies"]["items"]))
         with _open(plan_report) as before, _open(result_report) as after:
             _evidence(before, plan_pages, shift, "before", "目标变化", errors)
             _evidence(after, next_pages, shift, "next", "目标变化", errors)
@@ -422,6 +437,12 @@ def extract_ledger_for_company_year(
                 if item["plan_page"] != plan["source_page"] or item["plan_quote"] != plan["source_quote"]:
                     errors.append(f"{item['id']} 不得改写已核验的计划原句或页码")
                 _evidence(after, result_pages, item, "result", item["id"], errors)
+                for key in ("partial_evidence", "table_header"):
+                    if key in item and not errors:
+                        extra = item[key]
+                        proof = {"result_page": extra["page"], "result_quote": extra["quote"]}
+                        _evidence(after, result_pages, proof, "result", item["id"], errors)
+                        extra["page"] = proof["result_page"]
         if errors:
             raise ValueError("\n".join(errors))
         validate_ledger_file(result)
