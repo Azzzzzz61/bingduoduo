@@ -9,7 +9,13 @@
 
 ---
 
-## 快速上手（3 条命令）
+## 双击打开离线版
+
+在访达中双击项目根目录的 **饼多多.html**，用 Chrome 或 Safari 打开即可。重启电脑后也无需打开终端或启动服务器。这个文件可以单独复制，断网时仍能搜索、对比和查看年报引文。打开巨潮的完整 PDF 需要联网。
+
+自选和对比名单保存在当前浏览器中。如果浏览器禁止本地存储，名单只在本次打开期间有效。
+
+## 开发与构建
 
 环境要求：Python 3.9+、Node.js 20+、`pnpm`。
 
@@ -20,7 +26,7 @@ make verify
 # 2. 导出最新数据并启动本地「饼多多」前端预览（浏览器打开 http://localhost:5173）
 make dev
 
-# 3. 执行完整生产构建（数据校验导出 + 前端类型检查与静态打包，产物在 web/dist/）
+# 3. 同时刷新根目录的饼多多.html 和部署版 web/dist/
 make build
 ```
 
@@ -65,7 +71,7 @@ make sections
 | `make test` | 运行 `tests/` 下的 Python 自动化单元测试 |
 | `make build-data` | 先跑全量校验，再生成前端数据包 `web/src/data/site-data.json` |
 | `make dev` | 刷新数据包并启动 Vite 本地开发服务器预览网页 |
-| `make build` | 校验数据 + TypeScript 严格检查 + Vite 纯静态打包（输出至 `web/dist/`，可直接部署至 Vercel / Cloudflare Pages / GitHub Pages） |
+| `make build` | 校验数据和前端类型，生成离线版 `饼多多.html` 和部署版 `web/dist/`（可部署至 Vercel / Cloudflare Pages / GitHub Pages） |
 | `make collect-locked` | 按 `data/manifest/reports.json` 复现或校验本地 PDF 缓存 |
 | `make sections` | 重新定位各份 PDF 中的未来发展展望与经营计划章节 |
 

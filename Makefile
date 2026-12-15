@@ -8,7 +8,7 @@ help:
 	@echo "  make verify         全量 QA 校验（配置、27 份 PDF 哈希、81 条计划与 180 条四年对账原句）"
 	@echo "  make build-data     校验并生成前端数据包 web/src/data/site-data.json"
 	@echo "  make dev            更新数据并启动本地前端预览（自动打开浏览器访问 http://localhost:5173）"
-	@echo "  make build          完整构建（数据校验导出 + 前端 TypeScript 检查与生产打包）"
+	@echo "  make build          校验数据与前端类型，生成 web/dist/ 和离线版饼多多.html"
 	@echo "  make test           运行 Python 自动化单元测试"
 	@echo "  make collect-locked 按锁定清单补下或校验本地 PDF 缓存"
 	@echo "  make sections       重新提取年报展望与经营计划章节索引"
@@ -37,7 +37,9 @@ dev: build-data
 build-web:
 	cd web && pnpm build
 
-build: build-data build-web
+build: build-data
+	$(MAKE) build-web
+	cd web && pnpm build:offline
 
 test:
 	PYTHONPATH=$(PYTHONPATH) $(PYTHON) -m unittest discover -s tests -v
