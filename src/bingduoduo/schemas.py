@@ -12,7 +12,7 @@ from jsonschema import validate
 MARKETS: tuple[str, ...] = ("A股", "港股", "美股", "日股", "欧股")
 CAP_TIERS: tuple[str, ...] = ("大盘", "中盘", "小盘")
 
-# 对账条目合法状态枚举（顺序即展示优先级）
+# 对账条目合法状态枚举（展示顺序以 STATUS_DEFINITIONS 为准）
 LEDGER_STATUSES: tuple[str, ...] = (
     "达标",
     "部分兑现",
@@ -31,43 +31,49 @@ STATUS_DEFINITIONS: list[dict[str, str]] = [
         "key": "达标",
         "label": "达标",
         "group": "resolved",
-        "short_desc": "达到或超过原定目标",
-        "description": "同口径实绩满足目标条件。",
+        "short_desc": "符合目标要求",
+        "description": "按相同标准比较，实际结果符合目标要求。",
+        "extraction_rule": "同口径实绩满足目标条件。",
     },
     {
         "key": "部分兑现",
         "label": "部分兑现",
         "group": "resolved",
-        "short_desc": "多项或分阶段目标有成有败",
-        "description": "多项或分阶段目标中，有证据确认部分完成、部分未完成。",
+        "short_desc": "部分完成、部分未完成",
+        "description": "有证据表明，部分目标已完成，部分未完成。",
+        "extraction_rule": "多项或分阶段目标中，有证据确认部分完成、部分未完成。",
     },
     {
         "key": "未达标",
         "label": "未达标",
         "group": "resolved",
-        "short_desc": "未通过原定验收线",
-        "description": "实绩未通过验收线，单项差一点也记未达标。",
+        "short_desc": "实际结果未达到目标要求",
+        "description": "实际结果未达到目标要求，即使差距较小也按原标准判断。",
+        "extraction_rule": "实绩未通过验收线，单项差一点也记未达标。",
     },
     {
         "key": "方向性",
-        "label": "方向性口号",
+        "label": "方向性计划",
         "group": "qualitative",
-        "short_desc": "未设具体数字或验收阈值",
-        "description": "原计划仅作定性表态，未给出可核对的数字或验收标准（如“跑赢大势”）。",
+        "short_desc": "计划说明了方向",
+        "description": "计划说明了方向，未列出可核对的完成标准。",
+        "extraction_rule": "原计划仅作定性表态，未给出可核对的数字或验收标准（如“跑赢大势”）。",
     },
     {
         "key": "待核实",
         "label": "待核实",
         "group": "pending",
-        "short_desc": "目标具体，但缺少同口径实绩",
-        "description": "原计划有具体事项或数字，但次年年报未按同口径披露实际结果，暂无法判定。",
+        "short_desc": "判断依据不足",
+        "description": "目标明确，现有证据不足以判断是否完成。",
+        "extraction_rule": "原计划有具体事项或数字，但次年年报未按同口径披露实际结果，暂无法判定。",
     },
     {
         "key": "未到期",
         "label": "未到期",
         "group": "pending",
-        "short_desc": "跨多年目标尚未到验收期",
-        "description": "跨多年期目标在当前年报观察期内尚未到达承诺截止时间。",
+        "short_desc": "目标尚未到期",
+        "description": "截至该年末，目标尚未到期。",
+        "extraction_rule": "跨多年期目标在当前年报观察期内尚未到达承诺截止时间。",
     },
 ]
 

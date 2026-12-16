@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef, useLayoutEffect } from 'react';
 import {
   PanelsTopLeft,
   Trophy,
@@ -10,16 +10,18 @@ import {
   Menu,
   Star,
 } from 'lucide-react';
-import { OverviewView, Browse, Compare } from './components/OverviewView';
+import { OverviewView } from './components/OverviewView';
+import { Browse } from './components/Browse';
+import { Compare } from './components/Compare';
 import { CompanyView } from './components/CompanyView';
 import { Dialog } from './components/MethodologyDialog';
 import { ControlsContext, Bar, Segments } from './components/Shared';
-import { site, years, companyUrl, readRoute, aggregate } from './model';
+import { site, years, companyUrl, readRoute, companyStats, link, activeMarkets } from './model';
 
 const nav = [
-  { id: 'overview', name: '发现总览', Icon: PanelsTopLeft },
-  { id: 'rankings', name: '红黑榜单', Icon: Trophy },
-  { id: 'compare', name: '横向对比', Icon: Columns2 },
+  { id: 'overview', name: '年度总览', Icon: PanelsTopLeft },
+  { id: 'rankings', name: '达标率排名', Icon: Trophy },
+  { id: 'compare', name: '公司对比', Icon: Columns2 },
 ];
 
 function useSaved(key: string, limit = Infinity) {
@@ -47,7 +49,8 @@ function useSaved(key: string, limit = Infinity) {
 
 export function App() {
   const [route, setRoute] = useState(readRoute);
-  const [year, setYear] = useState(route.year ?? site.execution_years[0]);
+  const { year } = route;
+  const [recent, setRecent] = useSaved('bingduoduo.recent', 12);
   const [watch, setWatch] = useSaved('bingduoduo.watch');
   const [compare, setCompare] = useSaved('bingduoduo.compare', 4);
   const [dialog, setDialog] = useState<'search' | 'method' | null>(null);
@@ -60,7 +63,7 @@ export function App() {
     const navigate = () => {
       const next = readRoute();
       setRoute(next);
-      if (next.year) setYear(next.year);
+
       setDialog(null);
       setMenu(false);
       setNotice('');
@@ -81,7 +84,15 @@ export function App() {
     };
   }, []);
   useEffect(() => {
-    if (!target) scrollTo(0, 0);
+    if (company)
+      setRecent((prev) => [company.code, ...prev.filter((v) => v !== company.code)].slice(0, 12));
+  }, [company, setRecent]);
+  const origin = useRef<{ hash: string; top: number } | undefined>(undefined);
+  useLayoutEffect(() => {
+    if (target) return;
+    const last = origin.current;
+    scrollTo(0, last?.hash === location.hash ? last.top : 0);
+    if (!company) origin.current = undefined;
   }, [company, view, market, year]);
   useEffect(() => {
     if (!notice) return;
@@ -90,65 +101,64 @@ export function App() {
   }, [notice]);
   function selectYear(y: number) {
     if (company) location.hash = companyUrl(company, tab, y);
-    else setYear(y);
+    else
+      location.hash = link(route.path || 'overview', y, {
+        ...Object.fromEntries(route.params),
+        year: y,
+        page: '',
+      });
   }
   function toggle(code: string, kind: 'watch' | 'compare') {
     const [list, save] = kind === 'watch' ? [watch, setWatch] : [compare, setCompare];
     if (list.includes(code)) save(list.filter((v) => v !== code));
-    else if (kind === 'compare' && list.length >= 4) setNotice('最多对比 4 家公司，请先移除一家。');
+    else if (kind === 'compare' && list.length >= 4) setNotice('已选满 4 家，可在公司对比页替换。');
     else save([...list, code]);
   }
-  const favorites = site.companies.filter((c) => watch.includes(c.code));
+  const favorites = watch.slice(0, 5).map((code) => site.companies.find((c) => c.code === code)!);
   return (
-    <ControlsContext.Provider value={{ watch, compare, year, selectYear, toggle }}>
+    <ControlsContext.Provider
+      value={{ watch, compare, year, selectYear, toggle, recent, setCompare }}
+    >
       <nav
         className={'glass sidebar ' + (menu ? 'open' : '')}
         onClick={(e) => {
           if ((e.target as Element).closest('button,a')) setMenu(false);
         }}
       >
-        <a className="brand flex" href="#overview">
+        <a className="brand flex" href={link('overview', year)}>
           <span>
             <ChartPie size={24} />
           </span>
           饼多多
         </a>
-        <small>探索</small>
+        <small>浏览</small>
         {nav.map(({ id, name, Icon }) => (
-          <a key={id} href={'#' + id} aria-current={view === id ? 'page' : undefined}>
+          <a key={id} href={link(id, year)} aria-current={view === id ? 'page' : undefined}>
             <Icon />
             {name}
             {id === 'compare' && <em>{compare.length}</em>}
           </a>
         ))}
-        <small>全球市场</small>
-        {site.markets.map((m) =>
-          m.status === 'active' ? (
-            <a
-              key={m.id}
-              href={'#market/' + m.id}
-              aria-current={market?.id === m.id ? 'page' : undefined}
-            >
-              <Globe2 />
-              {m.label}
-              <em>{m.company_count}</em>
-            </a>
-          ) : (
-            <button
-              key={m.id}
-              onClick={() => setNotice(m.label + ' 正在筹备，年报核验完成后开放。')}
-            >
-              <Globe2 />
-              {m.label}
-              <small>筹备中</small>
-            </button>
-          ),
+        <small>市场</small>
+        {activeMarkets.map((m) => (
+          <a
+            key={m.id}
+            href={link('market/' + m.id, year)}
+            aria-current={market?.id === m.id ? 'page' : undefined}
+          >
+            <Globe2 />
+            {m.label}
+            <em>{m.company_count}</em>
+          </a>
+        ))}
+        {site.markets.some((m) => m.status === 'planned') && (
+          <div className="hint">海外市场暂未开放</div>
         )}
-        <small>我的自选 · {watch.length}</small>
+        <small>自选公司 · {watch.length}</small>
         {!watch.length ? (
           <div className="hint">
             <Star size={16} />
-            点星标收藏公司
+            点击星标加入自选
           </div>
         ) : (
           <div className="favorites">
@@ -159,18 +169,32 @@ export function App() {
                 aria-current={company === c ? 'page' : undefined}
               >
                 {c.name}
-                <Bar stats={aggregate([c], year)} size="xs" />
+                <Bar stats={companyStats(c, year)} size="xs" />
               </a>
             ))}
           </div>
         )}
+        {watch.length > 0 && (
+          <a className="more" href={link('market/' + activeMarkets[0].id, year, { watch: 1 })}>
+            查看全部自选
+          </a>
+        )}
         <footer>
           巨潮资讯 · {site.summary.report_count} 份年报
           <br />
-          观察截至 {site.as_of}
+          数据截至 {site.as_of}
         </footer>
       </nav>
-      <main>
+      <main
+        onClickCapture={(event) => {
+          if (
+            !company &&
+            event.target instanceof Element &&
+            event.target.closest('a[href^="#company/"]')
+          )
+            origin.current = { hash: location.hash || link('overview', year), top: scrollY };
+        }}
+      >
         <header className="glass toolbar">
           <button
             className="menu"
@@ -183,18 +207,33 @@ export function App() {
           <b>{title}</b>
           <button className="search grow" onClick={() => setDialog('search')}>
             <Search />
-            搜索<span>公司、代码或目标</span>
+            搜索<span>公司、代码、行业或目标</span>
             <kbd>⌘ K</kbd>
           </button>
-          <Segments
-            label="执行年份"
-            value={String(year)}
-            options={years.map(String)}
-            onChange={(v) => selectYear(Number(v))}
-          />
+          <div className="flex year-picker">
+            <small>目标执行年</small>
+            {years.length > 4 ? (
+              <select
+                aria-label="目标执行年"
+                value={year}
+                onChange={(e) => selectYear(+e.target.value)}
+              >
+                {years.map((y) => (
+                  <option key={y}>{y}</option>
+                ))}
+              </select>
+            ) : (
+              <Segments
+                label="目标执行年"
+                value={String(year)}
+                options={years.map(String)}
+                onChange={(v) => selectYear(Number(v))}
+              />
+            )}
+          </div>
           <button onClick={() => setDialog('method')}>
             <BookOpen />
-            判定口径
+            判定方法
           </button>
         </header>
         <div className="stack content">
@@ -206,7 +245,7 @@ export function App() {
               target={tab === 'ledger' ? target : undefined}
             />
           ) : market || view === 'rankings' ? (
-            <Browse key={market?.id ?? view} market={market?.id} />
+            <Browse key={market?.id ?? view} route={route} />
           ) : view === 'compare' ? (
             <Compare />
           ) : (

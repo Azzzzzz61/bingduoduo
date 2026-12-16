@@ -8,25 +8,47 @@ import {
 } from './types/report';
 
 export const site = data as unknown as SiteData;
+const byCode = new Map(site.companies.map((c) => [c.code, c]));
 export const activeMarkets = site.markets.filter((m) => m.status === 'active');
 export const years = [...site.execution_years].reverse();
 export const ledger = (company: CompanyRecord, year: number) =>
   company.ledgers.find((l) => l.execution_year === year);
-export const companyUrl = (c: CompanyRecord, tab = 'ledger', year?: number, item?: string) =>
-  ['#company', c.code, tab, year, item && encodeURIComponent(item)].filter(Boolean).join('/');
+export function link(path: string, year: number, params: Record<string, string | number> = {}) {
+  const query = new URLSearchParams({ year: String(year) });
+  for (const [key, value] of Object.entries(params)) if (value) query.set(key, String(value));
+  return '#' + path + '?' + query;
+}
+export function companyUrl(
+  c: CompanyRecord,
+  tab = 'ledger',
+  year?: number,
+  item?: string,
+  filter?: string,
+) {
+  const route = readRoute();
+  const back = route.company ? route.back : location.hash || link('overview', route.year);
+  return link(
+    ['company', c.code, tab, ...(item ? [encodeURIComponent(item)] : [])].join('/'),
+    year ?? route.year,
+    { back, filter: filter ?? '' },
+  );
+}
 
 export function readRoute() {
-  const [view, id, tab, y, target] = location.hash
-    .replace(/^#\/?/, '')
-    .split('/')
-    .map((s) => {
-      try {
-        return decodeURIComponent(s);
-      } catch {
-        return '';
-      }
-    });
-  const company = site.companies.find((c) => c.code === (view === 'company' ? id : view));
+  const [path, query] = location.hash.replace(/^#\/?/, '').split('?');
+  const params = new URLSearchParams(query);
+  const [view, id, tab, y, item] = path.split('/').map((s) => {
+    try {
+      return decodeURIComponent(s);
+    } catch {
+      return '';
+    }
+  });
+  // 兼容早期把年份放在路径中的链接。
+  const legacy = years.includes(Number(y)) && !params.has('year');
+  const year = Number(params.get('year') ?? y);
+  const back = params.get('back') ?? '';
+  const company = byCode.get(view === 'company' ? id : view);
   const market = view === 'market' ? activeMarkets.find((m) => m.id === id) : undefined;
   return {
     company,
@@ -39,15 +61,19 @@ export function readRoute() {
           ? view
           : 'overview',
     tab: ['shift', 'plans', 'reports'].includes(tab) ? tab : 'ledger',
-    year: years.includes(Number(y)) ? Number(y) : undefined,
-    target,
+    year: years.includes(year) ? year : site.execution_years[0],
+    path,
+    params,
+    back: /^#(?:market\/|rankings|overview|compare)/.test(back) ? back : '',
+    target: legacy ? item : y,
   };
 }
 
-// 汇总按公司等权，另保留全部已判定项的合计。
-export function aggregate(companies: CompanyRecord[], year: number): LedgerStats {
-  const rows = companies.flatMap((c) => ledger(c, year)?.stats ?? []);
-  if (rows.length === 1) return rows[0];
+export const companyStats = (company: CompanyRecord, year: number) => ledger(company, year)?.stats;
+// 只命中一份账本时也保留完整的筛选范围。
+export function groupStats(companies: CompanyRecord[], year: number): LedgerStats {
+  const rows = companies.flatMap((c) => companyStats(c, year) ?? []);
+
   const counts = {} as LedgerStats['status_counts'];
   for (const key of STATUS_ORDER) counts[key] = rows.reduce((n, s) => n + s.status_counts[key], 0);
   const total = rows.reduce((n, s) => n + s.total, 0);
@@ -74,7 +100,7 @@ export function aggregate(companies: CompanyRecord[], year: number): LedgerStats
     resolved_ratio: total ? resolved / total : 0,
     directional_ratio: total ? directional / total : 0,
   };
-  if (companies === site.companies) return { ...stats, ...site.annual[year] };
+
   const rates = rows.flatMap((s) => s.hit_rate ?? []);
   const sum = (key: 'H' | 'D' | 'Q' | 'numeric_plan_count') =>
     rows.reduce((n, s) => n + (s[key] ?? 0), 0);
@@ -87,6 +113,8 @@ export function aggregate(companies: CompanyRecord[], year: number): LedgerStats
     D,
     Q,
     company_count: companies.length,
+    recorded_count: rows.length,
+    eligible_count: rows.filter((s) => s.ranking_eligible).length,
     covered_companies: rates.length,
     equal_weight_rate: rates.length ? rates.reduce((a, b) => a + b, 0) / rates.length : null,
     hit_rate: D ? H / D : null,
@@ -98,14 +126,55 @@ export function aggregate(companies: CompanyRecord[], year: number): LedgerStats
 }
 
 export const percent = (rate?: number | null) => (rate == null ? '—' : formatPercent(rate, 1));
-export const boards = ['达标率从高到低', '达标率从低到高'];
-export function rank(companies: CompanyRecord[], year: number, board: number) {
-  return companies
-    .map((c) => ({ c, stats: aggregate([c], year) }))
-    .sort(
-      ({ stats: a, c }, { stats: b, c: next }) =>
-        ((a.hit_rate ?? -1) - (b.hit_rate ?? -1)) * (board ? 1 : -1) ||
-        (b.D ?? 0) - (a.D ?? 0) ||
-        c.code.localeCompare(next.code),
-    );
+
+export const missing = '暂未收录本年对账数据';
+export function reason(s?: LedgerStats) {
+  if (!s) return missing;
+  if (s.D === 1) return '仅 1 项有结论';
+  return s.Q ? '到期目标均待核实' : '本年没有到期且可比较的数值目标';
+}
+export function conclusions(s: LedgerStats) {
+  if (!s.Q) return '—';
+  const pending = s.Q - (s.D ?? 0);
+  return s.D + '/' + s.Q + ' 项有结论' + (pending ? '（' + pending + ' 项待核实）' : '');
+}
+
+export const sortLabels = {
+  code: '公司与代码',
+  hit_rate: '达标率',
+  D: '有结论项数',
+  numeric_plan_rate: '含数值占比',
+};
+export type SortKey = keyof typeof sortLabels;
+export function companyRows(
+  companies: CompanyRecord[],
+  year: number,
+  key: SortKey,
+  desc: boolean,
+  ranking: boolean,
+) {
+  const rows = companies.map((c) => ({ c, s: companyStats(c, year), position: 0 }));
+  const eligible = rows.filter((r) => r.s?.ranking_eligible);
+  const rest = rows.filter((r) => !r.s?.ranking_eligible);
+  const codeOrder = (a: (typeof rows)[number], b: (typeof rows)[number]) =>
+    a.c.code.localeCompare(b.c.code);
+  function compare(field: SortKey, reverse: boolean) {
+    const sign = reverse ? -1 : 1;
+    return (a: (typeof rows)[number], b: (typeof rows)[number]) => {
+      if (field === 'code') return sign * codeOrder(a, b);
+      const x = a.s?.[field],
+        y = b.s?.[field];
+      if ((x == null) !== (y == null)) return x == null ? 1 : -1;
+      return sign * ((x ?? 0) - (y ?? 0)) || (b.s?.D ?? -1) - (a.s?.D ?? -1) || codeOrder(a, b);
+    };
+  }
+  if (!ranking) return { rows: rows.sort(compare(key, desc)), rest: [] };
+  // 先在筛选全集按未舍入的达标率定名次，展示顺序和页码不改变名次。
+  eligible.sort(compare('hit_rate', true));
+  eligible.forEach((row, i) => {
+    const prev = eligible[i - 1];
+    row.position = prev && prev.s?.hit_rate === row.s?.hit_rate ? prev.position : i + 1;
+  });
+  if (key !== 'hit_rate' || !desc) eligible.sort(compare(key, desc));
+  return { rows: eligible, rest: rest.sort(codeOrder) };
 }

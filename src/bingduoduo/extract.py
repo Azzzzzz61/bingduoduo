@@ -52,6 +52,12 @@ PLAN = (
     "提取公司下一年度的经营目标，量化优先，一项一条，兼顾明确的定性安排，排除行业预测和历史实绩。"
     '格式 {"plans":[{"topic":"主题","plan_summary":"简要概括","source_page":整数,"source_quote":"逐字原句"}]}'
 )
+
+def status_rules() -> str:
+    """保持抽取规则及顺序稳定，界面文案不参与请求指纹。"""
+    return json.dumps({s["key"]: s["extraction_rule"] for s in STATUS_DEFINITIONS}, ensure_ascii=False)
+
+
 LEDGER = (
     "v2 按本条计划子句先定规则再看结果。target_type 选数值、可验事项、方向表述。"
     "中文分数、约数、远期数值算数值，年份、型号、项目名称、背景基数不算。无验收线用方向性。"
@@ -71,7 +77,7 @@ LEDGER = (
     '"result_page":整数或null,"result_quote":"原句或null"}],"target_shift":{"topic":"主题",'
     '"summary":"变化","question":"追问","before_page":整数,"before_quote":"原句",'
     '"next_page":整数,"next_quote":"原句"}}。状态如下：'
-    + json.dumps({s["key"]: s["description"] for s in STATUS_DEFINITIONS}, ensure_ascii=False)
+    + status_rules()
 )
 
 

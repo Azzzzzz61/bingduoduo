@@ -1,13 +1,8 @@
+import data from '../data/site-data.json';
 export type LedgerStatus = '达标' | '部分兑现' | '未达标' | '方向性' | '待核实' | '未到期';
 
-export const STATUS_ORDER: readonly LedgerStatus[] = [
-  '达标',
-  '部分兑现',
-  '未达标',
-  '方向性',
-  '待核实',
-  '未到期',
-];
+const definitions = data.status_definitions as StatusDefinition[];
+export const STATUS_ORDER = definitions.map((s) => s.key);
 
 export const RESOLVED_STATUSES: ReadonlySet<LedgerStatus> = new Set(['达标', '部分兑现', '未达标']);
 
@@ -106,6 +101,8 @@ export interface LedgerStats {
   equal_weight_rate?: number | null;
   covered_companies?: number;
   company_count?: number;
+  recorded_count?: number;
+  eligible_count?: number;
   total: number;
   resolved: number;
   reached: number;
@@ -201,17 +198,17 @@ export interface SiteData {
   companies: CompanyRecord[];
 }
 
-export const STATUS_META: Record<
-  LedgerStatus,
-  { label: string; shortLabel: string; tone: string }
-> = {
-  达标: { label: '达标', shortLabel: '达标', tone: 'reached' },
-  部分兑现: { label: '部分兑现', shortLabel: '部分', tone: 'partial' },
-  未达标: { label: '未达标', shortLabel: '未达标', tone: 'missed' },
-  方向性: { label: '方向性口号', shortLabel: '口号', tone: 'directional' },
-  待核实: { label: '待核实', shortLabel: '待核', tone: 'unverified' },
-  未到期: { label: '未到期', shortLabel: '未到期', tone: 'not-due' },
+const tones: Record<LedgerStatus, string> = {
+  达标: 'reached',
+  部分兑现: 'partial',
+  未达标: 'missed',
+  方向性: 'directional',
+  待核实: 'unverified',
+  未到期: 'not-due',
 };
+export const STATUS_META = Object.fromEntries(
+  definitions.map((s) => [s.key, { ...s, tone: tones[s.key] }]),
+) as Record<LedgerStatus, StatusDefinition & { tone: string }>;
 
 export function buildPdfPageUrl(url: string, page: number | null): string | null {
   if (!url || !page) return null;

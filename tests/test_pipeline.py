@@ -19,6 +19,7 @@ from bingduoduo.config import (
 )
 from bingduoduo.schemas import (
     LEDGER_STATUSES,
+    STATUS_DEFINITIONS,
     validate_companies_config,
     validate_ledger_file,
     validate_plan_file,
@@ -29,6 +30,24 @@ BASELINE = {"000002", "600048", "001979", "601155", "002244"}
 
 
 class SchemaAndDataTests(unittest.TestCase):
+    def test_status_display_and_rules(self) -> None:
+        from unittest.mock import patch
+        from bingduoduo.extract import LEDGER, status_rules
+
+        rules = status_rules()
+        self.assertTrue(LEDGER.endswith(rules))
+        with patch.dict(STATUS_DEFINITIONS[0], label="新标签", description="新说明"):
+            self.assertEqual(status_rules(), rules)
+        with patch.dict(STATUS_DEFINITIONS[0], extraction_rule="新规则"):
+            self.assertNotEqual(status_rules(), rules)
+        exported = assemble_site_data()["status_definitions"]
+        self.assertEqual([s["key"] for s in exported],
+                         ["达标", "部分兑现", "未达标", "方向性", "待核实", "未到期"])
+        self.assertEqual(exported[3]["label"], "方向性计划")
+        for status in exported:
+            self.assertEqual(set(status), {"key", "label", "group", "short_desc", "description"})
+            self.assertTrue(all(status.values()))
+
     def test_companies_config_is_valid(self) -> None:
         raw = load_json(CONFIG_PATH)
         validate_companies_config(raw)

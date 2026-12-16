@@ -1,13 +1,25 @@
-import { useState, useRef, useEffect } from 'react';
-import { Search, ChevronRight, X } from 'lucide-react';
+import { useState, useRef, useEffect, type ReactNode } from 'react';
+import { Search, X } from 'lucide-react';
 import { site, companyUrl } from '../model';
+import { useControls, Actions } from './Shared';
 import { StatusPill } from './PromiseBar';
 
 function Spotlight({ close }: { close: () => void }) {
   const [query, setQuery] = useState('');
   const q = query.trim().toLowerCase();
   const matches = (fields: string[]) => fields.some((s) => s.toLowerCase().includes(q));
-  const companies = site.companies.filter((c) => matches([c.code, c.name, c.market, c.industry]));
+  const { watch, recent } = useControls();
+  const [active, setActive] = useState(0);
+  const [more, setMore] = useState({ companies: false, targets: false });
+  const input = useRef<HTMLInputElement>(null);
+  const results = useRef<HTMLDivElement>(null);
+  const saved = [...new Set([...watch, ...recent])];
+  const companies = q
+    ? site.companies
+        .filter((c) => matches([c.code, c.name, c.market, c.industry]))
+        .sort((a, b) => Number(b.code === q) - Number(a.code === q))
+    : saved.map((code) => site.companies.find((c) => c.code === code)!);
+  const shown = companies.slice(0, more.companies ? undefined : 8);
   const hits = q
     ? site.companies.flatMap((c) =>
         c.ledgers.flatMap((l) =>
@@ -19,41 +31,70 @@ function Spotlight({ close }: { close: () => void }) {
         ),
       )
     : [];
+  const targets = hits.slice(0, more.targets ? undefined : 8);
+  const total = shown.length + targets.length;
+  function showMore(group: 'companies' | 'targets') {
+    setMore({ ...more, [group]: true });
+    setActive(group === 'companies' ? shown.length : shown.length + targets.length);
+    input.current?.focus({ preventScroll: true });
+  }
+  useEffect(() => {
+    results.current?.querySelectorAll('a')[active]?.scrollIntoView({ block: 'nearest' });
+  }, [active, q, more]);
   return (
     <>
       <div className="flex">
         <Search />
         <input
+          ref={input}
           autoFocus
           className="grow"
-          placeholder="搜索公司、代码、行业或经营目标"
+          placeholder="搜索公司、代码、行业或目标"
           value={query}
           aria-label="全局搜索"
-          onChange={(e) => setQuery(e.target.value)}
+          onChange={(e) => {
+            setQuery(e.target.value);
+            setMore({ companies: false, targets: false });
+            setActive(0);
+          }}
           onKeyDown={(e) => {
-            if (!e.nativeEvent.isComposing && e.key === 'Enter')
-              document.querySelector<HTMLAnchorElement>('dialog a')?.click();
+            if (e.nativeEvent.isComposing || !total) return;
+            if (e.key === 'Enter') results.current?.querySelectorAll('a')[active]?.click();
+            if (e.key === 'ArrowUp' || e.key === 'ArrowDown') {
+              e.preventDefault();
+              setActive((active + (e.key === 'ArrowDown' ? 1 : -1) + total) % total);
+            }
           }}
         />
         <button onClick={close} aria-label="关闭搜索">
           <X />
         </button>
       </div>
-      <div className="dialog-body results" key={q}>
-        {!!companies.length && <small>公司 · {companies.length}</small>}
-        {companies.map((c) => (
-          <a className="row" href={companyUrl(c)} key={c.code} onClick={close}>
-            <b>{c.name}</b>
-            <small className="grow">
-              {c.code} · {c.market} · {c.industry}
-            </small>
-            <ChevronRight />
-          </a>
+      <div ref={results} className="dialog-body results" key={q}>
+        {!!companies.length && (
+          <small>
+            {q ? '公司' : '自选公司与最近访问'} · {companies.length}
+          </small>
+        )}
+        {shown.map((c, i) => (
+          <div className="row" key={c.code}>
+            <a className="grow" aria-current={active === i} href={companyUrl(c)} onClick={close}>
+              <b>{c.name}</b>
+              <small>
+                {c.code} · {c.market} · {c.industry}
+              </small>
+            </a>
+            <Actions company={c} />
+          </div>
         ))}
+        {shown.length < companies.length && (
+          <button onClick={() => showMore('companies')}>查看更多公司</button>
+        )}
         {!!hits.length && <small>经营目标 · {hits.length}</small>}
-        {hits.map(({ c, i, year }) => (
+        {targets.map(({ c, i, year }, index) => (
           <a
-            key={year + i.id}
+            aria-current={active === shown.length + index}
+            key={c.code + year + i.id}
             className="row"
             href={companyUrl(c, 'ledger', year, i.id)}
             onClick={close}
@@ -76,13 +117,19 @@ function Spotlight({ close }: { close: () => void }) {
             <StatusPill status={i.status} />
           </a>
         ))}
+        {targets.length < hits.length && (
+          <button onClick={() => showMore('targets')}>查看更多目标</button>
+        )}
         {!companies.length && !hits.length && (
-          <p className="empty">未找到匹配内容，试试公司代码或更短的关键词。</p>
+          <p className="empty">
+            {q ? '未找到相关内容，可按代码或关键词搜索。' : '暂无自选公司或最近访问记录'}
+          </p>
         )}
       </div>
       <div className="search-shortcuts">
+        <span>↑ ↓ 选择</span>
         <span>
-          <kbd>Enter</kbd> 打开首项
+          <kbd>Enter</kbd> 打开所选结果
         </span>
         <span>
           <kbd>Esc</kbd> 关闭
@@ -92,7 +139,15 @@ function Spotlight({ close }: { close: () => void }) {
   );
 }
 
-export function Dialog({ mode, close }: { mode: 'search' | 'method'; close: () => void }) {
+export function Modal({
+  label,
+  close,
+  children,
+}: {
+  label: string;
+  close: () => void;
+  children: ReactNode;
+}) {
   const ref = useRef<HTMLDialogElement>(null);
   useEffect(() => {
     const dialog = ref.current!;
@@ -102,9 +157,9 @@ export function Dialog({ mode, close }: { mode: 'search' | 'method'; close: () =
   }, []);
   return (
     <dialog
-      className={mode === 'method' ? 'popover methodology' : 'popover'}
+      className={label === '判定方法' ? 'popover methodology' : 'popover'}
       ref={ref}
-      aria-label={mode === 'search' ? '全局搜索' : '判定口径'}
+      aria-label={label}
       onCancel={close}
       onClick={(e) => {
         if (e.target === ref.current) {
@@ -119,37 +174,50 @@ export function Dialog({ mode, close }: { mode: 'search' | 'method'; close: () =
         }
       }}
     >
+      {children}
+    </dialog>
+  );
+}
+export function Dialog({ mode, close }: { mode: 'search' | 'method'; close: () => void }) {
+  return (
+    <Modal close={close} label={mode === 'search' ? '全局搜索' : '判定方法'}>
       {mode === 'search' ? (
         <Spotlight close={close} />
       ) : (
         <>
           <div className="between">
-            <h2>判定口径</h2>
-            <button aria-label="关闭口径" onClick={close}>
+            <h2>判定方法</h2>
+            <button aria-label="关闭说明" onClick={close}>
               <X />
             </button>
           </div>
           <div className="dialog-body">
             <p>
-              <b>数值达标率</b>　已达标 ÷ 已核验。没有可判结果时显示 —。
+              <b>数值目标达标率</b>　达标项数 ÷
+              有结论的项数。只有达标和未达标计入分母。无法判断是否达标时显示“—”。
             </p>
             <p>
-              <b>核验覆盖</b>　已核验 ÷ 到期且有比较规则的独立数值目标。总量和明细只计一次。
+              <b>有结论项数</b>
+              　斜线前是有结论的项数，斜线后是已到期且有明确判断标准的数值目标总数。总项与明细只计一次。
             </p>
             <p>
-              <b>数值计划占比</b>　含数值目标的条目 ÷ 全部收录计划，含约数及远期目标。
+              <b>含数值目标的计划占比</b>　含数值目标的计划条数 ÷
+              全部计划条数，包括明细、约数和远期目标。六色条也按全部计划统计，包含具体事项和方向性计划。
             </p>
             <p>
-              <b>比较规则</b>　约数看中心值，增长区间看下沿，压降看上限，明确双限看两端。
+              <b>比较规则</b>
+              　约数按所列数值判断。增长目标给出范围时按最低要求判断。明确规定上限或上下限时，须满足相应限制。
             </p>
             <p>
-              <b>单项进度</b>　仅正向规模显示实绩 ÷ 目标。部分兑现不计半分。
+              <b>单项进度</b>
+              　对要求达到一定规模的目标，完成比例为实际值除以目标值。部分兑现不折算分数。
             </p>
             <p>
-              <b>总览与榜单</b>　有核验结果的公司等权平均。至少核验两项才排名。
+              <b>公司平均达标率</b>
+              　先算每家公司的达标率，再取平均。只有一项有结论的公司参与平均，不参与排名。按目标合计时，直接用各公司的达标项数之和除以有结论的项数之和。
             </p>
             <p>
-              同一条计划中，互相独立的产品目标分开核验。跨年目标到期时计入达标率，计划条数只在首次收录年统计。
+              同一条计划中，互相独立的产品目标分别判断。跨年目标到期时计入达标率，计划条数只在首次收录年统计。
             </p>
             <div className="group">
               {site.status_definitions.map((s) => (
@@ -160,11 +228,12 @@ export function Dialog({ mode, close }: { mode: 'search' | 'method'; close: () =
               ))}
             </div>
             <small>
-              执行年对照上年计划与当年实绩。PDF 从封面第 1 页起计。盘口为静态分类，不随行情更新。
+              用上年年报中的计划核对当年年报中的结果。PDF 封面为第 1
+              页。市值规模沿用静态分组，部分原分类未标明基准日。
             </small>
           </div>
         </>
       )}
-    </dialog>
+    </Modal>
   );
 }

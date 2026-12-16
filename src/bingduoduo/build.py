@@ -84,7 +84,7 @@ def annual_summary(rows: list[dict[str, Any]]) -> dict[str, Any]:
                 equal_weight_rate=sum(rates) / len(rates) if rates else None,
                 hit_rate=totals["H"] / totals["D"] if totals["D"] else None,
                 coverage_rate=totals["D"] / totals["Q"] if totals["Q"] else None,
-                numeric_plan_rate=totals["numeric_plan_count"] / totals["total_plan_count"] if rows else None,
+                numeric_plan_rate=totals["numeric_plan_count"] / totals["total_plan_count"] if totals["total_plan_count"] else None,
                 status_counts={k: sum(r["status_counts"][k] for r in rows) for k in LEDGER_STATUSES})
 
 
@@ -254,7 +254,10 @@ def assemble_site_data() -> dict[str, Any]:
         "report_year_range": [cfg.first_year, cfg.last_year],
         "industries": industries,
         "execution_years": sorted(execution_years, reverse=True),
-        "status_definitions": STATUS_DEFINITIONS,
+        "status_definitions": [
+            {k: status[k] for k in ("key", "label", "group", "short_desc", "description")}
+            for status in STATUS_DEFINITIONS
+        ],
         "summary": {
             "company_count": len(companies_payload),
             "report_count": len(reports),
