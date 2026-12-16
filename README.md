@@ -51,7 +51,18 @@ make sync                # 之后只需这个命令，巡检所有已登记公�
 - 失败看 `data/cache/review_queue/`。有条目隔离时本批不发布，重新执行可复用已验证批次。不要直接复制模型回复到正式数据里。
 - `make schedule-install` 开启 macOS 用户级每周日 09:00 巡检，日志在 `data/cache/sync.log`。请先配置根目录 `.env`，后台不会继承终端里临时设置的密钥。登录后运行，有新增抽取时会产生费用。用 `make schedule-uninstall` 关闭，保留日志和缓存。默认没有安装。
 
+需要控制单次费用时可以传入 `MAX_COST`（单位：元），例如 `make sync-pilot LIMIT=1 MAX_COST=5` 或 `make sync MAX_COST=20`。上限只约束本次同步的模型调用预留；超限会保留已完成断点、写入 `data/cache/budget_pause.json` 并以退出码 2 停止，不会发布半批数据。补足额度后重新执行即可复用已通过的批次。
+
 详见[自动更新、估价与复核](docs/architecture.md#4-自动更新与复核)。
+
+## 自动同步的护栏与边界
+
+- **采集限速与退避**：巨潮公告查询与 PDF 下载分别限速，下载最多同时占用 2 个槽位；408、429、503、连接中断或临时 TLS 断连按指数退避加抖动重试，429 遵循秒数或 HTTP 日期格式的 `Retry-After`；400/404、证书校验失败等永久错误立即失败，不关闭 TLS 校验。分页空页、重复或停滞页、超过分页上限、重复公告 ID 以及 PDF 损坏或哈希冲突都会显式报错，不覆盖已有原件。
+- **覆盖状态机**：公司年度覆盖固定为 `尚未上市 / 未披露 / 采集失败 / 无可核对计划 / 已对账` 五态。新股按 `listed_date` 自动将上市前年份识别为 `尚未上市`；空计划或空对账必须给出具体原因，缺少原因会被全量校验拒绝。
+- **阶段断点与人工保护**：下载、切片等阶段结果按 `(code, year, stage, input_sha)` 写入 `data/cache/stages/`，同一输入直接跳过，输入变化自动重跑；单家某阶段失败不阻断同批其他公司，修复后只补跑失败项。带 `locked` 标记或既有维护记录在自动同步时原样保留，`--force` 仅把自动抽取差异写入 `data/cache/candidates/` 候选目录供人工比对，不覆盖正式条目；同步期间若检测到正式数据被外部编辑会中止发布。
+- **预算与引文硬约束**：`--max-cost-rmb`（`MAX_COST`）按最坏情况预留本次模型费用，未知计价模型或接口带上限调用时直接拒绝；超限时退出码为 2 且保留已完成断点。抽取引文只允许落在本轮实际输入切片内，切片外的页码或原句一律拒绝；相邻页纠偏要求两页都在输入切片内；财务表按标题与结束标记裁剪，保留各页单位、括号负数与负号，最多保留 8 页。
+- **两阶段原子发布**：暂存区先通过全量核验、分片导出与回读、TypeScript/Vite 构建、离线打包和部署分片比对，再按路径原子切换并保留 `data/cache/publish.json` 事务日志；任一步骤失败或交换中途异常都会逆序回退，硬中断后下次持锁同步会先按事务日志恢复。跨目录并发读者在切换瞬间可能看到极短暂的混合版本，当前不提供跨路径的单一快照。
+- **已知边界**：模型单价按 DeepSeek 公开牌价估算，供应商调价后需要同步更新，最终以实际账单为准，尚未做真实计费验证；财务表切片按文本标题与结束标志裁剪，未穷举全市场版式；仍未覆盖真实巨潮联机、付费 API 联调与 300 家规模压测。
 
 ## 开发与构建
 
@@ -89,7 +100,7 @@ make sections
 │   ├── curated/plans/          # 按公司拆分的 2021–2025 历年经营计划（15 份）
 │   ├── curated/ledgers/        # 按执行年份组织的年度对账账本（2022–2025 四年完整覆盖）
 │   ├── processed/sections.json # 年报展望/计划章节页码索引
-│   └── cache/                  # [Git 忽略] 本地 PDF 原件与切片缓存
+│   └── cache/                  # [Git 忽略] 本地 PDF、切片、阶段断点、候选与事务日志
 ├── src/bingduoduo/             # Python 数据管道包（collect / sections / verify / build）
 ├── tests/                      # Python 自动化测试（make test）
 ├── web/                        # 「饼多多」Web 前端（Vite + React + TypeScript）
@@ -113,5 +124,6 @@ make sections
 | `make build` | 校验数据和前端类型，生成离线版 `饼多多.html` 和部署版 `web/dist/`（可部署至 Vercel / Cloudflare Pages / GitHub Pages） |
 | `make collect-locked` | 按 `data/manifest/reports.json` 复现或校验本地 PDF 缓存 |
 | `make sections` | 重新定位各份 PDF 中的未来发展展望与经营计划章节 |
+| `make sync-pilot` / `make sync` | 增量同步试点或正式名单，核验后发布；可加 `LIMIT=1`、`MAX_COST=5` |
 
 更详细的架构说明、六类状态判定口径以及如何扩充新年份或新行业，请参阅 [docs/architecture.md](docs/architecture.md)。
