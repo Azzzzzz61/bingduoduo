@@ -1,17 +1,26 @@
-import data from './data/site-data.json';
 import {
   STATUS_ORDER,
+  configureStatuses,
+  type CompanyDetail,
   formatPercent,
   type CompanyRecord,
   type LedgerStats,
   type SiteData,
 } from './types/report';
 
-export const site = data as unknown as SiteData;
-const byCode = new Map(site.companies.map((c) => [c.code, c]));
-export const activeMarkets = site.markets.filter((m) => m.status === 'active');
-export const years = [...site.execution_years].reverse();
-export const ledger = (company: CompanyRecord, year: number) =>
+export let site: SiteData;
+export let activeMarkets: SiteData['markets'];
+export let years: number[];
+export const byCode = new Map<string, CompanyRecord>();
+export function initialize(data: SiteData) {
+  configureStatuses(data.status_definitions);
+  site = data;
+  activeMarkets = site.markets.filter((m) => m.status === 'active');
+  years = [...site.execution_years].reverse();
+  byCode.clear();
+  for (const c of site.companies) byCode.set(c.code, c);
+}
+export const ledger = (company: CompanyDetail, year: number) =>
   company.ledgers.find((l) => l.execution_year === year);
 export function link(path: string, year: number, params: Record<string, string | number> = {}) {
   const query = new URLSearchParams({ year: String(year) });
@@ -69,9 +78,10 @@ export function readRoute() {
   };
 }
 
-export const companyStats = (company: CompanyRecord, year: number) => ledger(company, year)?.stats;
+export const companyStats = (company: CompanyRecord, year: number) => company.stats[year];
 // 只命中一份账本时也保留完整的筛选范围。
 export function groupStats(companies: CompanyRecord[], year: number): LedgerStats {
+  if (companies === site.companies) return site.annual_summary[year];
   const rows = companies.flatMap((c) => companyStats(c, year) ?? []);
 
   const counts = {} as LedgerStats['status_counts'];

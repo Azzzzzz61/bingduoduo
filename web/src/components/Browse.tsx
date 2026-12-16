@@ -29,7 +29,37 @@ function Industry({
   const [query, setQuery] = useState('');
   const popup = useRef<HTMLDivElement>(null);
   const counts = new Map<string, number>();
-  for (const c of companies) counts.set(c.industry, (counts.get(c.industry) ?? 0) + 1);
+  for (const c of companies) {
+    for (const key of ['门类 · ' + c.sector_name, c.industry_name])
+      counts.set(key, (counts.get(key) ?? 0) + 1);
+  }
+  const term = query.trim().toUpperCase();
+  function choice(key: string, label: string, child = false) {
+    return (
+      <button
+        key={key}
+        className={child ? 'subindustry' : 'sector'}
+        aria-pressed={value === key}
+        onClick={() => {
+          choose(key);
+          popup.current?.hidePopover();
+        }}
+      >
+        <span>{label}</span>
+        <small>{key ? (counts.get(key) ?? 0) : companies.length} 家</small>
+      </button>
+    );
+  }
+  const groups = site.sectors.flatMap((s) => {
+    const all = (s.code + s.name).includes(term);
+    const children = s.industries.filter((i) => all || (i.code + i.name).includes(term));
+    return !children.length
+      ? []
+      : [
+          choice('门类 · ' + s.name, (s.code + '　' + s.name).trim()),
+          ...children.map((i) => choice(i.name, (i.code + '　' + i.name).trim(), true)),
+        ];
+  });
   return (
     <div className="industry">
       <button
@@ -37,9 +67,9 @@ function Industry({
         onClick={(e) => {
           const rect = e.currentTarget.getBoundingClientRect();
           const box = popup.current!;
-          box.style.left = Math.max(12, Math.min(rect.left, innerWidth - 384)) + 'px';
-          box.style.top = Math.max(12, Math.min(rect.bottom + 8, innerHeight - 300)) + 'px';
-          box.style.maxHeight = Math.min(450, innerHeight - parseFloat(box.style.top) - 12) + 'px';
+          box.style.left = Math.max(12, Math.min(rect.left, innerWidth - 432)) + 'px';
+          box.style.top = Math.max(12, Math.min(rect.bottom + 8, innerHeight - 360)) + 'px';
+          box.style.maxHeight = Math.min(570, innerHeight - parseFloat(box.style.top) - 12) + 'px';
           setQuery('');
         }}
       >
@@ -63,19 +93,8 @@ function Industry({
           onChange={(e) => setQuery(e.target.value)}
         />
         <div className="dialog-body">
-          {['', ...site.industries.filter((v) => v.includes(query.trim()))].map((name) => (
-            <button
-              key={name}
-              aria-pressed={value === name}
-              onClick={() => {
-                choose(name);
-                popup.current?.hidePopover();
-              }}
-            >
-              <span>{name || '全部行业'}</span>
-              <small>{name ? (counts.get(name) ?? 0) : companies.length} 家</small>
-            </button>
-          ))}
+          {choice('', '全部行业')}
+          {groups.length ? groups : <p className="empty">未找到相关行业</p>}
         </div>
       </div>
     </div>
@@ -104,10 +123,12 @@ export function Browse({ route }: { route: ReturnType<typeof readRoute> }) {
     (c) =>
       (!region || region === c.market) &&
       (!favorites || watch.includes(c.code)) &&
-      (!tier || tier === c.cap_tier) &&
+      (!tier || tier === c.index_tier) &&
       [c.name, c.code].some((v) => v.toLowerCase().includes(q.trim().toLowerCase())),
   );
-  const companies = base.filter((c) => !industry || industry === c.industry);
+  const companies = base.filter(
+    (c) => !industry || industry === c.industry_name || industry === '门类 · ' + c.sector_name,
+  );
   const { rows, rest } = companyRows(companies, year, sort, desc, ranking);
   const pages = Math.max(1, Math.ceil(rows.length / pageSize));
   const page = Math.min(pages, Math.max(1, Math.floor(Number(params.get('page')) || 1)));
@@ -174,16 +195,19 @@ export function Browse({ route }: { route: ReturnType<typeof readRoute> }) {
           onChange={(e) => update({ q: e.target.value })}
         />
         <Industry companies={base} value={industry} choose={(v) => update({ industry: v })} />
-        <select
-          value={tier}
-          aria-label="市值规模"
-          onChange={(e) => update({ tier: e.target.value })}
-        >
-          <option value="">全部规模</option>
-          {site.cap_tiers.map((v) => (
-            <option key={v}>{v}</option>
-          ))}
-        </select>
+        <div className="tier-select">
+          <select
+            value={tier}
+            aria-label="指数分组"
+            onChange={(e) => update({ tier: e.target.value })}
+          >
+            <option value="">全部指数</option>
+            {site.tiers.map((v) => (
+              <option key={v}>{v}</option>
+            ))}
+          </select>
+          <ChevronDown size={16} />
+        </div>
         <button
           onClick={() => {
             location.hash = link(path, year, { mode: shifts ? 'shift' : '' });
@@ -204,6 +228,10 @@ export function Browse({ route }: { route: ReturnType<typeof readRoute> }) {
                 {ranking ? '筛选命中 ' + companies.length + ' 家 · ' : ''}共 {rows.length} 家
               </small>
             </div>
+            <small>
+              中上协行业 {site.classifications.capco.as_of} · 中证指数{' '}
+              {site.classifications.csi.as_of}
+            </small>
             {ranking && (
               <p className="subtitle">至少有 2 项数值目标得出结论才参与排名，达标率相同则并列。</p>
             )}
@@ -216,8 +244,8 @@ export function Browse({ route }: { route: ReturnType<typeof readRoute> }) {
                 <thead>
                   <tr>
                     {heading('code')}
-                    <th>行业</th>
-                    <th>规模</th>
+                    <th>中上协行业</th>
+                    <th>指数分组</th>
                     {heading('hit_rate')}
                     {heading('D')}
                     {heading('numeric_plan_rate')}
@@ -236,8 +264,16 @@ export function Browse({ route }: { route: ReturnType<typeof readRoute> }) {
                           </div>
                         </a>
                       </td>
-                      <td>{c.industry}</td>
-                      <td>{c.cap_tier}</td>
+                      <td>
+                        {c.industry_name}
+                        <small>
+                          {c.sector_name === c.industry_name
+                            ? c.sector_code &&
+                              '门类 ' + c.sector_code + ' · 大类 ' + c.industry_code
+                            : c.sector_name}
+                        </small>
+                      </td>
+                      <td>{c.index_tier}</td>
                       {s ? (
                         <>
                           <td data-title="达标率">

@@ -1,14 +1,15 @@
 PYTHON ?= python3
 PYTHONPATH := src
 
-.PHONY: help collect collect-locked sections verify build-data web-install dev build-web build test
+.PHONY: help collect collect-locked sections verify build-data web-install dev build-web build build-offline test
 
 help:
 	@echo "饼多多 常用一键命令："
 	@echo "  make verify         全量 QA 校验（配置、81 份 PDF 哈希、605 条计划与 586 条四年对账原句）"
-	@echo "  make build-data     校验并生成前端数据包 web/src/data/site-data.json"
+	@echo "  make build-data     校验并生成前端数据包 web/public/data"
 	@echo "  make dev            更新数据并启动本地前端预览（自动打开浏览器访问 http://localhost:5173）"
 	@echo "  make build          校验数据与前端类型，生成 web/dist/ 和离线版饼多多.html"
+	@echo "  make build-offline  生成离线包，可传 ARGS='--sector 制造业 --out /tmp/制造业.html'"
 	@echo "  make test           运行 Python 自动化单元测试"
 	@echo "  make collect-locked 按锁定清单补下或校验本地 PDF 缓存"
 	@echo "  make sections       重新提取年报展望与经营计划章节索引"
@@ -41,9 +42,12 @@ dev: build-data
 build-web:
 	cd web && pnpm build
 
+build-offline: build-data
+	PYTHON="$(PYTHON)" node web/build-offline.mjs $(ARGS)
+
 build: build-data
 	$(MAKE) build-web
-	cd web && pnpm build:offline
+	PYTHON="$(PYTHON)" node web/build-offline.mjs
 
 test:
 	PYTHONPATH=$(PYTHONPATH) $(PYTHON) -m unittest discover -s tests -v

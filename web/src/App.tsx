@@ -1,3 +1,5 @@
+import { Details } from './components/Loading';
+import { loadDetail } from './data/store';
 import { useState, useEffect, useRef, useLayoutEffect } from 'react';
 import {
   PanelsTopLeft,
@@ -16,7 +18,16 @@ import { Compare } from './components/Compare';
 import { CompanyView } from './components/CompanyView';
 import { Dialog } from './components/MethodologyDialog';
 import { ControlsContext, Bar, Segments } from './components/Shared';
-import { site, years, companyUrl, readRoute, companyStats, link, activeMarkets } from './model';
+import {
+  byCode,
+  site,
+  years,
+  companyUrl,
+  readRoute,
+  companyStats,
+  link,
+  activeMarkets,
+} from './model';
 
 const nav = [
   { id: 'overview', name: '年度总览', Icon: PanelsTopLeft },
@@ -25,34 +36,48 @@ const nav = [
 ];
 
 function useSaved(key: string, limit = Infinity) {
-  const [codes, setCodes] = useState<string[]>(() => {
+  function read() {
     try {
       const stored: unknown = JSON.parse(localStorage.getItem(key) ?? '[]');
       if (Array.isArray(stored))
-        return [...new Set(stored)]
-          .filter((v) => site.companies.some((c) => c.code === v))
-          .slice(0, limit);
+        return [...new Set(stored)].filter((v): v is string => typeof v === 'string');
     } catch {
       /* 禁用存储时仍可在当前页面使用 */
     }
     return [];
-  });
-  useEffect(() => {
+  }
+  const [all, setAll] = useState(read);
+  const visible = all.filter((v) => byCode.has(v)).slice(0, limit);
+  function save(next: string[]) {
+    // 仅替换本包可见部分，保留包外代码及超过本视图容量的旧记录。
+    const preserved = [...new Set([...all, ...read()])].filter(
+      (v) => !visible.includes(v) && !next.includes(v),
+    );
+    const merged = [...next, ...preserved];
+    setAll(merged);
     try {
-      localStorage.setItem(key, JSON.stringify(codes));
+      localStorage.setItem(key, JSON.stringify(merged));
     } catch {
       /* 保留内存状态 */
     }
-  }, [codes, key]);
-  return [codes, setCodes] as const;
+  }
+  return [visible, save, all.filter((v) => !byCode.has(v)).length] as const;
 }
 
 export function App() {
   const [route, setRoute] = useState(readRoute);
   const { year } = route;
   const [recent, setRecent] = useSaved('bingduoduo.recent', 12);
-  const [watch, setWatch] = useSaved('bingduoduo.watch');
-  const [compare, setCompare] = useSaved('bingduoduo.compare', 4);
+  const [watch, setWatch, outsideWatch] = useSaved('bingduoduo.watch');
+  const [compare, saveCompare, outsideCompare] = useSaved('bingduoduo.compare', 4);
+  function setCompare(next: string[]) {
+    for (const code of next)
+      if (!compare.includes(code))
+        void loadDetail(byCode.get(code)!).catch(() => {
+          /* 对比页可重试 */
+        });
+    saveCompare(next);
+  }
   const [dialog, setDialog] = useState<'search' | 'method' | null>(null);
   const [menu, setMenu] = useState(false);
   const [notice, setNotice] = useState('');
@@ -85,8 +110,8 @@ export function App() {
   }, []);
   useEffect(() => {
     if (company)
-      setRecent((prev) => [company.code, ...prev.filter((v) => v !== company.code)].slice(0, 12));
-  }, [company, setRecent]);
+      setRecent([company.code, ...recent.filter((v) => v !== company.code)].slice(0, 12));
+  }, [company]);
   const origin = useRef<{ hash: string; top: number } | undefined>(undefined);
   useLayoutEffect(() => {
     if (target) return;
@@ -237,13 +262,25 @@ export function App() {
           </button>
         </header>
         <div className="stack content">
+          {site.scope && (
+            <div className="package-note">
+              <b>离线精选包范围（共 {site.companies.length} 家）</b>　{site.scope}
+              <small>
+                包外自选 {outsideWatch} 家 · 包外对比 {outsideCompare} 家，已保留在本机
+              </small>
+            </div>
+          )}
           {company ? (
-            <CompanyView
-              key={company.code + year + tab}
-              company={company}
-              tab={tab}
-              target={tab === 'ledger' ? target : undefined}
-            />
+            <Details companies={[company]}>
+              {([detail]) => (
+                <CompanyView
+                  key={company.code + year + tab}
+                  company={detail}
+                  tab={tab}
+                  target={tab === 'ledger' ? target : undefined}
+                />
+              )}
+            </Details>
           ) : market || view === 'rankings' ? (
             <Browse key={market?.id ?? view} route={route} />
           ) : view === 'compare' ? (

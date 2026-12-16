@@ -8,135 +8,105 @@
       "name": "万科A",
       "org_id": "gssz0000002",
       "exchange": "szse",
-      "industry": "房地产开发",
-      "market": "A股",
-      "cap_tier": "中盘"
+      "market": "A股"
     },
     {
       "code": "600048",
       "name": "保利发展",
       "org_id": "9900000161",
       "exchange": "sse",
-      "industry": "房地产开发",
-      "market": "A股",
-      "cap_tier": "大盘"
+      "market": "A股"
     },
     {
       "code": "001979",
       "name": "招商蛇口",
       "org_id": "GD014107",
       "exchange": "szse",
-      "industry": "房地产开发",
-      "market": "A股",
-      "cap_tier": "大盘"
+      "market": "A股"
     },
     {
       "code": "601155",
       "name": "新城控股",
       "org_id": "GD012027",
       "exchange": "sse",
-      "industry": "房地产开发",
-      "market": "A股",
-      "cap_tier": "中盘"
+      "market": "A股"
     },
     {
       "code": "002244",
       "name": "滨江集团",
       "org_id": "9900004730",
       "exchange": "szse",
-      "industry": "房地产开发",
-      "market": "A股",
-      "cap_tier": "中盘"
+      "market": "A股"
     },
     {
       "code": "600519",
       "name": "贵州茅台",
       "org_id": "gssh0600519",
       "exchange": "sse",
-      "industry": "白酒消费",
-      "market": "A股",
-      "cap_tier": "大盘"
+      "market": "A股"
     },
     {
       "code": "603369",
       "name": "今世缘",
       "org_id": "9900023168",
       "exchange": "sse",
-      "industry": "白酒消费",
-      "market": "A股",
-      "cap_tier": "中盘"
+      "market": "A股"
     },
     {
       "code": "600199",
       "name": "金种子酒",
       "org_id": "gssh0600199",
       "exchange": "sse",
-      "industry": "白酒消费",
-      "market": "A股",
-      "cap_tier": "小盘"
+      "market": "A股"
     },
     {
       "code": "300750",
       "name": "宁德时代",
       "org_id": "GD165627",
       "exchange": "szse",
-      "industry": "新能源光伏",
-      "market": "A股",
-      "cap_tier": "大盘"
+      "market": "A股"
     },
     {
       "code": "300776",
       "name": "帝尔激光",
       "org_id": "gfbj0835053",
       "exchange": "szse",
-      "industry": "新能源光伏",
-      "market": "A股",
-      "cap_tier": "中盘"
+      "market": "A股"
     },
     {
       "code": "603105",
       "name": "芯能科技",
       "org_id": "gfbj0833677",
       "exchange": "sse",
-      "industry": "新能源光伏",
-      "market": "A股",
-      "cap_tier": "小盘"
+      "market": "A股"
     },
     {
       "code": "601012",
       "name": "隆基绿能",
       "org_id": "9900022338",
       "exchange": "sse",
-      "industry": "新能源光伏",
-      "market": "A股",
-      "cap_tier": "大盘"
+      "market": "A股"
     },
     {
       "code": "002475",
       "name": "立讯精密",
       "org_id": "9900014448",
       "exchange": "szse",
-      "industry": "科技制造",
-      "market": "A股",
-      "cap_tier": "大盘"
+      "market": "A股"
     },
     {
       "code": "002273",
       "name": "水晶光电",
       "org_id": "9900005282",
       "exchange": "szse",
-      "industry": "科技制造",
-      "market": "A股",
-      "cap_tier": "中盘"
+      "market": "A股"
     },
     {
       "code": "002962",
       "name": "五方光电",
       "org_id": "9900037010",
       "exchange": "szse",
-      "industry": "科技制造",
-      "market": "A股",
-      "cap_tier": "小盘"
+      "market": "A股"
     }
   ]
 }

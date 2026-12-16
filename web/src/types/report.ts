@@ -1,8 +1,6 @@
-import data from '../data/site-data.json';
 export type LedgerStatus = '达标' | '部分兑现' | '未达标' | '方向性' | '待核实' | '未到期';
 
-const definitions = data.status_definitions as StatusDefinition[];
-export const STATUS_ORDER = definitions.map((s) => s.key);
+export const STATUS_ORDER: LedgerStatus[] = [];
 
 export const RESOLVED_STATUSES: ReadonlySet<LedgerStatus> = new Set(['达标', '部分兑现', '未达标']);
 
@@ -88,7 +86,7 @@ export interface TargetShift {
 }
 
 export interface LedgerStats {
-  schema_version: '2.0';
+  schema_version?: '2.0';
   H?: number;
   D?: number;
   Q?: number;
@@ -104,15 +102,15 @@ export interface LedgerStats {
   recorded_count?: number;
   eligible_count?: number;
   total: number;
-  resolved: number;
-  reached: number;
-  partial: number;
-  missed: number;
-  unverified: number;
-  directional: number;
-  not_due: number;
-  resolved_ratio: number;
-  directional_ratio: number;
+  resolved?: number;
+  reached?: number;
+  partial?: number;
+  missed?: number;
+  unverified?: number;
+  directional?: number;
+  not_due?: number;
+  resolved_ratio?: number;
+  directional_ratio?: number;
   status_counts: Record<LedgerStatus, number>;
 }
 
@@ -158,22 +156,40 @@ export interface PlanYearGroup {
 }
 
 export type Market = 'A股' | '港股' | '美股' | '日股' | '欧股';
-export type Tier = '大盘' | '中盘' | '小盘';
+export type Tier = '沪深300' | '中证500' | '中证1000' | '其他';
+export type SearchHit = Pick<LedgerItem, 'metric' | 'id' | 'target' | 'actual' | 'status'> & {
+  code: string;
+};
 
 export interface CompanyRecord {
   market: Market;
-  cap_tier: Tier;
+  index_tier: Tier;
   code: string;
   name: string;
-  industry: string;
+  industry_name: string;
+  industry_code: string;
+  sector_name: string;
+  sector_code: string;
+  stats: Record<number, LedgerStats>;
+  shifts: Record<number, Pick<TargetShift, 'topic' | 'summary'>>;
   exchange: 'sse' | 'szse' | 'bse';
+}
+export interface CompanyDetail extends CompanyRecord {
   reports: CompanyReport[];
   ledgers: CompanyLedger[];
   plans_by_year: PlanYearGroup[];
 }
 
 export interface SiteData {
-  annual: Record<number, Partial<LedgerStats>>;
+  version: string;
+  annual_summary: Record<number, LedgerStats>;
+  previews: Record<
+    number,
+    { ranking: { code: string; position: number }[]; shifts: { code: string }[] }
+  >;
+  scope?: string;
+  classifications: Record<'capco' | 'csi', { standard: string; as_of: string }>;
+  sectors: { code: string; name: string; industries: { code: string; name: string }[] }[];
   markets: {
     id: Market;
     label: string;
@@ -181,11 +197,10 @@ export interface SiteData {
     company_count: number;
     industries: string[];
   }[];
-  cap_tiers: Tier[];
+  tiers: Tier[];
   schema_version: string;
   as_of: string;
   report_year_range: [number, number];
-  industries: string[];
   execution_years: number[];
   status_definitions: StatusDefinition[];
   summary: {
@@ -206,9 +221,11 @@ const tones: Record<LedgerStatus, string> = {
   待核实: 'unverified',
   未到期: 'not-due',
 };
-export const STATUS_META = Object.fromEntries(
-  definitions.map((s) => [s.key, { ...s, tone: tones[s.key] }]),
-) as Record<LedgerStatus, StatusDefinition & { tone: string }>;
+export const STATUS_META = {} as Record<LedgerStatus, StatusDefinition & { tone: string }>;
+export function configureStatuses(definitions: StatusDefinition[]) {
+  STATUS_ORDER.splice(0, STATUS_ORDER.length, ...definitions.map((s) => s.key));
+  for (const s of definitions) STATUS_META[s.key] = { ...s, tone: tones[s.key] };
+}
 
 export function buildPdfPageUrl(url: string, page: number | null): string | null {
   if (!url || !page) return null;

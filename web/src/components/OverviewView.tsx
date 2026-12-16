@@ -1,18 +1,19 @@
 import { ArrowLeftRight, ChevronRight, Globe2, Trophy } from 'lucide-react';
-import { site, activeMarkets, companyRows, companyUrl, ledger, link, percent } from '../model';
+import { site, activeMarkets, byCode, companyUrl, link, percent } from '../model';
 import type { CompanyRecord } from '../types/report';
 import { Summary, Trend, useControls } from './Shared';
 
 function previewShifts(year: number, watch: string[]) {
+  if (!watch.length) return site.previews[year].shifts.map((s) => byCode.get(s.code)!);
   const sorted = site.companies
-    .filter((c) => ledger(c, year)?.target_shift)
+    .filter((c) => c.shifts[year])
     .sort((a, b) => a.code.localeCompare(b.code));
   const selected = sorted.filter((c) => watch.includes(c.code)).slice(0, 3);
   const groups = new Map<string, CompanyRecord[]>();
   for (const c of sorted) {
     if (watch.includes(c.code)) continue;
-    if (!groups.has(c.industry)) groups.set(c.industry, []);
-    groups.get(c.industry)!.push(c);
+    if (!groups.has(c.industry_name)) groups.set(c.industry_name, []);
+    groups.get(c.industry_name)!.push(c);
   }
   for (let round = 0; round < 3 && selected.length < 3; round++) {
     for (const group of groups.values()) {
@@ -27,7 +28,7 @@ export function ShiftList({ companies }: { companies: CompanyRecord[] }) {
   return (
     <div className="group shifts">
       {companies.map((c) => {
-        const shift = ledger(c, year)?.target_shift;
+        const shift = c.shifts[year];
         return (
           <a key={c.code} className="row" href={companyUrl(c, 'shift', year)}>
             <div className="grow">
@@ -44,7 +45,11 @@ export function ShiftList({ companies }: { companies: CompanyRecord[] }) {
 export function OverviewView() {
   const { year, watch } = useControls();
   const companies = site.companies;
-  const { rows } = companyRows(companies, year, 'hit_rate', true, true);
+  const rows = site.previews[year].ranking.map(({ code, position }) => {
+    const c = byCode.get(code)!;
+    return { c, position, s: c.stats[year] };
+  });
+  const eligible = site.annual_summary[year].eligible_count ?? 0;
   const changes = previewShifts(year, watch);
   return (
     <>
@@ -81,7 +86,7 @@ export function OverviewView() {
               ? '展示前 ' +
                 Math.min(5, rows.length) +
                 ' 家，共 ' +
-                rows.length +
+                eligible +
                 ' 家符合条件，达标率相同则并列'
               : '暂无公司符合排名条件'}
           </small>
@@ -91,7 +96,7 @@ export function OverviewView() {
                 <b className="position">{position}</b>
                 <div className="grow">
                   <b>{c.name}</b>
-                  <small>{c.industry}</small>
+                  <small>{c.industry_name}</small>
                 </div>
                 <div className="right">
                   <b>{percent(s?.hit_rate)}</b>　{s?.H}/{s?.D}

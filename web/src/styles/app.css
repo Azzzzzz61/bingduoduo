@@ -1028,7 +1028,7 @@ select {
 #industries {
   margin: 0;
   inset: auto;
-  width: min(372px, calc(100vw - 24px));
+  width: min(420px, calc(100vw - 24px));
   padding: 14px;
   color: var(--ink);
 }
@@ -1121,16 +1121,16 @@ td a:hover {
   text-decoration: underline;
 }
 .directory th:nth-child(1) {
-  width: 18%;
-}
-.directory th:nth-child(2) {
   width: 16%;
 }
+.directory th:nth-child(2) {
+  width: 19%;
+}
 .directory th:nth-child(3) {
-  width: 8%;
+  width: 10%;
 }
 .directory th:nth-child(4) {
-  width: 12%;
+  width: 10%;
 }
 .directory th:nth-child(5) {
   width: 16%;
@@ -1139,7 +1139,7 @@ td a:hover {
   width: 13%;
 }
 .directory th:last-child {
-  width: 17%;
+  width: 16%;
 }
 .directory td:nth-child(5) {
   font-size: var(--text-sm);
@@ -1381,4 +1381,46 @@ dialog.inspector[open] {
   .rank {
     gap: 6px;
   }
+}
+
+.tier-select {
+  position: relative;
+  display: flex;
+}
+.tier-select select {
+  appearance: none;
+  width: 100%;
+  padding-right: 40px;
+}
+.tier-select svg {
+  position: absolute;
+  pointer-events: none;
+  right: 14px;
+  top: calc(50% - 8px);
+}
+#industries button span,
+.directory td:nth-child(2) {
+  text-wrap: balance;
+}
+#industries .sector {
+  font-weight: 600;
+}
+#industries .subindustry {
+  padding-left: 34px;
+  color: var(--ink-secondary);
+  font-weight: 400;
+}
+.loading i {
+  display: block;
+  background: var(--surface-subtle);
+  height: 16px;
+  margin-top: 16px;
+  border-radius: var(--radius-pill);
+}
+.loading i:last-child {
+  width: 62%;
+}
+.package-note {
+  overflow-wrap: anywhere;
+  font-size: var(--text-sm);
 }

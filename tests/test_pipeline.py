@@ -53,12 +53,11 @@ class SchemaAndDataTests(unittest.TestCase):
         validate_companies_config(raw)
         self.assertTrue(BASELINE <= {c["code"] for c in raw["companies"]})
 
-    def test_market_and_cap_tier(self) -> None:
+    def test_market(self) -> None:
         raw = load_json(CONFIG_PATH)
         company = raw["companies"][0]
         for key, values in (
             ("market", ["A股", "港股", "美股", "日股", "欧股"]),
-            ("cap_tier", ["大盘", "中盘", "小盘"]),
         ):
             for value in values:
                 company[key] = value
@@ -73,8 +72,8 @@ class SchemaAndDataTests(unittest.TestCase):
 
     def test_four_years_v2(self) -> None:
         data = assemble_site_data()
-        self.assertTrue({"2022", "2023", "2024", "2025"} <= data["annual"].keys())
-        self.assertEqual(sum(data["annual"][str(y)]["total_plan_count"] for y in range(2022, 2025)), 423)
+        self.assertTrue({"2022", "2023", "2024", "2025"} <= data["annual_summary"].keys())
+        self.assertEqual(sum(data["annual_summary"][str(y)]["total_plan_count"] for y in range(2022, 2025)), 423)
         for c in data["companies"]:
             for entry in c["ledgers"]:
                 stats = entry["stats"]
@@ -175,8 +174,8 @@ class SchemaAndDataTests(unittest.TestCase):
         self.assertEqual(entries["601012"]["stats"]["coverage_rate"], 0.5)
         self.assertFalse(entries["002273"]["stats"]["ranking_eligible"])
         self.assertTrue(vanke["stats"]["ranking_eligible"])
-        self.assertEqual(data["annual"]["2025"]["equal_weight_rate"], 0.45)
-        self.assertAlmostEqual(data["annual"]["2025"]["hit_rate"], 10/20)
+        self.assertEqual(data["annual_summary"]["2025"]["equal_weight_rate"], 0.45)
+        self.assertAlmostEqual(data["annual_summary"]["2025"]["hit_rate"], 10/20)
 
     def test_v2_rejects_false_status_values_and_evidence(self) -> None:
         raw = load_json(CURATED_LEDGERS_DIR / "2025.json")
@@ -304,10 +303,10 @@ class SchemaAndDataTests(unittest.TestCase):
         self.assertEqual(payload["summary"]["ledger_item_count"], sum(
             len(c["items"]) for p in CURATED_LEDGERS_DIR.glob("*.json") for c in load_json(p)["companies"]))
         self.assertEqual(payload["execution_years"][-4:], [2025, 2024, 2023, 2022])
-        self.assertEqual(payload["cap_tiers"], ["大盘", "中盘", "小盘"])
+        self.assertEqual(payload["tiers"], ["沪深300", "中证500", "中证1000", "其他"])
         self.assertEqual(payload["markets"][0], {
             "id": "A股", "label": "A股", "status": "active",
-            "company_count": len(cfg.companies), "industries": sorted({c.industry for c in cfg.companies}),
+            "company_count": len(cfg.companies), "industries": sorted({c["industry_name"] for c in payload["companies"]}),
         })
         self.assertEqual(payload["markets"][1:], [
             {"id": name, "label": name, "status": "planned", "company_count": 0, "industries": []}

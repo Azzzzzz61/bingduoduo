@@ -8,8 +8,12 @@ from pathlib import Path
 from typing import Any
 
 import fitz
+from jsonschema import ValidationError
+
+from .classifications import snapshots
 
 from .config import (
+    CACHE_DIR,
     CONFIG_PATH,
     CURATED_LEDGERS_DIR,
     CURATED_PLANS_DIR,
@@ -118,6 +122,23 @@ def run_verify(skip_pdf_check: bool = False, *, config: Path = CONFIG_PATH,
         f"[PASS] 公司配置: {len(cfg.companies)} 家公司，{market_count} 个市场，"
         f"覆盖 {cfg.first_year}–{cfg.last_year} 年报"
     )
+
+    try:
+        capco, csi = snapshots()
+        sources = {"cap.pdf": capco["source"], **{f"{k}.xls": v for k, v in csi["source"].items()}}
+        for name, source in sources.items():
+            original = CACHE_DIR / "classifications" / name
+            if original.is_file() and compute_sha256(original) != source["sha256"]:
+                raise ValueError(f"分类原件 {name} 与锁定 SHA-256 不符")
+    except (OSError, ValidationError, ValueError) as exc:
+        print(f"[FAIL] 分类快照校验失败：{exc}", file=sys.stderr)
+        return 1
+    for snapshot, fallback in ((capco, "未分类"), (csi, "其他")):
+        missing = sorted(companies_by_code.keys() - snapshot["mappings"].keys())
+        print(f"[PASS] {snapshot['standard']} {snapshot['as_of']}，"
+              f"命中 {len(cfg.companies)-len(missing)}/{len(cfg.companies)} 家，SHA-256 通过")
+        if missing:
+            print(f"[提示] 以下代码缺少映射，暂归入「{fallback}」：{', '.join(missing)}")
 
     # 2. 校验年报清单与本地 PDF 完整性
     manifest = load_manifest(manifest_path)

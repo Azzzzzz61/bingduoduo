@@ -1,6 +1,8 @@
 import { useState, useRef, useEffect, type ReactNode } from 'react';
 import { Search, X } from 'lucide-react';
-import { site, companyUrl } from '../model';
+import { loadTargets, useResource } from '../data/store';
+import { Loading } from './Loading';
+import { site, companyUrl, byCode } from '../model';
 import { useControls, Actions } from './Shared';
 import { StatusPill } from './PromiseBar';
 
@@ -16,21 +18,18 @@ function Spotlight({ close }: { close: () => void }) {
   const saved = [...new Set([...watch, ...recent])];
   const companies = q
     ? site.companies
-        .filter((c) => matches([c.code, c.name, c.market, c.industry]))
+        .filter((c) =>
+          matches([c.code, c.name, c.market, c.sector_name, c.industry_name, c.index_tier]),
+        )
         .sort((a, b) => Number(b.code === q) - Number(a.code === q))
     : saved.map((code) => site.companies.find((c) => c.code === code)!);
   const shown = companies.slice(0, more.companies ? undefined : 8);
-  const hits = q
-    ? site.companies.flatMap((c) =>
-        c.ledgers.flatMap((l) =>
-          l.items
-            .filter((i) =>
-              matches([i.metric, i.target, i.actual, i.plan_quote, i.result_quote ?? '']),
-            )
-            .map((i) => ({ c, i, year: l.execution_year })),
-        ),
-      )
-    : [];
+  const [includeTargets, searchTargets] = useState(false);
+  const requested = q && (!companies.length || includeTargets) ? q : '';
+  const result = useResource(requested, () => loadTargets(site.execution_years), 180);
+  const hits = (result.data ?? [])
+    .filter((i) => matches([i.metric, i.target, i.actual]))
+    .map((i) => ({ i, year: i.year, c: byCode.get(i.code)! }));
   const targets = hits.slice(0, more.targets ? undefined : 8);
   const total = shown.length + targets.length;
   function showMore(group: 'companies' | 'targets') {
@@ -54,6 +53,7 @@ function Spotlight({ close }: { close: () => void }) {
           aria-label="全局搜索"
           onChange={(e) => {
             setQuery(e.target.value);
+            searchTargets(false);
             setMore({ companies: false, targets: false });
             setActive(0);
           }}
@@ -81,7 +81,7 @@ function Spotlight({ close }: { close: () => void }) {
             <a className="grow" aria-current={active === i} href={companyUrl(c)} onClick={close}>
               <b>{c.name}</b>
               <small>
-                {c.code} · {c.market} · {c.industry}
+                {c.code} · {c.market} · {c.industry_name}
               </small>
             </a>
             <Actions company={c} />
@@ -89,6 +89,13 @@ function Spotlight({ close }: { close: () => void }) {
         ))}
         {shown.length < companies.length && (
           <button onClick={() => showMore('companies')}>查看更多公司</button>
+        )}
+        {q && !requested && (
+          <button onClick={() => searchTargets(true)}>在历年经营目标中搜索“{query}”</button>
+        )}
+        {requested && !result.data && <Loading {...result} />}
+        {requested && result.data && companies.length > 0 && !hits.length && (
+          <p className="empty">未找到相关经营目标</p>
         )}
         {!!hits.length && <small>经营目标 · {hits.length}</small>}
         {targets.map(({ c, i, year }, index) => (
@@ -104,15 +111,7 @@ function Spotlight({ close }: { close: () => void }) {
                 {c.name} · {year} 年
               </small>
               <b>{i.metric}</b>
-              <p>
-                {matches([i.metric, i.target])
-                  ? i.target
-                  : matches([i.actual])
-                    ? i.actual
-                    : matches([i.plan_quote])
-                      ? i.plan_quote
-                      : i.result_quote}
-              </p>
+              <p>{matches([i.metric, i.target]) ? i.target : i.actual}</p>
             </div>
             <StatusPill status={i.status} />
           </a>
@@ -120,7 +119,7 @@ function Spotlight({ close }: { close: () => void }) {
         {targets.length < hits.length && (
           <button onClick={() => showMore('targets')}>查看更多目标</button>
         )}
-        {!companies.length && !hits.length && (
+        {(!q || result.data) && !companies.length && !hits.length && (
           <p className="empty">
             {q ? '未找到相关内容，可按代码或关键词搜索。' : '暂无自选公司或最近访问记录'}
           </p>
@@ -228,8 +227,10 @@ export function Dialog({ mode, close }: { mode: 'search' | 'method'; close: () =
               ))}
             </div>
             <small>
-              用上年年报中的计划核对当年年报中的结果。PDF 封面为第 1
-              页。市值规模沿用静态分组，部分原分类未标明基准日。
+              用上年年报中的计划核对当年年报中的结果。PDF 封面为第 1 页。 行业采用中国上市公司协会{' '}
+              {site.classifications.capco.as_of} 的门类和大类。 指数分组按中证指数{' '}
+              {site.classifications.csi.as_of} 的沪深300、中证500、中证1000
+              成分划分，三者之外归入“其他”。各年均使用这两份快照。
             </small>
           </div>
         </>

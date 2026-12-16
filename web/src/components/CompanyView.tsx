@@ -1,13 +1,13 @@
 import { useEffect, useRef, useLayoutEffect } from 'react';
 import { ArrowUpRight, ChevronUp, ChevronDown, FileText, X } from 'lucide-react';
-import { companyUrl, ledger, percent, missing, readRoute } from '../model';
+import { site, companyUrl, ledger, percent, missing, readRoute } from '../model';
 import {
   STATUS_META,
   STATUS_ORDER,
   formatQuoteDisplay,
   buildPdfPageUrl,
   type LedgerItem,
-  type CompanyRecord,
+  type CompanyDetail,
   type CompanyLedger,
   type ReportRef,
 } from '../types/report';
@@ -314,7 +314,7 @@ export function CompanyView({
   tab,
   target,
 }: {
-  company: CompanyRecord;
+  company: CompanyDetail;
   tab: string;
   target?: string;
 }) {
@@ -372,7 +372,13 @@ export function CompanyView({
           </h1>
           <p className="subtitle">
             {c.market} · {{ sse: '上交所', szse: '深交所', bse: '北交所' }[c.exchange]} ·{' '}
-            {c.industry} · {c.cap_tier}
+            {c.sector_name !== c.industry_name && c.sector_name + ' / '}
+            {c.industry_name}
+            {c.sector_code && '（' + c.sector_code + c.industry_code + '）'} · {c.index_tier}
+            <small>
+              中上协行业 {site.classifications.capco.as_of} · 中证指数{' '}
+              {site.classifications.csi.as_of}
+            </small>
           </p>
         </div>
         <Actions company={c} full />

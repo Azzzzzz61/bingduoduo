@@ -10,7 +10,6 @@ from .evaluation import maturity_result, validate_items
 from jsonschema import validate
 
 MARKETS: tuple[str, ...] = ("A股", "港股", "美股", "日股", "欧股")
-CAP_TIERS: tuple[str, ...] = ("大盘", "中盘", "小盘")
 
 # 对账条目合法状态枚举（展示顺序以 STATUS_DEFINITIONS 为准）
 LEDGER_STATUSES: tuple[str, ...] = (
@@ -95,16 +94,14 @@ COMPANIES_CONFIG_SCHEMA: dict[str, Any] = {
             "minItems": 1,
             "items": {
                 "type": "object",
-                "required": ["code", "name", "org_id", "exchange", "industry", "market", "cap_tier"],
+                "required": ["code", "name", "org_id", "exchange", "market"],
                 "additionalProperties": False,
                 "properties": {
                     "code": _CODE_STR,
                     "name": _NON_EMPTY_STR,
                     "org_id": _NON_EMPTY_STR,
                     "exchange": {"type": "string", "enum": ["sse", "szse", "bse"]},
-                    "industry": _NON_EMPTY_STR,
                     "market": {"type": "string", "enum": list(MARKETS)},
-                    "cap_tier": {"type": "string", "enum": list(CAP_TIERS)},
                 },
             },
         },

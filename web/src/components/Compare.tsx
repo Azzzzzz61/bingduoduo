@@ -10,7 +10,8 @@ import {
   conclusions,
   years,
 } from '../model';
-import type { CompanyRecord, LedgerStats } from '../types/report';
+import { Details } from './Loading';
+import type { CompanyDetail, CompanyRecord, LedgerStats } from '../types/report';
 import { Bar, Empty, useControls } from './Shared';
 import { Modal } from './MethodologyDialog';
 
@@ -27,14 +28,14 @@ function Picker({ selected, close }: { selected: CompanyRecord[]; close: () => v
         ? 0
         : recent.includes(c.code)
           ? 1
-          : selected.some((s) => s.industry === c.industry)
+          : selected.some((s) => s.industry_name === c.industry_name)
             ? 2
             : 3;
   const choices = site.companies
     .filter(
       (c) =>
         !compare.includes(c.code) &&
-        [c.name, c.code, c.industry].some((v) => v.toLowerCase().includes(q)),
+        [c.name, c.code, c.industry_name].some((v) => v.toLowerCase().includes(q)),
     )
     .sort(
       (a, b) =>
@@ -92,7 +93,7 @@ function Picker({ selected, close }: { selected: CompanyRecord[]; close: () => v
           >
             <span>
               <b>{c.name}</b> · {c.code}
-              <small>{c.industry}</small>
+              <small>{c.industry_name}</small>
             </span>
             <small>{['自选', '最近访问', '同行业'][priority(c)]}</small>
             <Plus />
@@ -143,16 +144,6 @@ export function Compare() {
   const { year, compare, toggle } = useControls();
   const selected = compare.map((code) => site.companies.find((c) => c.code === code)!);
   const [open, setOpen] = useState(false);
-  function row(title: string, render: (c: CompanyRecord, s?: LedgerStats) => ReactNode) {
-    return (
-      <tr>
-        <th scope="row">{title}</th>
-        {selected.map((c) => (
-          <td key={c.code}>{render(c, companyStats(c, year))}</td>
-        ))}
-      </tr>
-    );
-  }
   return (
     <>
       <div>
@@ -179,79 +170,94 @@ export function Compare() {
         {selected.length === 4 && <small>已选满 4 家，可在添加公司时替换</small>}
       </div>
       {open && <Picker selected={selected} close={() => setOpen(false)} />}
-      {selected.length < 2 ? (
-        <Empty>还需选择 {2 - selected.length} 家公司</Empty>
-      ) : (
-        <section className="card comparison">
-          <table>
-            <tbody>
-              {row('公司', (c) => (
-                <a href={companyUrl(c)}>
-                  <b>{c.name}</b>
-                  <small>{c.code}</small>
-                  <small>
-                    {c.industry} · {c.cap_tier}
-                  </small>
-                </a>
-              ))}
-              {row('达标率', (_, s) =>
-                s ? (
-                  <>
-                    <b>{percent(s.hit_rate)}</b>
-                    {!!s.D && (
-                      <small>
-                        {s.H}/{s.D}
-                      </small>
-                    )}
-                  </>
-                ) : (
-                  missing
-                ),
-              )}
-              {row('有结论项数', (_, s) => (s?.Q ? conclusions(s) : s ? '无到期可比项' : '—'))}
-              {row('含数值占比', (_, s) => (
-                <>
-                  {percent(s?.numeric_plan_rate)}
-                  {s && (
-                    <small>
-                      {s.numeric_plan_count}/{s.total}
-                    </small>
-                  )}
-                </>
-              ))}
-              {row('计划完成情况', (_, s) =>
-                s ? (
-                  <>
-                    <Bar stats={s} />
-                    <small>共 {s.total} 条</small>
-                  </>
-                ) : (
-                  '—'
-                ),
-              )}
-              {row('历年达标率', (c) => (
-                <Sparkline company={c} />
-              ))}
-            </tbody>
-          </table>
-          <small>
-            {years[0]}–{years.at(-1)} 年 · 各图范围均为 0%–100%，缺少结论的年份留空
-          </small>
-          <details className="carry">
-            <summary>目标变化</summary>
-            <div className="group">
-              {selected.map((c) => (
-                <a key={c.code} className="row" href={companyUrl(c, 'shift')}>
-                  <div>
-                    <b>{c.name}</b>
-                    <p>{ledger(c, year)?.target_shift.summary ?? missing}</p>
-                  </div>
-                </a>
-              ))}
-            </div>
-          </details>
-        </section>
-      )}
+      <Details companies={selected}>{(details) => <Comparison selected={details} />}</Details>
     </>
+  );
+}
+
+function Comparison({ selected }: { selected: CompanyDetail[] }) {
+  const { year } = useControls();
+  function row(title: string, render: (c: CompanyDetail, s?: LedgerStats) => ReactNode) {
+    return (
+      <tr>
+        <th scope="row">{title}</th>
+        {selected.map((c) => (
+          <td key={c.code}>{render(c, companyStats(c, year))}</td>
+        ))}
+      </tr>
+    );
+  }
+  return selected.length < 2 ? (
+    <Empty>还需选择 {2 - selected.length} 家公司</Empty>
+  ) : (
+    <section className="card comparison">
+      <table>
+        <tbody>
+          {row('公司', (c) => (
+            <a href={companyUrl(c)}>
+              <b>{c.name}</b>
+              <small>{c.code}</small>
+              <small>
+                {c.industry_name} · {c.index_tier}
+              </small>
+            </a>
+          ))}
+          {row('达标率', (_, s) =>
+            s ? (
+              <>
+                <b>{percent(s.hit_rate)}</b>
+                {!!s.D && (
+                  <small>
+                    {s.H}/{s.D}
+                  </small>
+                )}
+              </>
+            ) : (
+              missing
+            ),
+          )}
+          {row('有结论项数', (_, s) => (s?.Q ? conclusions(s) : s ? '无到期可比项' : '—'))}
+          {row('含数值占比', (_, s) => (
+            <>
+              {percent(s?.numeric_plan_rate)}
+              {s && (
+                <small>
+                  {s.numeric_plan_count}/{s.total}
+                </small>
+              )}
+            </>
+          ))}
+          {row('计划完成情况', (_, s) =>
+            s ? (
+              <>
+                <Bar stats={s} />
+                <small>共 {s.total} 条</small>
+              </>
+            ) : (
+              '—'
+            ),
+          )}
+          {row('历年达标率', (c) => (
+            <Sparkline company={c} />
+          ))}
+        </tbody>
+      </table>
+      <small>
+        {years[0]}–{years.at(-1)} 年 · 各图范围均为 0%–100%，缺少结论的年份留空
+      </small>
+      <details className="carry">
+        <summary>目标变化</summary>
+        <div className="group">
+          {selected.map((c) => (
+            <a key={c.code} className="row" href={companyUrl(c, 'shift')}>
+              <div>
+                <b>{c.name}</b>
+                <p>{ledger(c, year)?.target_shift.summary ?? missing}</p>
+              </div>
+            </a>
+          ))}
+        </div>
+      </details>
+    </section>
   );
 }

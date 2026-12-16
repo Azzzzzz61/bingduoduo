@@ -1,7 +1,8 @@
-"""校验结构化数据并导出前端消费的统一数据包（web/src/data/site-data.json）。"""
+"""校验结构化数据并导出前端消费的分片（web/public/data）。"""
 
 from __future__ import annotations
 
+import json
 from collections import Counter
 from itertools import groupby
 from pathlib import Path
@@ -16,9 +17,10 @@ from .config import (
     load_json,
     load_manifest,
     load_sections_index,
-    save_json,
+    save_text,
 )
-from .schemas import CAP_TIERS, MARKETS, LEDGER_STATUSES, RESOLVED_OUTCOME_STATUSES, STATUS_DEFINITIONS
+from .classifications import classify, digest, snapshots, tree
+from .schemas import MARKETS, LEDGER_STATUSES, RESOLVED_OUTCOME_STATUSES, STATUS_DEFINITIONS
 from .evaluation import evaluate, maturity_result
 from .verify import run_verify
 
@@ -91,6 +93,7 @@ def annual_summary(rows: list[dict[str, Any]]) -> dict[str, Any]:
 def assemble_site_data() -> dict[str, Any]:
     """读取全部已规范化数据并组装为前端强类型消费包。"""
     cfg = load_config()
+    capco, csi = snapshots()
     manifest = load_manifest()
     reports = manifest["reports"]
     reports_by_id = {r["announcement_id"]: r for r in reports}
@@ -113,9 +116,6 @@ def assemble_site_data() -> dict[str, Any]:
     # 加载全部年度对账账本（按执行年份倒序）
     ledgers_by_code: dict[str, list[dict[str, Any]]] = {c.code: [] for c in cfg.companies}
     execution_years: list[int] = []
-    ledger_status_counter: Counter[str] = Counter()
-    total_ledger_items = 0
-    annual = {}
 
     ledgers = [load_json(p) for p in sorted(CURATED_LEDGERS_DIR.glob("*.json"), reverse=True)]
     # 到期年按独立项考核，计划结构仍归原收录年，不复制原计划条目。
@@ -134,7 +134,6 @@ def assemble_site_data() -> dict[str, Any]:
         exec_year = ledger["execution_year"]
         execution_years.append(exec_year)
         version = ledger["schema_version"]
-        rows = []
         for comp in ledger["companies"]:
             code = comp["code"]
             if code not in ledgers_by_code:
@@ -142,12 +141,9 @@ def assemble_site_data() -> dict[str, Any]:
             items = comp["items"]
             maturities = carry.get((code, exec_year), [])
             stats = compute_ledger_stats(items, version, tuple(m["status"] for m in maturities))
-            rows.append(stats)
             for item in items:
                 if item.get("evaluation"):
                     item["progress"] = evaluate(item)
-            total_ledger_items += len(items)
-            ledger_status_counter.update(item["status"] for item in items)
             ledgers_by_code[code].append(
                 {
                     "execution_year": exec_year,
@@ -164,13 +160,8 @@ def assemble_site_data() -> dict[str, Any]:
                 }
             )
 
-        if version == "2.0":
-            annual[str(exec_year)] = annual_summary(rows)
-
     # 加载每家公司历年经营计划并组装最终公司列表
-    industries = list(dict.fromkeys(c.industry for c in cfg.companies))
     companies_payload: list[dict[str, Any]] = []
-    total_plan_items = 0
 
     for company in cfg.companies:
         comp_reports = sorted(
@@ -195,7 +186,6 @@ def assemble_site_data() -> dict[str, Any]:
                 key=lambda p: (p["report_year"], p["report_id"]),
                 reverse=True,
             )
-            total_plan_items += len(sorted_plans)
             for (report_year, report_id), group in groupby(
                 sorted_plans,
                 key=lambda p: (p["report_year"], p["report_id"]),
@@ -223,61 +213,116 @@ def assemble_site_data() -> dict[str, Any]:
             {
                 "code": company.code,
                 "name": company.name,
-                "industry": company.industry,
+                **classify(company.code, capco, csi),
                 "exchange": company.exchange,
                 "market": company.market,
-                "cap_tier": company.cap_tier,
                 "reports": reports_payload,
                 "ledgers": ledgers_by_code[company.code],
                 "plans_by_year": plans_by_year,
             }
         )
 
-    markets: list[dict[str, Any]] = []
-    for market in MARKETS:
-        members = [c for c in cfg.companies if c.market == market]
-        if members or market in ("港股", "美股", "日股"):
-            markets.append({
-                "id": market,
-                "label": market,
-                "status": "active" if members else "planned",
-                "company_count": len(members),
-                "industries": sorted({c.industry for c in members}),
-            })
-
-    return {
-        "markets": markets,
-        "cap_tiers": list(CAP_TIERS),
+    metadata = {
         "schema_version": "2.0",
-        "annual": annual,
         "as_of": manifest["as_of"],
         "report_year_range": [cfg.first_year, cfg.last_year],
-        "industries": industries,
-        "execution_years": sorted(execution_years, reverse=True),
+        "execution_years": execution_years,
+        "tiers": csi["tiers"],
+        "classifications": {
+            key: {k: snapshot[k] for k in ("standard", "as_of", "source", "sha256")}
+            for key, snapshot in (("capco", capco), ("csi", csi))
+        },
         "status_definitions": [
             {k: status[k] for k in ("key", "label", "group", "short_desc", "description")}
             for status in STATUS_DEFINITIONS
         ],
-        "summary": {
-            "company_count": len(companies_payload),
-            "report_count": len(reports),
-            "plan_count": total_plan_items,
-            "ledger_item_count": total_ledger_items,
-            "status_counts": {
-                status: ledger_status_counter.get(status, 0) for status in LEDGER_STATUSES
-            },
-        },
-        "companies": companies_payload,
     }
+    return summarize(metadata, companies_payload)
+
+
+def summarize(metadata: dict[str, Any], companies: list[dict[str, Any]]) -> dict[str, Any]:
+    """全站与精选包共用统计口径，摘要只从当前范围的明细计算。"""
+    markets = []
+    for market in MARKETS:
+        members = [c for c in companies if c["market"] == market]
+        if members or market in ("港股", "美股", "日股"):
+            markets.append(dict(id=market, label=market, status="active" if members else "planned",
+                                company_count=len(members), industries=sorted({c["industry_name"] for c in members})))
+
+    annual, previews = {}, {}
+    counts: Counter[str] = Counter()
+    for year in metadata["execution_years"]:
+        entries = [(c, entry) for c in companies for entry in c["ledgers"] if entry["execution_year"] == year]
+        rows = [entry["stats"] for _, entry in entries]
+        for row in rows:
+            counts.update(row["status_counts"])
+        eligible = sorted(((c["code"], e["stats"]) for c, e in entries if e["stats"]["ranking_eligible"]),
+                          key=lambda pair: (-pair[1]["hit_rate"], -pair[1]["D"], pair[0]))
+        annual[str(year)] = dict(annual_summary(rows), total=sum(r["total"] for r in rows),
+                                 recorded_count=len(rows), company_count=len(companies), eligible_count=len(eligible))
+        ranking = []
+        for i, (code, stats) in enumerate(eligible[:5]):
+            tied = i and stats["hit_rate"] == eligible[i-1][1]["hit_rate"]
+            ranking.append(dict(code=code, position=ranking[-1]["position"] if tied else i+1))
+        groups: dict[str, list[dict[str, Any]]] = {}
+        for c, entry in sorted(entries, key=lambda pair: pair[0]["code"]):
+            if entry["target_shift"]:
+                groups.setdefault(c["industry_code"], []).append(dict(code=c["code"], **brief(entry)))
+        shifts = [group[i] for i in range(3) for group in groups.values() if i < len(group)]
+        previews[str(year)] = dict(ranking=ranking, shifts=shifts[:3])
+
+    summary = dict(company_count=len(companies), report_count=sum(len(c["reports"]) for c in companies),
+                   plan_count=sum(len(p["items"]) for c in companies for p in c["plans_by_year"]),
+                   ledger_item_count=sum(counts.values()), status_counts={k: counts[k] for k in LEDGER_STATUSES})
+    return dict(metadata, markets=markets, sectors=tree(companies), summary=summary, annual_summary=annual,
+                previews=previews, companies=companies)
+
+
+def brief(entry: dict[str, Any]) -> dict[str, str]:
+    return {key: entry["target_shift"][key] for key in ("topic", "summary")}
+
+
+def shards(payload: dict[str, Any]) -> dict[str, Any]:
+    """在线文件路径也是内联包的键。目录保留轮换自选所需的短摘要。"""
+    manifest = {k: v for k, v in payload.items() if k not in ("companies", "version")}
+    directory = []
+    files: dict[str, Any] = {"directory.json": directory}
+    for year in manifest["execution_years"]:
+        files[f"search/{year}.json"] = []
+    for c in payload["companies"]:
+        files[f"companies/{c['code']}.json"] = c
+        identity = {k: v for k, v in c.items() if k not in ("ledgers", "reports", "plans_by_year")}
+        stats, shifts = {}, {}
+        for entry in c["ledgers"]:
+            year = str(entry["execution_year"])
+            stats[year] = {k: entry["stats"][k] for k in (
+                "total", "status_counts", "Q", "D", "H", "numeric_plan_count", "hit_rate",
+                "numeric_plan_rate", "ranking_eligible")}
+            if entry["target_shift"]:
+                shifts[year] = brief(entry)
+            for item in entry["items"]:
+                files[f"search/{year}.json"].append(dict(
+                    code=c["code"], **{k: item[k] for k in ("id", "metric", "target", "actual", "status")}))
+        directory.append(dict(identity, stats=stats, shifts=shifts))
+    files["manifest.json"] = manifest
+    manifest["version"] = digest(files)
+    return files
+
+
+def write_shards(output: Path, files: dict[str, Any]) -> None:
+    for name, value in files.items():
+        save_text(output / name, json.dumps(value, ensure_ascii=False, separators=(",", ":")) + "\n")
+    for pattern in ("companies/??????.json", "search/????.json"):
+        for path in output.glob(pattern):
+            if path.relative_to(output).as_posix() not in files and path.stem.isdigit():
+                path.unlink()
 
 
 def run_build(output: Path = WEB_DATA_PATH, skip_pdf_check: bool = False) -> int:
-    """先执行全量校验，再写出前端消费数据包。"""
     verify_code = run_verify(skip_pdf_check=skip_pdf_check)
-    if verify_code != 0:
+    if verify_code:
         return verify_code
-
-    payload = assemble_site_data()
-    save_json(output, payload)
-    print(f"\n[OK] 已生成前端数据包：{output}")
+    files = shards(assemble_site_data())
+    write_shards(output, files)
+    print(f"已生成 {len(files)} 份前端分片：{output}")
     return 0

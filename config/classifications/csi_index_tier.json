@@ -1,0 +1,46 @@
+{
+  "standard": "中证宽基指数成分",
+  "source": {
+    "000300": {
+      "url": "https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/file/autofile/cons/000300cons.xls",
+      "sha256": "b7d19b3601e3ae97597edf547449b9e53e8a50a6eadb3d98c5500593f74d9a5a",
+      "count": 300
+    },
+    "000905": {
+      "url": "https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/file/autofile/cons/000905cons.xls",
+      "sha256": "4c9095b69373bbefb4814aaa828926150dbe23759134904e1a3bfc5342572d26",
+      "count": 500
+    },
+    "000852": {
+      "url": "https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/file/autofile/cons/000852cons.xls",
+      "sha256": "7f7cc373c60d057659b1d440965e5fe377c60253e1f122629b3f03672d61d3df",
+      "count": 1000
+    }
+  },
+  "as_of": "2026-12-15",
+  "fetched_at": "2026-12-16T06:01:59+00:00",
+  "tiers": [
+    "沪深300",
+    "中证500",
+    "中证1000",
+    "其他"
+  ],
+  "mappings": {
+    "000002": "其他",
+    "001979": "沪深300",
+    "002244": "中证500",
+    "002273": "中证500",
+    "002475": "沪深300",
+    "002962": "其他",
+    "300750": "沪深300",
+    "300776": "中证1000",
+    "600048": "沪深300",
+    "600199": "其他",
+    "600519": "沪深300",
+    "601012": "沪深300",
+    "601155": "中证500",
+    "603105": "其他",
+    "603369": "其他"
+  },
+  "sha256": "a4fa5b59176631b56360bfb33dc84cb679cef00f976e987d11746523c507db8b"
+}

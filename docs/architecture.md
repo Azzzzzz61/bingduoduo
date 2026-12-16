@@ -14,14 +14,14 @@ flowchart LR
     CACHE -->|"make sections"| SEC["data/processed/sections.json<br/>经营计划章节页码索引"]
     CACHE --> VERIFY["src/bingduoduo/verify.py<br/>原句/页码/SHA-256 强校验"]
     CURATED["data/curated/<br/>plans/*.json + ledgers/*.json"] --> VERIFY
-    VERIFY -->|"make build-data"| JSON["web/src/data/site-data.json<br/>前端标准化数据包"]
+    VERIFY -->|"make build-data"| JSON["web/public/data/<br/>清单、目录、公司、年度检索"]
+    JSON -->|"make build-offline"| HTML["饼多多.html 或离线精选包"]
     JSON -->|"make build-web"| WEB["web/dist/<br/>纯静态网页产物"]
 ```
 
-核心设计原则：
-- **单一事实来源**：`config/companies.json` 定义公司与行业，`data/curated/` 保存全部已核验业务数据，`src/bingduoduo/schemas.py` 定义状态枚举与口径说明，前端直接消费构建产物 `site-data.json`，前后端零重复定义。
-- **确定性构建**：相同输入永远产出完全一致的 `site-data.json`，无随机时间戳污染 Git 历史。
-- **原生多维扩展**：数据结构已原生支持多行业（`industry`）、多交易所（`sse` / `szse` / `bse`）与多执行年份（`data/curated/ledgers/{year}.json`），后续扩充无需改表结构或重写前端。
+- `web/public/data/manifest.json` 包含快照元信息、市场、状态定义、年度统计和首页预览。版本指纹取所有分片在填入版本号前的规范 JSON 摘要。目录只含公司身份、分类、年度紧凑统计和自选轮换所需的目标变化短摘要。
+- 在线启动仅加载清单与目录。打开公司或添加对比时读取 `companies/{code}.json`。全局搜索先查目录，输入目标关键词再查各执行年 `search/{year}.json` 中的指标、目标与实际结果。命中公司时可点击继续搜索经营目标。
+- `web/build-offline.mjs` 调用 Python 从分片按范围选取公司，复用在线汇总、排名和索引生成函数。离线包将相同路径的分片内联在 HTML 中。两种模式共用 `web/src/data/store.ts` 和同一套组件。
 
 ---
 
@@ -29,7 +29,40 @@ flowchart LR
 
 ### 2.1 公司配置：`config/companies.json`
 
-每家公司显式声明 7 个字段：`code`（6 位股票代码）、`name`（简称）、`org_id`（巨潮机构 ID）、`exchange`（`sse` / `szse` / `bse`）、`industry`（所属行业）、`market`（市场）、`cap_tier`（市值规模）。
+公司身份只包含代码 `code`、简称 `name`、巨潮机构 ID `org_id`、交易所 `exchange` 和市场 `market`。试点与正式名单使用相同契约。
+
+### 分类快照
+
+[中上协 2026 年上半年分类结果](https://sp.capco.org.cn:82/file/202609/gwfile/2026shangbangupiaodaima.pdf) 以 2026-06-30 为期末，表中页码为 PDF 物理页。中证指数按 2026-12-15 的三份成分表交叉核对，分别为[沪深300](https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/file/autofile/cons/000300cons.xls)、[中证500](https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/file/autofile/cons/000905cons.xls)、[中证1000](https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/file/autofile/cons/000852cons.xls)。三份表分别含 300、500、1000 个不同代码，已检查日期一致且无交叉。其余五家公司在这三份表中都没有匹配。指数链接会滚动更新，历史版本以快照内原件哈希为准。两份快照统一用于各执行年，不能据此推断历年归属。
+
+| 代码 | 公司 | 门类 | 大类 | 物理页 | 指数分组 |
+| --- | --- | --- | --- | --- | --- |
+| 000002 | 万科A | K 房地产业 | 70 房地产业 | 1 | 其他 |
+| 600048 | 保利发展 | K 房地产业 | 70 房地产业 | 86 | 沪深300 |
+| 001979 | 招商蛇口 | K 房地产业 | 70 房地产业 | 15 | 沪深300 |
+| 601155 | 新城控股 | K 房地产业 | 70 房地产业 | 107 | 中证500 |
+| 002244 | 滨江集团 | K 房地产业 | 70 房地产业 | 22 | 中证500 |
+| 600519 | 贵州茅台 | C 制造业 | 15 酒、饮料和精制茶制造业 | 95 | 沪深300 |
+| 603369 | 今世缘 | C 制造业 | 15 酒、饮料和精制茶制造业 | 120 | 其他 |
+| 600199 | 金种子酒 | C 制造业 | 15 酒、饮料和精制茶制造业 | 89 | 其他 |
+| 300750 | 宁德时代 | C 制造业 | 38 电气机械和器材制造业 | 64 | 沪深300 |
+| 300776 | 帝尔激光 | C 制造业 | 35 专用设备制造业 | 65 | 中证1000 |
+| 603105 | 芯能科技 | D 电力、热力、燃气及水生产和供应业 | 44 电力、热力生产和供应业 | 114 | 其他 |
+| 601012 | 隆基绿能 | C 制造业 | 38 电气机械和器材制造业 | 106 | 沪深300 |
+| 002475 | 立讯精密 | C 制造业 | 39 计算机、通信和其他电子设备制造业 | 28 | 沪深300 |
+| 002273 | 水晶光电 | C 制造业 | 39 计算机、通信和其他电子设备制造业 | 23 | 中证500 |
+| 002962 | 五方光电 | C 制造业 | 39 计算机、通信和其他电子设备制造业 | 40 | 其他 |
+
+`config/classifications/` 两份 JSON 顶层 SHA-256 针对去掉该字段后的完整内容计算，采用 UTF-8、按键排序、保留中文、无额外空格的 JSON。各来源另存原件 SHA-256。`make verify` 核验快照、基准日、公司覆盖及已有本地原件的哈希。新增公司若漏配会逐项提示并暂列「未分类」或「其他」。
+
+要从原件重做映射，单独安装 `xlrd==2.0.2`，将原始文件按快照 URL 保存至 `data/cache/classifications/`，分别命名为 `cap.pdf`、`000300.xls`、`000905.xls`、`000852.xls`，保留下载时的文件修改时间。运行 `PYTHONPATH=src python3 scripts/classifications.py` 可逐项复核。更新中上协期次时先更换脚本内的官方附件地址和期末日期。确认原件后加 `--write` 重建快照，复核差异后运行全量校验与构建。缓存不提交。
+
+### 分片与离线验收
+
+1. 运行 `make build`，再运行 `cd web && pnpm preview`。在新标签中打开终端打印的地址。开发者工具按 JSON 过滤，冷启动总览仅有清单和目录。进入 A 股后点万科 A，仅新增 `companies/000002.json`。切换执行年和公司页签不会重新请求该公司。
+2. 在市场选择沪深300，行业弹层应列出制造业 4 家。其中电气机械和器材制造业 2 家，切换大类后表格和汇总同步更新。排名页按同一筛选范围重算名次。加入两家公司后进入对比，检查趋势与目标变化。
+3. 按 ⌘K 搜索代码，观察本地命中。再输入“竣工”，核对按年索引与回车打开目标详情。离线打开根目录的 `饼多多.html`，断网重复以上操作，页面无需请求其他文件。
+4. 用 `make build-offline ARGS='--codes 000002,600048 --out /tmp/精选.html'` 生成两家公司样本。检查顶部范围、参与计算家数、排名、检索及包外自选提示。验证保留行为时需使用同一个存储空间，部分浏览器会按文件路径隔离。
 
 ### 2.2 历年经营计划：`data/curated/plans/{code}.json`
 
@@ -98,7 +131,7 @@ flowchart LR
 2. 执行 `cp -n .env.example .env`，在项目根目录 `.env` 填入 `DEEPSEEK_API_KEY`。进程环境变量优先。默认官方地址 `https://api.deepseek.com` 下兼容旧名 `deepseek-chat`，实际调用 `deepseek-flash` 非思考模式。自定义地址按填写的模型原名发送。
 3. 运行 `make sync-pilot LIMIT=1` 或 `make sync-pilot` 处理试点。先在临时目录合并名单，整批通过才发布。后续用 `make sync` 检查正式名单。可在 Make 命令后加 `ARGS=--dry-run`。慎用 `ARGS=--force`，它会重新付费抽取选中公司的全部年份，允许覆盖既有人工记录。
 4. macOS 用 `make schedule-install` 安装用户级 `~/Library/LaunchAgents/com.bingduoduo.sync.plist`。每周日当地时间 09:00 在登录会话执行 `make sync`，输出追加至 `data/cache/sync.log`。安装时记录工具搜索路径，密钥从项目根目录加载。用 `make schedule-uninstall` 卸载。手动和定时同步共享文件锁。
-5. 单独登记公司可运行 `PYTHONPATH=src python3 -m bingduoduo add-company 600519 --industry 白酒消费 --cap-tier 大盘 --market A股`。程序核对巨潮在市 A 股、代码、机构 ID 和公告板块，按代码去重。批量登记用 `PYTHONPATH=src python3 -m bingduoduo add-pilot`。这两个命令立即写入注册表，未补齐数据前全量验收可能报缺失，请接着运行完整的 `make sync`。要求所有公司具备共同覆盖期的年报。
+5. 单独登记公司可运行 `PYTHONPATH=src python3 -m bingduoduo add-company 600519 --market A股`。程序核对巨潮在市 A 股、代码、机构 ID 和公告板块，按代码去重。批量登记用 `PYTHONPATH=src python3 -m bingduoduo add-pilot`。这两个命令立即写入注册表，未补齐数据前全量验收可能报缺失，请接着运行完整的 `make sync`。要求所有公司具备共同覆盖期的年报。
 
 ### 年报、抽取和发布
 
@@ -111,17 +144,17 @@ flowchart LR
 
 ### 试点核实记录
 
-2026-12-15 使用巨潮股票检索与历史公告逐家交叉核对，50 个公司年度共 54 份 PDF（含多版本）。下表链接指向各报告期最新版本。试点市值规模为项目筛选标签，按[腾讯行情](https://qt.gtimg.cn/q=sh600519,sh603369,sh600199,sz300750,sz300776,sh603105,sh601012,sz002475,sz002273,sz002962)当日约 14:50 总市值快照分档，小于 100 亿元为小盘，100 至不足 500 亿元为中盘，500 亿元起为大盘。只用于本轮试点，未重分原有房企，也不会随行情自动变动。
+2026-12-15 使用巨潮股票检索与历史公告逐家交叉核对，50 个公司年度共 54 份 PDF（含多版本）。下表链接指向各报告期最新版本。分类见[快照表](#分类快照)。
 
-| 公司 | 市值规模 | 2021 | 2022 | 2023 | 2024 | 2025 |
-| --- | --- | --- | --- | --- | --- | --- |
-| 贵州茅台 | 大盘 | [PDF](https://static.cninfo.com.cn/finalpage/2022-03-31/1212755849.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2023-03-31/1216281757.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2024-04-03/1219506510.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2025-04-03/1222993920.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2026-04-17/1225114741.PDF) |
-| 今世缘 | 中盘 | [PDF](https://static.cninfo.com.cn/finalpage/2022-04-16/1212941015.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2023-04-29/1216694799.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2024-04-30/1219917783.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2025-04-30/1223416277.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2026-04-29/1225245218.PDF) |
-| 金种子酒 | 小盘 | [PDF](https://static.cninfo.com.cn/finalpage/2022-06-15/1213706916.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2023-04-28/1216661964.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2024-04-30/1219921926.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2025-04-29/1223383407.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2026-04-29/1225245578.PDF) |
-| 宁德时代 | 大盘 | [PDF](https://static.cninfo.com.cn/finalpage/2022-04-22/1213027750.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2023-03-10/1216084559.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2024-03-16/1219313047.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2025-03-15/1222806982.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2026-03-10/1225002214.PDF) |
-| 帝尔激光 | 中盘 | [PDF](https://static.cninfo.com.cn/finalpage/2022-04-27/1213134768.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2023-06-05/1216993848.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2024-04-26/1219825873.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2025-04-26/1223307342.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2026-03-31/1225055756.PDF) |
-| 芯能科技 | 小盘 | [PDF](https://static.cninfo.com.cn/finalpage/2022-04-26/1213104873.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2023-03-16/1216128999.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2024-03-30/1219470105.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2025-04-25/1223278867.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2026-04-25/1225185631.PDF) |
-| 隆基绿能 | 大盘 | [PDF](https://static.cninfo.com.cn/finalpage/2022-04-28/1213161635.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2023-07-13/1217282698.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2024-04-30/1219925312.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2025-05-07/1223477802.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2026-04-29/1225251647.PDF) |
-| 立讯精密 | 大盘 | [PDF](https://static.cninfo.com.cn/finalpage/2022-04-28/1213171817.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2023-04-28/1216646576.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2024-04-25/1219799516.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2025-04-26/1223326862.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2026-04-15/1225104908.PDF) |
-| 水晶光电 | 中盘 | [PDF](https://static.cninfo.com.cn/finalpage/2022-03-10/1212533829.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2023-04-12/1216377741.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2024-03-22/1219373237.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2025-04-10/1223043452.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2026-04-18/1225122418.PDF) |
-| 五方光电 | 小盘 | [PDF](https://static.cninfo.com.cn/finalpage/2022-04-22/1213021550.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2023-04-20/1216478926.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2024-04-26/1219831084.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2025-04-26/1223306396.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2026-04-29/1225236106.PDF) |
+| 公司 | 2021 | 2022 | 2023 | 2024 | 2025 |
+| --- | --- | --- | --- | --- | --- |
+| 贵州茅台 | [PDF](https://static.cninfo.com.cn/finalpage/2022-03-31/1212755849.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2023-03-31/1216281757.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2024-04-03/1219506510.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2025-04-03/1222993920.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2026-04-17/1225114741.PDF) |
+| 今世缘 | [PDF](https://static.cninfo.com.cn/finalpage/2022-04-16/1212941015.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2023-04-29/1216694799.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2024-04-30/1219917783.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2025-04-30/1223416277.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2026-04-29/1225245218.PDF) |
+| 金种子酒 | [PDF](https://static.cninfo.com.cn/finalpage/2022-06-15/1213706916.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2023-04-28/1216661964.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2024-04-30/1219921926.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2025-04-29/1223383407.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2026-04-29/1225245578.PDF) |
+| 宁德时代 | [PDF](https://static.cninfo.com.cn/finalpage/2022-04-22/1213027750.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2023-03-10/1216084559.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2024-03-16/1219313047.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2025-03-15/1222806982.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2026-03-10/1225002214.PDF) |
+| 帝尔激光 | [PDF](https://static.cninfo.com.cn/finalpage/2022-04-27/1213134768.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2023-06-05/1216993848.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2024-04-26/1219825873.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2025-04-26/1223307342.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2026-03-31/1225055756.PDF) |
+| 芯能科技 | [PDF](https://static.cninfo.com.cn/finalpage/2022-04-26/1213104873.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2023-03-16/1216128999.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2024-03-30/1219470105.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2025-04-25/1223278867.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2026-04-25/1225185631.PDF) |
+| 隆基绿能 | [PDF](https://static.cninfo.com.cn/finalpage/2022-04-28/1213161635.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2023-07-13/1217282698.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2024-04-30/1219925312.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2025-05-07/1223477802.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2026-04-29/1225251647.PDF) |
+| 立讯精密 | [PDF](https://static.cninfo.com.cn/finalpage/2022-04-28/1213171817.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2023-04-28/1216646576.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2024-04-25/1219799516.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2025-04-26/1223326862.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2026-04-15/1225104908.PDF) |
+| 水晶光电 | [PDF](https://static.cninfo.com.cn/finalpage/2022-03-10/1212533829.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2023-04-12/1216377741.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2024-03-22/1219373237.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2025-04-10/1223043452.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2026-04-18/1225122418.PDF) |
+| 五方光电 | [PDF](https://static.cninfo.com.cn/finalpage/2022-04-22/1213021550.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2023-04-20/1216478926.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2024-04-26/1219831084.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2025-04-26/1223306396.PDF) | [PDF](https://static.cninfo.com.cn/finalpage/2026-04-29/1225236106.PDF) |

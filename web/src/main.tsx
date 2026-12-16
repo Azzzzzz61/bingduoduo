@@ -1,3 +1,6 @@
+import { initialize } from './model';
+import { loadSite } from './data/store';
+import { Loading } from './components/Loading';
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import './styles/tokens.css';
@@ -6,10 +9,21 @@ import './styles/app.css';
 import { LucideProvider } from 'lucide-react';
 import { App } from './App';
 
-createRoot(document.getElementById('root')!).render(
-  <StrictMode>
-    <LucideProvider size={18} strokeWidth={1.75}>
-      <App />
-    </LucideProvider>
-  </StrictMode>,
-);
+const root = createRoot(document.getElementById('root')!);
+async function start() {
+  root.render(<Loading retry={start} />);
+  try {
+    initialize(await loadSite());
+  } catch {
+    root.render(<Loading failed retry={start} />);
+    return;
+  }
+  root.render(
+    <StrictMode>
+      <LucideProvider size={18} strokeWidth={1.75}>
+        <App />
+      </LucideProvider>
+    </StrictMode>,
+  );
+}
+void start();

@@ -24,7 +24,7 @@ MANIFEST_PATH = ROOT / "data/manifest/reports.json"
 SECTIONS_INDEX_PATH = ROOT / "data/processed/sections.json"
 CURATED_PLANS_DIR = ROOT / "data/curated/plans"
 CURATED_LEDGERS_DIR = ROOT / "data/curated/ledgers"
-WEB_DATA_PATH = ROOT / "web/src/data/site-data.json"
+WEB_DATA_PATH = ROOT / "web/public/data"
 
 
 @dataclass(frozen=True)
@@ -35,9 +35,7 @@ class CompanyConfig:
     name: str
     org_id: str
     exchange: str
-    industry: str
     market: str
-    cap_tier: str
 
 
 @dataclass(frozen=True)
@@ -105,9 +103,7 @@ def load_config(path: Path = CONFIG_PATH) -> ProjectConfig:
             name=item["name"],
             org_id=item["org_id"],
             exchange=item["exchange"],
-            industry=item["industry"],
             market=item["market"],
-            cap_tier=item["cap_tier"],
         )
         for item in raw["companies"]
     )

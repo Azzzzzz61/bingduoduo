@@ -238,7 +238,7 @@ def run_collect(locked: bool = False, refresh: bool = False) -> int:
     return int(failed)
 
 
-def lookup_company(code: str, industry: str, cap_tier: str, market: str = "A股") -> CompanyConfig:
+def lookup_company(code: str, market: str = "A股") -> CompanyConfig:
     """精确匹配在市 A 股，并从公告所属板块核对交易所。"""
     if not re.fullmatch("[0-9]{6}", code) or market != "A股":
         raise ValueError("仅支持六位 A 股代码")
@@ -266,4 +266,4 @@ def lookup_company(code: str, industry: str, cap_tier: str, market: str = "A股"
                (x.get("pageColumn") or "").startswith(prefix)
                for x in result.get("announcements") or []):
         raise ValueError(f"巨潮公告无法确认 {code} 的交易所和机构 ID")
-    return CompanyConfig(code, item["zwjc"].strip(), org, exchange, industry.strip(), market, cap_tier)
+    return CompanyConfig(code, item["zwjc"].strip(), org, exchange, market)

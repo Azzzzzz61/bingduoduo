@@ -5,7 +5,6 @@ from __future__ import annotations
 import json
 import os
 import unittest
-from collections import Counter
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import Mock, patch
@@ -95,13 +94,8 @@ class ExtractTests(unittest.TestCase):
 
     def test_pilot_coverage_and_deduplication(self) -> None:
         companies = load_config(PILOT_PATH).companies
-        self.assertEqual(
-            Counter(c.industry for c in companies), {"白酒消费": 3, "新能源光伏": 4, "科技制造": 3}
-        )
-        for industry in {c.industry for c in companies}:
-            self.assertEqual(
-                {c.cap_tier for c in companies if c.industry == industry}, {"大盘", "中盘", "小盘"}
-            )
+        self.assertEqual(len({c.code for c in companies}), 10)
+        self.assertTrue(all(c == load_config().by_code()[c.code] for c in companies))
         dest = self.root / "companies.json"
         merge_companies(companies * 2, dest)
         self.assertEqual(
@@ -124,7 +118,7 @@ class ExtractTests(unittest.TestCase):
             "announcements": [{"secCode": "920001", "orgId": "9900037542", "pageColumn": "BJS"}]
         }
         self.post.side_effect = [stock, ann]
-        self.assertEqual(lookup_company("920001", "科技制造", "小盘").exchange, "bse")
+        self.assertEqual(lookup_company("920001").exchange, "bse")
 
     def test_context_and_dry_run(self) -> None:
         for title in ("（2）下年度工作安排", "经营计划", "公司未来发展的展望", "一、发展战略"):
