@@ -115,6 +115,7 @@ def _scan(cfg: ProjectConfig, selected: tuple[CompanyConfig, ...], stage: Path,
                     failures[company.code, year] = f"查询失败：{exc}"
 
     index = {r["announcement_id"]: r for r in load_sections_index()} if SECTIONS_INDEX_PATH.exists() else {}
+    selected_codes = {company.code for company in selected}
     rows, sections = [], []
     for row in sorted(locked.values(), key=lambda r: (
         r["code"], r["year"], r["disclosure_date"], r["announcement_id"]
@@ -127,16 +128,18 @@ def _scan(cfg: ProjectConfig, selected: tuple[CompanyConfig, ...], stage: Path,
                                  lambda r: path.is_file() and compute_sha256(path) == r["sha256"])
 
             def locate() -> Row:
-                previous = index.get(rid, {})
-                if previous.get("sha256") == report["sha256"] and "error" not in previous:
-                    return previous
                 output = stage / "changes.json"
                 if run_sections([report], output):
                     raise ValueError(load_json(output)[0]["error"])
                 return load_json(output)[0]
 
-            section = _checkpoint(code, year, "sections",
-                                  dict(report=report, version=SECTION_CACHE_VERSION), locate)
+            # 正式索引没有切片版本，不能将旧索引写入新版断点。批次外仍保留原索引。
+            previous = index.get(rid, {})
+            if code not in selected_codes and previous.get("sha256") == report["sha256"] and "error" not in previous:
+                section = previous
+            else:
+                section = _checkpoint(code, year, "sections",
+                                      dict(report=report, version=SECTION_CACHE_VERSION), locate)
             rows.append(report)
             sections.append(section)
         except Exception as exc:
@@ -283,6 +286,7 @@ def _publish(stage: Path, engine: Engine) -> int:
 def run_sync(
     *, pilot: bool = False, dry_run: bool = False, limit: int | None = None, force: bool = False,
     max_cost_rmb: str | None = None,
+    codes: set[str] | None = None,
 ) -> int:
     if limit is not None and limit < 1:
         raise ValueError("--limit 必须为正整数")
@@ -299,6 +303,10 @@ def run_sync(
             save_json(stage / "source.json", _source_snapshot())
             cfg = load_config()
             candidates = load_config(PILOT_PATH).companies if pilot else cfg.companies
+            if codes is not None:
+                if not codes or codes - {company.code for company in candidates}:
+                    raise ValueError("指定同步的公司不能为空且须在当前名单中")
+                candidates = tuple(company for company in candidates if company.code in codes)
             if limit:
                 candidates = tuple(sorted(
                     candidates, key=lambda c: (CURATED_PLANS_DIR / f"{c.code}.json").exists()

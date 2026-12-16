@@ -8,14 +8,31 @@ from typing import Any
 
 Row = dict[str, Any]
 OPS = {">=": operator.ge, ">": operator.gt, "<=": operator.le, "<": operator.lt}
+_NUMBER = r"(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?"
+_CELL = rf"(?:[+-]?{_NUMBER}|\({_NUMBER}\))"
+_INDICATOR_ROW = re.compile(
+    r"(?P<label>[\u4e00-\u9fffA-Za-z、]+(?:[ \t]+[\u4e00-\u9fffA-Za-z、]+)*)"
+    r"[ \t]+(?P<unit>亿吨|万吨|吨|亿元|万元|元|万套|亿千瓦时|GW|MW|%)"
+    rf"[ \t]+(?P<first>{_CELL})(?:[ \t]+{_CELL})*"
+)
 
 
 def compact(text: str) -> str:
     return re.sub(r"\s+", "", text.replace("％", "%").replace("%-", "%～")).replace(",", "")
 
 
-def matches(text: str, value: Decimal, unit: str) -> bool:
-    """匹配完整数值和紧邻单位，允许区间共用单位。"""
+def matches(text: str, value: Decimal, unit: str, *, metric: str | None = None) -> bool:
+    """按原始列界核对指标表，普通引文匹配紧邻单位或区间共用单位。"""
+    # 目标表、完成情况表均以本期目标或实绩开列。后列可能是上年值、完成率或增减幅，
+    # 不能任选一个数过线，也不能先 compact 将相邻数字合并。
+    row = _INDICATOR_ROW.fullmatch(text.strip().replace("％", "%"))
+    if row:
+        if row["unit"] != unit or (metric is not None and compact(row["label"]) != compact(metric)):
+            return False
+        cell = row["first"].replace(",", "")
+        amount = -Decimal(cell[1:-1]) if cell.startswith("(") else Decimal(cell)
+        return amount == value
+    text = compact(text)
     digits = "零一二三四五六七八九十"
     if unit == "倍" and value == 1 and "增加一倍" in text:
         return True
@@ -170,7 +187,7 @@ def actual_from_quote(item: Row) -> Decimal:
         exact = (current - prior) * 100 / prior
         if round(exact, 2) != a:
             raise ValueError("同比与合并利润表复算不一致")
-    elif not matches(text, a, e["unit"]):
+    elif not matches(quote, a, e["unit"], metric=item["metric"]):
         raise ValueError("实绩原句缺少对应数值或单位")
     if not matches(compact(item["actual"]), a, e["unit"]):
         raise ValueError("实绩摘要与复算输入不符")
@@ -194,7 +211,6 @@ def evaluate(item: Row) -> Row:
             raise ValueError("比较方向与目标类型不符")
     if not all(x.is_finite() for x in (low, high)):
         raise ValueError("数值必须有限")
-    text = compact(item["plan_quote"])
     target = compact(item["target"])
     if not e["unit"].strip() or e["unit"] in ("年", "年度", "月", "日"):
         raise ValueError("日期不能作目标单位")
@@ -202,7 +218,8 @@ def evaluate(item: Row) -> Row:
         raise ValueError("百分比、百分点和名次不能计算规模进度")
     if "确保" in target and "争取" in target:
         target = target.split("争取")[0]
-    if not all(matches(source, n, e["unit"]) for source in (text, target) for n in (low, high)):
+    if not all(matches(item["plan_quote"], n, e["unit"], metric=item["metric"])
+               and matches(target, n, e["unit"]) for n in (low, high)):
         raise ValueError("计划原句缺少目标值或单位")
     if ("左右" in target or re.search(r"约为?\d", target)) and not e["is_approx"]:
         raise ValueError("约数必须标注")

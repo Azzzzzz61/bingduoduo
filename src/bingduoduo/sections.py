@@ -21,13 +21,16 @@ from .config import (
 )
 
 # 章节切片格式版本（与本地缓存兼容）
-SECTION_CACHE_VERSION = "6"
+SECTION_CACHE_VERSION = "7"
 
 _CN_NUM = "一二三四五六七八九十百"
 _HEADING_LEVELS = [
     rf"^第[{_CN_NUM}]+[章节]",
     rf"^[{_CN_NUM}]+[、.．]",
     rf"^[（(][{_CN_NUM}]+[）)]",
+    # 去空白后「3. 2022年经营计划」仍是标题，小数与括号内的负数则不是。
+    r"^\d+(?:、|[.．](?=20\d\d年|[^\d]))",
+    r"^[（(]\d+[）)](?=\D|20\d\d年)",
 ]
 _HEADING_PREFIX_RE = re.compile("|".join(_HEADING_LEVELS))
 
@@ -125,7 +128,7 @@ def iter_management_lines(doc: fitz.Document) -> Iterator[tuple[int, str, list[f
 def classify_heading(line: str) -> str | None:
     """判断正文行是否属于「未来展望」「经营计划」或「项目计划表」标题。"""
     body = _HEADING_PREFIX_RE.sub("", normalize_text(line)).rstrip("：:")
-    body = re.sub(r"^(?:[（(]\d+[）)]|\d+(?:\.\d+)+(?=前景展望)|\d+[、.．])", "", body)
+    body = re.sub(r"^\d+(?:\.\d+)+(?=前景展望)", "", body)
     if _OUTLOOK_RE.fullmatch(body):
         return "outlook"
     if _PLAN_RE.fullmatch(body):
@@ -160,6 +163,14 @@ def resolve_section_ranges(lines: list[tuple[int, str, list[float]]]) -> dict[in
             continue
 
         level = heading_depth(keys[anchor_idx])
+        # 混排版式的无编号经营计划与「（三）经营计划」同级，内部可另列数字小节。
+        # 避免将展望之外其他表格里孤立的「工作计划」扩展成整章。
+        mixed_plan = kind == "plan" and level == 9 and not plain and (
+            anchor_idx in tracks or "经营" in keys[anchor_idx]
+        )
+        if mixed_plan:
+            level = 2
+        plan_subsection = kind == "plan" and (mixed_plan or level in (3, 4))
         if kind == "project_table" and level == 9:
             level = 2
         if keys[anchor_idx] == "发展战略和未来一年经营计划":
@@ -168,6 +179,11 @@ def resolve_section_ranges(lines: list[tuple[int, str, list[float]]]) -> dict[in
         end_idx = len(lines)
         for cursor in range(anchor_idx + 1, len(lines)):
             key = keys[cursor]
+            if plan_subsection and _MAJOR_MDNA_RE.fullmatch(key):
+                continue  # 计划跨页，页眉重复管理层章节名
+            if mixed_plan and (key in _OUTLOOK_END or key in {"风险和应对", "其他"}):
+                end_idx = cursor
+                break
             if plain and level == 9:
                 page = lines[cursor][0]
                 new_page = page != lines[cursor - 1][0]
@@ -178,7 +194,7 @@ def resolve_section_ranges(lines: list[tuple[int, str, list[float]]]) -> dict[in
                     break
                 if _MAJOR_MDNA_RE.fullmatch(key):
                     continue  # 跨页重复的章标题
-                if heading_depth(key) == 9:
+                if heading_depth(key) >= 3:
                     continue  # 无编号正文不能在第一行短句处截断
             if re.fullmatch(r"[（(][一二三四五六]+[）)]20\d\d年到期的直接融资情况", key):
                 end_idx = cursor
@@ -191,6 +207,11 @@ def resolve_section_ranges(lines: list[tuple[int, str, list[float]]]) -> dict[in
                 end_idx = cursor
                 break
 
+        # 下一节首页的重复章名不能单独占用一页计划切片。
+        if plan_subsection and _MAJOR_MDNA_RE.fullmatch(keys[end_idx - 1]):
+            end_idx -= 1
+            if re.fullmatch(r"20\d\d年度报告.*公司", keys[end_idx - 1]):
+                end_idx -= 1
         for cursor in range(anchor_idx, end_idx):
             tracks[cursor] = (anchor_idx, kind)
 
