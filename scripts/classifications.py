@@ -12,7 +12,7 @@ import fitz
 import xlrd
 
 from bingduoduo.classifications import CAPCO, CSI, DIRECTORY, INDEXES, TIERS, digest, tree, validate_snapshot
-from bingduoduo.config import CACHE_DIR, compute_sha256, load_config, load_json, save_json
+from bingduoduo.config import CACHE_DIR, PILOT_PATH, compute_sha256, load_config, load_json, save_json
 
 CACHE = CACHE_DIR / "classifications"
 PDF_URL = "https://sp.capco.org.cn:82/file/202609/gwfile/2026shangbangupiaodaima.pdf"
@@ -70,17 +70,29 @@ def indexes(codes: set[str]) -> dict[str, Any]:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--write", action="store_true", help="从本地原件更新快照")
+    parser.add_argument("--include-pilot", action="store_true",
+                        help="连同试点名单一并核验；只读模式下仅预验，不改写快照")
     args = parser.parse_args()
     codes = set(load_config().by_code())
+    if args.include_pilot:
+        codes |= set(load_config(PILOT_PATH).by_code())
     for name, data in [("capco_industry", industry(codes)), ("csi_index_tier", indexes(codes))]:
         path = DIRECTORY / f"{name}.json"
+        saved = load_json(path)
         if not args.write:
-            saved = load_json(path)
             data["fetched_at"] = saved["fetched_at"]
         data["sha256"] = digest(data)
         validate_snapshot(data, data["standard"])
         if args.write:
             save_json(path, data)
+        elif args.include_pilot:
+            # 只读预验：确认已发布快照与本地原件一致，但不提前写入试点映射。
+            overlap = saved["mappings"].keys() & data["mappings"].keys()
+            mismatch = sorted(k for k in overlap if saved["mappings"][k] != data["mappings"][k])
+            if mismatch:
+                raise ValueError(f"{name} 已发布映射与缓存不符：{', '.join(mismatch)}")
+            print(data["standard"], data["as_of"], len(data["mappings"]), "家公司预验通过（未写入快照）")
+            continue
         elif data != saved:
             raise ValueError(f"{name} 快照与缓存不符")
         print(data["standard"], data["as_of"], len(data["mappings"]), "家公司核验通过")

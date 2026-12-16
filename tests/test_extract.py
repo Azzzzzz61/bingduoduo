@@ -95,12 +95,13 @@ class ExtractTests(unittest.TestCase):
 
     def test_pilot_coverage_and_deduplication(self) -> None:
         companies = load_config(PILOT_PATH).companies
-        self.assertEqual(len({c.code for c in companies}), 10)
-        self.assertTrue(all(c == load_config().by_code()[c.code] for c in companies))
+        self.assertEqual(len({c.code for c in companies}), 15)
         dest = self.root / "companies.json"
         merge_companies(companies * 2, dest)
+        merged = load_config(dest)
+        self.assertEqual(len(merged.companies), 30)
         self.assertEqual(
-            set(load_config(dest).by_code()), set(load_config().by_code()) | {c.code for c in companies}
+            set(merged.by_code()), set(load_config().by_code()) | {c.code for c in companies}
         )
 
     def test_exchange_confirmation(self) -> None:
