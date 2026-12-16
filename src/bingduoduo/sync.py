@@ -3,15 +3,20 @@
 from __future__ import annotations
 
 import fcntl
+import os
 import shutil
 import subprocess
-from concurrent.futures import ThreadPoolExecutor
+import sys
 from dataclasses import asdict, replace
 from datetime import datetime
 from pathlib import Path
-from tempfile import TemporaryDirectory
+from tempfile import mkdtemp
+from typing import Any, Callable
 
-from .build import run_build
+from .build import assemble_site_data, shards, write_shards
+from .classifications import digest
+from .offline import bundle
+from .publish import commit_paths, recover
 from .collect import SHANGHAI_TZ, cache_report, discover_reports
 from .config import (
     CACHE_DIR,
@@ -29,16 +34,19 @@ from .config import (
     load_manifest,
     load_sections_index,
     save_json,
-    save_text,
+    WEB_DATA_PATH,
+    compute_sha256,
+    pdf_path_for,
 )
 from .extract import (
+    BudgetExceeded,
     Engine,
     Row,
     extract_ledger_for_company_year,
     extract_plans_for_company,
 )
 from .schemas import validate_companies_config
-from .sections import run_sections
+from .sections import SECTION_CACHE_VERSION, run_sections
 from .verify import run_verify
 
 
@@ -46,7 +54,7 @@ def merge_companies(companies: tuple[CompanyConfig, ...], output: Path = CONFIG_
     raw = load_json(CONFIG_PATH)
     known = {c["code"]: c for c in raw["companies"]}
     for company in companies:
-        row = asdict(company)
+        row = {k: v for k, v in asdict(company).items() if v is not None}
         if company.code in known and known[company.code] != row:
             raise ValueError(f"{company.code} 已登记且信息不同，请核实")
         known[company.code] = row
@@ -55,54 +63,150 @@ def merge_companies(companies: tuple[CompanyConfig, ...], output: Path = CONFIG_
     save_json(output, raw)
 
 
-def _scan(cfg: ProjectConfig, selected: tuple[CompanyConfig, ...], stage: Path) -> list[Row]:
+def _checkpoint(code: str, year: int, stage: str, inputs: Row, work: Callable[[], Any],
+                valid: Callable[[Any], bool] = lambda _: True) -> Any:
+    """按阶段输入复用成功结果。失败记录只供诊断，不可当作空结果。"""
+    sha = digest(inputs)
+    path = CACHE_DIR / "stages" / code / str(year) / stage / f"{sha}.json"
+    if path.exists():
+        saved = load_json(path)
+        if (saved.get("ok") and saved.get("input_sha") == sha
+                and saved.get("output_sha") == digest(saved["output"]) and valid(saved["output"])):
+            return saved["output"]
+    try:
+        output = work()
+        if isinstance(output, dict) and "error" in output:
+            raise ValueError(output["error"])
+        save_json(path, dict(ok=True, input_sha=sha, output_sha=digest(output), output=output))
+        return output
+    except Exception as exc:
+        save_json(path, dict(ok=False, input_sha=sha, error=str(exc)))
+        raise
+
+
+def _scan(cfg: ProjectConfig, selected: tuple[CompanyConfig, ...], stage: Path,
+          failures: dict[tuple[str, int], str]) -> list[Row]:
     manifest = load_manifest()
     locked = {r["announcement_id"]: r for r in manifest["reports"]}
+    if len(locked) != len(manifest["reports"]):
+        raise ValueError("正式清单含重复公告 ID")
     today = datetime.now(SHANGHAI_TZ).date()
     scope = replace(cfg, disclosures_until=str(today), last_year=max(today.year - 1, cfg.last_year))
     for company in selected:
-        discovered = discover_reports(company, scope)
-        if not discovered:
-            raise ValueError(f"{company.name} 巨潮未返回完整年报，请检查查询条件")
-        for row in discovered:
-            old = locked.setdefault(row["announcement_id"], row)
-            if (old["code"], old["year"]) != (row["code"], row["year"]):
-                raise ValueError("同一公告 ID 对应不同公司或年份")
-        print(f"{company.name} 查到 {len(discovered)} 份年报（含修订）", flush=True)
+        if company.pre_listing(scope.last_year):
+            continue
+        try:
+            # 巨潮一次查询返回多个年份，按查询截止年度及完整日期范围缓存。
+            discovered = _checkpoint(
+                company.code, scope.last_year, "catalog",
+                dict(company=asdict(company), first=scope.first_year, until=str(today)),
+                lambda: discover_reports(company, scope),
+            )
+            for row in discovered:
+                if company.pre_listing(row["year"]):
+                    continue
+                old = locked.setdefault(row["announcement_id"], row)
+                if (old["code"], old["year"]) != (company.code, row["year"]):
+                    raise ValueError("同一公告 ID 对应不同公司或年份")
+            print(f"{company.name} 查到 {len(discovered)} 份年报（含修订）", flush=True)
+        except Exception as exc:
+            for year in scope.years:
+                if not company.pre_listing(year):
+                    failures[company.code, year] = f"查询失败：{exc}"
 
-    with ThreadPoolExecutor(max_workers=3) as pool:
-        rows = list(pool.map(cache_report, locked.values()))
-    for row in rows:
-        if "error" in row:
-            raise ValueError(f"{row['company']} {row['year']} 下载失败：{row['error']}")
-    covered = {(r["code"], r["year"]) for r in rows}
-    missing = [(c.code, y) for c in cfg.companies for y in cfg.years if (c.code, y) not in covered]
-    if missing:
-        raise ValueError(f"缺少年报：{missing}，未调用模型")
-    rows.sort(key=lambda r: (r["code"], r["year"], r["disclosure_date"], r["announcement_id"]))
-    index = (
-        {r["announcement_id"]: r for r in load_sections_index()} if SECTIONS_INDEX_PATH.exists() else {}
-    )
-    changes = [
-        r
-        for r in rows
-        if index.get(r["announcement_id"], {}).get("sha256") != r["sha256"]
-        or "error" in index[r["announcement_id"]]
-    ]
-    if changes:
-        if run_sections(changes, stage / "changes.json"):
-            raise ValueError("部分年报无法定位经营计划，请检查上面的切片结果")
-        index.update({r["announcement_id"]: r for r in load_json(stage / "changes.json")})
-    save_json(stage / "sections.json", [index[r["announcement_id"]] for r in rows])
-    # 年报分批披露，先处理已有的新年报，全部公司齐备才推进共同覆盖范围。
+    index = {r["announcement_id"]: r for r in load_sections_index()} if SECTIONS_INDEX_PATH.exists() else {}
+    rows, sections = [], []
+    for row in sorted(locked.values(), key=lambda r: (
+        r["code"], r["year"], r["disclosure_date"], r["announcement_id"]
+    )):
+        code, year, rid = row["code"], row["year"], row["announcement_id"]
+        try:
+            path = pdf_path_for(rid)
+            report = _checkpoint(code, year, "pdf", row, lambda: cache_report(row),
+                                 lambda r: path.is_file() and compute_sha256(path) == r["sha256"])
+
+            def locate() -> Row:
+                previous = index.get(rid, {})
+                if previous.get("sha256") == report["sha256"] and "error" not in previous:
+                    return previous
+                output = stage / "changes.json"
+                if run_sections([report], output):
+                    raise ValueError(load_json(output)[0]["error"])
+                return load_json(output)[0]
+
+            section = _checkpoint(code, year, "sections",
+                                  dict(report=report, version=SECTION_CACHE_VERSION), locate)
+            rows.append(report)
+            sections.append(section)
+        except Exception as exc:
+            failures[code, year] = f"公告 {rid} 缓存或切片失败：{exc}"
+
+    save_json(stage / "sections.json", sections)
     raw = load_json(stage / "companies.json")
-    while all((c.code, raw["last_year"] + 1) in covered for c in cfg.companies):
+    covered = {(r["code"], r["year"]) for r in rows}
+    while raw["last_year"] < scope.last_year and all(
+        c.pre_listing(raw["last_year"] + 1) or (c.code, raw["last_year"] + 1) in covered
+        for c in cfg.companies
+    ):
         raw["last_year"] += 1
-    if rows != manifest["reports"]:
+    if set(selected) == set(cfg.companies) and not failures:
+        raw["last_year"] = scope.last_year
+    if rows != manifest["reports"] or raw["last_year"] != cfg.last_year:
         raw["disclosures_until"] = manifest["as_of"] = str(today)
     save_json(stage / "companies.json", raw)
     save_json(stage / "reports.json", {**manifest, "reports": rows})
     return rows
+
+
+def _coverage(stage: Path, engine: Engine, failures: dict[tuple[str, int], str],
+              selected: tuple[CompanyConfig, ...]) -> None:
+    """按执行年记录覆盖。首年仅提供计划基期，不能据此声称已对账。"""
+    cfg = load_config(stage / "companies.json")
+    manifest = load_json(stage / "reports.json")
+    covered = {(r["code"], r["year"]) for r in manifest["reports"]}
+    previous = {(r["code"], r["year"]): r for r in manifest.get("coverage", [])}
+    queried = {c.code for c in selected}
+    done = {(c["code"], int(p.stem)) for p in engine.ledgers.glob("*.json")
+            for c in load_json(p)["companies"]}
+    coverage = []
+    for company in cfg.companies:
+        code = company.code
+        for year in cfg.years:
+            pair = code, year
+            old = previous.get(pair, {})
+            if company.pre_listing(year):
+                status, reason = "尚未上市", f"上市日期 {company.listed_date}"
+            elif pair in failures:
+                status, reason = "采集失败", failures[pair]
+            elif pair not in covered:
+                if code not in queried and old.get("status") != "未披露":
+                    failures[pair] = "缺失年报且未完成公告查询"
+                    status, reason = "采集失败", failures[pair]
+                else:
+                    status, reason = "未披露", old.get("reason") or "公告查询未发现该年度完整年报"
+            elif pair in done:
+                status, reason = "已对账", "已有年度账本"
+            else:
+                status = "无可核对计划"
+                reason = engine.reasons.get((code, year, "ledger"))
+                if not reason and (code, year - 1) not in covered:
+                    reason = "无上一年度报告可供跨年对照"
+                if not reason and old.get("status") == status:
+                    reason = old["reason"]
+                if not reason:
+                    reason = "尚未执行抽取" if engine.dry_run else "缺少对账结果或规范留空原因"
+                    if not engine.dry_run:
+                        status = "采集失败"
+                        failures[pair] = reason
+            record = dict(code=code, year=year, status=status, reason=reason)
+            note = engine.reasons.get((code, year, "plan"))
+            if code not in queried:
+                note = old.get("plan_reason")
+            if note:
+                record["plan_reason"] = note
+            coverage.append(record)
+    save_json(CACHE_DIR / "coverage.json", coverage)
+    save_json(stage / "reports.json", {**manifest, "coverage": coverage})
 
 
 def _process(engine: Engine, company: CompanyConfig, rows: list[Row]) -> None:
@@ -123,56 +227,119 @@ def _process(engine: Engine, company: CompanyConfig, rows: list[Row]) -> None:
             extract_ledger_for_company_year(engine, latest[year - 1], report, plans)
 
 
+def _source_snapshot() -> dict[str, str]:
+    """同步可能跨越数小时，切换前再次检查期间是否有人工改动。"""
+    paths = [CONFIG_PATH, MANIFEST_PATH, SECTIONS_INDEX_PATH,
+             *CURATED_PLANS_DIR.glob("*.json"), *CURATED_LEDGERS_DIR.glob("*.json")]
+    return {str(p): compute_sha256(p) for p in paths if p.exists()}
+
+
 def _publish(stage: Path, engine: Engine) -> int:
-    config, manifest, index = (stage / f"{name}.json" for name in ("companies", "reports", "sections"))
-    if run_verify(
-        config=config, manifest_path=manifest, index=index, plans=engine.plans, ledgers=engine.ledgers
-    ):
+    paths = dict(config=stage / "companies.json", manifest_path=stage / "reports.json",
+                 index=stage / "sections.json", plans=engine.plans, ledgers=engine.ledgers)
+    if run_verify(**paths):
         return 1
-    files = [(config, CONFIG_PATH), (manifest, MANIFEST_PATH), (index, SECTIONS_INDEX_PATH)]
-    for source, target in ((engine.plans, CURATED_PLANS_DIR), (engine.ledgers, CURATED_LEDGERS_DIR)):
-        files.extend((p, target / p.name) for p in source.glob("*.json"))
-    for src, dest in files:
-        if not dest.exists() or src.read_bytes() != dest.read_bytes():
-            save_text(dest, src.read_text(encoding="utf-8"))
-    if run_build():
-        return 1
-    for script in ("build", "build:offline"):
-        subprocess.run(["pnpm", script], cwd=ROOT / "web", check=True)
+
+    web = stage / "web"
+    web.mkdir()
+    # 只复制构建所需源码，不复制密钥、缓存或正式数据。离线脚本从相邻 src 加载暂存分片。
+    for name in ("index.html", "package.json", "tsconfig.json", "vite.config.ts", "build-offline.mjs"):
+        shutil.copy2(ROOT / "web" / name, web / name)
+    shutil.copytree(ROOT / "web/src", web / "src")
+    shutil.copytree(ROOT / "src/bingduoduo", stage / "src/bingduoduo",
+                    ignore=shutil.ignore_patterns("__pycache__"))
+    (web / "node_modules").symlink_to(ROOT / "web/node_modules", target_is_directory=True)
+    output = web / "public/data"
+    files = shards(assemble_site_data(**paths))
+    write_shards(output, files)
+    if bundle(output) != files:
+        raise ValueError("暂存分片回读不一致")
+    # 直接运行项目已安装的编译器，避免包管理器在暂存区尝试重装依赖。
+    tools = web / "node_modules/.bin"
+    for command in ([str(tools / "tsc"), "--noEmit"], [str(tools / "vite"), "build"],
+                    ["node", "build-offline.mjs"]):
+        subprocess.run(command, cwd=web, check=True,
+                       env={**os.environ, "PYTHON": sys.executable})
+    if not (web / "dist/index.html").is_file() or not (stage / "饼多多.html").stat().st_size:
+        raise ValueError("缺少正式构建产物")
+    for name, value in files.items():
+        if load_json(web / "dist/data" / name) != value:
+            raise ValueError(f"部署分片校验失败：{name}")
+
+    pairs = [(paths["config"], CONFIG_PATH), (paths["manifest_path"], MANIFEST_PATH),
+             (paths["index"], SECTIONS_INDEX_PATH), (engine.plans, CURATED_PLANS_DIR),
+             (engine.ledgers, CURATED_LEDGERS_DIR), (output, WEB_DATA_PATH),
+             (web / "dist", ROOT / "web/dist"), (stage / "饼多多.html", ROOT / "饼多多.html")]
+    save_json(stage / "extract_state.json", engine.state)
+    pairs.append((stage / "extract_state.json", CACHE_DIR / "extract_state.json"))
+    snapshot = stage / "source.json"
+    if snapshot.exists() and load_json(snapshot) != _source_snapshot():
+        raise ValueError("同步期间正式数据有改动，已保留人工版本，请重新同步")
+    commit_paths(pairs, CACHE_DIR / "publish.json")
     return 0
 
 
 def run_sync(
-    *, pilot: bool = False, dry_run: bool = False, limit: int | None = None, force: bool = False
+    *, pilot: bool = False, dry_run: bool = False, limit: int | None = None, force: bool = False,
+    max_cost_rmb: str | None = None,
 ) -> int:
     if limit is not None and limit < 1:
         raise ValueError("--limit 必须为正整数")
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
-    with (CACHE_DIR / "sync.lock").open("a") as lock, TemporaryDirectory(dir=CACHE_DIR) as tmp:
+    with (CACHE_DIR / "sync.lock").open("a") as lock:
         try:
             fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         except BlockingIOError:
             raise ValueError("已有同步任务在运行") from None
-        stage = Path(tmp)
-        cfg = load_config()
-        candidates = load_config(PILOT_PATH).companies if pilot else cfg.companies
-        # 分批执行时优先选尚无计划的公司。
-        if limit:
-            candidates = tuple(
-                sorted(candidates, key=lambda c: (CURATED_PLANS_DIR / f"{c.code}.json").exists())
-            )
-        selected = candidates[:limit]
-        engine = Engine(dry_run=dry_run, force=force, plans=stage / "plans", ledgers=stage / "ledgers")
-        merge_companies(selected, stage / "companies.json")
-        shutil.copytree(CURATED_PLANS_DIR, engine.plans)
-        shutil.copytree(CURATED_LEDGERS_DIR, engine.ledgers)
+        journal = CACHE_DIR / "publish.json"
+        recover(journal)
+        stage = Path(mkdtemp(dir=CACHE_DIR))
         try:
-            rows = _scan(load_config(stage / "companies.json"), selected, stage)
-            for company in selected:
-                _process(engine, company, rows)
+            save_json(stage / "source.json", _source_snapshot())
+            cfg = load_config()
+            candidates = load_config(PILOT_PATH).companies if pilot else cfg.companies
+            if limit:
+                candidates = tuple(sorted(
+                    candidates, key=lambda c: (CURATED_PLANS_DIR / f"{c.code}.json").exists()
+                ))
+            selected = candidates[:limit]
+            engine = Engine(dry_run=dry_run, force=force, cache=CACHE_DIR, defer_state=True,
+                            max_cost_rmb=max_cost_rmb, plans=stage / "plans", ledgers=stage / "ledgers")
+            merge_companies(selected, stage / "companies.json")
+            shutil.copytree(CURATED_PLANS_DIR, engine.plans)
+            shutil.copytree(CURATED_LEDGERS_DIR, engine.ledgers)
+            failures: dict[tuple[str, int], str] = {}
+            try:
+                rows = _scan(load_config(stage / "companies.json"), selected, stage, failures)
+                for company in selected:
+                    if any(code == company.code for code, _ in failures):
+                        continue
+                    try:
+                        before = engine.isolated
+                        _process(engine, company, rows)
+                        if before != engine.isolated:
+                            raise ValueError("存在隔离条目")
+                    except BudgetExceeded as exc:
+                        print(f"{company.name} {exc}，已保存成功断点，未发布本批")
+                        return 2
+                    except Exception as exc:
+                        affected = {pair for pair in engine.failed if pair[0] == company.code}
+                        if not affected:
+                            affected = {(company.code, r["year"]) for r in rows if r["code"] == company.code}
+                        if not affected:
+                            raise
+                        for pair in affected:
+                            failures[pair] = f"抽取失败：{exc}"
+                _coverage(stage, engine, failures, selected)
+            finally:
+                engine.summary()
+            if failures:
+                save_json(CACHE_DIR / "sync_failures.json",
+                          [dict(code=c, year=y, reason=r) for (c, y), r in failures.items()])
+                print(f"{len(failures)} 个公司年度采集失败，未发布，详见 {CACHE_DIR / 'sync_failures.json'}")
+                return 1
+            return 0 if dry_run else _publish(stage, engine)
         finally:
-            engine.summary()
-        if engine.isolated:
-            print("有待复核条目，未发布本批。已通过的批次保留在缓存，下次重新核验后复用。")
-            return 1
-        return 0 if dry_run else _publish(stage, engine)
+            # 回退若遇到持久性文件系统故障，保留日志和旧版本，供下次持锁恢复。
+            if not journal.exists():
+                shutil.rmtree(stage)

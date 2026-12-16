@@ -4,6 +4,8 @@ from __future__ import annotations
 
 import re
 import sys
+from contextlib import contextmanager
+from typing import Callable, Iterator
 from pathlib import Path
 from typing import Any
 
@@ -107,6 +109,23 @@ def _verify_vanke_benchmark(reports_by_id: dict[str, dict[str, Any]]) -> list[st
     return notes
 
 
+@contextmanager
+def company_documents() -> Iterator[Callable[[str], fitz.Document]]:
+    """每次只保留单家公司所需的版本，异常和提前退出也立即释放。"""
+    docs: dict[str, fitz.Document] = {}
+
+    def get_doc(rid: str) -> fitz.Document:
+        if rid not in docs:
+            docs[rid] = fitz.open(pdf_path_for(rid))
+        return docs[rid]
+
+    try:
+        yield get_doc
+    finally:
+        for doc in docs.values():
+            doc.close()
+
+
 def run_verify(skip_pdf_check: bool = False, *, config: Path = CONFIG_PATH,
                manifest_path: Path = MANIFEST_PATH, index: Path = SECTIONS_INDEX_PATH,
                plans: Path = CURATED_PLANS_DIR, ledgers: Path = CURATED_LEDGERS_DIR) -> int:
@@ -145,10 +164,22 @@ def run_verify(skip_pdf_check: bool = False, *, config: Path = CONFIG_PATH,
     reports = manifest["reports"]
     reports_by_id = {r["announcement_id"]: r for r in reports}
     covered_pairs = {(r["code"], r["year"]) for r in reports if "error" not in r}
+    if len(reports_by_id) != len(reports) or any("error" in r for r in reports):
+        errors.append("年报清单存在重复公告 ID 或采集失败记录")
+    coverage = {(r["code"], r["year"]): r for r in manifest.get("coverage", [])}
     expected_pairs = {(c.code, y) for c in cfg.companies for y in cfg.years}
-    missing_pairs = sorted(expected_pairs - covered_pairs)
-    if missing_pairs:
-        errors.append(f"年报清单缺失公司年度：{missing_pairs}")
+    if "coverage" in manifest and (len(coverage) != len(manifest["coverage"])
+                                   or set(coverage) != expected_pairs):
+        errors.append("覆盖状态重复或与公司年度范围不一致")
+    for code, year in sorted(expected_pairs):
+        row = coverage.get((code, year), {})
+        if companies_by_code[code].pre_listing(year):
+            if (code, year) in covered_pairs or row.get("status", "尚未上市") != "尚未上市":
+                errors.append(f"{code} {year} 上市日期与年报或覆盖状态冲突")
+        elif (code, year) not in covered_pairs and row.get("status") != "未披露":
+            errors.append(f"年报清单缺失公司年度：{code} {year}")
+        if row and (not isinstance(row.get("reason"), str) or not row["reason"].strip()):
+            errors.append(f"{code} {year} 缺少覆盖原因")
 
     verified_pdfs = 0
     if not skip_pdf_check:
@@ -176,25 +207,21 @@ def run_verify(skip_pdf_check: bool = False, *, config: Path = CONFIG_PATH,
         if section_errors:
             errors.append(f"章节索引存在 {len(section_errors)} 份失败记录")
         else:
-            print(f"[PASS] 章节索引: {len(sections_index)} 份年报全部定位成功")
+            empty = [s for s in sections_index if not s.get("sections")]
+            if any(not s.get("reason") for s in empty):
+                errors.append("章节索引存在无原因的空切片")
+            print(f"[PASS] 章节索引: {len(sections_index)} 份年报，{len(empty)} 份无计划切片")
     else:
         errors.append(f"缺少章节索引文件：{SECTIONS_INDEX_PATH}")
 
     # 4. 校验所有公司历年经营计划文件
     plan_files = sorted(plans.glob("*.json"))
-    if not plan_files:
+    if not plan_files and not coverage:
         errors.append("data/curated/plans/ 中没有任何计划文件")
 
     total_plans = 0
-    doc_cache: dict[str, fitz.Document] = {}
-
-    def get_doc(report_id: str) -> fitz.Document:
-        if report_id not in doc_cache:
-            doc_cache[report_id] = fitz.open(pdf_path_for(report_id))
-        return doc_cache[report_id]
-
-    try:
-        for plan_path in plan_files:
+    for plan_path in plan_files:
+        with company_documents() as get_doc:
             data = load_json(plan_path)
             validate_plan_file(data)
             code = data["company"]["code"]
@@ -226,30 +253,36 @@ def run_verify(skip_pdf_check: bool = False, *, config: Path = CONFIG_PATH,
                         )
                     except ValueError as exc:
                         errors.append(str(exc))
-        print(f"[PASS] 历年经营计划: {len(plan_files)} 家公司共 {total_plans} 条，Schema 与原句核验完成")
+    print(f"[PASS] 历年经营计划: {len(plan_files)} 家公司共 {total_plans} 条，Schema 与原句核验完成")
 
-        # 5. 校验所有年度对账账本文件
-        ledger_files = sorted(ledgers.glob("*.json"))
-        if not ledger_files:
-            errors.append("data/curated/ledgers/ 中没有任何对账账本")
+    # 5. 校验所有年度对账账本文件
+    ledger_files = sorted(ledgers.glob("*.json"))
+    if not ledger_files and not coverage:
+        errors.append("data/curated/ledgers/ 中没有任何对账账本")
 
-        total_ledger_items = 0
-        ledger_years = {int(p.stem) for p in ledger_files}
-        result_ids = {(c["code"], int(p.stem)): c["result_report_id"]
-                      for p in ledger_files for c in load_json(p)["companies"]}
-        for ledger_path in ledger_files:
-            ledger = load_json(ledger_path)
-            validate_ledger_file(ledger)
-            exec_year = ledger["execution_year"]
-            if ledger["schema_version"] == "2.0":
-                entries = [x for c in ledger["companies"] for x in c["items"]]
-                rules = sum(x["evaluation"] is not None for x in entries)
-                print(f"[PASS] {exec_year} v2 结构与复算：{len(ledger['companies'])} 家，"
-                      f"{len(entries)} 条，{rules} 条数值规则")
-            if ledger_path.stem != str(exec_year):
-                errors.append(f"账本文件名与 execution_year 不一致：{ledger_path.name}")
+    total_ledger_items = 0
+    ledger_years = {int(p.stem) for p in ledger_files}
+    result_ids = {(c["code"], int(p.stem)): c["result_report_id"]
+                  for p in ledger_files for c in load_json(p)["companies"]}
+    for pair, row in coverage.items():
+        if pair in covered_pairs:
+            expected = "已对账" if pair in result_ids else "无可核对计划"
+            if row.get("status") != expected:
+                errors.append(f"{pair} 覆盖状态与实际账本冲突，应为{expected}")
+    for ledger_path in ledger_files:
+        ledger = load_json(ledger_path)
+        validate_ledger_file(ledger)
+        exec_year = ledger["execution_year"]
+        if ledger["schema_version"] == "2.0":
+            entries = [x for c in ledger["companies"] for x in c["items"]]
+            rules = sum(x["evaluation"] is not None for x in entries)
+            print(f"[PASS] {exec_year} v2 结构与复算：{len(ledger['companies'])} 家，"
+                  f"{len(entries)} 条，{rules} 条数值规则")
+        if ledger_path.stem != str(exec_year):
+            errors.append(f"账本文件名与 execution_year 不一致：{ledger_path.name}")
 
-            for comp in ledger["companies"]:
+        for comp in ledger["companies"]:
+            with company_documents() as get_doc:
                 code = comp["code"]
                 if code not in companies_by_code:
                     errors.append(f"账本 {exec_year} 包含未注册公司：{code}")
@@ -328,15 +361,13 @@ def run_verify(skip_pdf_check: bool = False, *, config: Path = CONFIG_PATH,
                         except ValueError as exc:
                             errors.append(str(exc))
 
-        print(f"[PASS] 年度对账账本: {len(ledger_files)} 个年份共 {total_ledger_items} 条，枚举与原文核验完成")
+    print(f"[PASS] 年度对账账本: {len(ledger_files)} 个年份共 {total_ledger_items} 条，枚举与原文核验完成")
 
-        # 6. 万科基准样例复算
-        if not skip_pdf_check and not errors:
-            notes = _verify_vanke_benchmark(reports_by_id)
-            print(f"[PASS] 基准复算样例（万科 2024）: {' | '.join(notes)}")
-    finally:
-        for doc in doc_cache.values():
-            doc.close()
+    # 6. 万科基准样例复算
+    if (not skip_pdf_check and not errors and "000002" in companies_by_code
+            and cfg.first_year <= 2023 and cfg.last_year >= 2024):
+        notes = _verify_vanke_benchmark(reports_by_id)
+        print(f"[PASS] 基准复算样例（万科 2024）: {' | '.join(notes)}")
 
     if errors:
         print(f"\n[FAIL] 发现 {len(errors)} 项质检异常：", file=sys.stderr)

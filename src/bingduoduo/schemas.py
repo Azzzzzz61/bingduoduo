@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from copy import deepcopy
+from datetime import date
 from typing import Any
 
 from .evaluation import maturity_result, validate_items
@@ -101,6 +102,7 @@ COMPANIES_CONFIG_SCHEMA: dict[str, Any] = {
                     "name": _NON_EMPTY_STR,
                     "org_id": _NON_EMPTY_STR,
                     "exchange": {"type": "string", "enum": ["sse", "szse", "bse"]},
+                    "listed_date": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
                     "market": {"type": "string", "enum": list(MARKETS)},
                 },
             },
@@ -139,6 +141,7 @@ PLAN_FILE_SCHEMA: dict[str, Any] = {
                 ],
                 "additionalProperties": False,
                 "properties": {
+                    "locked": {"type": "boolean"},
                     "report_year": {"type": "integer", "minimum": 2000},
                     "planning_year": {"type": "integer", "minimum": 2001},
                     "report_id": _REPORT_ID_STR,
@@ -239,6 +242,7 @@ LEDGER_FILE_SCHEMA: dict[str, Any] = {
                             ],
                             "additionalProperties": False,
                             "properties": {
+                                "locked": {"type": "boolean"},
                                 "id": _NON_EMPTY_STR,
                                 "metric": _NON_EMPTY_STR,
                                 "target": _NON_EMPTY_STR,
@@ -320,6 +324,9 @@ def validate_companies_config(data: dict[str, Any]) -> None:
     validate(instance=data, schema=COMPANIES_CONFIG_SCHEMA)
     if data["first_year"] > data["last_year"]:
         raise ValueError("配置错误：first_year 不能大于 last_year")
+    for company in data["companies"]:
+        if "listed_date" in company:
+            date.fromisoformat(company["listed_date"])
     codes = [c["code"] for c in data["companies"]]
     if len(codes) != len(set(codes)):
         raise ValueError("配置错误：存在重复的公司代码")

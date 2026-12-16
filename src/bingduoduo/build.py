@@ -9,6 +9,8 @@ from pathlib import Path
 from typing import Any
 
 from .config import (
+    CONFIG_PATH,
+    MANIFEST_PATH,
     CURATED_LEDGERS_DIR,
     CURATED_PLANS_DIR,
     SECTIONS_INDEX_PATH,
@@ -90,18 +92,20 @@ def annual_summary(rows: list[dict[str, Any]]) -> dict[str, Any]:
                 status_counts={k: sum(r["status_counts"][k] for r in rows) for k in LEDGER_STATUSES})
 
 
-def assemble_site_data() -> dict[str, Any]:
+def assemble_site_data(*, config: Path = CONFIG_PATH, manifest_path: Path = MANIFEST_PATH,
+                       index: Path = SECTIONS_INDEX_PATH, plans: Path = CURATED_PLANS_DIR,
+                       ledgers: Path = CURATED_LEDGERS_DIR) -> dict[str, Any]:
     """读取全部已规范化数据并组装为前端强类型消费包。"""
-    cfg = load_config()
+    cfg = load_config(config)
     capco, csi = snapshots()
-    manifest = load_manifest()
+    manifest = load_manifest(manifest_path)
     reports = manifest["reports"]
     reports_by_id = {r["announcement_id"]: r for r in reports}
 
     # 按公告 ID 映射项目明细表页码区间
     project_tables_by_id: dict[str, list[dict[str, Any]]] = {}
-    if SECTIONS_INDEX_PATH.exists():
-        for entry in load_sections_index():
+    if index.exists():
+        for entry in load_sections_index(index):
             tables = [
                 {
                     "title": sec["title"],
@@ -117,10 +121,10 @@ def assemble_site_data() -> dict[str, Any]:
     ledgers_by_code: dict[str, list[dict[str, Any]]] = {c.code: [] for c in cfg.companies}
     execution_years: list[int] = []
 
-    ledgers = [load_json(p) for p in sorted(CURATED_LEDGERS_DIR.glob("*.json"), reverse=True)]
+    ledger_data = [load_json(p) for p in sorted(ledgers.glob("*.json"), reverse=True)]
     # 到期年按独立项考核，计划结构仍归原收录年，不复制原计划条目。
     carry: dict[tuple[str, int], list[dict[str, Any]]] = {}
-    for ledger in ledgers:
+    for ledger in ledger_data:
         for company in ledger["companies"]:
             for x in company["items"]:
                 if "maturity" in x:
@@ -130,7 +134,7 @@ def assemble_site_data() -> dict[str, Any]:
                         plan_quote=x["plan_quote"],
                         plan_report=_report_ref(reports_by_id[company["plan_report_id"]]),
                     ))
-    for ledger in ledgers:
+    for ledger in ledger_data:
         exec_year = ledger["execution_year"]
         execution_years.append(exec_year)
         version = ledger["schema_version"]
@@ -177,7 +181,7 @@ def assemble_site_data() -> dict[str, Any]:
             for r in comp_reports
         ]
 
-        plan_file = CURATED_PLANS_DIR / f"{company.code}.json"
+        plan_file = plans / f"{company.code}.json"
         plans_by_year: list[dict[str, Any]] = []
         if plan_file.exists():
             plan_data = load_json(plan_file)

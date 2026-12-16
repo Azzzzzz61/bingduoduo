@@ -36,6 +36,10 @@ class CompanyConfig:
     org_id: str
     exchange: str
     market: str
+    listed_date: str | None = None
+
+    def pre_listing(self, year: int) -> bool:
+        return bool(self.listed_date and year < int(self.listed_date[:4]))
 
 
 @dataclass(frozen=True)
@@ -104,6 +108,7 @@ def load_config(path: Path = CONFIG_PATH) -> ProjectConfig:
             org_id=item["org_id"],
             exchange=item["exchange"],
             market=item["market"],
+            listed_date=item.get("listed_date"),
         )
         for item in raw["companies"]
     )
@@ -131,7 +136,8 @@ PILOT_PATH = ROOT / "config/pilot_companies.json"
 def deepseek_settings(path: Path = ROOT / ".env", *, require_key: bool = True) -> dict[str, str]:
     """仅解析需要的键值，不执行 shell，也不修改进程环境。"""
     values = {}
-    if path.is_file():
+    keys = ("DEEPSEEK_API_KEY", "DEEPSEEK_BASE_URL", "DEEPSEEK_MODEL")
+    if not all(k in os.environ for k in keys) and path.is_file():
         for line in path.read_text(encoding="utf-8-sig").splitlines():
             name, sep, value = line.strip().removeprefix("export ").partition("=")
             if sep and name.strip().startswith("DEEPSEEK_"):

@@ -182,6 +182,8 @@ def extract_sections(report_row: dict[str, Any]) -> dict[str, Any]:
     with fitz.open(path) as doc:
         lines = list(iter_management_lines(doc))
 
+    if not lines:
+        raise ValueError("未定位管理层讨论与分析，需人工核查")
     covered = resolve_section_ranges(lines)
     chunks: list[dict[str, Any]] = []
     for group_key, line_indices in groupby(
@@ -233,7 +235,7 @@ def run_sections(records: list[dict[str, Any]] | None = None, output: Path = SEC
                 raise ValueError(row["error"])
             chunks = extract_sections(row)["chunks"]
             if not chunks:
-                raise ValueError("未定位到可核对的经营展望或计划章节")
+                item["reason"] = "管理层讨论与分析中未定位到经营展望或计划章节"
             sections = []
             for (kind, title), group in groupby(chunks, key=lambda c: (c["kind"], c["title"])):
                 pages = sorted({chunk["source_page"] for chunk in group})
@@ -276,9 +278,45 @@ def build_plan_context(report_row: dict[str, Any], budget: int = 16000) -> str:
         pages.setdefault(page, "")
     for chunk in chunks:
         pages[chunk["source_page"]] += "".join(line[0] + "\n" for line in chunk["lines"])
-    if not pages:
-        raise ValueError(f"{report_row['announcement_id']} 未找到经营计划或展望")
     return _pack_pages(pages, budget)
+
+
+_INCOME = re.compile(r"合\s*并\s*利\s*润\s*表")
+_FIN_END = re.compile(r"(?:母\s*公\s*司|本\s*公\s*司|公\s*司|个\s*别)\s*利\s*润\s*表|"
+                      r"(?:合\s*并|母\s*公\s*司)?\s*现\s*金\s*流\s*量\s*表|财务报表附注\s*[\n（(]")
+_INCOME_ROW = re.compile(r"营业总收入|营业收入|利息净收入|保险服务收入|已赚保费|手续费及佣金净收入")
+_BUSINESS = re.compile(r"主\s*营\s*业\s*务\s*(?:分行业|分产品|分地区|分销售模式|情况表|收入和成本)|"
+                       r"营业收入构成|占公司营业收入或营业利润")
+_BUSINESS_END = re.compile(r"产销量情况|成本分析表|主要客户|主要供应商|研发投入|费用情况|"
+                           r"非主营业务|资产及负债状况|现金流量表|母公司利润表|合并利润表|"
+                           r"(?:[（(]\d+[)）]|\d+、)(?!主营业务|营业收入|分行业|分产品|分地区)[^\d\s]{3,}")
+_UNIT = re.compile(r"单位\s*[:：]\s*(?:人民币)?\s*(?:亿|万|千)?元")
+
+
+def table_pages(doc: fitz.Document, numbers: range, *, income: bool) -> dict[int, str]:
+    """按原文裁界，保留每页单位、列头、负号与括号，不做金额或行名替换。"""
+    start, end = (_INCOME, _FIN_END) if income else (_BUSINESS, _BUSINESS_END)
+    pages: dict[int, str] = {}
+    for n in numbers:
+        text = doc[n - 1].get_text()
+        if not pages:
+            match = start.search(text)
+            if not match or "目录" in normalize_text(text):
+                continue
+            unit = _UNIT.search(text, max(0, match.start() - 35), match.start())
+            text = text[unit.start() if unit else match.start():]
+        cut = end.search(text)
+        part = text[:cut.start()] if cut else text
+        if part.strip() and not (cut and re.fullmatch(r"(?:.*年度报告(?:全文)?)?[\d、.]*", normalize_text(part))):
+            pages[n] = part
+        if cut or len(pages) >= 8:
+            if income and not _INCOME_ROW.search(normalize_text("".join(pages.values()))):
+                pages.clear()
+                continue
+            break
+    if income and not _INCOME_ROW.search(normalize_text("".join(pages.values()))):
+        return {}
+    return pages
 
 
 def build_result_context(
@@ -296,32 +334,18 @@ def build_result_context(
         # 摘要通常只列营业收入、归母净利润。合并利润表含总收入和净利润，
         # 也可能跨页，不能用后面的母公司利润表代替。
         if include_income:
-            for n in range(management[-1] + 1, len(doc) + 1):
-                text = doc[n - 1].get_text()
-                if not re.search(r"合并利润表.{0,250}?一、营业总收入", normalize_text(text)):
-                    continue
-                pages[n] = text
-                for following in range(n + 1, min(n + 3, len(doc) + 1)):
-                    if re.search(r"[四五]、净(?:[（(]亏损[）)]/)?利润", normalize_text(pages[following - 1])):
-                        break
-                    continuation = re.split(
-                        r"母\s*公\s*司\s*利\s*润\s*表", doc[following - 1].get_text(), maxsplit=1
-                    )
-                    if continuation[0].strip():
-                        pages[following] = continuation[0]
-                    if len(continuation) > 1:
-                        break
-                break
+            pages.update(table_pages(doc, range(management[-1] + 1, len(doc) + 1), income=True))
         for p in range(1, management[0] + 1):
             key = normalize_text(doc[p-1].get_text())
             if "目录" not in key and re.search("主要会计数据|主要财务指标|主要财务数据", key):
                 for n in range(p, min(p+2, len(doc)+1)):
                     pages[n] = doc[n-1].get_text()
                 break
+        business = table_pages(doc, range(management[0], management[-1] + 1), income=False)
         texts = {n: doc[n-1].get_text() for n in management}
         priority = [n for n, t in texts.items() if re.search(
             "产销量|销售量|生产量|在建项目|项目进展|主营业务分析|经营情况讨论|经营情况回顾|实物销售量|完成年初",
             normalize_text(t))]
-        for n in management[:4] + priority[:10] + management:
-            pages[n] = texts[n]
+        for n in management[:4] + list(business) + priority[:10] + management:
+            pages.setdefault(n, business.get(n, texts[n]))
     return _pack_pages(pages, budget)

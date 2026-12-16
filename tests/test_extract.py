@@ -9,6 +9,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import Mock, patch
 
+import fitz
 import requests
 
 from bingduoduo.collect import lookup_company
@@ -82,7 +83,7 @@ class ExtractTests(unittest.TestCase):
         return extract_plans_for_company(self.engine, self.company, [self.before])
 
     def test_env(self) -> None:
-        path = self.root / ".env"
+        path = self.root / "settings.fixture"
         path.write_text('# 测试\nDEEPSEEK_API_KEY="file-key"\n', encoding="utf-8")
         self.assertEqual(deepseek_settings(path)["DEEPSEEK_API_KEY"], "test-key")
         del os.environ["DEEPSEEK_API_KEY"]
@@ -195,8 +196,36 @@ class ExtractTests(unittest.TestCase):
                  source_quote=self.plan["source_quote"].replace("集团", "集\n团"))
             for delta in (-1, 1)
         ]})
-        self.assertEqual([p["source_page"] for p in self.run_plan()], [page, page])
+        # 两个错页都必须在实际输入内，才能执行相邻页纠偏。
+        with fitz.open(pdf_path_for(self.before["announcement_id"])) as doc:
+            context = f"=== PDF物理第 {page - 1} 页 ===\n{doc[page-2].get_text()}\n"
+        context += build_plan_context(self.before)
+        with patch("bingduoduo.extract.build_plan_context", return_value=context):
+            self.assertEqual([p["source_page"] for p in self.run_plan()], [page, page])
         self.assertEqual(self.post.call_count, 1)
+
+    def test_reject_exact_pdf_quote_outside_input(self) -> None:
+        self.post.return_value = response({"plans": [self.plan]})
+        page = self.plan["source_page"]
+        for context in (f"=== PDF物理第 {page} 页 ===\n截断", f"=== PDF物理第 {page + 1} 页 ===\n"):
+            with patch("bingduoduo.extract.build_plan_context", return_value=context):
+                self.assertFalse(self.run_plan())
+        self.post.return_value = response({"plans": [dict(self.plan, source_page=page - 1)]})
+        self.assertFalse(self.run_plan())
+        self.assertEqual(self.engine.isolated, 3)
+
+    def test_manual_edit_survives_force(self) -> None:
+        self.post.return_value = response({"plans": [self.plan]})
+        original = self.run_plan()
+        original[0]["locked"] = True
+        path = self.engine.plans / "000002.json"
+        data = load_json(path)
+        data["plans"] = original
+        path.write_text(json.dumps(data), encoding="utf-8")
+        self.engine.force = True
+        self.assertEqual(self.run_plan(), original)
+        self.assertEqual(load_json(path), data)
+        self.assertTrue((self.root / "candidates/plan-000002-2023.json").exists())
 
     def test_no_repair_outside_slice_or_two_pages_away(self) -> None:
         page = self.plan["source_page"]
@@ -240,8 +269,8 @@ class ExtractTests(unittest.TestCase):
         item = self.entry["items"][0]
         shift = self.entry["target_shift"]
         self.post.return_value = response({
-            "items": [dict(item, plan_page=item["plan_page"] - 1, result_page=item["result_page"] + 1)],
-            "target_shift": dict(shift, before_page=shift["before_page"] - 1,
+            "items": [dict(item, plan_page=item["plan_page"] + 1, result_page=item["result_page"] + 1)],
+            "target_shift": dict(shift, before_page=shift["before_page"] + 1,
                                  next_page=shift["next_page"] + 1),
         })
         extract_ledger_for_company_year(self.engine, self.before, self.after, plans)
@@ -259,7 +288,7 @@ class ExtractTests(unittest.TestCase):
         # 模拟同一份内容由新的公告 ID 重新披露。
         revised = dict(self.before, announcement_id="999")
         with (
-            patch("bingduoduo.extract.build_plan_context", return_value="修订版"),
+            patch("bingduoduo.extract.build_plan_context", return_value=build_plan_context(self.before)),
             patch(
                 "bingduoduo.extract.pdf_path_for",
                 return_value=pdf_path_for(self.before["announcement_id"]),

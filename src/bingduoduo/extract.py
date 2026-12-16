@@ -7,6 +7,7 @@ import json
 import re
 import time
 from dataclasses import dataclass, field
+from decimal import Decimal, InvalidOperation
 from difflib import SequenceMatcher
 from pathlib import Path
 from typing import Any, Callable
@@ -46,10 +47,11 @@ SYSTEM = (
     "计划抽取和对账聚焦实质经营目标，如收入、利润、产销量、投资、产能、研发、核心业务、渠道、成本和风险。"
     "忽略纯党建、企业文化活动、社会责任公益等非经营指标，不新增此类条目。已给定的计划仍须逐条对账。"
     "每条引用优先截取包含关键目标或实绩的精炼单句（约20–100字），避免整段照抄。"
-    "营业收入和营业总收入不可混用。仅有相关活动、没有对应目标的进展证据时，不能判部分兑现。"
+    "严格区分营业收入与营业总收入、净利润与归属于母公司所有者的净利润，逐页核对单位、负号和括号负数。仅有相关活动、没有对应目标的进展证据时，不能判部分兑现。"
 )
 PLAN = (
     "提取公司下一年度的经营目标，量化优先，一项一条，兼顾明确的定性安排，排除行业预测和历史实绩。"
+    '无可核对经营计划时只返回 {"plans":[],"reason":"具体原因"}。'
     '格式 {"plans":[{"topic":"主题","plan_summary":"简要概括","source_page":整数,"source_quote":"逐字原句"}]}'
 )
 
@@ -72,6 +74,7 @@ LEDGER = (
     "按已核验计划的原顺序逐一对账，每条只返回一次并原样复制 id。实绩只能取自实绩部分。"
     "口径不同或证据不足用待核实，缺证据时 result_page 和 result_quote 同填 null，actual 说明限制。"
     "target_shift 必须用前后两份计划原句对照，不可推断撤销，证据不足说明无法比较。"
+    '无任何同口径段落可引用时只返回 {"items":[],"reason":"具体原因"}。'
     '格式 {"items":[{"id":"计划id","metric":"指标","target":"原目标","actual":"实绩","status":"状态",'
     '"target_type":"分型","counts_in_summary":布尔值,"parent_id":主项id或null,"evaluation":对象或null,'
     '"result_page":整数或null,"result_quote":"原句或null"}],"target_shift":{"topic":"主题",'
@@ -81,6 +84,28 @@ LEDGER = (
 )
 
 
+ATTEMPTS = 3
+MAX_TOKENS = 8192
+REPAIR_BYTES = 32768
+
+
+class BudgetExceeded(RuntimeError):
+    """下一批最坏费用超过本次同步剩余额度。"""
+
+
+def _digest(value: Any) -> str:
+    return hashlib.sha256(json.dumps(value, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
+
+
+def _empty_reason(response: Row, field: str) -> str:
+    if response[field] != []:
+        return ""
+    reason = response.get("reason")
+    if not isinstance(reason, str) or not reason.strip() or set(response) != {field, "reason"}:
+        raise ValueError("留空须单独给出具体原因")
+    return reason.strip()
+
+
 @dataclass
 class Engine:
     dry_run: bool = False
@@ -88,6 +113,11 @@ class Engine:
     cache: Path = CACHE_DIR
     plans: Path = CURATED_PLANS_DIR
     ledgers: Path = CURATED_LEDGERS_DIR
+    max_cost_rmb: Decimal | str | None = None
+    reserved_micro: int = 0
+    defer_state: bool = False
+    reasons: dict[tuple[str, int, str], str] = field(default_factory=dict)
+    failed: set[tuple[str, int]] = field(default_factory=set)
     passed: int = 0
     repaired: int = 0
     isolated: int = 0
@@ -99,6 +129,13 @@ class Engine:
     state: Row = field(init=False, repr=False)
 
     def __post_init__(self) -> None:
+        if self.max_cost_rmb is not None:
+            try:
+                self.max_cost_rmb = Decimal(str(self.max_cost_rmb))
+            except InvalidOperation:
+                raise ValueError("预算须为非负有限金额") from None
+            if not self.max_cost_rmb.is_finite() or self.max_cost_rmb < 0:
+                raise ValueError("预算须为非负有限金额")
         self.settings = deepseek_settings(require_key=not self.dry_run)
         path = self.cache / "extract_state.json"
         self.state = load_json(path) if path.exists() else {}
@@ -108,6 +145,20 @@ class Engine:
         if self.official and self.model == "deepseek-chat":
             self.model = "deepseek-flash"
 
+    def reserve(self, prompt: str) -> None:
+        """按项目单价，以 UTF-8 字节上界、消息包装余量及两层重试先扣足微元。"""
+        if self.max_cost_rmb is None:
+            return
+        if not self.official or self.model not in ("deepseek-flash", "deepseek-v4-flash", "deepseek-v4-pro"):
+            raise ValueError("该接口或模型没有已配置的费用上界，拒绝调用")
+        pin, pout = (9, 27) if self.model == "deepseek-v4-pro" else (2, 8)
+        base = len((SYSTEM + prompt).encode()) + 1024
+        inputs = base * ATTEMPTS + (ATTEMPTS - 1) * REPAIR_BYTES
+        amount = ATTEMPTS * (pin * inputs + pout * MAX_TOKENS * ATTEMPTS)
+        if Decimal(self.reserved_micro + amount).scaleb(-6) > self.max_cost_rmb:
+            raise BudgetExceeded(f"预算暂停，上限 ¥{self.max_cost_rmb}，下一批需预留 ¥{amount / 1e6:.6f}")
+        self.reserved_micro += amount
+
     def summary(self) -> None:
         pin, pout = (9, 27) if self.model == "deepseek-v4-pro" else (2, 8)
         cost = (pin * self.inputs + pout * self.outputs) / 1_000_000
@@ -115,7 +166,7 @@ class Engine:
             f"{'免费估算（未调用模型）' if self.dry_run else '抽取统计'}："
             f"{len({c for c, _ in self.years})} 家 / {len(self.years)} 个公司年度，"
             f"首次通过 {self.passed}，重试修复 {self.repaired}，隔离 {self.isolated}，跳过 {self.skipped} 批；"
-            f"输入 {self.inputs} / 输出 {self.outputs} Token，按每百万 {pin}/{pout} 元估算 ¥{cost:.4f}"
+            f"预留 ¥{self.reserved_micro / 1e6:.6f}，输入 {self.inputs} / 输出 {self.outputs} Token，按每百万 {pin}/{pout} 元估算 ¥{cost:.4f}"
         )
 
     def chat(self, messages: list[Row], *, retry: bool = False) -> str:
@@ -124,12 +175,12 @@ class Engine:
             "temperature": 0.15 if retry else 0,
             "response_format": {"type": "json_object"},
             "messages": messages,
-            "max_tokens": 8192,
+            "max_tokens": MAX_TOKENS,
         }
         if self.official:
             payload["thinking"] = {"type": "disabled"}
         key = self.settings["DEEPSEEK_API_KEY"]
-        for attempt in range(3):
+        for attempt in range(ATTEMPTS):
             try:
                 resp = requests.post(
                     self.base + "/chat/completions",
@@ -156,25 +207,36 @@ class Engine:
                 IndexError,
                 AttributeError,
             ):
-                if attempt == 2:
+                if attempt + 1 == ATTEMPTS:
                     raise RuntimeError("DeepSeek 网络或响应异常，已重试两次，请稍后再试") from None
                 time.sleep(2**attempt)
         raise RuntimeError("DeepSeek 无响应")
 
     def skip(self, key: str, current: list[str], ids: list[str]) -> bool:
-        # 未被引擎接管的既有记录视为人工锁定，缓存丢失时也从严保护。
-        if self.force and current and key not in self.state and key not in self.state.get("manual", []):
-            self.state.setdefault("manual", []).append(key)
-        if (
-            not self.force
-            and current
-            and (current == ids or key not in self.state or key in self.state.get("manual", []))
-        ):
-            if current != ids:
-                print(f"{key} 有新版本，保留人工核验的原版本")
+        if current and not self.force and (key not in self.state or key in self.state.get("manual", [])):
             self.skipped += 1
             return True
         return False
+
+    def protected(self, key: str, current: Any) -> bool:
+        if not current:
+            return False
+        rows = current if isinstance(current, list) else [current, *current["items"]]
+        return (any(row.get("locked") for row in rows) or key in self.state.get("manual", [])
+                or self.state.get("owned", {}).get(key) != _digest(current))
+
+    def accept(self, key: str, current: Any, proposed: Any, ids: list[str]) -> bool:
+        if self.protected(key, current):
+            if current != proposed:
+                path = self.cache / "candidates" / f"{key}.json"
+                save_json(path, dict(current=current, proposed=proposed, ids=ids))
+                print(f"{key} 已人工锁定，差异候选见 {path}")
+            return False
+        self.state[key] = ids
+        self.state.setdefault("owned", {})[key] = _digest(proposed)
+        if not self.defer_state:
+            save_json(self.cache / "extract_state.json", self.state)
+        return True
 
     def batch(
         self,
@@ -184,6 +246,7 @@ class Engine:
         ids: list[str],
         prompt: str,
         validate: Callable[[Row], Row],
+        hashes: tuple[str, ...] = (),
     ) -> Row | None:
         key = f"{kind}-{code}-{year}"
         self.years.add((code, year))
@@ -193,9 +256,8 @@ class Engine:
             return None
         messages = [{"role": "system", "content": SYSTEM}, {"role": "user", "content": prompt}]
         queue = self.cache / "review_queue" / f"{key}.json"
-        checkpoint = self.cache / "verified" / f"{key}.json"
-        fingerprint = json.dumps(["v2", SYSTEM, self.model, prompt], ensure_ascii=False)
-        digest = hashlib.sha256(fingerprint.encode()).hexdigest()
+        digest = _digest(["v3", SYSTEM, self.model, ids, hashes, prompt])
+        checkpoint = self.cache / "verified" / key / f"{digest}.json"
         if not self.force and checkpoint.exists():
             saved = load_json(checkpoint)
             if saved["ids"] == ids and saved.get("digest") == digest:
@@ -205,9 +267,22 @@ class Engine:
                     return result
                 except (ValidationError, ValueError, KeyError, TypeError):
                     pass
+        try:
+            self.reserve(prompt)
+        except BudgetExceeded as exc:
+            save_json(self.cache / "budget_pause.json", dict(
+                code=code, year=year, stage=kind, input_sha=digest,
+                reserved_micro=self.reserved_micro, reason=str(exc),
+            ))
+            raise
         history = []
-        for attempt in range(3):
-            raw = self.chat(messages, retry=attempt > 0)
+        for attempt in range(ATTEMPTS):
+            try:
+                raw = self.chat(messages, retry=attempt > 0)
+            except RuntimeError as exc:
+                self.failed.add((code, year))
+                save_json(queue, dict(ids=ids, digest=digest, error=str(exc), attempts=history))
+                raise
             try:
                 response = json.loads(raw)
                 result = validate(response)
@@ -218,6 +293,9 @@ class Engine:
                     else f"{type(exc).__name__} {exc}"
                 )
                 history.append({"error": error, "raw": raw})
+                # 限制反馈长度，确保纠错请求不可能超过预留的输入字节。
+                raw = raw.encode()[:REPAIR_BYTES // 2].decode(errors="ignore")
+                error = error.encode()[:REPAIR_BYTES // 2 - 256].decode(errors="ignore")
                 messages = messages[:2] + [
                     {"role": "assistant", "content": raw},
                     {
@@ -227,16 +305,15 @@ class Engine:
                 ]
                 continue
             save_json(checkpoint, {"ids": ids, "digest": digest, "response": response})
-            self.state[key] = ids
-            save_json(self.cache / "extract_state.json", self.state)
             queue.unlink(missing_ok=True)
             if attempt:
                 self.repaired += 1
             else:
                 self.passed += 1
             return result
-        save_json(queue, {"ids": ids, "attempts": history})
+        save_json(queue, {"digest": digest, "ids": ids, "attempts": history})
         print(f"核验失败，已隔离至 {queue}")
+        self.failed.add((code, year))
         self.isolated += 1
         return None
 
@@ -293,14 +370,19 @@ def _evidence(
     if not quote:
         errors.append(f"{name} 原句不能为空")
         return
+    if page not in slices:
+        errors.append(f"{name} 第{page}页不在本轮输入切片内")
+        return
     text = normalize_text(doc[page - 1].get_text())
     if quote in text:
+        if quote not in slices.get(page, ""):
+            errors.append(f"{name} 第{page}页原句未命中本轮输入切片")
         return
-    pages = {page: text}
+    pages = {page: slices.get(page, "")}
     for n in (page - 1, page + 1):
         if n in slices and 1 <= n <= len(doc):
-            pages[n] = normalize_text(doc[n - 1].get_text())
-            if quote in slices[n] and quote in pages[n]:
+            pages[n] = slices[n]
+            if quote in slices[n] and quote in normalize_text(doc[n - 1].get_text()):
                 row[prefix + "_page"] = n
                 print(f"{name} 相邻页原句完全命中，物理页 {page} → {n}")
                 return
@@ -329,11 +411,17 @@ def extract_plans_for_company(engine: Engine, company: CompanyConfig, reports: l
         year, rid = report["year"], report["announcement_id"]
         if report["code"] != code:
             raise ValueError("年报公司不一致")
-        current = sorted({p["report_id"] for p in data["plans"] if p["report_year"] == year})
-        if engine.skip(f"plan-{code}-{year}", current, [rid]):
+        existing = [p for p in data["plans"] if p["report_year"] == year]
+        current = sorted({p["report_id"] for p in existing})
+        key = f"plan-{code}-{year}"
+        if engine.protected(key, existing) and current == [rid] and not engine.force:
+            engine.skipped += 1
             continue
         other = [p for p in data["plans"] if p["report_year"] != year]
         context = build_plan_context(report)
+        if not context:
+            engine.reasons[code, year, "plan"] = "未定位到经营展望或计划章节"
+            continue
         slices = _slices(context)
 
         def validate(
@@ -345,6 +433,8 @@ def extract_plans_for_company(engine: Engine, company: CompanyConfig, reports: l
             other: list[Row] = other,
             slices: dict[int, str] = slices,
         ) -> Row:
+            if _empty_reason(response, "plans"):
+                return response
             plans = [
                 {**p, "report_year": year, "planning_year": year + 1, "report_id": rid}
                 if isinstance(p, dict) else p
@@ -352,6 +442,8 @@ def extract_plans_for_company(engine: Engine, company: CompanyConfig, reports: l
             ]
             result = {**data, "plans": plans}
             errors = _schema_errors(result, PLAN_FILE_SCHEMA)
+            if any(isinstance(p, dict) and "locked" in p for p in plans):
+                errors.append("模型不得设置人工锁定标记")
             with _open(report) as doc:
                 for i, p in enumerate(plans, 1):
                     _evidence(doc, slices, p, "source", f"计划第{i}条", errors)
@@ -362,10 +454,17 @@ def extract_plans_for_company(engine: Engine, company: CompanyConfig, reports: l
             return result
 
         prompt = f"{company.name} {year} 年报，执行年 {year + 1}。\n{PLAN}\n{context}"
-        checked = engine.batch("plan", code, year, [rid], prompt, validate)
+        checked = engine.batch("plan", code, year, [rid], prompt, validate, (report["sha256"],))
         if checked:
-            save_json(path, checked)
-            data = checked
+            proposed = [p for p in checked["plans"] if p["report_year"] == year]
+            if not proposed:
+                engine.reasons[code, year, "plan"] = checked["reason"]
+                if engine.protected(key, existing):
+                    engine.accept(key, existing, checked, [rid])
+                continue
+            if engine.accept(key, existing, proposed, [rid]) and proposed != existing:
+                save_json(path, checked)
+                data = checked
     return data["plans"]
 
 
@@ -393,7 +492,9 @@ def extract_ledger_for_company_year(
         raise ValueError("账本执行年不匹配")
     existing = next((c for c in data["companies"] if c["code"] == code), None)
     current = [existing["plan_report_id"], existing["result_report_id"]] if existing else []
-    if engine.skip(f"ledger-{code}-{year}", current, ids):
+    stage_key = f"ledger-{code}-{year}"
+    if engine.protected(stage_key, existing) and current == ids and not engine.force:
+        engine.skipped += 1
         return
     if data["schema_version"] != "2.0":
         print(f"{year} 年为 v1 锁定账本，待整体迁移后再增补")
@@ -401,16 +502,22 @@ def extract_ledger_for_company_year(
     relevant = [p for p in plans if p["report_id"] == ids[0] and p["planning_year"] == year]
     prior = [dict(p, id=f"{code}-{year}-{i:02d}") for i, p in enumerate(relevant, 1)]
     if not prior and not engine.dry_run:
-        raise ValueError("缺少该版本已核验计划，不能对账")
+        engine.reasons[code, year, "ledger"] = "上年无可核对计划"
+        return
     original = build_plan_context(plan_report)
     include_income = any(
-        re.search(r"营业总收入|总营业收入|总营收|净利润", p["source_quote"]) for p in prior
+        re.search(r"营业收入|营业总收入|总营业收入|总营收|净利润|利息净收入|保险服务收入", p["source_quote"]) for p in prior
     )
     actual = build_result_context(result_report, include_income=include_income)
     upcoming = build_plan_context(result_report)
+    if not (original and actual and upcoming):
+        engine.reasons[code, year, "ledger"] = "缺少原计划、实绩或次年计划的同口径切片"
+        return
     plan_pages, result_pages, next_pages = map(_slices, (original, actual, upcoming))
 
     def validate(response: Row) -> Row:
+        if _empty_reason(response, "items"):
+            return response
         errors: list[str] = []
         if len(response["items"]) != len(prior):
             errors.append(f"须按顺序返回 {len(prior)} 条对账")
@@ -420,6 +527,8 @@ def extract_ledger_for_company_year(
                 errors.append(f"计划对应错误，应按序返回 {plan['id']}")
                 if not isinstance(item, dict):
                     continue
+            if "locked" in item:
+                errors.append("模型不得设置人工锁定标记")
             evidence = {"plan_page": plan["source_page"], "plan_quote": plan["source_quote"]}
             items.append({**evidence, **item, "id": plan["id"]})
         shift = response.get("target_shift")
@@ -443,6 +552,13 @@ def extract_ledger_for_company_year(
                 if item["plan_page"] != plan["source_page"] or item["plan_quote"] != plan["source_quote"]:
                     errors.append(f"{item['id']} 不得改写已核验的计划原句或页码")
                 _evidence(after, result_pages, item, "result", item["id"], errors)
+                if "maturity" in item:
+                    errors.append("本轮未提供到期年切片，禁止补写到期证据")
+                if "baseline" in item and not errors:
+                    base = item["baseline"]
+                    proof = {"plan_page": base["page"], "plan_quote": base["quote"]}
+                    _evidence(before, plan_pages, proof, "plan", item["id"], errors)
+                    base["page"] = proof["plan_page"]
                 for key in ("partial_evidence", "table_header", "supplement"):
                     if key in item and not errors:
                         extra = item[key]
@@ -462,6 +578,14 @@ def extract_ledger_for_company_year(
     )
     if engine.dry_run and not prior:
         engine.inputs += 1500
-    checked = engine.batch("ledger", code, year, ids, prompt, validate)
+    checked = engine.batch("ledger", code, year, ids, prompt, validate,
+                           (plan_report["sha256"], result_report["sha256"]))
     if checked:
-        save_json(path, checked)
+        if "reason" in checked:
+            engine.reasons[code, year, "ledger"] = checked["reason"]
+            if existing and engine.protected(stage_key, existing):
+                engine.accept(stage_key, existing, checked, ids)
+            return
+        proposed = checked["companies"][-1]
+        if engine.accept(stage_key, existing, proposed, ids) and proposed != existing:
+            save_json(path, checked)
