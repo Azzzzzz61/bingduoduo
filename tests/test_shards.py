@@ -21,10 +21,11 @@ from bingduoduo.schemas import validate_companies_config
 class ClassificationTests(unittest.TestCase):
     def test_identity_and_coverage(self) -> None:
         codes = set(load_config().by_code())
+        self.assertEqual(len(codes), 30)
         capco, csi = snapshots()
         self.assertTrue(codes <= capco["mappings"].keys() & csi["mappings"].keys())
         self.assertEqual(Counter(csi["mappings"].values()),
-                         {"沪深300": 6, "中证500": 3, "中证1000": 1, "其他": 5})
+                         {"沪深300": 20, "中证500": 4, "中证1000": 1, "其他": 5})
         for key in ("industry", "cap_tier"):
             raw = load_json(CONFIG_PATH)
             raw["companies"][0][key] = "无效"
@@ -74,6 +75,11 @@ class ShardTests(unittest.TestCase):
         manifest = self.files["manifest.json"]
         directory = self.files["directory.json"]
         self.assertNotIn("companies", manifest)
+        self.assertEqual(manifest["summary"]["company_count"], 30)
+        self.assertEqual(manifest["summary"]["report_count"], 155)
+        self.assertEqual(manifest["summary"]["plan_count"], 1338)
+        self.assertEqual(manifest["summary"]["ledger_item_count"], 1145)
+        self.assertEqual(len(directory), 30)
         self.assertEqual(len(directory), manifest["summary"]["company_count"])
         self.assertEqual(len(self.files), 2 + len(directory) + len(manifest["execution_years"]))
         for company in directory:

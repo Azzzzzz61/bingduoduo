@@ -51,6 +51,7 @@ class SchemaAndDataTests(unittest.TestCase):
     def test_companies_config_is_valid(self) -> None:
         raw = load_json(CONFIG_PATH)
         validate_companies_config(raw)
+        self.assertEqual(len(raw["companies"]), 30)
         self.assertTrue(BASELINE <= {c["code"] for c in raw["companies"]})
 
     def test_market(self) -> None:
@@ -73,7 +74,7 @@ class SchemaAndDataTests(unittest.TestCase):
     def test_four_years_v2(self) -> None:
         data = assemble_site_data()
         self.assertTrue({"2022", "2023", "2024", "2025"} <= data["annual_summary"].keys())
-        self.assertEqual(sum(data["annual_summary"][str(y)]["total_plan_count"] for y in range(2022, 2025)), 423)
+        self.assertEqual(sum(data["annual_summary"][str(y)]["total_plan_count"] for y in range(2022, 2025)), 848)
         for c in data["companies"]:
             for entry in c["ledgers"]:
                 stats = entry["stats"]
@@ -156,9 +157,12 @@ class SchemaAndDataTests(unittest.TestCase):
 
     def test_numeric_rules_and_classification(self) -> None:
         data = assemble_site_data()
-        entries = {c["code"]: next(l for l in c["ledgers"] if l["execution_year"] == 2025)
+        entries = {c["code"]: next((l for l in c["ledgers"] if l["execution_year"] == 2025), None)
                    for c in data["companies"]}
-        self.assertEqual(sum(len(l["items"]) for l in entries.values()), 163)
+        entries = {code: entry for code, entry in entries.items() if entry is not None}
+        self.assertNotIn("600941", entries)
+        self.assertEqual(len(entries), 29)
+        self.assertEqual(sum(len(l["items"]) for l in entries.values()), 297)
         vanke = entries["000002"]
         self.assertEqual(vanke["stats"]["numeric_plan_rate"], 2/15)
         self.assertEqual([f"{x['progress']['ratio']:.1%}" for x in vanke["items"][:2]],
@@ -174,8 +178,8 @@ class SchemaAndDataTests(unittest.TestCase):
         self.assertEqual(entries["601012"]["stats"]["coverage_rate"], 0.5)
         self.assertFalse(entries["002273"]["stats"]["ranking_eligible"])
         self.assertTrue(vanke["stats"]["ranking_eligible"])
-        self.assertEqual(data["annual_summary"]["2025"]["equal_weight_rate"], 0.45)
-        self.assertAlmostEqual(data["annual_summary"]["2025"]["hit_rate"], 10/20)
+        self.assertAlmostEqual(data["annual_summary"]["2025"]["equal_weight_rate"], 13/30)
+        self.assertAlmostEqual(data["annual_summary"]["2025"]["hit_rate"], 12/29)
 
     def test_v2_rejects_false_status_values_and_evidence(self) -> None:
         raw = load_json(CURATED_LEDGERS_DIR / "2025.json")
@@ -233,6 +237,7 @@ class SchemaAndDataTests(unittest.TestCase):
 
     def test_all_plan_files_are_valid(self) -> None:
         plan_files = sorted(CURATED_PLANS_DIR.glob("*.json"))
+        self.assertEqual(len(plan_files), 30)
         self.assertEqual({p.stem for p in plan_files}, set(load_config().by_code()))
         total = 0
         for path in plan_files:
@@ -245,12 +250,25 @@ class SchemaAndDataTests(unittest.TestCase):
     def test_all_ledgers_are_valid(self) -> None:
         ledger_files = sorted(CURATED_LEDGERS_DIR.glob("*.json"))
         self.assertEqual([p.stem for p in ledger_files[:4]], ["2022", "2023", "2024", "2025"])
+        all_codes = set(load_config().by_code())
+        expected = {
+            2022: all_codes - {"600941"},
+            2023: all_codes,
+            2024: all_codes,
+            2025: all_codes - {"600941"},
+        }
+        coverage = {(r["code"], r["year"]): r for r in load_manifest()["coverage"]}
+        self.assertEqual(coverage[("600941", 2021)]["status"], "尚未上市")
+        self.assertEqual(coverage[("600941", 2022)]["status"], "无可核对计划")
+        self.assertEqual(coverage[("600941", 2022)]["reason"], "无上一年度报告可供跨年对照")
+        self.assertEqual(coverage[("600941", 2025)]["status"], "无可核对计划")
+        self.assertEqual(coverage[("600941", 2025)]["reason"], "上年无可核对计划")
         total = 0
         for path in ledger_files:
             ledger = load_json(path)
             validate_ledger_file(ledger)
             if ledger["execution_year"] <= 2025:
-                self.assertEqual({c["code"] for c in ledger["companies"]}, set(load_config().by_code()))
+                self.assertEqual({c["code"] for c in ledger["companies"]}, expected[ledger["execution_year"]])
                 total += sum(len(c["items"]) for c in ledger["companies"] if c["code"] in BASELINE)
         self.assertEqual(total, 180)
 
@@ -298,6 +316,10 @@ class SchemaAndDataTests(unittest.TestCase):
         cfg = load_config()
         self.assertEqual(payload["summary"]["company_count"], len(cfg.companies))
         self.assertEqual(payload["summary"]["report_count"], len(load_manifest()["reports"]))
+        self.assertEqual(payload["summary"]["company_count"], 30)
+        self.assertEqual(payload["summary"]["report_count"], 155)
+        self.assertEqual(payload["summary"]["plan_count"], 1338)
+        self.assertEqual(payload["summary"]["ledger_item_count"], 1145)
         self.assertEqual(payload["summary"]["plan_count"], sum(
             len(load_json(p)["plans"]) for p in CURATED_PLANS_DIR.glob("*.json")))
         self.assertEqual(payload["summary"]["ledger_item_count"], sum(
@@ -314,8 +336,13 @@ class SchemaAndDataTests(unittest.TestCase):
         ])
         self.assertEqual(payload, assemble_site_data())
         for comp in payload["companies"]:
-            self.assertGreaterEqual(len(comp["ledgers"]), 4)
-            self.assertGreaterEqual(len(comp["plans_by_year"]), 5)
+            if comp["code"] == "600941":
+                self.assertEqual([e["execution_year"] for e in comp["ledgers"]], [2024, 2023])
+                self.assertEqual(sorted(p["report_year"] for p in comp["plans_by_year"]), [2022, 2023, 2025])
+                self.assertEqual(len(comp["reports"]), 4)
+            else:
+                self.assertGreaterEqual(len(comp["ledgers"]), 4)
+                self.assertGreaterEqual(len(comp["plans_by_year"]), 5)
 
     def test_full_pdf_verify_passes(self) -> None:
         exit_code = run_verify(skip_pdf_check=False)

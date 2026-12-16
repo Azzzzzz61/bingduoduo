@@ -1,0 +1,1053 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "601088",
+    "name": "中国神华"
+  },
+  "plans": [
+    {
+      "topic": "商品煤产量",
+      "plan_summary": "2022年商品煤产量目标2.978亿吨",
+      "source_page": 41,
+      "source_quote": "商品煤产量 亿吨 2.978 3.070 (3.0)",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212687181"
+    },
+    {
+      "topic": "煤炭销售量",
+      "plan_summary": "2022年煤炭销售量目标4.029亿吨",
+      "source_page": 41,
+      "source_quote": "煤炭销售量 亿吨 4.029 4.823 (16.5)",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212687181"
+    },
+    {
+      "topic": "发电量",
+      "plan_summary": "2022年发电量目标1,805亿千瓦时",
+      "source_page": 41,
+      "source_quote": "发电量 亿千瓦时 1,805 1,664.5 8.4",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212687181"
+    },
+    {
+      "topic": "营业收入",
+      "plan_summary": "2022年营业收入目标2,966亿元",
+      "source_page": 41,
+      "source_quote": "营业收入 亿元 2,966 3,352.16 (11.5)",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212687181"
+    },
+    {
+      "topic": "营业成本",
+      "plan_summary": "2022年营业成本目标1,869亿元",
+      "source_page": 41,
+      "source_quote": "营业成本 亿元 1,869 2,244.52 (16.7)",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212687181"
+    },
+    {
+      "topic": "期间费用",
+      "plan_summary": "2022年销售、管理、研发及财务费用合计目标132亿元",
+      "source_page": 41,
+      "source_quote": "销售、管理、研发及 财务费用合计 亿元 132 122.87 7.4",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212687181"
+    },
+    {
+      "topic": "自产煤单位生产成本",
+      "plan_summary": "2022年自产煤单位生产成本同比增长10%左右",
+      "source_page": 41,
+      "source_quote": "自产煤单位生产成本 变动幅度 / 同比增长10%左右 同比增长20.9% /",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212687181"
+    },
+    {
+      "topic": "资本开支总额",
+      "plan_summary": "2022年资本开支计划总额326.11亿元（不含股权投资）",
+      "source_page": 42,
+      "source_quote": "本公司董事会批准2022 年资本开支计划总额为 326.11 亿元（不含股权投资）。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212687181"
+    },
+    {
+      "topic": "煤炭业务资本开支",
+      "plan_summary": "2022年煤炭业务资本开支计划61.57亿元",
+      "source_page": 41,
+      "source_quote": "1. 煤炭业务 61.57 205.75",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212687181"
+    },
+    {
+      "topic": "发电业务资本开支",
+      "plan_summary": "2022年发电业务资本开支计划171.86亿元",
+      "source_page": 41,
+      "source_quote": "2. 发电业务 171.86 168.76",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212687181"
+    },
+    {
+      "topic": "新能源业务资本开支",
+      "plan_summary": "2022年新能源业务资本开支计划50.22亿元",
+      "source_page": 41,
+      "source_quote": "其中：新能源业务 50.22 0.33",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212687181"
+    },
+    {
+      "topic": "运输业务资本开支",
+      "plan_summary": "2022年运输业务资本开支计划80.69亿元",
+      "source_page": 41,
+      "source_quote": "3. 运输业务 80.69 50.36",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212687181"
+    },
+    {
+      "topic": "铁路资本开支",
+      "plan_summary": "2022年铁路资本开支计划64.87亿元",
+      "source_page": 41,
+      "source_quote": "其中：铁路 64.87 39.79",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212687181"
+    },
+    {
+      "topic": "港口资本开支",
+      "plan_summary": "2022年港口资本开支计划15.38亿元",
+      "source_page": 41,
+      "source_quote": "港口 15.38 10.02",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212687181"
+    },
+    {
+      "topic": "航运资本开支",
+      "plan_summary": "2022年航运资本开支计划0.44亿元",
+      "source_page": 41,
+      "source_quote": "航运 0.44 0.55",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212687181"
+    },
+    {
+      "topic": "煤化工业务资本开支",
+      "plan_summary": "2022年煤化工业务资本开支计划4.83亿元",
+      "source_page": 41,
+      "source_quote": "4. 煤化工业务 4.83 8.51",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212687181"
+    },
+    {
+      "topic": "其他资本开支",
+      "plan_summary": "2022年其他资本开支计划7.16亿元",
+      "source_page": 41,
+      "source_quote": "5. 其他 7.16 0.39",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212687181"
+    },
+    {
+      "topic": "安全生产目标",
+      "plan_summary": "杜绝较大及以上生产安全事故，有效遏制一般事故，力争实现“零死亡”",
+      "source_page": 42,
+      "source_quote": "本集团以杜绝较大及以上生产安全事故，有效遏制一般事故，力争实现“零死亡”为安全生产目标。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212687181"
+    },
+    {
+      "topic": "商品煤产量",
+      "plan_summary": "2023年商品煤产量目标3.094亿吨",
+      "source_page": 43,
+      "source_quote": "商品煤产量 亿吨 3.094 3.134 (1.3)",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216223000"
+    },
+    {
+      "topic": "煤炭销售量",
+      "plan_summary": "2023年煤炭销售量目标4.358亿吨",
+      "source_page": 43,
+      "source_quote": "煤炭销售量 亿吨 4.358 4.178 4.3",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216223000"
+    },
+    {
+      "topic": "发电量",
+      "plan_summary": "2023年发电量目标2,039亿千瓦时",
+      "source_page": 43,
+      "source_quote": "发电量 亿千瓦时 2,039 1,912.8 6.6",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216223000"
+    },
+    {
+      "topic": "营业收入",
+      "plan_summary": "2023年营业收入目标3,500亿元",
+      "source_page": 43,
+      "source_quote": "营业收入 亿元 3,500 3,445.33 1.6",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216223000"
+    },
+    {
+      "topic": "营业成本",
+      "plan_summary": "2023年营业成本目标2,330亿元",
+      "source_page": 43,
+      "source_quote": "营业成本 亿元 2,330 2,100.59 10.9",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216223000"
+    },
+    {
+      "topic": "期间费用",
+      "plan_summary": "2023年销售、管理、研发及财务费用合计目标155亿元",
+      "source_page": 43,
+      "source_quote": "销售、管理、研发及 财务费用合计 亿元 155 149.39 3.8",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216223000"
+    },
+    {
+      "topic": "自产煤单位生产成本",
+      "plan_summary": "2023年自产煤单位生产成本同比增长10%左右",
+      "source_page": 43,
+      "source_quote": "自产煤单位生产成本 变动幅度 / 同比增长10%左右 同比增长13.4% /",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216223000"
+    },
+    {
+      "topic": "资本开支总额",
+      "plan_summary": "2023年资本开支计划总额361.52亿元（不含股权投资）",
+      "source_page": 43,
+      "source_quote": "本公司董事会批准2023 年资本开支计划总额为361.52 亿元（不含股权投资）。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216223000"
+    },
+    {
+      "topic": "煤炭业务资本开支",
+      "plan_summary": "2023年煤炭业务资本开支计划73.77亿元",
+      "source_page": 43,
+      "source_quote": "1. 煤炭业务 73.77 106.38",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216223000"
+    },
+    {
+      "topic": "发电业务资本开支",
+      "plan_summary": "2023年发电业务资本开支计划180.80亿元",
+      "source_page": 43,
+      "source_quote": "2. 发电业务 180.80 111.03",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216223000"
+    },
+    {
+      "topic": "运输业务资本开支",
+      "plan_summary": "2023年运输业务资本开支计划95.61亿元",
+      "source_page": 43,
+      "source_quote": "3. 运输业务 95.61 97.75",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216223000"
+    },
+    {
+      "topic": "煤化工业务资本开支",
+      "plan_summary": "2023年煤化工业务资本开支计划5.61亿元",
+      "source_page": 43,
+      "source_quote": "4. 煤化工业务 5.61 3.33",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216223000"
+    },
+    {
+      "topic": "新能源业务资本开支",
+      "plan_summary": "2023年新能源业务资本开支19.69亿元",
+      "source_page": 44,
+      "source_quote": "新能源业务资本开支19.69 亿元，主要用于广东、江西等分公司新能源项目建设，神东电力厂区分布式光伏项目建设等。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216223000"
+    },
+    {
+      "topic": "安全生产目标",
+      "plan_summary": "杜绝较大及以上生产安全事故，力争实现“零死亡”",
+      "source_page": 44,
+      "source_quote": "本集团以杜绝较大及以上生产安全事故，力争实现“零死亡”为安全生产目标。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216223000"
+    },
+    {
+      "topic": "商品煤产量",
+      "plan_summary": "2024年商品煤产量目标3.161亿吨",
+      "source_page": 43,
+      "source_quote": "商品煤产量 亿吨 3.161 3.245 (2.6)",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219390021"
+    },
+    {
+      "topic": "煤炭销售量",
+      "plan_summary": "2024年煤炭销售量目标4.353亿吨",
+      "source_page": 43,
+      "source_quote": "煤炭销售量 亿吨 4.353 4.500 (3.3)",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219390021"
+    },
+    {
+      "topic": "发电量",
+      "plan_summary": "2024年发电量目标2,163亿千瓦时",
+      "source_page": 43,
+      "source_quote": "发电量 亿千瓦时 2,163 2,122.6 1.9",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219390021"
+    },
+    {
+      "topic": "营业收入",
+      "plan_summary": "2024年营业收入目标3,300亿元",
+      "source_page": 43,
+      "source_quote": "营业收入 亿元 3,300 3,430.74 (3.8)",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219390021"
+    },
+    {
+      "topic": "营业成本",
+      "plan_summary": "2024年营业成本目标2,230亿元",
+      "source_page": 43,
+      "source_quote": "营业成本 亿元 2,230 2,199.22 1.4",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219390021"
+    },
+    {
+      "topic": "期间费用",
+      "plan_summary": "2024年销售、管理、研发及财务费用合计目标150亿元",
+      "source_page": 43,
+      "source_quote": "销售、管理、研发及 财务费用合计 亿元 150 137.45 9.1",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219390021"
+    },
+    {
+      "topic": "自产煤单位生产成本",
+      "plan_summary": "2024年自产煤单位生产成本目标同比增长10%左右",
+      "source_page": 43,
+      "source_quote": "自产煤单位生产成本 变动幅度 / 同比增长10%左右 同比增长1.5% /",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219390021"
+    },
+    {
+      "topic": "资本开支总额",
+      "plan_summary": "2024年资本开支计划总额368.04亿元（不含股权投资）",
+      "source_page": 44,
+      "source_quote": "本公司董事会批准2024 年资本开支计划总额为368.04 亿元（不含股权投资）。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219390021"
+    },
+    {
+      "topic": "煤炭业务资本开支",
+      "plan_summary": "2024年煤炭业务资本开支计划98.16亿元",
+      "source_page": 43,
+      "source_quote": "1. 煤炭业务 98.16 188.72",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219390021"
+    },
+    {
+      "topic": "发电业务资本开支",
+      "plan_summary": "2024年发电业务资本开支计划171.78亿元",
+      "source_page": 43,
+      "source_quote": "2. 发电业务 171.78 159.22",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219390021"
+    },
+    {
+      "topic": "运输业务资本开支",
+      "plan_summary": "2024年运输业务资本开支计划68.21亿元",
+      "source_page": 43,
+      "source_quote": "3. 运输业务 68.21 69.29",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219390021"
+    },
+    {
+      "topic": "煤化工业务资本开支",
+      "plan_summary": "2024年煤化工业务资本开支计划23.62亿元",
+      "source_page": 43,
+      "source_quote": "4. 煤化工业务 23.62 2.27",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219390021"
+    },
+    {
+      "topic": "新能源业务资本开支",
+      "plan_summary": "2024年新能源业务资本开支43.07亿元，主要用于广东、江西等地光伏发电项目建设",
+      "source_page": 44,
+      "source_quote": "新能源业务资本开支43.07 亿元，主要用于广东、江西等地的光伏发电项目建设等。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219390021"
+    },
+    {
+      "topic": "新街台格庙矿区新街一井",
+      "plan_summary": "新街一井预计生产能力800万吨/年，2024年资本开支计划7.0亿元",
+      "source_page": 44,
+      "source_quote": "1. 新街台格庙矿区新街一井 800 万吨/年 150.5 7.0 60",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219390021"
+    },
+    {
+      "topic": "新街台格庙矿区新街二井",
+      "plan_summary": "新街二井预计生产能力800万吨/年，2024年资本开支计划4.0亿元",
+      "source_page": 44,
+      "source_quote": "2. 新街台格庙矿区新街二井 800 万吨/年 146.8 4.0 60",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219390021"
+    },
+    {
+      "topic": "江西九江电厂二期扩建工程",
+      "plan_summary": "装机容量2×1,000兆瓦，2024年资本开支计划28.0亿元",
+      "source_page": 44,
+      "source_quote": "1. 江西九江电厂二期扩建工程 装机容量 2×1,000 兆瓦 73.7 28.0 100",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219390021"
+    },
+    {
+      "topic": "广东清远电厂二期扩建工程",
+      "plan_summary": "装机容量2×1,000兆瓦，2024年资本开支计划24.0亿元",
+      "source_page": 44,
+      "source_quote": "2. 广东清远电厂二期扩建工程 装机容量 2×1,000 兆瓦 71.7 24.0 51",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219390021"
+    },
+    {
+      "topic": "广西北海电厂二期扩建工程",
+      "plan_summary": "装机容量2×1,000兆瓦，2024年资本开支计划24.0亿元",
+      "source_page": 44,
+      "source_quote": "3. 广西北海电厂二期扩建工程 装机容量 2×1,000 兆瓦 59.3 24.0 52",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219390021"
+    },
+    {
+      "topic": "广东惠州热电二期燃气热电项目",
+      "plan_summary": "装机容量2×400兆瓦，2024年资本开支计划6.6亿元",
+      "source_page": 44,
+      "source_quote": "4. 广东惠州热电二期燃气热电项 目 装机容量 2×400 兆瓦 23.4 6.6 100",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219390021"
+    },
+    {
+      "topic": "广东清远石角天然气分布式能源站项目",
+      "plan_summary": "装机容量2×100兆瓦，2024年资本开支计划3.8亿元",
+      "source_page": 44,
+      "source_quote": "5. 广东清远石角天然气分布式能 源站项目 装机容量 2×100 兆瓦 12.1 3.8 100",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219390021"
+    },
+    {
+      "topic": "东月铁路",
+      "plan_summary": "正线全长128.655公里，近远期运货量6,580万吨/年，2024年资本开支计划8.0亿元",
+      "source_page": 45,
+      "source_quote": "1. 东月铁路（东胜东至台格庙铁 路工程项目） 正线全长 128.655 公里； 近远期运货量 6,580 万吨/年 156.6 8.0 65",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219390021"
+    },
+    {
+      "topic": "神朔3亿吨扩能改造工程",
+      "plan_summary": "新朔铁路全长270公里，预计年货运量3亿吨，2024年资本开支计划2.5亿元",
+      "source_page": 45,
+      "source_quote": "2. 神朔3 亿吨扩能改造工程 新朔铁路全长 270 公里；预计 年货运量3 亿 吨 12.4 2.5 100",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219390021"
+    },
+    {
+      "topic": "黄骅港（煤炭港区）五期工程",
+      "plan_summary": "设计年通过能力5,300万吨，2024年资本开支计划3.0亿元",
+      "source_page": 45,
+      "source_quote": "3. 黄骅港（煤炭港区）五期工程 设计年通过能 力5,300 万吨 49.6 3.0 70",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219390021"
+    },
+    {
+      "topic": "黄骅港（煤炭港区）油品码头工程",
+      "plan_summary": "设计年通过能力606万吨，2024年资本开支计划2.0亿元",
+      "source_page": 45,
+      "source_quote": "4. 黄骅港（煤炭港区）油品码头 工程 设计年通过能 力606 万吨 4.8 2.0 70",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219390021"
+    },
+    {
+      "topic": "珠海港高栏港区国能散货码头工程",
+      "plan_summary": "设计年通过能力1,750万吨，2024年资本开支计划3.0亿元",
+      "source_page": 45,
+      "source_quote": "5. 珠海港高栏港区国能散货码头 工程 设计年通过能 力1,750 万吨 11.9 3.0 55",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219390021"
+    },
+    {
+      "topic": "包头煤化工煤制烯烃升级示范项目",
+      "plan_summary": "预计生产能力75万吨/年，2024年资本开支计划14.0亿元",
+      "source_page": 45,
+      "source_quote": "1. 包头煤化工煤制烯烃升级示范 项目 75 万吨/年 171.5 14.0 100",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219390021"
+    },
+    {
+      "topic": "安全生产目标",
+      "plan_summary": "以杜绝较大及以上生产安全事故，力争实现“零死亡”为安全生产目标",
+      "source_page": 45,
+      "source_quote": "本集团以杜绝较大及以上生产安全事故，力争实现“零死亡”为安全生产目标。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219390021"
+    },
+    {
+      "topic": "环保目标",
+      "plan_summary": "确保实现各项节能减排目标，杜绝发生重大环境污染事件",
+      "source_page": 46,
+      "source_quote": "主动适应能耗“双控”要求，确保实现各项节能减排目标，杜绝发生重大环境污染事件。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219390021"
+    },
+    {
+      "topic": "商品煤产量",
+      "plan_summary": "2025年商品煤产量目标3.348亿吨",
+      "source_page": 43,
+      "source_quote": "商品煤产量 亿吨 3.348 3.271 2.4",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222870380"
+    },
+    {
+      "topic": "煤炭销售量",
+      "plan_summary": "2025年煤炭销售量目标4.659亿吨",
+      "source_page": 43,
+      "source_quote": "煤炭销售量 亿吨 4.659 4.593 1.4",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222870380"
+    },
+    {
+      "topic": "发电量",
+      "plan_summary": "2025年发电量目标2,271亿千瓦时",
+      "source_page": 43,
+      "source_quote": "发电量 亿千瓦时 2,271 2,232.1 1.7",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222870380"
+    },
+    {
+      "topic": "营业收入",
+      "plan_summary": "2025年营业收入目标3,200亿元",
+      "source_page": 43,
+      "source_quote": "营业收入 亿元 3,200 3,383.75 (5.4)",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222870380"
+    },
+    {
+      "topic": "营业成本",
+      "plan_summary": "2025年营业成本目标2,150亿元",
+      "source_page": 43,
+      "source_quote": "营业成本 亿元 2,150 2,231.92 (3.7)",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222870380"
+    },
+    {
+      "topic": "期间费用",
+      "plan_summary": "2025年销售、管理、研发及财务费用合计目标145亿元",
+      "source_page": 43,
+      "source_quote": "销售、管理、研发及 财务费用合计 亿元 145 136.87 5.9",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222870380"
+    },
+    {
+      "topic": "自产煤单位生产成本",
+      "plan_summary": "2025年自产煤单位生产成本同比增长6%左右",
+      "source_page": 43,
+      "source_quote": "自产煤单位生产成本 变动幅度 / 同比增长6%左右 同比持平 /",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222870380"
+    },
+    {
+      "topic": "资本开支总额",
+      "plan_summary": "2025年资本开支计划总额417.93亿元（不含矿业权支出）",
+      "source_page": 44,
+      "source_quote": "本公司董事会批准的2025 年资本开支计划总额为417.93 亿元（不含矿业权支出）。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222870380"
+    },
+    {
+      "topic": "煤炭业务资本开支",
+      "plan_summary": "2025年煤炭业务资本开支计划96.81亿元",
+      "source_page": 43,
+      "source_quote": "煤炭业务 96.81 125.87",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222870380"
+    },
+    {
+      "topic": "发电业务资本开支",
+      "plan_summary": "2025年发电业务资本开支计划174.11亿元",
+      "source_page": 43,
+      "source_quote": "发电业务 174.11 130.03",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222870380"
+    },
+    {
+      "topic": "运输业务资本开支",
+      "plan_summary": "2025年运输业务资本开支计划81.66亿元",
+      "source_page": 43,
+      "source_quote": "运输业务 81.66 67.18",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222870380"
+    },
+    {
+      "topic": "煤化工业务资本开支",
+      "plan_summary": "2025年煤化工业务资本开支计划54.46亿元",
+      "source_page": 44,
+      "source_quote": "煤化工业务 54.46 6.84",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222870380"
+    },
+    {
+      "topic": "新能源业务资本开支",
+      "plan_summary": "2025年新能源业务资本开支24.39亿元，主要用于江西、陕西等地光伏发电项目建设",
+      "source_page": 44,
+      "source_quote": "新能源业务资本开支24.39 亿元，主要用于江西、陕西等地的光伏发电项目建设等。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222870380"
+    },
+    {
+      "topic": "新街台格庙矿区新街一井",
+      "plan_summary": "新街一井预计生产能力800万吨/年，2025年资本开支计划8.0亿元",
+      "source_page": 45,
+      "source_quote": "1. 新街台格庙矿区新街一井 800 万吨/年 150.5 8.0 60",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222870380"
+    },
+    {
+      "topic": "新街台格庙矿区新街二井",
+      "plan_summary": "新街二井预计生产能力800万吨/年，2025年资本开支计划8.0亿元",
+      "source_page": 45,
+      "source_quote": "2. 新街台格庙矿区新街二井 800 万吨/年 146.8 8.0 60",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222870380"
+    },
+    {
+      "topic": "杭锦能源塔然高勒矿井",
+      "plan_summary": "塔然高勒矿井预计生产能力1,000万吨/年，2025年资本开支计划6.0亿元",
+      "source_page": 45,
+      "source_quote": "3. 杭锦能源塔然高勒矿井 1,000 万吨/年 64.4 6.0 100",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222870380"
+    },
+    {
+      "topic": "广东清远电厂二期扩建工程",
+      "plan_summary": "清远电厂二期装机容量2×1,000兆瓦，2025年资本开支计划28.0亿元",
+      "source_page": 45,
+      "source_quote": "1. 广东清远电厂二期扩建工程 装机容量 2×1,000 兆瓦 71.7 28.0 67",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222870380"
+    },
+    {
+      "topic": "江西九江电厂二期扩建工程",
+      "plan_summary": "九江电厂二期装机容量2×1,000兆瓦，2025年资本开支计划25.0亿元",
+      "source_page": 45,
+      "source_quote": "2. 江西九江电厂二期扩建工程 装机容量 2×1,000 兆瓦 73.7 25.0 100",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222870380"
+    },
+    {
+      "topic": "广西北海电厂二期扩建工程",
+      "plan_summary": "北海电厂二期装机容量2×1,000兆瓦，2025年资本开支计划20.0亿元",
+      "source_page": 45,
+      "source_quote": "3. 广西北海电厂二期扩建工程 装机容量 2×1,000 兆瓦 59.3 20.0 52",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222870380"
+    },
+    {
+      "topic": "河北沧东电厂三期扩建工程",
+      "plan_summary": "沧东电厂三期装机容量2×660兆瓦，2025年资本开支计划18.0亿元",
+      "source_page": 45,
+      "source_quote": "4. 河北沧东电厂三期扩建工程 装机容量 2×660 兆瓦 54.7 18.0 51",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222870380"
+    },
+    {
+      "topic": "河北定州电厂三期扩建工程",
+      "plan_summary": "定州电厂三期装机容量2×660兆瓦，2025年资本开支计划18.0亿元",
+      "source_page": 45,
+      "source_quote": "5. 河北定州电厂三期扩建工程 装机容量 2×660 兆瓦 54.2 18.0 51",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222870380"
+    },
+    {
+      "topic": "东月铁路",
+      "plan_summary": "东月铁路正线全长128.655公里，近远期运货量6,580万吨/年，2025年资本开支计划1.0亿元",
+      "source_page": 45,
+      "source_quote": "1. 东月铁路（东胜东至台格庙 铁路工程项目） 正线全长 128.655 公里；近 远期运货量 6,580 万吨/年 156.6 1.0 65",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222870380"
+    },
+    {
+      "topic": "神朔3亿吨扩能改造工程",
+      "plan_summary": "神朔铁路全长270公里，预计年货运量3亿吨，2025年资本开支计划1.7亿元",
+      "source_page": 45,
+      "source_quote": "2. 神朔3 亿吨扩能改造工程 神朔铁路全长 270 公里；预计 年货运量3 亿吨 12.4 1.7 100",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222870380"
+    },
+    {
+      "topic": "黄骅港（煤炭港区）五期工程",
+      "plan_summary": "黄骅港五期煤炭下水能力5,000万吨，2025年资本开支计划12.0亿元",
+      "source_page": 45,
+      "source_quote": "3. 黄骅港（煤炭港区）五期工 程 煤炭下水能力 5,000 万吨 48.9 12.0 70",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222870380"
+    },
+    {
+      "topic": "天津港务二期工程",
+      "plan_summary": "天津港务二期设计年通过能力煤炭3,500万吨、矿石1,800万吨，2025年资本开支计划5.0亿元",
+      "source_page": 45,
+      "source_quote": "4. 天津港务二期工程 设计年通过能力 煤炭3,500 万吨、矿石1,800 万吨 61.3 5.0 55",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222870380"
+    },
+    {
+      "topic": "珠海港高栏港区国能散货码头工程",
+      "plan_summary": "珠海港高栏港区国能散货码头设计年通过能力1,750万吨，2025年资本开支计划4.0亿元",
+      "source_page": 45,
+      "source_quote": "5. 珠海港高栏港区国能散货码 头工程 设计年通过能力 1,750 万吨 11.9 4.0 55",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222870380"
+    },
+    {
+      "topic": "包头煤化工煤制烯烃升级示范项目",
+      "plan_summary": "煤制烯烃升级示范项目预计生产能力75万吨/年，2025年资本开支计划50.0亿元",
+      "source_page": 45,
+      "source_quote": "1. 包头煤化工煤制烯烃升级示 范项目 75 万吨/年 171.5 50.0 100",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222870380"
+    },
+    {
+      "topic": "安全生产目标",
+      "plan_summary": "以杜绝较大及以上生产安全事故、力争实现“零死亡”为安全生产目标",
+      "source_page": 46,
+      "source_quote": "本集团以杜绝较大及以上生产安全事故，力争实现“零死亡”为安全生产目标。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222870380"
+    },
+    {
+      "topic": "环保目标",
+      "plan_summary": "确保实现各项节能减排目标，杜绝发生重大环境污染事件",
+      "source_page": 46,
+      "source_quote": "确保实现各项节能减排目标，杜绝发生重大环境污染事件。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222870380"
+    },
+    {
+      "topic": "商品煤产量",
+      "plan_summary": "2026年商品煤产量目标3.302亿吨",
+      "source_page": 46,
+      "source_quote": "商品煤产量 亿吨 3.302 3.321 (0.6)",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225064293"
+    },
+    {
+      "topic": "煤炭销售量",
+      "plan_summary": "2026年煤炭销售量目标4.349亿吨",
+      "source_page": 46,
+      "source_quote": "煤炭销售量 亿吨 4.349 4.309 0.9",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225064293"
+    },
+    {
+      "topic": "发电量",
+      "plan_summary": "2026年发电量目标2,237亿千瓦时",
+      "source_page": 46,
+      "source_quote": "发电量 亿千瓦时 2,237 2,202.0 1.6",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225064293"
+    },
+    {
+      "topic": "营业收入",
+      "plan_summary": "2026年营业收入目标2,800亿元",
+      "source_page": 46,
+      "source_quote": "营业收入 亿元 2,800 2,949.16 (5.1)",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225064293"
+    },
+    {
+      "topic": "营业成本",
+      "plan_summary": "2026年营业成本目标1,875亿元",
+      "source_page": 46,
+      "source_quote": "营业成本 亿元 1,875 1,914.65 (2.1)",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225064293"
+    },
+    {
+      "topic": "期间费用",
+      "plan_summary": "2026年销售、管理、研发及财务费用合计目标165亿元",
+      "source_page": 46,
+      "source_quote": "销售、管理、研发及 财务费用合计 亿元 165 152.06 8.5",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225064293"
+    },
+    {
+      "topic": "自产煤单位生产成本",
+      "plan_summary": "2026年自产煤单位生产成本同比增长4%左右",
+      "source_page": 46,
+      "source_quote": "自产煤单位生产成本 变动幅度 / 同比增长4%左右 同比下降4.8% /",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225064293"
+    },
+    {
+      "topic": "资本开支总额",
+      "plan_summary": "2026年资本开支计划总额380.23亿元（不含矿业权支出）",
+      "source_page": 47,
+      "source_quote": "本公司董事会批准的2026 年资本开支计划总额为380.23 亿元（不含矿业权支出）。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225064293"
+    },
+    {
+      "topic": "煤炭业务资本开支",
+      "plan_summary": "2026年煤炭业务资本开支计划118.59亿元",
+      "source_page": 46,
+      "source_quote": "煤炭业务 118.59 141.69",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225064293"
+    },
+    {
+      "topic": "发电业务资本开支",
+      "plan_summary": "2026年发电业务资本开支计划125.48亿元",
+      "source_page": 46,
+      "source_quote": "发电业务 125.48 193.08",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225064293"
+    },
+    {
+      "topic": "运输业务资本开支",
+      "plan_summary": "2026年运输业务资本开支计划86.96亿元",
+      "source_page": 46,
+      "source_quote": "运输业务 86.96 78.33",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225064293"
+    },
+    {
+      "topic": "煤化工业务资本开支",
+      "plan_summary": "2026年煤化工业务资本开支计划41.48亿元",
+      "source_page": 46,
+      "source_quote": "煤化工业务 41.48 25.17",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225064293"
+    },
+    {
+      "topic": "新能源业务资本开支",
+      "plan_summary": "2026年新能源业务资本开支11.45亿元，主要用于光伏发电项目建设等",
+      "source_page": 47,
+      "source_quote": "新能源业务资本开支11.45 亿元，主要用于光伏发电项目建设等。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225064293"
+    },
+    {
+      "topic": "新街一井项目",
+      "plan_summary": "新街台格庙矿区新街一井预计生产能力800万吨/年，2026年资本开支计划13.0亿元",
+      "source_page": 47,
+      "source_quote": "1. 新街台格庙矿区新街一井 800 万吨/年 150.4 13.0 60",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225064293"
+    },
+    {
+      "topic": "新街二井项目",
+      "plan_summary": "新街台格庙矿区新街二井预计生产能力800万吨/年，2026年资本开支计划12.0亿元",
+      "source_page": 47,
+      "source_quote": "2. 新街台格庙矿区新街二井 800 万吨/年 146.7 12.0 60",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225064293"
+    },
+    {
+      "topic": "杭锦能源塔然高勒矿井项目",
+      "plan_summary": "杭锦能源塔然高勒矿井预计生产能力1,000万吨/年，2026年资本开支计划6.0亿元",
+      "source_page": 47,
+      "source_quote": "3. 杭锦能源塔然高勒矿井 1,000 万吨/年 91.7 6.0 100",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225064293"
+    },
+    {
+      "topic": "河北沧东电厂三期扩建工程",
+      "plan_summary": "河北沧东电厂三期扩建工程装机容量2×660兆瓦，2026年资本开支计划23.0亿元",
+      "source_page": 47,
+      "source_quote": "1. 河北沧东电厂三期扩建工程 装机容量 2×660 兆瓦 54.7 23.0 51",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225064293"
+    },
+    {
+      "topic": "河北定州电厂三期扩建工程",
+      "plan_summary": "河北定州电厂三期扩建工程装机容量2×660兆瓦，2026年资本开支计划22.0亿元",
+      "source_page": 47,
+      "source_quote": "2. 河北定州电厂三期扩建工程 装机容量 2×660 兆瓦 54.2 22.0 51",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225064293"
+    },
+    {
+      "topic": "重庆万州电厂二期扩建工程",
+      "plan_summary": "重庆万州电厂二期扩建工程装机容量2×1,000兆瓦，2026年资本开支计划20.0亿元",
+      "source_page": 47,
+      "source_quote": "3. 重庆万州电厂二期扩建工程 装机容量 2×1,000 兆瓦 62.2 20.0 100",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225064293"
+    },
+    {
+      "topic": "福建石狮鸿山热电厂三期扩建工程",
+      "plan_summary": "福建石狮鸿山热电厂三期扩建工程装机容量1×1,000兆瓦，2026年资本开支计划8.0亿元",
+      "source_page": 47,
+      "source_quote": "4. 福建石狮鸿山热电厂三期扩 建工程 装机容量 1×1,000 兆瓦 37.8 8.0 51",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225064293"
+    },
+    {
+      "topic": "广东清远电厂二期扩建工程",
+      "plan_summary": "广东清远电厂二期扩建工程装机容量2×1,000兆瓦，2026年资本开支计划8.0亿元",
+      "source_page": 48,
+      "source_quote": "5. 广东清远电厂二期扩建工程 装机容量 2×1,000 兆瓦 71.7 8.0 67",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225064293"
+    },
+    {
+      "topic": "东月铁路项目",
+      "plan_summary": "东月铁路正线全长128.655公里，近远期运货量6,580万吨/年，2026年资本开支计划6.0亿元",
+      "source_page": 48,
+      "source_quote": "1. 东月铁路（东胜东至台格庙 铁路工程项目） 正线全长 128.655 公里；近 远期运货量 6,580 万吨/年 156.6 6.0 65",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225064293"
+    },
+    {
+      "topic": "黄骅港（煤炭港区）五期工程",
+      "plan_summary": "黄骅港（煤炭港区）五期工程煤炭下水能力5,000万吨，2026年资本开支计划10.0亿元",
+      "source_page": 48,
+      "source_quote": "2. 黄骅港（煤炭港区）五期工 程 煤炭下水能力 5,000 万吨 49.0 10.0 70",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225064293"
+    },
+    {
+      "topic": "珠海港高栏港区国能散货码头工程",
+      "plan_summary": "珠海港高栏港区国能散货码头工程设计年通过能力1,750万吨，2026年资本开支计划3.7亿元",
+      "source_page": 48,
+      "source_quote": "3. 珠海港高栏港区国能散货码 头工程 设计年通过能力 1,750 万吨 11.6 3.7 55",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225064293"
+    },
+    {
+      "topic": "包头煤化工煤制烯烃升级示范项目",
+      "plan_summary": "包头煤化工煤制烯烃升级示范项目预计生产能力75万吨/年，2026年资本开支计划38.0亿元",
+      "source_page": 48,
+      "source_quote": "1. 包头煤化工煤制烯烃升级示 范项目 75 万吨/年 171.5 38.0 100",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225064293"
+    },
+    {
+      "topic": "安全生产目标",
+      "plan_summary": "以杜绝较大及以上生产安全事故，力争实现“零死亡”为安全生产目标",
+      "source_page": 48,
+      "source_quote": "本集团以杜绝较大及以上生产安全事故，力争实现“零死亡”为安全生产目标。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225064293"
+    },
+    {
+      "topic": "2026年重点工作方向",
+      "plan_summary": "2026年全力推进巩固煤电运化一体化运营优势、扩绿降碳、科技创新、资本运作、治理提升五方面重点工作",
+      "source_page": 45,
+      "source_quote": "2026 年，本集团将坚持以习近平新时代中国特色社会主义思想为指导，全面贯彻党的二十大和二十届历次全会精神，深入落实“四个革命、一个合作”能源安全新战略和碳达峰碳中和目标要求，认真践行本集团总体发展战略，锚定建设创新型世界一流能源上市公司的目标，全力推进五方面重点工作：坚持强基固本，继续巩固强化煤电运化一体化运营优势；加快扩绿降碳，推动现有产业板块加速转型升级；坚持创新引领，加快科技创新培育和发展新质生产力；强化资本运作，进一步发挥上市公司投融资平台作用；推动治理提升，对标世界一流不断强化价值创造能力，全过程发挥党建示范引领保障作用。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225064293"
+    }
+  ]
+}
