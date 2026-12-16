@@ -17,7 +17,7 @@ from .build import assemble_site_data, shards, write_shards
 from .classifications import digest
 from .offline import bundle
 from .publish import commit_paths, recover
-from .collect import SHANGHAI_TZ, cache_report, discover_reports
+from .collect import COLLECT_VERSION, SHANGHAI_TZ, cache_report, discover_reports
 from .config import (
     CACHE_DIR,
     CONFIG_PATH,
@@ -99,7 +99,7 @@ def _scan(cfg: ProjectConfig, selected: tuple[CompanyConfig, ...], stage: Path,
             # 巨潮一次查询返回多个年份，按查询截止年度及完整日期范围缓存。
             discovered = _checkpoint(
                 company.code, scope.last_year, "catalog",
-                dict(company=asdict(company), first=scope.first_year, until=str(today)),
+                dict(company=asdict(company), first=scope.first_year, until=str(today), version=COLLECT_VERSION),
                 lambda: discover_reports(company, scope),
             )
             for row in discovered:
@@ -122,7 +122,8 @@ def _scan(cfg: ProjectConfig, selected: tuple[CompanyConfig, ...], stage: Path,
         code, year, rid = row["code"], row["year"], row["announcement_id"]
         try:
             path = pdf_path_for(rid)
-            report = _checkpoint(code, year, "pdf", row, lambda: cache_report(row),
+            report = _checkpoint(code, year, "pdf", dict(report=row, version=COLLECT_VERSION),
+                                 lambda: cache_report(row),
                                  lambda r: path.is_file() and compute_sha256(path) == r["sha256"])
 
             def locate() -> Row:

@@ -21,7 +21,7 @@ from .config import (
 )
 
 # 章节切片格式版本（与本地缓存兼容）
-SECTION_CACHE_VERSION = "4"
+SECTION_CACHE_VERSION = "6"
 
 _CN_NUM = "一二三四五六七八九十百"
 _HEADING_LEVELS = [
@@ -33,21 +33,25 @@ _HEADING_PREFIX_RE = re.compile("|".join(_HEADING_LEVELS))
 
 _OUTLOOK_RE = re.compile(
     r"(?:公司)?(?:对|关于)?(?:公司)?(?:未来发展(?:的)?(?:展望|讨论与分析)|"
-    r"(?:未来)?发展战略(?:和未来一年经营计划)?|未来展望)"
+    r"(?:未来)?发展战略(?:和未来一年经营计划)?|未来展望|前景展望与应对措施)"
 )
 _PLAN_RE = re.compile(
     r"(?:公司)?(?:20\d\d年度?|下年度?|下一年度?|未来一年|明年)?(?:公司)?"
-    r"(?:主要|重点)?(?:生产经营计划|经营计划|经营目标|工作计划|工作安排)"
+    r"(?:主要|重点)?(?:生产经营计划|经营计划|经营目标|工作计划|工作安排)|本公司发展战略及经营计划"
 )
 _PROJECT_TABLE_RE = re.compile(
     r"(?:境内|境外|海外)主要项目.{2,35}开发计划|(?:20\d\d年)?(?:公司)?(?:主要)?计划.{1,16}(?:项目|一览表)"
 )
+_CHAPTER = rf"第[{_CN_NUM}]+[章节]"
 _MAJOR_MDNA_RE = re.compile(
-    rf"第[{_CN_NUM}]+节(?:管理层讨论与分析|经营情况讨论与分析|董事会报告)"
+    rf"(?:{_CHAPTER})?(?:(?:管理层|经营情况)讨论[与及]分析|董事会报告书?|董事长报告书|业务概览)"
 )
 _NEXT_MAJOR_RE = re.compile(
-    rf"第[{_CN_NUM}]+节(?:公司治理|重要事项|环境[与和]社会责任|监事会报告|财务报告)"
+    rf"(?:{_CHAPTER})?(?:公司治理(?:报告)?|重要事项|环境[与和]社会责任|"
+    r"环境、社会与治理(?:[（(]ESG[）)])?|可持续发展报告|企业管治报告|监事会报告|财务报告|审计报告)"
+    r"|公司治理、环境和社会"
 )
+_OUTLOOK_END = {"业务概览", "财务概览", "执行新保险合同准则", "资金需求、融资渠道和融资能力", "可能面对的风险"}
 _TEXT_FLAGS = fitz.TEXTFLAGS_DICT & ~fitz.TEXT_PRESERVE_IMAGES
 
 
@@ -76,31 +80,44 @@ def iter_page_lines(page: fitz.Page) -> Iterator[tuple[int, str, list[float]]]:
 
 def iter_management_lines(doc: fitz.Document) -> Iterator[tuple[int, str, list[float]]]:
     """定位管理层讨论与分析（MD&A）主章节，遍历其间所有正文行。"""
-    bookmarks = [
-        page_num
-        for _, title, page_num in doc.get_toc()
-        if _MAJOR_MDNA_RE.fullmatch(normalize_text(title)) and page_num > 0
-    ]
-    start_idx = min(bookmarks) - 1 if bookmarks else 0
-    active = False
+    toc = [(normalize_text(title), n) for _, title, n in doc.get_toc() if n > 0]
+    contents = {n for title, n in toc if title == "目录"}
+    bookmarks = [(title, n) for title, n in toc if _MAJOR_MDNA_RE.fullmatch(title)]
+    # 部分年报只在奇数页侧栏印主标题，书签直接指向经营分析首个子章节。
+    if not bookmarks and any(title == "未来发展展望" for title, _ in toc):
+        bookmarks = [(title, n) for title, n in toc if title in ("客户经营分析", "主要业务经营分析")]
+    first_title, first_page = min(bookmarks, key=lambda item: item[1], default=("", 1))
+    active = bool(first_title and not first_title.startswith("第"))
+    numbered = False
 
-    for page_idx in range(start_idx, len(doc)):
-        rows = list(iter_page_lines(doc[page_idx]))
-        if any(normalize_text(row[1]) == "目录" for row in rows):
+    for page_idx in range(first_page - 1, len(doc)):
+        page = doc[page_idx]
+        rows = list(iter_page_lines(page))
+        keys = [normalize_text(row[1]) for row in rows]
+        if page_idx + 1 in contents or "目录" in keys:
             continue
+        # 无编号标题可能排在页顶，却在 PDF 文字流中最后出现。
+        for key, row in zip(keys, rows):
+            if row[2][1] >= page.rect.height * 0.12:
+                continue
+            if active and (not numbered or key.startswith("第")) and _NEXT_MAJOR_RE.fullmatch(key):
+                return
+            if not numbered and _MAJOR_MDNA_RE.fullmatch(key) and not key.startswith("第"):
+                active = True
         previous_key = ""
-        for row in rows:
-            current_key = normalize_text(row[1])
+        for current_key, row in zip(keys, rows):
             combined_key = (
                 previous_key + current_key
-                if re.fullmatch(rf"第[{_CN_NUM}]+节", previous_key)
+                if re.fullmatch(_CHAPTER, previous_key)
                 else current_key
             )
             previous_key = current_key
             if _MAJOR_MDNA_RE.fullmatch(combined_key):
                 active = True
+                numbered |= combined_key.startswith("第")
             if active and _NEXT_MAJOR_RE.fullmatch(combined_key):
-                return
+                if combined_key.startswith("第") or (not numbered and combined_key != "公司治理"):
+                    return
             if active:
                 yield row
 
@@ -108,7 +125,7 @@ def iter_management_lines(doc: fitz.Document) -> Iterator[tuple[int, str, list[f
 def classify_heading(line: str) -> str | None:
     """判断正文行是否属于「未来展望」「经营计划」或「项目计划表」标题。"""
     body = _HEADING_PREFIX_RE.sub("", normalize_text(line)).rstrip("：:")
-    body = re.sub(r"^(?:[（(]\d+[）)]|\d+[、.．])", "", body)
+    body = re.sub(r"^(?:[（(]\d+[）)]|\d+(?:\.\d+)+(?=前景展望)|\d+[、.．])", "", body)
     if _OUTLOOK_RE.fullmatch(body):
         return "outlook"
     if _PLAN_RE.fullmatch(body):
@@ -131,6 +148,10 @@ def resolve_section_ranges(lines: list[tuple[int, str, list[float]]]) -> dict[in
     keys = [normalize_text(row[1]) for row in lines]
     anchors = [(idx, classify_heading(row[1])) for idx, row in enumerate(lines)]
     anchors = [(idx, kind) for idx, kind in anchors if kind is not None]
+    # 有分级标题时沿用父章节的覆盖关系，无编号版式则按栏目标题、跨页页眉裁界。
+    plain = not any(heading_depth(keys[idx]) in (1, 2) for idx, _ in anchors)
+    management_pages = {row[0] for row, key in zip(lines, keys) if _MAJOR_MDNA_RE.fullmatch(key)}
+    next_pages = {row[0] for row, key in zip(lines, keys) if key in _OUTLOOK_END and row[2][1] < 100}
 
     tracks: dict[int, tuple[int, str]] = {}
     for anchor_idx, kind in anchors:
@@ -147,6 +168,18 @@ def resolve_section_ranges(lines: list[tuple[int, str, list[float]]]) -> dict[in
         end_idx = len(lines)
         for cursor in range(anchor_idx + 1, len(lines)):
             key = keys[cursor]
+            if plain and level == 9:
+                page = lines[cursor][0]
+                new_page = page != lines[cursor - 1][0]
+                # 带小数编号的展望跨页时，章标题会重复；其后的插页没有该页眉。
+                insert = re.match(r"\d+\.\d+前景展望", keys[anchor_idx]) and page not in management_pages
+                if key in _OUTLOOK_END or (new_page and (page in next_pages or insert)):
+                    end_idx = cursor
+                    break
+                if _MAJOR_MDNA_RE.fullmatch(key):
+                    continue  # 跨页重复的章标题
+                if heading_depth(key) == 9:
+                    continue  # 无编号正文不能在第一行短句处截断
             if re.fullmatch(r"[（(][一二三四五六]+[）)]20\d\d年到期的直接融资情况", key):
                 end_idx = cursor
                 break
@@ -281,10 +314,21 @@ def build_plan_context(report_row: dict[str, Any], budget: int = 16000) -> str:
     return _pack_pages(pages, budget)
 
 
-_INCOME = re.compile(r"合\s*并\s*利\s*润\s*表")
-_FIN_END = re.compile(r"(?:母\s*公\s*司|本\s*公\s*司|公\s*司|个\s*别)\s*利\s*润\s*表|"
-                      r"(?:合\s*并|母\s*公\s*司)?\s*现\s*金\s*流\s*量\s*表|财务报表附注\s*[\n（(]")
+_CONSOLIDATED = r"合\s*并\s*(?:及\s*公\s*司\s*)?"
+_INCOME = re.compile(_CONSOLIDATED + r"利\s*润\s*表(?=[ \t]*(?:\n|$|[（(]|20\d\d|单位))")
+_FIN_END = re.compile(
+    r"(?:母\s*公\s*司|本\s*公\s*司|公\s*司|个\s*别)\s*利\s*润\s*表|"
+    rf"(?:{_CONSOLIDATED}|母\s*公\s*司\s*)?(?:现\s*金\s*流\s*量\s*表|"
+    r"(?:股\s*东|所\s*有\s*者)\s*权\s*益\s*变\s*动\s*表)|财务报表附注\s*[\n（(]"
+)
+# 下一张报表的抬头可能另占数行，不能把仅含抬头的物理页计入利润表。
+_FIN_HEADER = re.compile(
+    rf"(?:{_CHAPTER}财务报告|财务报表|第\d+页|[一二三四五六七八九十零〇]+年年报|"
+    r"[\u4e00-\u9fff（）()A-Za-z]+有限公司|[\u4e00-\u9fff]*20\d\d年年?度报告(?:全文|（A股）)?|"
+    r"20\d\d年(?:12月31日(?:止年度)?|度)|[\d、./\-])+"
+)
 _INCOME_ROW = re.compile(r"营业总收入|营业收入|利息净收入|保险服务收入|已赚保费|手续费及佣金净收入")
+_BUSINESS_HEADER = re.compile(r"(?:.*年度报告(?:全文)?)?[\d、.]*")
 _BUSINESS = re.compile(r"主\s*营\s*业\s*务\s*(?:分行业|分产品|分地区|分销售模式|情况表|收入和成本)|"
                        r"营业收入构成|占公司营业收入或营业利润")
 _BUSINESS_END = re.compile(r"产销量情况|成本分析表|主要客户|主要供应商|研发投入|费用情况|"
@@ -295,7 +339,10 @@ _UNIT = re.compile(r"单位\s*[:：]\s*(?:人民币)?\s*(?:亿|万|千)?元")
 
 def table_pages(doc: fitz.Document, numbers: range, *, income: bool) -> dict[int, str]:
     """按原文裁界，保留每页单位、列头、负号与括号，不做金额或行名替换。"""
-    start, end = (_INCOME, _FIN_END) if income else (_BUSINESS, _BUSINESS_END)
+    if income:
+        start, end, header = _INCOME, _FIN_END, _FIN_HEADER
+    else:
+        start, end, header = _BUSINESS, _BUSINESS_END, _BUSINESS_HEADER
     pages: dict[int, str] = {}
     for n in numbers:
         text = doc[n - 1].get_text()
@@ -303,11 +350,16 @@ def table_pages(doc: fitz.Document, numbers: range, *, income: bool) -> dict[int
             match = start.search(text)
             if not match or "目录" in normalize_text(text):
                 continue
+            if income and re.search(r"(?m)^\s*财务报表附注\s*[（(]", text[:match.start()]):
+                continue
             unit = _UNIT.search(text, max(0, match.start() - 35), match.start())
             text = text[unit.start() if unit else match.start():]
-        cut = end.search(text)
+        # 「合并及公司利润表（续）」包含「公司利润表」，不能据此截断。
+        title = _INCOME.search(text) if income else None
+        cut = end.search(text, title.end() if title else 0)
         part = text[:cut.start()] if cut else text
-        if part.strip() and not (cut and re.fullmatch(r"(?:.*年度报告(?:全文)?)?[\d、.]*", normalize_text(part))):
+        header_only = cut and header.fullmatch(normalize_text(part))
+        if part.strip() and not header_only:
             pages[n] = part
         if cut or len(pages) >= 8:
             if income and not _INCOME_ROW.search(normalize_text("".join(pages.values()))):

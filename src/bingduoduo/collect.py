@@ -36,6 +36,7 @@ from .config import (
 HEADERS = {"User-Agent": "Mozilla/5.0", "Referer": "https://www.cninfo.com.cn/"}
 CNINFO_QUERY_URL = "https://www.cninfo.com.cn/new/hisAnnouncement/query"
 SHANGHAI_TZ = timezone(timedelta(hours=8))
+COLLECT_VERSION = "2"  # 目录检索和 PDF 身份校验共同使用的断点版本
 
 T = TypeVar("T")
 
@@ -72,13 +73,20 @@ def _retry_after(value: str, now: Callable[[], float]) -> float:
         return 0.0
 
 
+class _EmptyPage(ValueError):
+    """上一页明确还有更多公告，但本页临时返回空列表。"""
+
+
 def _retry(fn: Callable[[], T], attempts: int = 3, *, sleep: Callable[[float], None] = time.sleep,
            jitter: Callable[[], float] = random.random, now: Callable[[], float] = time.time) -> T:
-    """只重试瞬态传输故障。证书、协议、业务校验和本地文件错误立即上报。"""
+    """只重试瞬态传输故障和分页空列表。"""
     for attempt in range(attempts):
         delay = 0.0
         try:
             return fn()
+        except _EmptyPage:
+            if attempt + 1 == attempts:
+                raise
         except requests.RequestException as exc:
             if attempt + 1 == attempts:
                 raise
@@ -97,22 +105,18 @@ def _retry(fn: Callable[[], T], attempts: int = 3, *, sleep: Callable[[float], N
     raise ValueError("尝试次数必须为正")
 
 
-def discover_reports(company: CompanyConfig, cfg: ProjectConfig, *, max_pages: int = 100) -> list[dict[str, Any]]:
-    """查询单家公司在配置年份区间内的全部公开年报公告记录。"""
-    title_pattern = re.compile(
-        rf"(?:{company.code}_)?(?:(?:[^：:]*股份有限公司|[\u4e00-\u9fffA-Za-z*]{{2,8}}|{re.escape(company.name)})[：:_]?)?"
-        r"\s*(20\d{2})\s*年_?年?度报告(?:全文)?(?:[（(](?:更新前|更新后|修订版|更正版|修订稿|更新版|更正后)[)）])?"
-    )
+def _announcements(company: CompanyConfig, cfg: ProjectConfig, keyword: str,
+                   max_pages: int) -> list[dict[str, Any]]:
     form = {
         "stock": f"{company.code},{company.org_id}",
         "column": "szse" if company.exchange == "bse" else company.exchange,
         "tabName": "fulltext",
         "pageSize": 30,
-        "searchkey": "年度报告",
+        "searchkey": keyword,
         "seDate": f"{cfg.first_year + 1}-01-01~{cfg.disclosures_until}",
     }
 
-    rows: dict[str, dict[str, Any]] = {}
+    announcements = []
     page = 1
     seen: set[str] = set()
     while page <= max_pages:
@@ -125,11 +129,14 @@ def discover_reports(company: CompanyConfig, cfg: ProjectConfig, *, max_pages: i
                 timeout=(15, 50),
             )
             resp.raise_for_status()
-            return resp.json()
+            result = resp.json()
+            if not isinstance(result, dict) or not isinstance(result.get("hasMore"), bool):
+                raise ValueError("巨潮分页响应格式异常")
+            if page > 1 and "announcements" in result and result["announcements"] in ([], None):
+                raise _EmptyPage(f"巨潮第 {page} 页返回空数据")
+            return result
 
         result = _retry(fetch)
-        if not isinstance(result, dict) or not isinstance(result.get("hasMore"), bool):
-            raise ValueError("巨潮分页响应格式异常")
         items = result.get("announcements")
         if not items:
             if page == 1 and items == [] and result.get("totalAnnouncement") == 0 and not result["hasMore"]:
@@ -141,12 +148,42 @@ def discover_reports(company: CompanyConfig, cfg: ProjectConfig, *, max_pages: i
         if ids <= seen:
             raise ValueError(f"巨潮第 {page} 页重复或停滞")
         seen.update(ids)
-        for item in items:
+        announcements.extend(items)
+        if not result["hasMore"]:
+            return announcements
+        page += 1
+    raise ValueError("巨潮查询超过分页上限")
+
+
+def discover_reports(company: CompanyConfig, cfg: ProjectConfig, *, max_pages: int = 100) -> list[dict[str, Any]]:
+    """查询年报公告。巨潮对「年报」和「年度报告」的检索结果并不等价。"""
+    title_pattern = re.compile(
+        rf"(?:{company.code}_)?(?:(?:[^：:]*股份有限公司|[\u4e00-\u9fffA-Za-z*]{{2,8}}|{re.escape(company.name)})[：:_]?)?"
+        r"\s*(20\d{2})\s*年_?年?度报告(?:全文)?(?:[（(](?:更新前|更新后|修订版|更正版|修订稿|更新版|更正后)[)）])?"
+    )
+    short = rf"(?:{company.code}_)?{re.escape(company.name)}[：:_]?\s*年报"
+    rows: dict[str, dict[str, Any]] = {}
+    supplement = False
+    for keyword in ("年度报告", "年报"):
+        if keyword == "年报" and not supplement:
+            break
+        for item in _announcements(company, cfg, keyword, max_pages):
             title = html.unescape(re.sub(r"<[^>]*>", "", item["announcementTitle"])).strip()
             match = title_pattern.fullmatch(title)
-            if not match or item["secCode"] != company.code or item["orgId"] != company.org_id:
+            if match and re.search(r"摘要|英文|半年报|季报|更正|取消|审计报告", title[:match.start(1)]):
                 continue
-            year = int(match.group(1))
+            if not match and not re.fullmatch(short + "(?:摘要)?", title):
+                continue
+            if item["secCode"] != company.code or item["orgId"] != company.org_id:
+                continue
+            disclosure_dt = datetime.fromtimestamp(item["announcementTime"] / 1000, SHANGHAI_TZ)
+            if match:
+                year = int(match.group(1))
+            else:
+                supplement = True
+                if title.endswith("摘要") or disclosure_dt.month > 6:
+                    continue
+                year = disclosure_dt.year - 1
             if company.pre_listing(year) or not (cfg.first_year <= year <= cfg.last_year):
                 continue
             adjunct_url = item["adjunctUrl"]
@@ -156,7 +193,6 @@ def discover_reports(company: CompanyConfig, cfg: ProjectConfig, *, max_pages: i
             announcement_id = str(item["announcementId"])
             if not announcement_id.isascii() or not announcement_id.isdigit():
                 raise ValueError("巨潮公告 ID 格式异常")
-            disclosure_dt = datetime.fromtimestamp(item["announcementTime"] / 1000, SHANGHAI_TZ)
             record = {
                 "code": company.code,
                 "company": company.name,
@@ -169,13 +205,30 @@ def discover_reports(company: CompanyConfig, cfg: ProjectConfig, *, max_pages: i
 
             if rows.setdefault(announcement_id, record) != record:
                 raise ValueError(f"公告 {announcement_id} 元数据冲突")
-        if not result["hasMore"]:
-            break
-        page += 1
-    else:
-        raise ValueError("巨潮查询超过分页上限")
-
     return list(rows.values())
+
+
+def _check_identity(doc: fitz.Document, row: dict[str, Any]) -> int:
+    """年度须来自前部，后移到公司简介核对时须同页出现代码和简称。"""
+    front = [re.sub(r"\s+", "", doc[i].get_text()) for i in range(min(6, len(doc)))]
+    text = "".join(front)
+    year = str(row["year"])
+    annual = re.search(r"(20\d{2})年(?:年?度报告|报)", text)
+    inferred = row.get("title", "").endswith("年报")
+    valid_year = annual.group(1) == year if annual else not inferred and year in text
+    if inferred and annual and re.match(r"[（(]?(?:摘要|英文)", text[annual.end():]):
+        valid_year = False
+    code, name = row["code"], row["company"]
+    identity = not inferred and (code in text or name in text)
+    if not identity:
+        for i in range(min(20, len(doc))):
+            page = front[i] if i < len(front) else re.sub(r"\s+", "", doc[i].get_text())
+            if code in page and name in page:
+                identity = True
+                break
+    if len(doc) < 10 or not valid_year or not identity:
+        raise ValueError("年报封面公司身份或报告年份异常，请人工核对")
+    return len(doc)
 
 
 def cache_report(row: dict[str, Any]) -> dict[str, Any]:
@@ -203,7 +256,9 @@ def _cache_report(row: dict[str, Any]) -> dict[str, Any]:
                 and compute_sha256(path) == saved["sha256"]
                 and expected_sha == saved["sha256"]
             ):
-                return {**row, "pages": saved["pages"], "sha256": saved["sha256"]}
+                with fitz.open(path) as doc:
+                    pages = _check_identity(doc, row)
+                return {**row, "pages": pages, "sha256": saved["sha256"]}
 
         path.parent.mkdir(parents=True, exist_ok=True)
 
@@ -223,18 +278,7 @@ def _cache_report(row: dict[str, Any]) -> dict[str, Any]:
                         raise ValueError("下载附件不是有效 PDF 文件")
 
                 with fitz.open(tmp_name) as doc:
-                    pages = len(doc)
-                    front_text = re.sub(
-                        r"\s+",
-                        "",
-                        "".join(doc[i].get_text() for i in range(min(6, pages))),
-                    )
-                    if (
-                        pages < 10
-                        or str(row["year"]) not in front_text
-                        or not any(token in front_text for token in (row["code"], row["company"]))
-                    ):
-                        raise ValueError("年报封面公司身份或报告年份异常，请人工核对")
+                    pages = _check_identity(doc, row)
 
                 if expected_sha and compute_sha256(Path(tmp_name)) != expected_sha:
                     raise ValueError("附件内容与锁定 SHA-256 不一致，请核查公告版本")
@@ -277,7 +321,7 @@ def run_collect(locked: bool = False, refresh: bool = False) -> int:
         for company in cfg.companies:
             catalog_path = (
                 CATALOG_CACHE_DIR
-                / f"{company.code}-{cfg.first_year}-{cfg.last_year}-{cfg.disclosures_until}.json"
+                / f"{company.code}-{cfg.first_year}-{cfg.last_year}-{cfg.disclosures_until}-v{COLLECT_VERSION}.json"
             )
             try:
                 if catalog_path.exists() and not refresh:

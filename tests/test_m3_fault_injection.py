@@ -452,15 +452,26 @@ class CollectFaultInjectionTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, "空数据"):
                     collect.discover_reports(self.company, self.cfg)
 
-            # 分页中途返回空页同样报错。
+            # 非首页空列表按原页码限速重试，耗尽后仍须报错。
             post.reset_mock()
-            post.return_value.json.side_effect = [
-                {"hasMore": True, "announcements": [self.announcement()], "totalAnnouncement": 2},
-                {"hasMore": False, "announcements": [], "totalAnnouncement": 2},
-            ]
-            with self.assertRaisesRegex(ValueError, "第 2 页返回空数据"):
-                collect.discover_reports(self.company, self.cfg)
-            self.assertEqual(post.call_count, 2)
+            first = {"hasMore": True, "announcements": [self.announcement()], "totalAnnouncement": 2}
+            empty = {"hasMore": False, "announcements": [], "totalAnnouncement": 2}
+            post.return_value.json.side_effect = [first, empty, empty, empty]
+            sleep = Mock()
+            retry = collect._retry
+            with patch.object(collect, "_retry", lambda fn: retry(fn, sleep=sleep, jitter=lambda: 0.5)):
+                with self.assertRaisesRegex(ValueError, "第 2 页返回空数据"):
+                    collect.discover_reports(self.company, self.cfg)
+                self.assertEqual([c.kwargs["data"]["pageNum"] for c in post.call_args_list], [1, 2, 2, 2])
+                self.assertEqual([c.args for c in sleep.call_args_list], [(1.5,), (3.0,)])
+                limiter.reset_mock()
+                post.return_value.json.side_effect = [
+                    first, empty, {**empty, "announcements": None},
+                    {**empty, "announcements": [self.announcement("2", 2023)]},
+                ]
+                rows = collect.discover_reports(self.company, self.cfg)
+                self.assertEqual([r["year"] for r in rows], [2024, 2023])
+                self.assertEqual(limiter.wait.call_count, 4)
 
             # 格式异常。
             for payload in ({}, {"hasMore": True, "announcements": "bad"}):
@@ -545,6 +556,41 @@ class CollectFaultInjectionTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, message):
                     collect.discover_reports(self.company, self.cfg)
 
+    def test_short_annual_title_and_supplement(self) -> None:
+        invalid = ["年报摘要", "年报英文版", "半年报", "季报", "年报更正", "取消年报", "审计报告"]
+        first = [self.announcement(str(i), title="测试公司" + t) for i, t in enumerate(invalid)]
+        annual = self.announcement("88", title="测试公司年报")
+        late = self.announcement("89", title="测试公司年报", announcementTime=1751328000000)
+        with patch.object(collect, "QUERY_LIMIT"), patch.object(collect.requests, "post") as post:
+            post.return_value.json.side_effect = [
+                dict(hasMore=False, announcements=first),
+                dict(hasMore=False, announcements=[annual, late, self.announcement("90", title="其他公司年报")]),
+            ]
+            rows = collect.discover_reports(self.company, self.cfg)
+            self.assertEqual([(r["year"], r["announcement_id"]) for r in rows], [(2024, "88")])
+            self.assertEqual([c.kwargs["data"]["searchkey"] for c in post.call_args_list], ["年度报告", "年报"])
+
+    def test_identity_checks_year_and_profile_on_same_page(self) -> None:
+        row = dict(year=2024, company="测试公司", code="000001", title="测试公司年报")
+        for year, profile, valid in [
+            ("2024 年年度报告", "股票简称 测试公司 股票代码 000001", True),
+            ("2023 年年度报告", "测试公司 000001", False),
+            ("2024", "测试公司 000001", False),
+            ("2024 年年度报告", "其他公司 000001", False),
+            ("2024 年年度报告", "测试公司 000002", False),
+        ]:
+            with self.subTest(year=year, profile=profile):
+                path = write_pdf(self.root / "身份.pdf", [
+                    ["法定全称股份有限公司", year], "2024 年财务比较数据", *(["释义"] * 8), profile,
+                ])
+                with fitz.open(path) as doc:
+                    if valid:
+                        self.assertEqual(collect._check_identity(doc, row), 11)
+                        self.assertEqual(collect._check_identity(doc, dict(row, title="2024年年度报告")), 11)
+                    else:
+                        with self.assertRaisesRegex(ValueError, "报告年份异常"):
+                            collect._check_identity(doc, row)
+
     def test_cache_report_rejects_bad_content_and_hash_conflicts(self) -> None:
         pdf_dir = self.root / "pdf"
         pdf_dir.mkdir()
@@ -602,6 +648,9 @@ class CollectFaultInjectionTests(unittest.TestCase):
             self.assertEqual(cached["sha256"], valid_sha)
             self.assertEqual(get.call_count, 1)
             self.assertEqual(pdf_limiter.wait.call_count, waits_before + 1)
+            mismatch = collect.cache_report({**row, "year": 2024, "title": "测试公司年报"})
+            self.assertIn("报告年份异常", mismatch["error"])
+            self.assertEqual(get.call_count, 1)
 
             # 锁定 SHA-256 与旁车哈希冲突时拒绝覆盖。
             before = (pdf_dir / "500001.pdf").read_bytes()
@@ -1610,6 +1659,45 @@ class SectionSliceTests(unittest.TestCase):
         doc = fitz.open(path)
         self.addCleanup(doc.close)
         return doc
+
+    def test_management_variants_and_outlook_boundaries(self) -> None:
+        for start, outlook, stop in [
+            ("第三章 管理层讨论与分析", "3.12 前景展望与应对措施", "第四章 环境、社会与治理(ESG)"),
+            ("经营情况讨论及分析", "未来发展展望", "公司治理报告"),
+            ("管理层讨论与分析", "经营计划", "公司治理、环境和社会"),
+            ("董事长报告书", "未来展望", "业务概览"),
+            ("董事会报告书", "本公司发展战略及经营计划", "财务报告"),
+        ]:
+            with self.subTest(start=start):
+                doc = self.open_pdf(start + ".pdf", [
+                    ["目录", start, outlook, stop], [start, "经营回顾", outlook, "计划首行"],
+                    [start, "跨页续行"], [stop, "后续内容"], ["可持续发展报告", "后续章节"],
+                ])
+                lines = list(sections.iter_management_lines(doc))
+                tracks = sections.resolve_section_ranges(lines)
+                body = [lines[i][1] for i in tracks]
+                self.assertEqual(lines[0][0], 2)
+                self.assertIn("计划首行", body)
+                self.assertIn("跨页续行", body)
+                self.assertNotIn("后续内容", body)
+                self.assertNotIn("后续章节", [row[1] for row in lines])
+
+    def test_income_cut_before_equity_and_repeated_heading(self) -> None:
+        for end in ["合并股东权益变动表", "母公司所有者权益变动表", "3、合并所 有 者 权 益 变 动 表"]:
+            with self.subTest(end=end):
+                doc = self.open_pdf(end + ".pdf", [
+                    ["合并利润表项目注释之营业收入", "审计事项"],
+                    ["合并及公司利润表", "营业收入 100"],
+                    ["合并及公司利润表（续）", "净利润 8", "每股收益 0.2"],
+                    ["财务报表", "二零二五年年报", "测试股份有限公司 177", end, "股本 20"],
+                ])
+                pages = sections.table_pages(doc, range(1, 5), income=True)
+                self.assertEqual(list(pages), [2, 3])
+                self.assertIn("每股收益", pages[3])
+        doc = self.open_pdf("同页.pdf", [["合并利润表", "营业收入 10", "净利润 1", "股东权益变动表", "股本"]])
+        page = sections.table_pages(doc, range(1, 2), income=True)[1]
+        self.assertIn("净利润", page)
+        self.assertNotIn("权益变动表", page)
 
     def test_table_pages_bank_insurance_units_and_negatives(self) -> None:
         # 银行：利息净收入，目录页跳过，母公司利润表出现即裁界。
