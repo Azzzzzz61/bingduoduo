@@ -238,6 +238,7 @@ def run_verify(skip_pdf_check: bool = False, *, config: Path = CONFIG_PATH,
     if not plan_files and not coverage:
         errors.append("data/curated/plans/ 中没有任何计划文件")
 
+    plan_sources: dict[tuple[str, str], list[dict[str, Any]]] = {}
     total_plans = 0
     for plan_path in plan_files:
         with company_documents() as get_doc:
@@ -253,6 +254,7 @@ def run_verify(skip_pdf_check: bool = False, *, config: Path = CONFIG_PATH,
             for entry in data["plans"]:
                 total_plans += 1
                 rid = entry["report_id"]
+                plan_sources.setdefault((code, rid), []).append(entry)
                 report = reports_by_id.get(rid)
                 if not report:
                     errors.append(f"计划引用未知 report_id：{code} {entry['topic']} ({rid})")
@@ -344,6 +346,16 @@ def run_verify(skip_pdf_check: bool = False, *, config: Path = CONFIG_PATH,
                     except ValueError as exc:
                         errors.append(str(exc))
 
+                if any("result_summary" in x for x in comp["items"]):
+                    sources = plan_sources.get((code, comp["plan_report_id"]), [])
+                    if len(sources) != len(comp["items"]):
+                        errors.append(f"{code} {exec_year} 延期账本须保留全部计划")
+                    for i, (source, item) in enumerate(zip(sources, comp["items"]), 1):
+                        if (item["id"] != f"{code}-{exec_year}-{i:02d}"
+                                or item["plan_page"] != source["source_page"]
+                                or item["plan_quote"] != source["source_quote"]
+                                or ("result_summary" in item and source.get("target_type") != "方向表述")):
+                            errors.append(f"{code} {exec_year} 第{i}条与原计划或分型不符")
                 for item in comp["items"]:
                     total_ledger_items += 1
                     due = item.get("due_year")

@@ -4,14 +4,18 @@ from __future__ import annotations
 
 import fcntl
 import os
+import re
 import shutil
 import subprocess
 import sys
+from concurrent.futures import Future, ThreadPoolExecutor
 from dataclasses import asdict, replace
 from datetime import datetime
 from pathlib import Path
 from tempfile import mkdtemp
 from typing import Any, Callable
+
+import fitz
 
 from .build import assemble_site_data, shards, write_shards
 from .classifications import digest
@@ -19,7 +23,7 @@ from .offline import bundle
 from .publish import commit_paths, recover
 from .collect import (
     COLLECT_VERSION, IDENTITY_REVIEWS, SHANGHAI_TZ, IdentityError,
-    cache_report, discover_reports, select_reports,
+    cache_report, discover_reports, fetch_pdf, select_reports,
 )
 from .config import (
     CACHE_DIR,
@@ -49,7 +53,8 @@ from .extract import (
     extract_plans_for_company,
 )
 from .schemas import validate_companies_config
-from .sections import SECTION_CACHE_VERSION, run_sections
+from .sections import SECTION_CACHE_VERSION, build_plan_context, run_sections, table_pages
+from .transport import Scheduler
 from .verify import run_verify
 
 
@@ -122,21 +127,34 @@ def _scan(cfg: ProjectConfig, selected: tuple[CompanyConfig, ...], stage: Path,
     index = {r["announcement_id"]: r for r in load_sections_index()} if SECTIONS_INDEX_PATH.exists() else {}
     selected_codes = {company.code for company in selected}
     rows, sections, candidates = [], [], []
-    for row in sorted(locked.values(), key=lambda r: (
+    ordered = sorted(locked.values(), key=lambda r: (
         "更新前" not in r.get("title", ""), r["disclosure_date"], r["announcement_id"]
-    ), reverse=True):
-        code, year, rid = row["code"], row["year"], row["announcement_id"]
-        try:
-            path = pdf_path_for(rid)
-            inputs = dict(report=row, version=COLLECT_VERSION, reviews=digest(IDENTITY_REVIEWS))
-            candidates.append(_checkpoint(
-                code, year, "pdf", inputs, lambda: cache_report(row),
-                lambda r: path.is_file() and compute_sha256(path) == r["sha256"],
-            ))
-        except IdentityError as exc:
-            candidates.append(dict(row, error=str(exc), identity_rejected=True))
-        except Exception as exc:
-            failures[code, year] = f"公告 {rid} 缓存失败：{exc}"
+    ), reverse=True)
+    # 最多两个尚未消费的下载，主线程按稳定顺序核验、写缓存和断点。
+    pending: dict[str, Future[bytes]] = {}
+    downloads = iter(r for r in ordered if r.get("url") and re.fullmatch(r"[0-9]+", r["announcement_id"])
+                     and not pdf_path_for(r["announcement_id"]).exists())
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        for row in ordered:
+            while len(pending) < 2:
+                target = next(downloads, None)
+                if target is None:
+                    break
+                pending[target["announcement_id"]] = pool.submit(fetch_pdf, target["url"])
+            code, year, rid = row["code"], row["year"], row["announcement_id"]
+            future = pending.pop(rid, None)
+            try:
+                path = pdf_path_for(rid)
+                inputs = dict(report=row, version=COLLECT_VERSION, reviews=digest(IDENTITY_REVIEWS))
+                candidates.append(_checkpoint(
+                    code, year, "pdf", inputs,
+                    lambda: cache_report(row, future) if future else cache_report(row),
+                    lambda r: path.is_file() and compute_sha256(path) == r["sha256"],
+                ))
+            except IdentityError as exc:
+                candidates.append(dict(row, error=str(exc), identity_rejected=True))
+            except Exception as exc:
+                failures[code, year] = f"公告 {rid} 缓存失败：{exc}"
 
     locked_ids = {r["announcement_id"] for r in manifest["reports"]}
     for report in select_reports(candidates, locked_ids):
@@ -240,7 +258,6 @@ def _process(engine: Engine, company: CompanyConfig, rows: list[Row]) -> None:
         any(word in r["title"] for word in ("更新后", "修订", "更正", "更新版")), r["announcement_id"],
     )):
         latest[r["year"]] = r
-    before = engine.isolated
     readable = []
     for year, report in latest.items():
         if report.get("text_issue"):
@@ -249,20 +266,59 @@ def _process(engine: Engine, company: CompanyConfig, rows: list[Row]) -> None:
         else:
             readable.append(report)
     plans = extract_plans_for_company(engine, company, readable)
-    if engine.isolated != before:
-        return
-    # 人工选择的老版本计划继续绑定对应的老版 PDF。
-    by_id = {r["announcement_id"]: r for r in reports}
-    for plan in plans:
-        latest[plan["report_year"]] = by_id[plan["report_id"]]
-    for year, report in latest.items():
-        if year - 1 in latest:
+
+    def ledgers() -> None:
+        # 人工选择的老版本计划继续绑定对应的老版 PDF。
+        by_id = {r["announcement_id"]: r for r in reports}
+        for plan in plans:
+            latest[plan["report_year"]] = by_id[plan["report_id"]]
+        for year, report in latest.items():
+            if year - 1 not in latest:
+                continue
             previous = latest[year - 1]
             blocked = next((r for r in (previous, report) if r.get("text_issue")), None)
             if blocked:
                 engine.reasons[company.code, year, "ledger"] = f"{blocked['year']} {blocked['text_issue']}"
                 continue
+            # 实绩和新计划对照直接取当年原件，只依赖上年的结构化计划。
+            if f"plan-{company.code}-{year-1}" in engine.reviews:
+                engine.reasons[company.code, year, "ledger"] = "上年计划隔离，暂停依赖对账"
+                continue
             extract_ledger_for_company_year(engine, previous, report, plans)
+
+    if getattr(engine, "scheduler", None):
+        engine.after_plans.append(ledgers)
+    else:
+        ledgers()
+
+
+def _health(rows: list[Row], selected: tuple[CompanyConfig, ...], engine: Engine,
+            failures: dict[tuple[str, int], str]) -> None:
+    scope = {c.code for c in selected}
+    missing = [f"{r['code']}-{r['year']}" for r in load_json(CACHE_DIR / "coverage.json")
+               if r["code"] in scope and r["status"] == "未披露"]
+    short, scans = [], []
+    for row in rows:
+        if row["code"] not in scope:
+            continue
+        key = f"{row['code']}-{row['year']}/{row['announcement_id']}"
+        if row.get("text_issue"):
+            scans.append(key)
+            continue
+        try:
+            context = re.sub(r"=== PDF物理第 [0-9]+ 页 ===|\s+", "", build_plan_context(row))
+            if len(context) < 60:
+                short.append(key)
+            with fitz.open(pdf_path_for(row["announcement_id"])) as doc:
+                if not table_pages(doc, range(1, len(doc)+1), income=True):
+                    scans.append(key)
+        except (RuntimeError, ValueError, OSError, KeyError):
+            scans.append(key)
+    print(f"免费门禁体检　采集失败 {len(failures)}，纯方向零调用 {engine.directional_years} 年，"
+          f"需调用硬目标 {engine.hard_batches} 批，计划待分型按全量估费 {engine.unknown_batches} 批")
+    for label, values in (("未披露（疑似漏采）", missing), ("计划切片偏短（不足60字）", short),
+                          ("无文字层或未识别合并利润表（请排查扫描件）", scans)):
+        print(f"{label} {len(values)}　{'、'.join(values)}")
 
 
 def _source_snapshot() -> dict[str, str]:
@@ -319,7 +375,7 @@ def _publish(stage: Path, engine: Engine) -> int:
 
 def run_sync(
     *, pilot: bool = False, dry_run: bool = False, limit: int | None = None, force: bool = False,
-    max_cost_rmb: str | None = None,
+    max_cost_rmb: str | None = None, max_workers: int = 5, core_only_ledger: bool = True,
     codes: set[str] | None = None,
 ) -> int:
     if limit is not None and limit < 1:
@@ -347,6 +403,7 @@ def run_sync(
                 ))
             selected = candidates[:limit]
             engine = Engine(dry_run=dry_run, force=force, cache=CACHE_DIR, defer_state=True,
+                            max_workers=max_workers, core_only_ledger=core_only_ledger,
                             max_cost_rmb=max_cost_rmb, plans=stage / "plans", ledgers=stage / "ledgers")
             merge_companies(selected, stage / "companies.json")
             shutil.copytree(CURATED_PLANS_DIR, engine.plans)
@@ -354,29 +411,28 @@ def run_sync(
             failures: dict[tuple[str, int], str] = {}
             try:
                 rows = _scan(load_config(stage / "companies.json"), selected, stage, failures)
-                for company in selected:
-                    if any(code == company.code for code, _ in failures):
-                        continue
+                engine.scheduler = Scheduler(max_workers, engine.gate)
+                try:
                     try:
-                        before = engine.isolated
-                        _process(engine, company, rows)
-                        if before != engine.isolated:
-                            raise ValueError("存在隔离条目")
-                    except BudgetExceeded as exc:
-                        print(f"{company.name} {exc}，已保存成功断点，未发布本批")
-                        return 2
-                    except Exception as exc:
-                        affected = {pair for pair in engine.failed if pair[0] == company.code}
-                        if not affected:
-                            affected = {(company.code, r["year"]) for r in rows if r["code"] == company.code}
-                        if not affected:
-                            raise
-                        for pair in affected:
-                            failures[pair] = f"抽取失败：{exc}"
+                        for company in selected:
+                            if any(code == company.code for code, _ in failures):
+                                continue
+                            _process(engine, company, rows)
+                        engine.scheduler.drain()
+                        for ledgers in engine.after_plans:
+                            ledgers()
+                    finally:
+                        engine.scheduler.close()
+                except BudgetExceeded as exc:
+                    print(f"{exc}，已保存成功断点，未发布本批")
+                    return 2
+                for pair in engine.failed:
+                    failures[pair] = "抽取隔离，详见 review_pack.md"
                 _coverage(stage, engine, failures, selected)
             finally:
                 engine.summary()
             if dry_run:
+                _health(rows, selected, engine, failures)
                 scope = {c.code for c in selected}
                 pairs = {(r["code"], r["year"]) for r in rows if r["code"] in scope}
                 print(f"预演已取得 {len(pairs)} 个公司年度原件，其中 {len(pairs - engine.years)} 个年度未进入估费")

@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import re
 from copy import deepcopy
 from datetime import date
 from typing import Any
@@ -77,6 +78,27 @@ STATUS_DEFINITIONS: list[dict[str, str]] = [
     },
 ]
 
+TARGET_TYPES = ("数值", "可验事项", "方向表述")
+DEFERRED_SUMMARY = "方向性计划，未作逐条实绩核对"
+
+
+def routed_type(plan: dict[str, Any]) -> str | None:
+    """只允许明确且无硬指标的方向表述延期。旧计划缺分型时继续逐条核对。"""
+    kind = plan.get("target_type")
+    if kind != "方向表述":
+        return kind
+    clause = re.sub(r"\s+", "", plan["source_quote"])
+    clause = re.sub(r"(?<!\d)(?:19|20)\d{2}年", "", clause)
+    if re.search(r"\d|[%％‰]|百分点|双位数|两位数|翻番|翻倍|[零〇一二两三四五六七八九十百千万亿半]+"
+                 r"(?:分之|成|倍|强|名|万|亿|个|座|台|家|条|吨|套|项|公里|平方米|元|艘|辆|人|处|间|批|款|笔|次|级|年)"
+                 r"|亿元|万元|万吨|千瓦|平方米|公里|[MmGg][Ww]|[Kk][Mm]", clause):
+        return "数值"
+    if re.search(r"增长|增速|同比|环比|降幅|不低于|不超过|至少|保底|力争达到|扭亏|投产|投运|"
+                 r"开工|竣工|建成|交付|获批|上线|验收|完成.{0,12}(?:工程|项目|建设|改造|收购)", clause):
+        return "可验事项"
+    return kind
+
+
 _NON_EMPTY_STR = {"type": "string", "minLength": 1}
 _PAGE_NUM = {"type": "integer", "minimum": 1}
 _CODE_STR = {"type": "string", "pattern": "^[0-9]{6}$"}
@@ -149,6 +171,7 @@ PLAN_FILE_SCHEMA: dict[str, Any] = {
                     "plan_summary": _NON_EMPTY_STR,
                     "source_page": _PAGE_NUM,
                     "source_quote": _NON_EMPTY_STR,
+                    "target_type": {"enum": list(TARGET_TYPES)},
                 },
             },
         },
@@ -299,7 +322,8 @@ _group = {
 }
 _item["required"].extend(["target_type", "counts_in_summary", "parent_id", "evaluation"])
 _item["properties"].update(
-    target_type={"enum": ["数值", "可验事项", "方向表述"]},
+    target_type={"enum": list(TARGET_TYPES)},
+    result_summary={"const": DEFERRED_SUMMARY},
     counts_in_summary={"type": "boolean", "default": True},
     parent_id={"anyOf": [_NON_EMPTY_STR, {"type": "null"}]},
     evaluation={"anyOf": [_rule, _group, {"type": "null"}]},
@@ -317,6 +341,23 @@ _item["properties"].update(
                        "actual_value": {"type": "number"}, "status": {"enum": ["达标", "未达标"]}},
     },
 )
+
+
+# 仅规范的延期条目允许空字符串。旧数据继续使用成对的 null 或原句与页码。
+_item["properties"]["result_quote"] = {"type": ["string", "null"]}
+_item.update({
+    "if": {"anyOf": [{"required": ["result_summary"]}, {"properties": {"result_quote": {"const": ""}}}]},
+    "then": {
+        "required": ["result_summary"],
+        "properties": {
+            "status": {"const": "方向性"}, "target_type": {"const": "方向表述"},
+            "actual": {"const": DEFERRED_SUMMARY}, "result_page": {"type": "null"},
+            "result_quote": {"const": ""}, "evaluation": {"type": "null"},
+            "counts_in_summary": {"const": True}, "parent_id": {"type": "null"},
+        },
+        "propertyNames": {"enum": [*_item["required"], "result_summary", "locked"]},
+    },
+})
 
 
 def validate_companies_config(data: dict[str, Any]) -> None:
@@ -365,6 +406,9 @@ def validate_ledger_file(data: dict[str, Any]) -> None:
             validate_items(comp["items"])
 
         for item in comp["items"]:
+            if ("result_summary" in item
+                    and routed_type(dict(target_type="方向表述", source_quote=item["plan_quote"])) != "方向表述"):
+                raise ValueError(f"{item['id']} 含硬指标，禁止延期核对")
             if "due_year" in item or "maturity" in item:
                 if (item.get("due_year", 0) <= exec_year or item["status"] != "未到期"
                         or not item["evaluation"] or item["evaluation"]["is_expired"]):
@@ -377,7 +421,9 @@ def validate_ledger_file(data: dict[str, Any]) -> None:
             seen_item_ids.add(item_id)
 
             has_page = item["result_page"] is not None
-            has_quote = item["result_quote"] is not None
+            if item["result_quote"] and not item["result_quote"].strip():
+                raise ValueError(f"{item_id} 实绩原句不得只有空白")
+            has_quote = bool(item["result_quote"])
             if has_page != has_quote:
                 raise ValueError(f"条目 {item_id}（{item['metric']}）的结果页码与原句必须同时为空或同时存在")
 

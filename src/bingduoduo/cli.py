@@ -53,6 +53,10 @@ def build_parser() -> argparse.ArgumentParser:
     sync.add_argument("--pilot", action="store_true", help="仅同步试点名单，核验后合并")
     sync.add_argument("--dry-run", action="store_true", help="免费切片估算，不发布")
     sync.add_argument("--limit", type=int, help="最多处理几家公司")
+    sync.add_argument("--workers", type=int, choices=range(1, 11), default=5, help="模型并发数，默认 5")
+    route = sync.add_mutually_exclusive_group()
+    route.add_argument("--core-only-ledger", action="store_true", default=True, help="仅逐条核对硬目标（默认）")
+    route.add_argument("--full-ledger", dest="core_only_ledger", action="store_false", help="逐条核对全部计划")
     sync.add_argument("--force", action="store_true", help="重新抽取选中公司，人工锁定项仅生成候选")
     sync.add_argument("--max-cost-rmb", help="本次模型费用上限（元），含全部重试预留")
     return parser
@@ -62,8 +66,13 @@ def main(argv: list[str] | None = None) -> int:
     args = build_parser().parse_args(argv)
     try:
         if args.command == "sync":
+            options = {}
+            if args.workers != 5:
+                options["max_workers"] = args.workers
+            if not args.core_only_ledger:
+                options["core_only_ledger"] = False
             return run_sync(pilot=args.pilot, dry_run=args.dry_run, limit=args.limit,
-                            force=args.force, max_cost_rmb=args.max_cost_rmb)
+                            force=args.force, max_cost_rmb=args.max_cost_rmb, **options)
         if args.command in ("add-company", "add-pilot"):
             companies = (load_config(PILOT_PATH).companies if args.command == "add-pilot" else
                          (lookup_company(args.code, args.market),))

@@ -11,7 +11,7 @@ import sys
 import threading
 import time
 from email.utils import parsedate_to_datetime
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import Future, ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from tempfile import NamedTemporaryFile
@@ -266,16 +266,28 @@ def _check_identity(doc: fitz.Document, row: dict[str, Any], *, file_sha: str = 
     return len(doc)
 
 
-def cache_report(row: dict[str, Any]) -> dict[str, Any]:
+def fetch_pdf(url: str) -> bytes:
+    """同步预取只在下载槽读取网络字节，原件落盘和身份校验留给主线程。"""
+    def fetch() -> bytes:
+        PDF_LIMIT.wait()
+        with requests.get(url, headers=HEADERS, stream=True, timeout=(15, 90)) as resp:
+            resp.raise_for_status()
+            return b"".join(resp.iter_content(131072))
+
+    with DOWNLOAD_SLOTS:
+        return _retry(fetch)
+
+
+def cache_report(row: dict[str, Any], downloaded: Future[bytes] | None = None) -> dict[str, Any]:
     """校验本地缓存或下载单份年报 PDF，并写入校验元数据。"""
     rid = row["announcement_id"]
     if not re.fullmatch("[0-9]+", rid):
         raise ValueError("公告 ID 格式异常")
     with _PDF_LOCKS[hash(rid) % len(_PDF_LOCKS)]:
-        return _cache_report(row)
+        return _cache_report(row, downloaded)
 
 
-def _cache_report(row: dict[str, Any]) -> dict[str, Any]:
+def _cache_report(row: dict[str, Any], downloaded: Future[bytes] | None = None) -> dict[str, Any]:
     path = pdf_path_for(row["announcement_id"])
     checkpoint = path.with_suffix(".json")
 
@@ -306,13 +318,10 @@ def _cache_report(row: dict[str, Any]) -> dict[str, Any]:
         def download() -> dict[str, Any]:
             tmp_name: str | None = None
             try:
-                PDF_LIMIT.wait()
-                with requests.get(row["url"], headers=HEADERS, stream=True, timeout=(15, 90)) as resp:
-                    resp.raise_for_status()
-                    with NamedTemporaryFile(dir=path.parent, delete=False) as tmp_file:
-                        tmp_name = tmp_file.name
-                        for chunk in resp.iter_content(131072):
-                            tmp_file.write(chunk)
+                content = downloaded.result() if downloaded else fetch_pdf(row["url"])
+                with NamedTemporaryFile(dir=path.parent, delete=False) as tmp_file:
+                    tmp_name = tmp_file.name
+                    tmp_file.write(content)
 
                 with open(tmp_name, "rb") as fh:
                     if fh.read(5) != b"%PDF-":
@@ -330,8 +339,7 @@ def _cache_report(row: dict[str, Any]) -> dict[str, Any]:
                 if tmp_name and os.path.exists(tmp_name):
                     os.unlink(tmp_name)
 
-        with DOWNLOAD_SLOTS:
-            saved = _retry(download)
+        saved = download()
         save_json(checkpoint, saved)
         return saved
     except IdentityError as exc:

@@ -4,16 +4,19 @@ from __future__ import annotations
 
 import hashlib
 import json
+import random
 import re
 import time
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
+from datetime import datetime, timezone
 from decimal import Decimal, InvalidOperation
 from difflib import SequenceMatcher
 from pathlib import Path
+from threading import Lock
 from typing import Any, Callable
+from uuid import uuid4
 
 import fitz
-import requests
 from jsonschema import ValidationError
 from jsonschema.validators import validator_for
 
@@ -25,18 +28,25 @@ from .config import (
     compute_sha256,
     deepseek_settings,
     load_json,
+    load_manifest,
     normalize_text,
     pdf_path_for,
     save_json,
 )
+from .evaluation import validate_items
 from .schemas import (
+    DEFERRED_SUMMARY,
+    RESOLVED_OUTCOME_STATUSES,
     LEDGER_V2_SCHEMA,
     PLAN_FILE_SCHEMA,
     STATUS_DEFINITIONS,
+    routed_type,
     validate_ledger_file,
     validate_plan_file,
 )
+from .review import signature, write_review_pack
 from .sections import build_plan_context, build_result_context
+from .transport import Job, RateGate, Reply, Request, Scheduler, post, requests as requests
 
 Row = dict[str, Any]
 SYSTEM = (
@@ -84,6 +94,10 @@ LEDGER = (
 )
 
 
+PLAN_RULES = PLAN.replace('"topic":', '"target_type":"数值或可验事项或方向表述","topic":') + (
+    "每条必填 target_type。数量、百分比、范围、增速、中文数字及远期数值选数值；"
+    "有明确验收节点、投产、交付等选可验事项；仅无验收线的定性表态选方向表述。"
+)
 ATTEMPTS = 3
 MAX_TOKENS = 8192
 REPAIR_BYTES = 32768
@@ -114,6 +128,25 @@ class Engine:
     plans: Path = CURATED_PLANS_DIR
     ledgers: Path = CURATED_LEDGERS_DIR
     max_cost_rmb: Decimal | str | None = None
+    max_workers: int = 5
+    core_only_ledger: bool = True
+    rpm: int = 60
+    tpm: int = 2_000_000
+    clock: Callable[[], float] = time.monotonic
+    sleep: Callable[[float], None] = field(default_factory=lambda: lambda delay: time.sleep(delay))
+    jitter: Callable[[], float] = random.random
+    published: dict[str, str] = field(default_factory=dict, init=False, repr=False)
+    scheduler: Scheduler | None = field(default=None, init=False, repr=False)
+    run_id: str = field(default_factory=lambda: uuid4().hex, init=False)
+    _lock: Any = field(default_factory=Lock, init=False, repr=False)
+    reviews: set[str] = field(default_factory=set)
+    cache_hits: int = 0
+    cache_misses: int = 0
+    unknown_usage: int = 0
+    directional_years: int = 0
+    hard_batches: int = 0
+    unknown_batches: int = 0
+    after_plans: list[Callable[[], None]] = field(default_factory=list, repr=False)
     reserved_micro: int = 0
     estimated_batches: int = 0
     estimated_reserve_micro: int = 0
@@ -131,6 +164,9 @@ class Engine:
     state: Row = field(init=False, repr=False)
 
     def __post_init__(self) -> None:
+        if type(self.max_workers) is not int or not 1 <= self.max_workers <= 10:
+            raise ValueError("并发数须在 1 至 10 之间")
+        self.gate = RateGate(self.rpm, self.tpm, self.clock, self.sleep, self.jitter)
         if self.max_cost_rmb is not None:
             try:
                 self.max_cost_rmb = Decimal(str(self.max_cost_rmb))
@@ -138,6 +174,9 @@ class Engine:
                 raise ValueError("预算须为非负有限金额") from None
             if not self.max_cost_rmb.is_finite() or self.max_cost_rmb < 0:
                 raise ValueError("预算须为非负有限金额")
+        # 仅原子同步使用正式清单。老数据可能源自人工核验，未留下当前提示词的断点。
+        if self.defer_state and not self.force:
+            self.published = {r["announcement_id"]: r["sha256"] for r in load_manifest()["reports"]}
         self.settings = deepseek_settings(require_key=not self.dry_run)
         path = self.cache / "extract_state.json"
         self.state = load_json(path) if path.exists() else {}
@@ -155,6 +194,10 @@ class Engine:
 
     def reserve(self, prompt: str) -> None:
         """按项目单价，以 UTF-8 字节上界、消息包装余量及两层重试先扣足微元。"""
+        with self._lock:
+            self._reserve(prompt)
+
+    def _reserve(self, prompt: str) -> None:
         if self.max_cost_rmb is None:
             return
         if not self.official or self.model not in ("deepseek-flash", "deepseek-v4-flash", "deepseek-v4-pro"):
@@ -169,55 +212,80 @@ class Engine:
         cost = (pin * self.inputs + pout * self.outputs) / 1_000_000
         reserve = (f"预计 {self.estimated_batches} 批，按重试上限预计预留 ¥{self.estimated_reserve_micro / 1e6:.6f}"
                    "（随已核验计划长度变化）" if self.dry_run else f"预留 ¥{self.reserved_micro / 1e6:.6f}")
+        known = self.cache_hits + self.cache_misses
+        hit = f"{self.cache_hits / known:.2%}" if known else "无数据"
+        if self.reviews:
+            write_review_pack(self.cache, self.reviews)
         print(
             f"{'免费估算（未调用模型）' if self.dry_run else '抽取统计'}："
             f"{len({c for c, _ in self.years})} 家 / {len(self.years)} 个公司年度，"
             f"首次通过 {self.passed}，重试修复 {self.repaired}，隔离 {self.isolated}，跳过 {self.skipped} 批；"
-            f"{reserve}，输入 {self.inputs} / 输出 {self.outputs} Token，按每百万 {pin}/{pout} 元估算 ¥{cost:.4f}"
+            f"{reserve}，输入 {self.inputs} / 输出 {self.outputs} Token，按每百万 {pin}/{pout} 元估算 ¥{cost:.6f}，"
+            f"缓存命中率 {hit}，用量未知 {self.unknown_usage} 次"
         )
 
-    def chat(self, messages: list[Row], *, retry: bool = False) -> str:
-        payload = {
-            "model": self.model,
-            "temperature": 0.15 if retry else 0,
-            "response_format": {"type": "json_object"},
-            "messages": messages,
-            "max_tokens": MAX_TOKENS,
-        }
+    def _event(self, key: str, attempt: int, reply: Reply, reserved: int, digest: str) -> None:
+        usage = reply.usage
+        inputs, outputs = usage.get("prompt_tokens", 0), usage.get("completion_tokens", 0)
+        self.inputs += inputs
+        self.outputs += outputs
+        self.unknown_usage += int(not usage)
+        if "prompt_cache_hit_tokens" in usage:
+            self.cache_hits += usage["prompt_cache_hit_tokens"]
+            self.cache_misses += usage.get("prompt_cache_miss_tokens", max(0, inputs - usage["prompt_cache_hit_tokens"]))
+        pin, pout = (9, 27) if self.model == "deepseek-v4-pro" else (2, 8)
+        if not re.fullmatch(r"(?:plan|ledger)-[0-9]{6}-[0-9]{4}|chat", key):
+            key = "batch"
+        event = dict(timestamp=datetime.now(timezone.utc).isoformat(), task_key=key,
+                     stage=key.split("-")[0], attempt=attempt, elapsed_ms=reply.elapsed_ms,
+                     input_sha=digest, finish_reason=reply.finish, error_code=reply.error,
+                     reserved_micro=reserved, estimated_micro=pin * inputs + pout * outputs if usage else None)
+        for name in ("prompt_tokens", "completion_tokens", "prompt_cache_hit_tokens", "prompt_cache_miss_tokens"):
+            event[name] = usage.get(name)
+        path = self.cache / "telemetry" / f"{self.run_id}.jsonl"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        with path.open("a", encoding="utf-8") as output:
+            print(json.dumps(event, ensure_ascii=False), file=output)
+
+    def _chat(self, messages: list[Row], retry: bool, key: str, count: list[int],
+              reserved: int, digest: str) -> Job:
+        payload = dict(model=self.model, temperature=0.15 if retry else 0,
+                       response_format={"type": "json_object"}, messages=messages, max_tokens=MAX_TOKENS)
         if self.official:
             payload["thinking"] = {"type": "disabled"}
-        key = self.settings["DEEPSEEK_API_KEY"]
+        tokens = sum(len(m["content"].encode()) for m in messages) + 1024 + MAX_TOKENS
+        request = Request(self.base + "/chat/completions", self.settings["DEEPSEEK_API_KEY"], payload, tokens)
         for attempt in range(ATTEMPTS):
+            reply = yield request
+            count[0] += 1
+            if reply.error or key == "chat":
+                self._event(key, count[0], reply, reserved if count[0] == 1 else 0, digest)
+            if not reply.error:
+                return reply
+            if reply.fatal:
+                raise RuntimeError(f"DeepSeek 请求被拒绝（{reply.error}），请检查密钥、余额和模型配置")
+            if key != "chat":
+                self.gate.backoff(attempt, reply.retry_after)
+            elif attempt + 1 < ATTEMPTS:
+                self.sleep(max(2**attempt, reply.retry_after))
+        raise RuntimeError(f"DeepSeek 网络或响应异常（{reply.error}），已重试两次，请稍后再试")
+
+    def _run(self, job: Job) -> Any:
+        reply = None
+        while True:
             try:
-                resp = requests.post(
-                    self.base + "/chat/completions",
-                    json=payload,
-                    headers={"Authorization": f"Bearer {key}"},
-                    timeout=(10, 150),
-                    allow_redirects=False,
-                )
-                if 300 <= resp.status_code < 500 and resp.status_code not in (408, 429):
-                    raise RuntimeError(
-                        f"DeepSeek 请求被拒绝（HTTP {resp.status_code}），请检查密钥、余额和模型配置"
-                    )
-                resp.raise_for_status()
-                data = resp.json()
-                usage = data["usage"]
-                self.inputs += int(usage["prompt_tokens"])
-                self.outputs += int(usage["completion_tokens"])
-                return (data["choices"][0]["message"]["content"] or "").replace(key, "[已隐藏]")
-            except (
-                requests.RequestException,
-                ValueError,
-                KeyError,
-                TypeError,
-                IndexError,
-                AttributeError,
-            ):
-                if attempt + 1 == ATTEMPTS:
-                    raise RuntimeError("DeepSeek 网络或响应异常，已重试两次，请稍后再试") from None
-                time.sleep(2**attempt)
-        raise RuntimeError("DeepSeek 无响应")
+                request = next(job) if reply is None else job.send(reply)
+            except StopIteration as done:
+                return done.value
+            self.gate.acquire(request.tokens)
+            reply = post(request)
+
+    def chat(self, messages: list[Row], *, retry: bool = False) -> str:
+        """保留同步单次调用接口。批跑由调度器逐次推进。"""
+        prompt = "".join(m["content"] for m in messages)
+        self.reserve(prompt)
+        reserved = self._reservation_micro(prompt) if self.max_cost_rmb is not None else 0
+        return self._run(self._chat(messages, retry, "chat", [0], reserved, _digest(messages))).content
 
     def skip(self, key: str, current: list[str], ids: list[str]) -> bool:
         if current and not self.force and (key not in self.state or key in self.state.get("manual", [])):
@@ -245,76 +313,167 @@ class Engine:
             save_json(self.cache / "extract_state.json", self.state)
         return True
 
-    def batch(
-        self,
-        kind: str,
-        code: str,
-        year: int,
-        ids: list[str],
-        prompt: str,
-        validate: Callable[[Row], Row],
-        hashes: tuple[str, ...] = (),
-        *, estimated_prior_chars: int = 0,
-    ) -> Row | None:
+    def source_failure(self, kind: str, code: str, year: int, ids: list[str], exc: Exception) -> None:
+        """断开单个坏原件的依赖，不将缺证据解释成没有计划。"""
+        key = f"{kind}-{code}-{year}"
+        self.failed.add((code, year))
+        self.isolated += 1
+        self.reviews.add(key)
+        detail = str(exc)[:240]
+        secret = self.settings.get("DEEPSEEK_API_KEY")
+        if secret:
+            detail = detail.replace(secret, "[已隐藏]")
+        save_json(self.cache / "review_queue" / f"{key}.json", dict(
+            ids=ids, attempts=[dict(error_code="SOURCE", error=detail, raw="", item_ids=[])]))
+
+    def batch(self, *args: Any, **kwargs: Any) -> Row | None:
+        return self._run(self._batch(*args, **kwargs))
+
+    def schedule(self, apply: Callable[[Row], None], *args: Any, **kwargs: Any) -> None:
+        def job() -> Job:
+            result = yield from self._batch(*args, **kwargs)
+            if result:
+                apply(result)
+
+        if self.scheduler:
+            self.scheduler.submit(job())
+        else:
+            result = self.batch(*args, **kwargs)
+            if result:
+                apply(result)
+
+    def _batch(
+        self, kind: str, code: str, year: int, ids: list[str], prompt: str, validate: Callable[[Row], Row],
+        hashes: tuple[str, ...] = (), *, estimated_prior_chars: int = 0,
+        legacy: str | None = None, local: Row | None = None, routing: Any = None,
+        repair: Callable[[Row, str], tuple[str, list[str]] | None] | None = None,
+    ) -> Job:
         key = f"{kind}-{code}-{year}"
         self.years.add((code, year))
-        if self.dry_run:
-            self.estimated_batches += 1
-            # 未抽取的上年计划按中文字符估算输入字节，实际调用始终按完整提示预留。
-            self.estimated_reserve_micro += self._reservation_micro(prompt, 3 * estimated_prior_chars)
-            self.inputs += len(SYSTEM + prompt) + estimated_prior_chars
-            self.outputs += 1500 if kind == "plan" else 2500
-            return None
-        messages = [{"role": "system", "content": SYSTEM}, {"role": "user", "content": prompt}]
         queue = self.cache / "review_queue" / f"{key}.json"
-        digest = _digest(["v3", SYSTEM, self.model, ids, hashes, prompt])
+        digest = _digest(["v4", SYSTEM, self.model, ids, hashes, prompt, routing])
         checkpoint = self.cache / "verified" / key / f"{digest}.json"
-        if not self.force and checkpoint.exists():
-            saved = load_json(checkpoint)
-            if saved["ids"] == ids and saved.get("digest") == digest:
+        versions = [digest]
+        if legacy is None and routing is None:
+            legacy = prompt
+        if legacy is not None:
+            versions.append(_digest(["v3", SYSTEM, self.model, ids, hashes, legacy]))
+        errors = (ValidationError, ValueError, KeyError, TypeError, IndexError, ArithmeticError)
+        if not self.force:
+            for version in versions:
+                path = checkpoint.with_name(f"{version}.json")
+                if not path.exists():
+                    continue
                 try:
-                    result = validate(saved["response"])
-                    self.skipped += 1
-                    return result
-                except (ValidationError, ValueError, KeyError, TypeError):
-                    pass
-        try:
-            self.reserve(prompt)
-        except BudgetExceeded as exc:
-            save_json(self.cache / "budget_pause.json", dict(
-                code=code, year=year, stage=kind, input_sha=digest,
-                reserved_micro=self.reserved_micro, reason=str(exc),
-            ))
-            raise
-        history = []
-        for attempt in range(ATTEMPTS):
+                    saved = load_json(path)
+                    if saved["ids"] == ids and saved.get("digest") == version:
+                        result = validate(saved["response"])
+                        self.skipped += 1
+                        return result
+                except (OSError, RuntimeError) as exc:
+                    self.source_failure(kind, code, year, ids, exc)
+                    return None
+                except errors:
+                    continue
+        if self.dry_run:
+            if local is None:
+                self.estimated_batches += 1
+                self.estimated_reserve_micro += self._reservation_micro(prompt, 3 * estimated_prior_chars)
+                # 历史样本约 0.62 Token/字。按一轮输入及分阶段典型输出估算，预留仍用字节上界。
+                self.inputs += round(0.62 * (len(SYSTEM + prompt) + estimated_prior_chars))
+                self.outputs += 821 if kind == "plan" else 1835
+                if kind == "ledger":
+                    if estimated_prior_chars:
+                        self.unknown_batches += 1
+                    else:
+                        self.hard_batches += 1
+            return None
+        amount = 0
+        if local is None:
             try:
-                raw = self.chat(messages, retry=attempt > 0)
-            except RuntimeError as exc:
-                self.failed.add((code, year))
-                save_json(queue, dict(ids=ids, digest=digest, error=str(exc), attempts=history))
+                self.reserve(prompt)
+            except BudgetExceeded as exc:
+                save_json(self.cache / "budget_pause.json", dict(
+                    code=code, year=year, stage=kind, input_sha=digest,
+                    reserved_micro=self.reserved_micro, reason=str(exc),
+                ))
                 raise
+            # 每批在首个请求前单独留痕。断线、超时均不退还本轮预留。
+            if self.max_cost_rmb is not None:
+                amount = self._reservation_micro(prompt)
+                save_json(self.cache / "reservations" / self.run_id / f"{key}-{digest}.json",
+                          dict(input_sha=digest, reserved_micro=amount, total_micro=self.reserved_micro))
+        history: list[Row] = []
+        count = [0]
+        messages = [{"role": "system", "content": SYSTEM}, {"role": "user", "content": prompt}]
+        subset: list[str] = []
+        previous: Row = {}
+        for attempt in range(ATTEMPTS):
+            raw = ""
+            response: Row = {}
+            reply = None
+            reason = ""
             try:
-                response = json.loads(raw)
-                result = validate(response)
-            except (ValidationError, ValueError, KeyError, TypeError) as exc:
-                error = (
-                    f"{exc.json_path} {exc.message}"
-                    if isinstance(exc, ValidationError)
-                    else f"{type(exc).__name__} {exc}"
-                )
-                history.append({"error": error, "raw": raw})
-                # 限制反馈长度，确保纠错请求不可能超过预留的输入字节。
+                if local is None:
+                    reply = yield from self._chat(messages, attempt > 0, key, count, amount, digest)
+                    raw = reply.content
+                    response = json.loads(raw)
+                    if subset:
+                        changes = response["items"]
+                        if [x["id"] for x in changes] != subset or set(response) != {"items"}:
+                            raise ValueError(f"只可按顺序修正指定条目 {subset}")
+                        by_id = {x["id"]: x for x in changes}
+                        response = dict(previous, items=[by_id.get(x["id"], x) for x in previous["items"]])
+                else:
+                    response = local
+                try:
+                    result = validate(response)
+                except OSError as exc:
+                    reason = "SOURCE"
+                    self.source_failure(kind, code, year, ids, exc)
+                    return None
+            except RuntimeError as exc:
+                reason = "TRANSPORT" if reply is None and local is None else "MANUAL"
+                history.append(dict(error=str(exc), raw=raw, error_code=reason, item_ids=subset))
+                break
+            except errors as exc:
+                error = (f"{exc.json_path} {exc.message}" if isinstance(exc, ValidationError)
+                         else f"{type(exc).__name__} {exc}")
+                reason, failed_ids, normalized = signature(error)
+                sig = _digest([reason, failed_ids or subset, normalized])
+                repeated = bool(history) and history[-1]["signature"] == sig
+                history.append(dict(error=error, raw=raw, error_code=reason,
+                                    item_ids=failed_ids or subset, signature=sig))
+                # 单纯漏填留空理由可补正。歧义、跨期及双证冲突不得通过改写结论自愈。
+                if (local is not None or reason == "MANUAL"
+                        or (repeated and reason != "EMPTY_REASON") or attempt + 1 == ATTEMPTS):
+                    break
+                if subset and (not isinstance(response, dict) or "target_shift" not in response):
+                    # 修正包结构损坏时仍锁定上轮已通过的条目和证据范围。
+                    messages[-1]["content"] = f"仅修正 {subset}，按顺序返回 items。"
+                    continue
+                targeted = repair(response, error) if repair and isinstance(response, dict) else None
+                if targeted:
+                    content, subset = targeted
+                    previous = response
+                    # 子集纠错也不能突破原始预算。
+                    if len(content.encode()) + 256 > len(prompt.encode()) + REPAIR_BYTES:
+                        break
+                    messages = [messages[0], {"role": "user", "content": content},
+                                {"role": "user", "content": "仅返回指定条目的 items 对象。"}]
+                    continue
+                if subset:
+                    break
                 raw = raw.encode()[:REPAIR_BYTES // 2].decode(errors="ignore")
                 error = error.encode()[:REPAIR_BYTES // 2 - 256].decode(errors="ignore")
                 messages = messages[:2] + [
                     {"role": "assistant", "content": raw},
-                    {
-                        "role": "user",
-                        "content": f"核验失败：{error}。对照所给物理页全文纠正并重新输出完整 JSON。",
-                    },
+                    {"role": "user", "content": f"核验失败：{error}。对照所给物理页全文纠正并重新输出完整 JSON。"},
                 ]
                 continue
+            finally:
+                if reply is not None:
+                    self._event(key, count[0], replace(reply, error=reason), amount if count[0] == 1 else 0, digest)
             save_json(checkpoint, {"ids": ids, "digest": digest, "response": response})
             queue.unlink(missing_ok=True)
             if attempt:
@@ -324,6 +483,7 @@ class Engine:
             return result
         save_json(queue, {"digest": digest, "ids": ids, "attempts": history})
         print(f"核验失败，已隔离至 {queue}")
+        self.reviews.add(key)
         self.failed.add((code, year))
         self.isolated += 1
         return None
@@ -390,13 +550,19 @@ def _evidence(
             errors.append(f"{name} 第{page}页原句未命中本轮输入切片")
         return
     pages = {page: slices.get(page, "")}
+    matches = []
     for n in (page - 1, page + 1):
         if n in slices and 1 <= n <= len(doc):
             pages[n] = slices[n]
             if quote in slices[n] and quote in normalize_text(doc[n - 1].get_text()):
-                row[prefix + "_page"] = n
-                print(f"{name} 相邻页原句完全命中，物理页 {page} → {n}")
-                return
+                matches.append(n)
+    if len(matches) == 1 and pages[matches[0]].count(quote) == 1:
+        row[prefix + "_page"] = matches[0]
+        print(f"{name} 相邻页原句完全命中，物理页 {page} → {matches[0]}")
+        return
+    if matches:
+        errors.append(f"{name} 相邻页锚点不唯一，须人工核查")
+        return
     errors.append(f"{name} 第{page}页未命中，{_difference(quote, pages)}")
 
 
@@ -420,16 +586,26 @@ def extract_plans_for_company(engine: Engine, company: CompanyConfig, reports: l
         raise ValueError("公司计划文件与代码不匹配")
     for report in reports:
         year, rid = report["year"], report["announcement_id"]
+        engine.years.add((code, year))
         if report["code"] != code:
             raise ValueError("年报公司不一致")
         existing = [p for p in data["plans"] if p["report_year"] == year]
         current = sorted({p["report_id"] for p in existing})
         key = f"plan-{code}-{year}"
+        if (not engine.force and current and all("target_type" not in p for p in existing)
+                and all(old in engine.published for old in current)
+                and engine.published.get(rid) == report.get("sha256") and rid in engine.published):
+            # 同年多版都已发布时保留人工选版。新增修订版仍走候选和保护流程。
+            engine.skipped += 1
+            continue
         if engine.protected(key, existing) and current == [rid] and not engine.force:
             engine.skipped += 1
             continue
-        other = [p for p in data["plans"] if p["report_year"] != year]
-        context = build_plan_context(report)
+        try:
+            context = build_plan_context(report)
+        except (OSError, RuntimeError, ValueError, KeyError) as exc:
+            engine.source_failure("plan", code, year, [rid], exc)
+            continue
         if not context:
             engine.reasons[code, year, "plan"] = "未定位到经营展望或计划章节"
             continue
@@ -441,7 +617,6 @@ def extract_plans_for_company(engine: Engine, company: CompanyConfig, reports: l
             rid: str = rid,
             data: Row = data,
             report: Row = report,
-            other: list[Row] = other,
             slices: dict[int, str] = slices,
         ) -> Row:
             if _empty_reason(response, "plans"):
@@ -460,49 +635,89 @@ def extract_plans_for_company(engine: Engine, company: CompanyConfig, reports: l
                     _evidence(doc, slices, p, "source", f"计划第{i}条", errors)
             if errors:
                 raise ValueError("\n".join(errors))
-            result["plans"] = other + plans
+            for plan in plans:
+                if "target_type" in plan:
+                    plan["target_type"] = routed_type(plan)
             validate_plan_file(result)
             return result
 
-        prompt = f"{company.name} {year} 年报，执行年 {year + 1}。\n{PLAN}\n{context}"
-        checked = engine.batch("plan", code, year, [rid], prompt, validate, (report["sha256"],))
-        if checked:
-            proposed = [p for p in checked["plans"] if p["report_year"] == year]
+        def apply(checked: Row, year: int = year, rid: str = rid, existing: list[Row] = existing,
+                  key: str = key) -> None:
+            proposed = checked["plans"]
             if not proposed:
                 engine.reasons[code, year, "plan"] = checked["reason"]
-                if engine.protected(key, existing):
+                if not engine.dry_run and engine.protected(key, existing):
                     engine.accept(key, existing, checked, [rid])
-                continue
-            if engine.accept(key, existing, proposed, [rid]) and proposed != existing:
-                save_json(path, checked)
-                data = checked
+                return
+            if engine.dry_run:
+                data["plans"][:] = [p for p in data["plans"] if p["report_year"] != year] + proposed
+            elif engine.accept(key, existing, proposed, [rid]) and proposed != existing:
+                data["plans"][:] = sorted(
+                    [p for p in data["plans"] if p["report_year"] != year] + proposed,
+                    key=lambda p: p["report_year"],
+                )
+                validate_plan_file(data)
+                save_json(path, data)
+
+        title = f"{company.name} {year} 年报，执行年 {year + 1}。"
+        prompt = f"{PLAN_RULES}\n{title}\n{context}"
+        engine.schedule(apply, "plan", code, year, [rid], prompt, validate, (report["sha256"],),
+                        legacy=f"{title}\n{PLAN}\n{context}")
     return data["plans"]
+
+
+def _deferred(plan: Row) -> Row:
+    return dict(id=plan["id"], metric=plan["topic"], target=plan["plan_summary"],
+                plan_page=plan["source_page"], plan_quote=plan["source_quote"],
+                target_type="方向表述", status="方向性", counts_in_summary=True,
+                parent_id=None, evaluation=None, actual=DEFERRED_SUMMARY,
+                result_summary=DEFERRED_SUMMARY, result_page=None, result_quote="")
+
+
+def _directional_shift(prior: list[Row], upcoming: str, plans: list[Row], rid: str) -> Row:
+    """只列举两期真实原文，不把任意两个方向解释为目标变化。"""
+    first = prior[0]
+    pages = _slices(upcoming)
+    for plan in plans:
+        if (plan["report_id"] == rid and normalize_text(plan["source_quote"])
+                in pages.get(plan["source_page"], "")):
+            page, quote = plan["source_page"], plan["source_quote"]
+            break
+    else:
+        # 下一年度可能没有结构化计划，仅取所给展望切片的连续原文。
+        blocks = re.split(r"(?m)^=== PDF物理第 (\d+) 页 ===\n", upcoming)
+        lines = [(int(n), line.strip()[:100]) for n, text in zip(blocks[1::2], blocks[2::2])
+                 for line in text.splitlines() if line.strip()]
+        page, quote = next((x for x in lines if len(x[1]) >= 16), lines[0] if lines else (None, ""))
+    return dict(topic="方向性计划", summary="仅列示计划原文，未作跨年目标比较。",
+                question="后续年报是否列出可核对的验收标准？",
+                before_page=first["source_page"], before_quote=first["source_quote"],
+                next_page=page, next_quote=quote)
+
+
+def _context_for(context: str, pages: set[int]) -> str:
+    blocks = re.split(r"(?m)(?=^=== PDF物理第 \d+ 页 ===\n)", context)
+    return "".join(b for b in blocks if pages.intersection(_slices(b)))
 
 
 def extract_ledger_for_company_year(
     engine: Engine, plan_report: Row, result_report: Row, plans: list[Row]
 ) -> None:
-    """计划与实绩分别绑定前后两份报告。当年年报的展望就是次年计划。"""
+    """按原始序号分流，模型只返回需要核对的子集，主线程验收完整公司年度。"""
     code, year = result_report["code"], result_report["year"]
     if plan_report["code"] != code or plan_report["year"] != year - 1:
         raise ValueError("对账必须使用同一公司的相邻两年年报")
     ids = [plan_report["announcement_id"], result_report["announcement_id"]]
     path = engine.ledgers / f"{year}.json"
-    data = (
-        load_json(path)
-        if path.exists()
-        else {
-            "schema_version": "2.0",
-            "execution_year": year,
-            "plan_report_year": year - 1,
-            "result_report_year": year,
-            "companies": [],
-        }
+    data = load_json(path) if path.exists() else dict(
+        schema_version="2.0", execution_year=year, plan_report_year=year - 1,
+        result_report_year=year, companies=[],
     )
     if data["execution_year"] != year:
         raise ValueError("账本执行年不匹配")
     existing = next((c for c in data["companies"] if c["code"] == code), None)
     current = [existing["plan_report_id"], existing["result_report_id"]] if existing else []
+    engine.years.add((code, year))
     stage_key = f"ledger-{code}-{year}"
     if engine.protected(stage_key, existing) and current == ids and not engine.force:
         engine.skipped += 1
@@ -511,91 +726,211 @@ def extract_ledger_for_company_year(
         print(f"{year} 年为 v1 锁定账本，待整体迁移后再增补")
         return
     relevant = [p for p in plans if p["report_id"] == ids[0] and p["planning_year"] == year]
+    if (not engine.force and current == ids and relevant and all("target_type" not in p for p in relevant)
+            and all(r["announcement_id"] in engine.published and
+                    engine.published[r["announcement_id"]] == r["sha256"] for r in (plan_report, result_report))):
+        # 正式无分型详账按原版本复用，发布前仍由 run_verify 逐条核验。
+        engine.skipped += 1
+        return
     prior = [dict(p, id=f"{code}-{year}-{i:02d}") for i, p in enumerate(relevant, 1)]
-    if not prior and not engine.dry_run:
+    if not prior and (not engine.dry_run or (code, year - 1, "plan") in engine.reasons):
         engine.reasons[code, year, "ledger"] = "上年无可核对计划"
         return
-    original = build_plan_context(plan_report)
+    # 无分型的历史计划默认全量，保留原始字段次序才能重建 v3 指纹。
+    selected = [p for p in prior if not engine.core_only_ledger or routed_type(p) != "方向表述"]
+    if existing and current == ids and len(selected) < len(prior) and not engine.force:
+        # 已有逐条详账保持原覆盖，后续默认增量同步不得回退为延期。
+        if (len(existing["items"]) == len(prior)
+                and all("result_summary" not in x and x["plan_quote"] == p["source_quote"]
+                        and x["plan_page"] == p["source_page"] for x, p in zip(existing["items"], prior))):
+            selected = prior
+    selected = [dict(p, target_type=routed_type(p)) if "target_type" in p else p for p in selected]
+    wanted = [p["id"] for p in selected]
+    pure = bool(prior and not selected)
     include_income = any(
         re.search(r"营业收入|营业总收入|总营业收入|总营收|净利润|利息净收入|保险服务收入", p["source_quote"]) for p in prior
     )
-    actual = build_result_context(result_report, include_income=include_income)
-    upcoming = build_plan_context(result_report)
-    if not (original and actual and upcoming):
+    try:
+        original = build_plan_context(plan_report)
+        upcoming = build_plan_context(result_report)
+        actual = "" if pure else build_result_context(result_report, include_income=include_income)
+    except (OSError, RuntimeError, ValueError, KeyError) as exc:
+        engine.source_failure("ledger", code, year, ids, exc)
+        return
+    if not pure and not (original and actual and upcoming):
         engine.reasons[code, year, "ledger"] = "缺少原计划、实绩或次年计划的同口径切片"
         return
     plan_pages, result_pages, next_pages = map(_slices, (original, actual, upcoming))
+    deferred = {p["id"]: _deferred(p) for p in prior if p["id"] not in wanted}
+    supplied_pages = plan_pages
+    if deferred and not pure:
+        # 混合批仅重送硬目标原句，同页其他方向性内容不进入原计划包。
+        excerpts: dict[int, list[str]] = {}
+        for plan in selected:
+            excerpts.setdefault(plan["source_page"], []).append(plan["source_quote"])
+        original = "".join(f"=== PDF物理第 {n} 页 ===\n" + "\n".join(lines) + "\n"
+                           for n, lines in excerpts.items())
+        supplied_pages = _slices(original)
+    local = None
+    if pure:
+        engine.directional_years += 1
+        shift = _directional_shift(prior, upcoming, plans, ids[1])
+        if shift["next_page"] is None:
+            # 无展望时只给原件出处，不虚构次年计划、目标变化或页码。
+            with _open(result_report) as doc:
+                for n in range(1, min(3, len(doc)) + 1):
+                    text = doc[n-1].get_text()
+                    title = next((line.strip() for line in text.splitlines()
+                                  if "年度报告" in normalize_text(line)), "")
+                    if title:
+                        next_pages[n] = normalize_text(text)
+                        shift.update(next_page=n, next_quote=title,
+                                     summary="未定位到次年计划，仅列次年年报标题，未作跨年目标比较。")
+                        break
+        local = dict(items=list(deferred.values()), target_shift=shift)
+    schema = LEDGER_V2_SCHEMA["properties"]["companies"]["items"]
+    item_schema = schema["properties"]["items"]["items"]
+    retry_pages: dict[str, dict[int, str]] = {}
 
     def validate(response: Row) -> Row:
-        if _empty_reason(response, "items"):
+        if not pure and _empty_reason(response, "items"):
+            if deferred or any("target_type" in p for p in selected):
+                raise ValueError("硬目标须逐一返回，缺乏证据时说明限制，不能整批留空")
             return response
+        if pure and response != local:
+            raise ValueError("方向性断点与原计划不符")
+        supplied = [] if pure else response["items"]
+        if not isinstance(supplied, list) or [x.get("id") if isinstance(x, dict) else None
+                                             for x in supplied] != wanted:
+            raise ValueError(f"计划对应错误，应按序返回 {wanted}")
+        by_id = {x["id"]: x for x in supplied}
         errors: list[str] = []
-        if len(response["items"]) != len(prior):
-            errors.append(f"须按顺序返回 {len(prior)} 条对账")
         items = []
-        for plan, item in zip(prior, response["items"]):
-            if not isinstance(item, dict) or item.get("id") != plan["id"]:
-                errors.append(f"计划对应错误，应按序返回 {plan['id']}")
-                if not isinstance(item, dict):
-                    continue
-            if "locked" in item:
-                errors.append("模型不得设置人工锁定标记")
-            evidence = {"plan_page": plan["source_page"], "plan_quote": plan["source_quote"]}
-            items.append({**evidence, **item, "id": plan["id"]})
         shift = response.get("target_shift")
-        company = {
-            "code": code,
-            "plan_report_id": ids[0],
-            "result_report_id": ids[1],
-            "items": items,
-            "target_shift": shift,
-            "score": None,
-        }
-        result = {**data, "companies": [c for c in data["companies"] if c["code"] != code] + [company]}
-        errors.extend(_schema_errors(company, LEDGER_V2_SCHEMA["properties"]["companies"]["items"]))
         with _open(plan_report) as before, _open(result_report) as after:
-            _evidence(before, plan_pages, shift, "before", "目标变化", errors)
+            if pure:
+                # 方向条目的证据来自已核验计划，仍按原物理页逐条核验，不能挪页。
+                for plan in prior:
+                    n = plan["source_page"]
+                    if 1 <= n <= len(before):
+                        plan_pages[n] = normalize_text(before[n-1].get_text())
+            _evidence(before, supplied_pages, shift, "before", "目标变化", errors)
             _evidence(after, next_pages, shift, "next", "目标变化", errors)
-            by_id = {p["id"]: p for p in prior}
-            for item in items:
-                _evidence(before, plan_pages, item, "plan", item["id"], errors)
-                plan = by_id[item["id"]]
+            for plan in prior:
+                uid = plan["id"]
+                if uid in deferred:
+                    item = dict(deferred[uid])
+                else:
+                    item = dict(plan_page=plan["source_page"], plan_quote=plan["source_quote"])
+                    item.update(by_id[uid])
+                    if uid in retry_pages and any(k in item for k in ("baseline", "maturity")):
+                        errors.append(f"{uid} 跨期补证须人工复核")
+                    if "locked" in item or "result_summary" in item:
+                        errors.append(f"{uid} 模型不得设置人工锁定或延期标记")
+                    if (plan.get("target_type") and routed_type(plan) != "方向表述"
+                            and item.get("target_type") == "方向表述"):
+                        errors.append(f"{uid} 分型冲突，硬目标不得降为方向性")
+                items.append(item)
+                invalid = _schema_errors(item, item_schema)
+                if invalid:
+                    errors.extend(f"{uid} {e}" for e in invalid)
+                    continue
+                before_errors = len(errors)
+                scope = plan_pages if uid in deferred else supplied_pages
+                _evidence(before, scope, item, "plan", uid, errors)
                 if item["plan_page"] != plan["source_page"] or item["plan_quote"] != plan["source_quote"]:
-                    errors.append(f"{item['id']} 不得改写已核验的计划原句或页码")
-                _evidence(after, result_pages, item, "result", item["id"], errors)
+                    errors.append(f"{uid} 不得改写已核验的计划原句或页码")
+                pages = retry_pages.get(uid, result_pages)
+                if uid not in deferred:
+                    _evidence(after, pages, item, "result", uid, errors)
                 if "maturity" in item:
-                    errors.append("本轮未提供到期年切片，禁止补写到期证据")
-                if "baseline" in item and not errors:
-                    base = item["baseline"]
-                    proof = {"plan_page": base["page"], "plan_quote": base["quote"]}
-                    _evidence(before, plan_pages, proof, "plan", item["id"], errors)
-                    base["page"] = proof["plan_page"]
-                for key in ("partial_evidence", "table_header", "supplement"):
-                    if key in item and not errors:
-                        extra = item[key]
-                        proof = {"result_page": extra["page"], "result_quote": extra["quote"]}
-                        _evidence(after, result_pages, proof, "result", item["id"], errors)
-                        extra["page"] = proof["result_page"]
+                    errors.append(f"{uid} 本轮未提供到期年切片，禁止补写到期证据")
+                for field in ("baseline", "partial_evidence", "table_header", "supplement"):
+                    if field in item:
+                        extra = item[field]
+                        proof = dict(ref_page=extra["page"], ref_quote=extra["quote"])
+                        doc, scope = (before, supplied_pages) if field == "baseline" else (after, pages)
+                        _evidence(doc, scope, proof, "ref", f"{uid}.{field}", errors)
+                        extra["page"] = proof["ref_page"]
+                if item["status"] == "部分兑现" and len(errors) != before_errors:
+                    errors.append(f"{uid} 部分兑现双证须人工复核")
+                if item["parent_id"] is None and len(errors) == before_errors:
+                    try:
+                        validate_items([item])
+                    except (ValueError, ArithmeticError, TypeError, KeyError) as exc:
+                        errors.append(f"{uid} {exc}")
+                if ((item["result_page"] is not None) != bool(item["result_quote"])
+                        or (item["status"] in RESOLVED_OUTCOME_STATUSES and not item["result_quote"])):
+                    errors.append(f"{uid} 实绩页码或原句缺失")
+        company = dict(code=code, plan_report_id=ids[0], result_report_id=ids[1],
+                       items=items, target_shift=shift, score=None)
+        errors.extend("目标变化 " + e for e in _schema_errors(shift, schema["properties"]["target_shift"]))
         if errors:
             raise ValueError("\n".join(errors))
+        result = {**data, "companies": [company]}
         validate_ledger_file(result)
         return result
 
-    prompt = (
-        f"{code} 执行年 {year}。\n{LEDGER}\n原计划：\n{original}"
-        f"\n已核验计划：{json.dumps(prior, ensure_ascii=False)}"
-        f"\n实绩：\n{actual}"
-        f"\n次年计划：\n{upcoming}"
-    )
-    checked = engine.batch("ledger", code, year, ids, prompt, validate,
-                           (plan_report["sha256"], result_report["sha256"]),
-                           estimated_prior_chars=0 if prior else 1500)
-    if checked:
+    def repair(response: Row, error: str) -> tuple[str, list[str]] | None:
+        # 只有顺序、目标变化和其余条目均独立通过时，才冻结成功子集。
+        rows = response.get("items")
+        if (not isinstance(rows, list) or "目标变化" in error or "按序" in error
+                or [x.get("id") if isinstance(x, dict) else None for x in rows] != wanted):
+            return None
+        failed = [uid for uid in wanted if uid in error]
+        if not failed or failed == wanted:
+            return None
+        good = [x for x in rows if x["id"] not in failed]
+        if any(x.get("parent_id") and x["parent_id"] not in failed for x in rows if x["id"] in failed):
+            return None
+        subset = [p for p in selected if p["id"] in failed]
+        # 父子票需要一起复算，存在跨集合依赖则不能把另一半视为已独立通过。
+        if any(x.get("parent_id") in failed for x in good):
+            return None
+        try:
+            good_items = [dict({"plan_page": p["source_page"], "plan_quote": p["source_quote"]}, **x)
+                          for p, x in zip(selected, rows) if p["id"] not in failed]
+            validate_items(good_items)
+        except (ValueError, KeyError, TypeError, ArithmeticError):
+            return None
+        pages = set()
+        for x in rows:
+            if x["id"] in failed:
+                for proof in [x, *(x.get(k) for k in ("partial_evidence", "table_header", "supplement"))]:
+                    if isinstance(proof, dict):
+                        n = proof.get("result_page", proof.get("page"))
+                        if type(n) is int:
+                            pages.update((n-1, n, n+1))
+        evidence = _context_for(actual, pages) or actual
+        scope = _slices(evidence)
+        retry_pages.update({uid: scope for uid in failed})
+        sources = "".join(f"=== PDF物理第 {p['source_page']} 页 ===\n{p['source_quote']}\n" for p in subset)
+        content = (f"{LEDGER}\n本轮只修正指定 ID，不返回 target_shift。{code} 执行年 {year}。\n"
+                   f"原计划：\n{sources}\n已核验计划：{json.dumps(subset, ensure_ascii=False)}"
+                   f"\n实绩：\n{evidence}\n核验差异：{error[:3000]}")
+        return content, failed
+
+    def apply(checked: Row) -> None:
         if "reason" in checked:
             engine.reasons[code, year, "ledger"] = checked["reason"]
-            if existing and engine.protected(stage_key, existing):
+            if not engine.dry_run and existing and engine.protected(stage_key, existing):
                 engine.accept(stage_key, existing, checked, ids)
+            return
+        if engine.dry_run:
             return
         proposed = checked["companies"][-1]
         if engine.accept(stage_key, existing, proposed, ids) and proposed != existing:
-            save_json(path, checked)
+            latest = load_json(path) if path.exists() else data
+            latest["companies"] = sorted(
+                [c for c in latest["companies"] if c["code"] != code] + [proposed], key=lambda c: c["code"])
+            save_json(path, latest)
+
+    title = f"{code} 执行年 {year}。"
+    body = (f"原计划：\n{original}\n已核验计划：{json.dumps(selected, ensure_ascii=False)}"
+            f"\n实绩：\n{actual}\n次年计划：\n{upcoming}")
+    legacy = f"{title}\n{LEDGER}\n{body}" if selected == prior else None
+    prompt = f"{LEDGER}\n仅核对给定 ID，目标变化聚焦给定计划。\n{title}\n{body}"
+    engine.schedule(apply, "ledger", code, year, ids, prompt, validate,
+                    (plan_report["sha256"], result_report["sha256"]),
+                    estimated_prior_chars=0 if prior else 1500, legacy=legacy, local=local,
+                    routing=[prior, local], repair=repair)
