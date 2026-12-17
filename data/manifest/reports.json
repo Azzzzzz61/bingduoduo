@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "reports": [
     {
       "code": "000002",
@@ -55,6 +55,314 @@
       "url": "https://static.cninfo.com.cn/finalpage/2026-04-01/1225067794.PDF",
       "pages": 298,
       "sha256": "b2befc9da2a9e09c798702c351e6af65a4b148e32baa07737b941edc2caf1eba"
+    },
+    {
+      "code": "000333",
+      "company": "美的集团",
+      "year": 2021,
+      "title": "2021年年度报告",
+      "announcement_id": "1213264815",
+      "disclosure_date": "2022-04-30",
+      "url": "https://static.cninfo.com.cn/finalpage/2022-04-30/1213264815.PDF",
+      "pages": 270,
+      "sha256": "f1210d6e006e00963492edbf4cc79884b0febdffa50a82ed2d291fa694369def"
+    },
+    {
+      "code": "000333",
+      "company": "美的集团",
+      "year": 2022,
+      "title": "2022年年度报告",
+      "announcement_id": "1216695045",
+      "disclosure_date": "2023-04-29",
+      "url": "https://static.cninfo.com.cn/finalpage/2023-04-29/1216695045.PDF",
+      "pages": 277,
+      "sha256": "444a83cb76f66242b15c2a83796312b0aa618dc90e280702a0b93fa7aac80688"
+    },
+    {
+      "code": "000333",
+      "company": "美的集团",
+      "year": 2023,
+      "title": "2023年年度报告",
+      "announcement_id": "1219429374",
+      "disclosure_date": "2024-03-28",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-03-28/1219429374.PDF",
+      "pages": 291,
+      "sha256": "22f4915d91ada74a37eab8d074aef4c15420f3b1a8b5f5bd5777c00f97d58b86"
+    },
+    {
+      "code": "000333",
+      "company": "美的集团",
+      "year": 2024,
+      "title": "2024年年度报告",
+      "announcement_id": "1222951181",
+      "disclosure_date": "2025-03-29",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-03-29/1222951181.PDF",
+      "pages": 295,
+      "sha256": "b17a9b9b84bca1d2a4e4a3cadc5dd5ba5c85e3f1fd2d758acd3315b5b040ecd9"
+    },
+    {
+      "code": "000333",
+      "company": "美的集团",
+      "year": 2025,
+      "title": "2025年年度报告",
+      "announcement_id": "1225065145",
+      "disclosure_date": "2026-03-31",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225065145.PDF",
+      "pages": 276,
+      "sha256": "16f95f70527db59dcf2736f276a9479cf7ee917e5f71e4f6cbbe83acbad9f4b6"
+    },
+    {
+      "code": "000538",
+      "company": "云南白药",
+      "year": 2021,
+      "title": "2021年年度报告",
+      "announcement_id": "1212688576",
+      "disclosure_date": "2022-03-26",
+      "url": "https://static.cninfo.com.cn/finalpage/2022-03-26/1212688576.PDF",
+      "pages": 281,
+      "sha256": "afbcc05f89b92c05872d8dac5039359b1f412a1739143e75d4103ec67663bcea"
+    },
+    {
+      "code": "000538",
+      "company": "云南白药",
+      "year": 2022,
+      "title": "2022年年度报告",
+      "announcement_id": "1216280778",
+      "disclosure_date": "2023-03-31",
+      "url": "https://static.cninfo.com.cn/finalpage/2023-03-31/1216280778.PDF",
+      "pages": 274,
+      "sha256": "5b5f266415039e6dc42c12b777cde6658f405fa5c5b7b73f1dff2985c5caedbb"
+    },
+    {
+      "code": "000538",
+      "company": "云南白药",
+      "year": 2023,
+      "title": "2023年年度报告",
+      "announcement_id": "1219474052",
+      "disclosure_date": "2024-03-30",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-03-30/1219474052.PDF",
+      "pages": 248,
+      "sha256": "768e8d3b346c7d2f04636f82b1a216e8e1ae55730799659450caa684e021bbc2"
+    },
+    {
+      "code": "000538",
+      "company": "云南白药",
+      "year": 2024,
+      "title": "2024年年度报告",
+      "announcement_id": "1222975584",
+      "disclosure_date": "2025-04-01",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-01/1222975584.PDF",
+      "pages": 268,
+      "sha256": "4da5f0ce1c6dfa8490885c196827e40ee8cdd468ef40f73c3d2b75d265147d3e"
+    },
+    {
+      "code": "000538",
+      "company": "云南白药",
+      "year": 2025,
+      "title": "2025年年度报告",
+      "announcement_id": "1225067975",
+      "disclosure_date": "2026-04-01",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-01/1225067975.PDF",
+      "pages": 246,
+      "sha256": "1c3315b22fa1ab1a619a80c412b071ef84acd219f347cc67dc2ee76866850184"
+    },
+    {
+      "code": "000719",
+      "company": "中原传媒",
+      "year": 2021,
+      "title": "2021年年度报告",
+      "announcement_id": "1212838290",
+      "disclosure_date": "2022-04-08",
+      "url": "https://static.cninfo.com.cn/finalpage/2022-04-08/1212838290.PDF",
+      "pages": 221,
+      "sha256": "00d36d1c054bfbc292714d352fc28cbfaf0489a4a58a4bd363caf3b8ab2bdc19"
+    },
+    {
+      "code": "000719",
+      "company": "中原传媒",
+      "year": 2022,
+      "title": "2022年年度报告",
+      "announcement_id": "1216577018",
+      "disclosure_date": "2023-04-26",
+      "url": "https://static.cninfo.com.cn/finalpage/2023-04-26/1216577018.PDF",
+      "pages": 204,
+      "sha256": "d44a088248b2ab3fbd86aecf639964ccb065d28e79e6e0bea7c7818ad01b6b53"
+    },
+    {
+      "code": "000719",
+      "company": "中原传媒",
+      "year": 2022,
+      "title": "中原传媒2022年年度报告（更正后）",
+      "announcement_id": "1217137768",
+      "disclosure_date": "2023-06-27",
+      "url": "https://static.cninfo.com.cn/finalpage/2023-06-27/1217137768.PDF",
+      "pages": 206,
+      "sha256": "d493e0a485f57b88f5b9930bb77c4022d24d7b3085996753f161e7b08c8071dd"
+    },
+    {
+      "code": "000719",
+      "company": "中原传媒",
+      "year": 2023,
+      "title": "2023年年度报告",
+      "announcement_id": "1219648136",
+      "disclosure_date": "2024-04-18",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-04-18/1219648136.PDF",
+      "pages": 196,
+      "sha256": "0adea1fe5db65cc13e3c386d73213455d4f87b7c1a3f939c797b4776667279e7"
+    },
+    {
+      "code": "000719",
+      "company": "中原传媒",
+      "year": 2024,
+      "title": "2024年年度报告",
+      "announcement_id": "1223122201",
+      "disclosure_date": "2025-04-18",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-18/1223122201.PDF",
+      "pages": 181,
+      "sha256": "150ab57312cd42da4e2117578f25da1cac2dc0c5f6298fb7490234f0d6b8fe7d"
+    },
+    {
+      "code": "000719",
+      "company": "中原传媒",
+      "year": 2025,
+      "title": "2025年年度报告",
+      "announcement_id": "1225112362",
+      "disclosure_date": "2026-04-17",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-17/1225112362.PDF",
+      "pages": 181,
+      "sha256": "4edad46fc5dee02103a2ea01e1a4593593e18bd0f83c0018dc3ae9a3ec392db9"
+    },
+    {
+      "code": "000858",
+      "company": "五粮液",
+      "year": 2021,
+      "title": "2021年年度报告",
+      "announcement_id": "1213222211",
+      "disclosure_date": "2022-04-29",
+      "url": "https://static.cninfo.com.cn/finalpage/2022-04-29/1213222211.PDF",
+      "pages": 156,
+      "sha256": "b4a35e397801da6cd4ebb27e31d59a104bc94188b282e2f138d8e92d6a9532b5"
+    },
+    {
+      "code": "000858",
+      "company": "五粮液",
+      "year": 2022,
+      "title": "2022年年度报告",
+      "announcement_id": "1216689063",
+      "disclosure_date": "2023-04-29",
+      "url": "https://static.cninfo.com.cn/finalpage/2023-04-29/1216689063.PDF",
+      "pages": 147,
+      "sha256": "41240ddcd434c2a3b2c33b4643b031b2007c6e6dcd7a132f7a4d471f00993064"
+    },
+    {
+      "code": "000858",
+      "company": "五粮液",
+      "year": 2023,
+      "title": "2023年年度报告",
+      "announcement_id": "1219873658",
+      "disclosure_date": "2024-04-29",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-04-29/1219873658.PDF",
+      "pages": 150,
+      "sha256": "1aab0efbe751c145990ac9652c3aff165452ee060bf22a0fe0412996a55e8566"
+    },
+    {
+      "code": "000858",
+      "company": "五粮液",
+      "year": 2024,
+      "title": "2024年年度报告",
+      "announcement_id": "1223311527",
+      "disclosure_date": "2025-04-26",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-26/1223311527.PDF",
+      "pages": 147,
+      "sha256": "b737191a758994a35e9442d46847de771fe48b758feb9a7f35601def922435e7"
+    },
+    {
+      "code": "000858",
+      "company": "五粮液",
+      "year": 2025,
+      "title": "2025年年度报告",
+      "announcement_id": "1225273091",
+      "disclosure_date": "2026-04-30",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225273091.PDF",
+      "pages": 141,
+      "sha256": "09133e1f44b3bb4b2cebe211529ad68f5b04b6be10b43870f2a78c947d5910a4"
+    },
+    {
+      "code": "000885",
+      "company": "城发环境",
+      "year": 2021,
+      "title": "2021年年度报告",
+      "announcement_id": "1212752096",
+      "disclosure_date": "2022-03-31",
+      "url": "https://static.cninfo.com.cn/finalpage/2022-03-31/1212752096.PDF",
+      "pages": 226,
+      "sha256": "75749378a9ab1ff66c3b2611aaaf4b7203d8262ade6f7d523dd68ab280363f59"
+    },
+    {
+      "code": "000885",
+      "company": "城发环境",
+      "year": 2022,
+      "title": "2022年年度报告（更新前）",
+      "announcement_id": "1216525703",
+      "disclosure_date": "2023-04-22",
+      "url": "https://static.cninfo.com.cn/finalpage/2023-04-22/1216525703.PDF",
+      "pages": 227,
+      "sha256": "432310515b792c7b02a80b10363bd448ff637fad93329d9d10dd13eaa9c0e156"
+    },
+    {
+      "code": "000885",
+      "company": "城发环境",
+      "year": 2022,
+      "title": "城发环境股份有限公司2022年年度报告（更新后）",
+      "announcement_id": "1216541199",
+      "disclosure_date": "2023-04-24",
+      "url": "https://static.cninfo.com.cn/finalpage/2023-04-24/1216541199.PDF",
+      "pages": 227,
+      "sha256": "b1dc8fea6ec5f3b4ae47d7b78d66885507d176457f8c1d3c1743dba2b72684d6"
+    },
+    {
+      "code": "000885",
+      "company": "城发环境",
+      "year": 2023,
+      "title": "2023年年度报告",
+      "announcement_id": "1219861948",
+      "disclosure_date": "2024-04-29",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-04-29/1219861948.PDF",
+      "pages": 211,
+      "sha256": "54c0c4a10594a80d1cafec5fb9ce9b2a0e38277888b44f7e9b04822297a8e9ab"
+    },
+    {
+      "code": "000885",
+      "company": "城发环境",
+      "year": 2024,
+      "title": "2024年年度报告",
+      "announcement_id": "1223274300",
+      "disclosure_date": "2025-04-25",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-25/1223274300.PDF",
+      "pages": 239,
+      "sha256": "50e5bf2dfb74875f14f61e6b22c479e9102723d68a18acfc66826af6206185b9"
+    },
+    {
+      "code": "000885",
+      "company": "城发环境",
+      "year": 2025,
+      "title": "2025年年度报告",
+      "announcement_id": "1225103177",
+      "disclosure_date": "2026-04-15",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225103177.PDF",
+      "pages": 214,
+      "sha256": "144671ff809a29f302ce7015f6b023342640b9e5e4f220b5d14c6d9cbcaa18a1"
+    },
+    {
+      "code": "000885",
+      "company": "城发环境",
+      "year": 2025,
+      "title": "2025年年度报告（更正后）",
+      "announcement_id": "1225304114",
+      "disclosure_date": "2026-05-14",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-05-14/1225304114.PDF",
+      "pages": 213,
+      "sha256": "c01c3b71f7cc8ddb0d5e6e680d40da1806619fcefc5700636f9e58bad63b8ffe"
     },
     {
       "code": "001979",
@@ -286,6 +594,116 @@
       "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225057387.PDF",
       "pages": 283,
       "sha256": "240c05b80783bc350ba9fedf22487bc4ed0e370ccd3943ed6c2736de06050ae2"
+    },
+    {
+      "code": "002371",
+      "company": "北方华创",
+      "year": 2021,
+      "title": "2021年年度报告",
+      "announcement_id": "1213168473",
+      "disclosure_date": "2022-04-28",
+      "url": "https://static.cninfo.com.cn/finalpage/2022-04-28/1213168473.PDF",
+      "pages": 210,
+      "sha256": "9322ecc7c4d7d1bc511d087ee6dff390baef5618a4a1fab9c09f4eb5b2fe7442"
+    },
+    {
+      "code": "002371",
+      "company": "北方华创",
+      "year": 2022,
+      "title": "2022年年度报告",
+      "announcement_id": "1216690486",
+      "disclosure_date": "2023-04-29",
+      "url": "https://static.cninfo.com.cn/finalpage/2023-04-29/1216690486.PDF",
+      "pages": 186,
+      "sha256": "66a9d9ecc343083a1ac3ebefb6ed217d6fc62043319b67aadbef3246f27d53f5"
+    },
+    {
+      "code": "002371",
+      "company": "北方华创",
+      "year": 2023,
+      "title": "2023年年度报告",
+      "announcement_id": "1219908921",
+      "disclosure_date": "2024-04-30",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-04-30/1219908921.PDF",
+      "pages": 184,
+      "sha256": "b66c8433df124a3ea53126a6bc186c21946881e37af377f5880a091f559e2f79"
+    },
+    {
+      "code": "002371",
+      "company": "北方华创",
+      "year": 2024,
+      "title": "2024年年度报告",
+      "announcement_id": "1223309278",
+      "disclosure_date": "2025-04-26",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-26/1223309278.PDF",
+      "pages": 190,
+      "sha256": "70168364fd518323effa2d11ff337a172783e3597ed6f896353ca62ea3f75cfe"
+    },
+    {
+      "code": "002371",
+      "company": "北方华创",
+      "year": 2025,
+      "title": "2025年年度报告",
+      "announcement_id": "1225122918",
+      "disclosure_date": "2026-04-18",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-18/1225122918.PDF",
+      "pages": 233,
+      "sha256": "af09ac4951073e650f8d4f428a7eaea6977e18a162cfb042000408a3fc49d50f"
+    },
+    {
+      "code": "002415",
+      "company": "海康威视",
+      "year": 2021,
+      "title": "2021年年度报告",
+      "announcement_id": "1212941495",
+      "disclosure_date": "2022-04-16",
+      "url": "https://static.cninfo.com.cn/finalpage/2022-04-16/1212941495.PDF",
+      "pages": 278,
+      "sha256": "7dde9ab08dc17b0c8a98fbeb2297f8541606b0122d3218b9d3d2989ff229980a"
+    },
+    {
+      "code": "002415",
+      "company": "海康威视",
+      "year": 2022,
+      "title": "2022年年度报告",
+      "announcement_id": "1216417187",
+      "disclosure_date": "2023-04-15",
+      "url": "https://static.cninfo.com.cn/finalpage/2023-04-15/1216417187.PDF",
+      "pages": 259,
+      "sha256": "8ba8401a64c8229d5a434e6031875b4486f69b5850c65e3f2d0fd83ffe7a67ab"
+    },
+    {
+      "code": "002415",
+      "company": "海康威视",
+      "year": 2023,
+      "title": "2023年年度报告",
+      "announcement_id": "1219703072",
+      "disclosure_date": "2024-04-20",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219703072.PDF",
+      "pages": 278,
+      "sha256": "258cd87781e0ea36f2e4e73521d8e6c4ab740612969102d2c31a6ac279f5f67f"
+    },
+    {
+      "code": "002415",
+      "company": "海康威视",
+      "year": 2024,
+      "title": "2024年年度报告",
+      "announcement_id": "1223153152",
+      "disclosure_date": "2025-04-19",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-19/1223153152.PDF",
+      "pages": 272,
+      "sha256": "f1a8771d81d6ed723c4d1a7d552400cf408cca4752033f5bbd0f88ae2729757b"
+    },
+    {
+      "code": "002415",
+      "company": "海康威视",
+      "year": 2025,
+      "title": "2025年年度报告",
+      "announcement_id": "1225123062",
+      "disclosure_date": "2026-04-18",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-18/1225123062.PDF",
+      "pages": 263,
+      "sha256": "a805779efb81bea8158e119ad7c733c4669b8d492dc03c7613199970bfa4b8b2"
     },
     {
       "code": "002475",
@@ -561,6 +979,61 @@
       "url": "https://static.cninfo.com.cn/finalpage/2026-04-24/1225174505.PDF",
       "pages": 498,
       "sha256": "8aa8857331cfc403e60e19e005a94aa67defcba28451b586741dc3757373d41e"
+    },
+    {
+      "code": "300059",
+      "company": "东方财富",
+      "year": 2021,
+      "title": "2021年年度报告",
+      "announcement_id": "1212623862",
+      "disclosure_date": "2022-03-19",
+      "url": "https://static.cninfo.com.cn/finalpage/2022-03-19/1212623862.PDF",
+      "pages": 179,
+      "sha256": "d8ba50b9658a5cbe445d136ec12d3e90947c7ae9bcf948043512907914317b8c"
+    },
+    {
+      "code": "300059",
+      "company": "东方财富",
+      "year": 2022,
+      "title": "2022年年度报告",
+      "announcement_id": "1216145341",
+      "disclosure_date": "2023-03-18",
+      "url": "https://static.cninfo.com.cn/finalpage/2023-03-18/1216145341.PDF",
+      "pages": 167,
+      "sha256": "5979f3e657e08c646a4469da12f484f19a7ea8612c04f1ac40938b51348b8c4b"
+    },
+    {
+      "code": "300059",
+      "company": "东方财富",
+      "year": 2023,
+      "title": "2023年年度报告",
+      "announcement_id": "1219307793",
+      "disclosure_date": "2024-03-15",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-03-15/1219307793.PDF",
+      "pages": 185,
+      "sha256": "a0351fa1c1a676aeef55d2c7fda466a2ed431dc3dc79ef44ef58f943727d1fcb"
+    },
+    {
+      "code": "300059",
+      "company": "东方财富",
+      "year": 2024,
+      "title": "2024年年度报告",
+      "announcement_id": "1222806709",
+      "disclosure_date": "2025-03-15",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-03-15/1222806709.PDF",
+      "pages": 177,
+      "sha256": "a803c2d1d188f4e88d208566adff32a32d7fdabe3b361e01e110ffae0c4cdeda"
+    },
+    {
+      "code": "300059",
+      "company": "东方财富",
+      "year": 2025,
+      "title": "2025年年度报告",
+      "announcement_id": "1225019509",
+      "disclosure_date": "2026-03-20",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-20/1225019509.PDF",
+      "pages": 181,
+      "sha256": "a5edb3304600d7ff7faeefa65fea3846f4326743cc72d9ade14cf93af20c1737"
     },
     {
       "code": "300750",
@@ -1025,6 +1498,61 @@
       "sha256": "fae80e2d132f5b6f2bfbb8bcdfd40e1267edb91d689389d63c8e291b0856ace6"
     },
     {
+      "code": "600309",
+      "company": "万华化学",
+      "year": 2021,
+      "title": "万华化学2021年度报告",
+      "announcement_id": "1212567907",
+      "disclosure_date": "2022-03-15",
+      "url": "https://static.cninfo.com.cn/finalpage/2022-03-15/1212567907.PDF",
+      "pages": 214,
+      "sha256": "8dd7da6288e8993d691a480d60d432df49bf483de74d55a3581eb08938f24e1f"
+    },
+    {
+      "code": "600309",
+      "company": "万华化学",
+      "year": 2022,
+      "title": "万华化学2022年年度报告",
+      "announcement_id": "1216168736",
+      "disclosure_date": "2023-03-21",
+      "url": "https://static.cninfo.com.cn/finalpage/2023-03-21/1216168736.PDF",
+      "pages": 207,
+      "sha256": "5b191e321f10ceb432ebfcabed017b042ef3a6cc1cd44e09686b4ce4c11312a0"
+    },
+    {
+      "code": "600309",
+      "company": "万华化学",
+      "year": 2023,
+      "title": "万华化学2023年年度报告",
+      "announcement_id": "1219331064",
+      "disclosure_date": "2024-03-19",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-03-19/1219331064.PDF",
+      "pages": 224,
+      "sha256": "64eb90a55396add030faaa7a05996fdd5f0095c1c26f0f1309ab6f19522991f1"
+    },
+    {
+      "code": "600309",
+      "company": "万华化学",
+      "year": 2024,
+      "title": "万华化学2024年年度报告",
+      "announcement_id": "1223097325",
+      "disclosure_date": "2025-04-15",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-15/1223097325.PDF",
+      "pages": 223,
+      "sha256": "0c37e70c554609f4a22990fd97f3da4ee92bb717e44d641ac7800083789d4df7"
+    },
+    {
+      "code": "600309",
+      "company": "万华化学",
+      "year": 2025,
+      "title": "万华化学2025年年度报告",
+      "announcement_id": "1225130793",
+      "disclosure_date": "2026-04-21",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-21/1225130793.PDF",
+      "pages": 229,
+      "sha256": "766717cc1a3b74221d4a20892b28152b3180ef5c63d683623e8a903eebddac95"
+    },
+    {
       "code": "600519",
       "company": "贵州茅台",
       "year": 2021,
@@ -1080,6 +1608,127 @@
       "sha256": "474905deeaf0f875fc0a1b097a626c0c7852c427faadc5d7fc7816cbf45ea288"
     },
     {
+      "code": "600570",
+      "company": "恒生电子",
+      "year": 2021,
+      "title": "恒生电子股份有限公司2021年年度报告",
+      "announcement_id": "1212754057",
+      "disclosure_date": "2022-03-31",
+      "url": "https://static.cninfo.com.cn/finalpage/2022-03-31/1212754057.PDF",
+      "pages": 225,
+      "sha256": "a69c9db7a4c8161d744fa396047d216fa157e3664443fd4b1b2336c3c6cad3a8"
+    },
+    {
+      "code": "600570",
+      "company": "恒生电子",
+      "year": 2022,
+      "title": "恒生电子股份有限公司2022年年度报告",
+      "announcement_id": "1216302568",
+      "disclosure_date": "2023-04-01",
+      "url": "https://static.cninfo.com.cn/finalpage/2023-04-01/1216302568.PDF",
+      "pages": 210,
+      "sha256": "e1add0e9fdbe95d8b69d063e64e23b7f21f170422763499da5a72150a577b91d"
+    },
+    {
+      "code": "600570",
+      "company": "恒生电子",
+      "year": 2022,
+      "title": "恒生电子股份有限公司2022年年度报告（修订版）",
+      "announcement_id": "1217147319",
+      "disclosure_date": "2023-06-28",
+      "url": "https://static.cninfo.com.cn/finalpage/2023-06-28/1217147319.PDF",
+      "pages": 211,
+      "sha256": "fa4f006a9fd8b160c4e6d87a66921ee0cdb27603e69834ac8c7feac193a98665"
+    },
+    {
+      "code": "600570",
+      "company": "恒生电子",
+      "year": 2023,
+      "title": "恒生电子股份有限公司2023年年度报告",
+      "announcement_id": "1219392177",
+      "disclosure_date": "2024-03-25",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-03-25/1219392177.PDF",
+      "pages": 226,
+      "sha256": "191752cdc76bffb08b013700782e728f85a5c3fb05a62df5de95c315630159cd"
+    },
+    {
+      "code": "600570",
+      "company": "恒生电子",
+      "year": 2024,
+      "title": "恒生电子股份有限公司2024年年度报告",
+      "announcement_id": "1222946269",
+      "disclosure_date": "2025-03-29",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-03-29/1222946269.PDF",
+      "pages": 222,
+      "sha256": "771c7cfe4d8c133991af831eeebb99d14bffdfb0ed8b55e1c091d5eba8fd5eff"
+    },
+    {
+      "code": "600570",
+      "company": "恒生电子",
+      "year": 2025,
+      "title": "恒生电子股份有限公司2025年年度报告",
+      "announcement_id": "1225046858",
+      "disclosure_date": "2026-03-28",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-28/1225046858.PDF",
+      "pages": 238,
+      "sha256": "e2b084183d2061001e76fb87b9d60d9fa27a4a51939a70721746f678c0ecfedc"
+    },
+    {
+      "code": "600690",
+      "company": "海尔智家",
+      "year": 2021,
+      "title": "海尔智家股份有限公司2021年年度报告",
+      "announcement_id": "1212752481",
+      "disclosure_date": "2022-03-31",
+      "url": "https://static.cninfo.com.cn/finalpage/2022-03-31/1212752481.PDF",
+      "pages": 225,
+      "sha256": "5790378fb584ef328e1a2004658451a97eb131f1ca794e5a8fbb740127670946"
+    },
+    {
+      "code": "600690",
+      "company": "海尔智家",
+      "year": 2022,
+      "title": "海尔智家股份有限公司2022年年度报告",
+      "announcement_id": "1216279243",
+      "disclosure_date": "2023-03-31",
+      "url": "https://static.cninfo.com.cn/finalpage/2023-03-31/1216279243.PDF",
+      "pages": 236,
+      "sha256": "b5a16228a13f7528f9cec81dde50029fb8bd6171bd873353425b52fbe95b3787"
+    },
+    {
+      "code": "600690",
+      "company": "海尔智家",
+      "year": 2023,
+      "title": "海尔智家股份有限公司2023年年度报告",
+      "announcement_id": "1219427279",
+      "disclosure_date": "2024-03-28",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-03-28/1219427279.PDF",
+      "pages": 243,
+      "sha256": "b6a8748c3a59722fd1dcd302d1ffa83dfdbe4230a1b727d8182699b7cc407570"
+    },
+    {
+      "code": "600690",
+      "company": "海尔智家",
+      "year": 2024,
+      "title": "海尔智家股份有限公司2024年年度报告",
+      "announcement_id": "1222926246",
+      "disclosure_date": "2025-03-28",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-03-28/1222926246.PDF",
+      "pages": 247,
+      "sha256": "cb2830d04860a0c18a491b9998c0928d1b77e740f07824a34f7543d823f7b10b"
+    },
+    {
+      "code": "600690",
+      "company": "海尔智家",
+      "year": 2025,
+      "title": "海尔智家股份有限公司2025年年度报告",
+      "announcement_id": "1225038336",
+      "disclosure_date": "2026-03-27",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-27/1225038336.PDF",
+      "pages": 245,
+      "sha256": "14186f9f9b47f687c527ba14825664f3b09e51759d581636cddcc248f26e3660"
+    },
+    {
       "code": "600754",
       "company": "锦江酒店",
       "year": 2021,
@@ -1133,6 +1782,116 @@
       "url": "https://static.cninfo.com.cn/finalpage/2026-03-28/1225048147.PDF",
       "pages": 262,
       "sha256": "836803180b4f26c9fc35c64a80ff3fbc043b84a9640c98eb4eb758f19d105e30"
+    },
+    {
+      "code": "600887",
+      "company": "伊利股份",
+      "year": 2021,
+      "title": "内蒙古伊利实业集团股份有限公司2021年年度报告",
+      "announcement_id": "1213169501",
+      "disclosure_date": "2022-04-28",
+      "url": "https://static.cninfo.com.cn/finalpage/2022-04-28/1213169501.PDF",
+      "pages": 266,
+      "sha256": "49935af2e517fe10592bc943f3de4321ecd837d7dda0cf26f86495325b9ed6eb"
+    },
+    {
+      "code": "600887",
+      "company": "伊利股份",
+      "year": 2022,
+      "title": "内蒙古伊利实业集团股份有限公司2022年年度报告",
+      "announcement_id": "1216664083",
+      "disclosure_date": "2023-04-28",
+      "url": "https://static.cninfo.com.cn/finalpage/2023-04-28/1216664083.PDF",
+      "pages": 264,
+      "sha256": "9b555197f8a45f40ea4b9f336aae05345798fe6d96ad116c0c3f2bf4e19edab8"
+    },
+    {
+      "code": "600887",
+      "company": "伊利股份",
+      "year": 2023,
+      "title": "内蒙古伊利实业集团股份有限公司2023年年度报告",
+      "announcement_id": "1219916433",
+      "disclosure_date": "2024-04-30",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-04-30/1219916433.PDF",
+      "pages": 265,
+      "sha256": "d56b0be917eb89a07f092a3ecf1c269aea9f1698c51b648a53f69a0759ef44fe"
+    },
+    {
+      "code": "600887",
+      "company": "伊利股份",
+      "year": 2024,
+      "title": "内蒙古伊利实业集团股份有限公司2024年年度报告",
+      "announcement_id": "1223421123",
+      "disclosure_date": "2025-04-30",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-30/1223421123.PDF",
+      "pages": 270,
+      "sha256": "a82a81e52f52da3cd1b7f38ded08625dc18e3d4522b15d3ef76bf921e54c1f43"
+    },
+    {
+      "code": "600887",
+      "company": "伊利股份",
+      "year": 2025,
+      "title": "内蒙古伊利实业集团股份有限公司2025年年度报告",
+      "announcement_id": "1225259562",
+      "disclosure_date": "2026-04-30",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225259562.PDF",
+      "pages": 259,
+      "sha256": "d17b8c541c42f65d092317093eb0cfbb5aeed4f44eafa2d2f6182041cdcdbaac"
+    },
+    {
+      "code": "600900",
+      "company": "长江电力",
+      "year": 2021,
+      "title": "长江电力2021年年度报告",
+      "announcement_id": "1213270599",
+      "disclosure_date": "2022-04-30",
+      "url": "https://static.cninfo.com.cn/finalpage/2022-04-30/1213270599.PDF",
+      "pages": 222,
+      "sha256": "aa088913bd86f59aa480d7b627a2d09b2d30c3c5faedfb35954f6f04a33604fe"
+    },
+    {
+      "code": "600900",
+      "company": "长江电力",
+      "year": 2022,
+      "title": "长江电力2022年年度报告",
+      "announcement_id": "1216664110",
+      "disclosure_date": "2023-04-28",
+      "url": "https://static.cninfo.com.cn/finalpage/2023-04-28/1216664110.PDF",
+      "pages": 236,
+      "sha256": "3378a0ab9893d296ef9227131034dd6f011c5705493dd56f638ce2b39b06d2aa"
+    },
+    {
+      "code": "600900",
+      "company": "长江电力",
+      "year": 2023,
+      "title": "长江电力2023年年度报告",
+      "announcement_id": "1219922588",
+      "disclosure_date": "2024-04-30",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-04-30/1219922588.PDF",
+      "pages": 265,
+      "sha256": "a32aa92211f533bef9bd426a29158060d6bed4a31fca6c9f6805fd8659c90d38"
+    },
+    {
+      "code": "600900",
+      "company": "长江电力",
+      "year": 2024,
+      "title": "长江电力2024年年度报告",
+      "announcement_id": "1223421172",
+      "disclosure_date": "2025-04-30",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-30/1223421172.PDF",
+      "pages": 262,
+      "sha256": "556767ca1f7c06bb679c827aa6522ff9927d2a63dc2ab64b57194fdc57192048"
+    },
+    {
+      "code": "600900",
+      "company": "长江电力",
+      "year": 2025,
+      "title": "长江电力2025年年度报告",
+      "announcement_id": "1225262036",
+      "disclosure_date": "2026-04-30",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262036.PDF",
+      "pages": 259,
+      "sha256": "aa0cdb92e3aad81b1e6454594a64cacbcfeb9013b10dd31f47a93a94e7a70f91"
     },
     {
       "code": "600941",
@@ -1432,6 +2191,182 @@
       "sha256": "860c455bbad9be59d3d1bf64bf683733feb79157212532df44b91d49a0b03c2a"
     },
     {
+      "code": "601398",
+      "company": "工商银行",
+      "year": 2021,
+      "title": "工商银行2021年度报告",
+      "announcement_id": "1212753509",
+      "disclosure_date": "2022-03-31",
+      "url": "https://static.cninfo.com.cn/finalpage/2022-03-31/1212753509.PDF",
+      "pages": 387,
+      "sha256": "f316c4da0f6c7aca3891f3dea6cd791775932f5184e11b77f6080247b5efdd6a"
+    },
+    {
+      "code": "601398",
+      "company": "工商银行",
+      "year": 2022,
+      "title": "工商银行2022年度报告",
+      "announcement_id": "1216282265",
+      "disclosure_date": "2023-03-31",
+      "url": "https://static.cninfo.com.cn/finalpage/2023-03-31/1216282265.PDF",
+      "pages": 390,
+      "sha256": "cc049ed73c18709f264da50bf05f2455ddfdf433a55732cfc2046b26825a3d3e"
+    },
+    {
+      "code": "601398",
+      "company": "工商银行",
+      "year": 2023,
+      "title": "工商银行2023年度报告",
+      "announcement_id": "1219429144",
+      "disclosure_date": "2024-03-28",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-03-28/1219429144.PDF",
+      "pages": 394,
+      "sha256": "e310e8a55ff8f057782c6c70b003fa220ca5a2e484334bffbf308bdc39b3434d"
+    },
+    {
+      "code": "601398",
+      "company": "工商银行",
+      "year": 2024,
+      "title": "工商银行2024年度报告",
+      "announcement_id": "1222948914",
+      "disclosure_date": "2025-03-29",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-03-29/1222948914.PDF",
+      "pages": 410,
+      "sha256": "27b9c08e81061722ab4166ad23d4f90366a3f075af1422543fa6dcb8c7d1a03c"
+    },
+    {
+      "code": "601398",
+      "company": "工商银行",
+      "year": 2025,
+      "title": "工商银行2025年度报告",
+      "announcement_id": "1225047240",
+      "disclosure_date": "2026-03-28",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-28/1225047240.PDF",
+      "pages": 408,
+      "sha256": "e2edab73032f143aad881f612382bc613c8b96b424bb197b125d64a0ef23c78b"
+    },
+    {
+      "code": "601607",
+      "company": "上海医药",
+      "year": 2021,
+      "title": "上海医药集团股份有限公司2021 年年度报告",
+      "announcement_id": "1212731673",
+      "disclosure_date": "2022-03-30",
+      "url": "https://static.cninfo.com.cn/finalpage/2022-03-30/1212731673.PDF",
+      "pages": 271,
+      "sha256": "ea160645e8edf77920cc5caae0b0c85e66259ecb9e6727507cc9b6c6d2da8fd9"
+    },
+    {
+      "code": "601607",
+      "company": "上海医药",
+      "year": 2021,
+      "title": "上海医药集团股份有限公司2021年年度报告（更正版）",
+      "announcement_id": "1213688138",
+      "disclosure_date": "2022-06-14",
+      "url": "https://static.cninfo.com.cn/finalpage/2022-06-14/1213688138.PDF",
+      "pages": 271,
+      "sha256": "ca35fd4a8fdc5a4f2dc1b817965319b6ae90cd92d00ba542f66f529004321ab5"
+    },
+    {
+      "code": "601607",
+      "company": "上海医药",
+      "year": 2022,
+      "title": "上海医药集团股份有限公司2022 年年度报告",
+      "announcement_id": "1216282324",
+      "disclosure_date": "2023-03-31",
+      "url": "https://static.cninfo.com.cn/finalpage/2023-03-31/1216282324.PDF",
+      "pages": 294,
+      "sha256": "15f041addfa8f17abc042b5d1088e1a503f485d900755a79e67da2d8950098dd"
+    },
+    {
+      "code": "601607",
+      "company": "上海医药",
+      "year": 2023,
+      "title": "上海医药集团股份有限公司2023年年度报告",
+      "announcement_id": "1219448801",
+      "disclosure_date": "2024-03-29",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-03-29/1219448801.PDF",
+      "pages": 296,
+      "sha256": "64749a68b0f7feef90854e655a24d6eae81db721f1268f5948be9d3e26a0f246"
+    },
+    {
+      "code": "601607",
+      "company": "上海医药",
+      "year": 2024,
+      "title": "上海医药集团股份有限公司2024 年年度报告",
+      "announcement_id": "1222927545",
+      "disclosure_date": "2025-03-28",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-03-28/1222927545.PDF",
+      "pages": 267,
+      "sha256": "e13f47b528d4a8417d6cb02bb504528f76c1be7724fce79210c72d307fdb92db"
+    },
+    {
+      "code": "601607",
+      "company": "上海医药",
+      "year": 2025,
+      "title": "上海医药集团股份有限公司2025年年度报告",
+      "announcement_id": "1225063837",
+      "disclosure_date": "2026-03-31",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225063837.PDF",
+      "pages": 243,
+      "sha256": "45a8bd8e3446fc3baf77c953870b2de965c990deb57fe62312c03ba0be525076"
+    },
+    {
+      "code": "601628",
+      "company": "中国人寿",
+      "year": 2021,
+      "title": "中国人寿2021年年度报告",
+      "announcement_id": "1212669927",
+      "disclosure_date": "2022-03-25",
+      "url": "https://static.cninfo.com.cn/finalpage/2022-03-25/1212669927.PDF",
+      "pages": 247,
+      "sha256": "bf12df8a2946533b2afffa0004b568a1cb27ae8df566b106d70a95d41a118ba8"
+    },
+    {
+      "code": "601628",
+      "company": "中国人寿",
+      "year": 2022,
+      "title": "中国人寿2022年年度报告",
+      "announcement_id": "1216260028",
+      "disclosure_date": "2023-03-30",
+      "url": "https://static.cninfo.com.cn/finalpage/2023-03-30/1216260028.PDF",
+      "pages": 243,
+      "sha256": "4ad89f8635ad40e6fea39c4d8afae17523c8f9373d60f76f4fb94991429637f1"
+    },
+    {
+      "code": "601628",
+      "company": "中国人寿",
+      "year": 2023,
+      "title": "中国人寿2023年年度报告",
+      "announcement_id": "1219426152",
+      "disclosure_date": "2024-03-28",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-03-28/1219426152.PDF",
+      "pages": 244,
+      "sha256": "5ea1048c3a9323b37b1ad2e870da0fb54d9cfacdfba159aad4b9bec070edc18a"
+    },
+    {
+      "code": "601628",
+      "company": "中国人寿",
+      "year": 2024,
+      "title": "中国人寿2024年年度报告",
+      "announcement_id": "1222910598",
+      "disclosure_date": "2025-03-27",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-03-27/1222910598.PDF",
+      "pages": 256,
+      "sha256": "3cc6db9bbd9c3c754548b6be288bcebae7187e5264eba59025237f5aa8c667e0"
+    },
+    {
+      "code": "601628",
+      "company": "中国人寿",
+      "year": 2025,
+      "title": "中国人寿2025年年度报告",
+      "announcement_id": "1225030448",
+      "disclosure_date": "2026-03-26",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-26/1225030448.PDF",
+      "pages": 228,
+      "sha256": "575a833fd7b83ad3568483273645236eddb751a92ab89f7e1c09105d92cedb27"
+    },
+    {
       "code": "601668",
       "company": "中国建筑",
       "year": 2021,
@@ -1485,6 +2420,72 @@
       "url": "https://static.cninfo.com.cn/finalpage/2026-04-18/1225123321.PDF",
       "pages": 370,
       "sha256": "be7c5a9a87af23f0f08405942c4159aac7be9dbb72c6979da56b81e69f588815"
+    },
+    {
+      "code": "601816",
+      "company": "京沪高铁",
+      "year": 2021,
+      "title": "京沪高速铁路股份有限公司2021年年度报告",
+      "announcement_id": "1213042764",
+      "disclosure_date": "2022-04-23",
+      "url": "https://static.cninfo.com.cn/finalpage/2022-04-23/1213042764.PDF",
+      "pages": 172,
+      "sha256": "c86c566d34eb98d757b0cac908a4c1b3f1989747b4ec658bdf4ffd8b4a0c7fab"
+    },
+    {
+      "code": "601816",
+      "company": "京沪高铁",
+      "year": 2022,
+      "title": "京沪高铁2022年年度报告",
+      "announcement_id": "1216707286",
+      "disclosure_date": "2023-04-29",
+      "url": "https://static.cninfo.com.cn/finalpage/2023-04-29/1216707286.PDF",
+      "pages": 161,
+      "sha256": "0a2e5ea6153ba716502d405502726ffec3767d5ee39866b6715aa41ba91150f5"
+    },
+    {
+      "code": "601816",
+      "company": "京沪高铁",
+      "year": 2022,
+      "title": "京沪高速铁路股份有限公司2022年年度报告",
+      "announcement_id": "1217020961",
+      "disclosure_date": "2023-06-09",
+      "url": "https://static.cninfo.com.cn/finalpage/2023-06-09/1217020961.PDF",
+      "pages": 161,
+      "sha256": "655681b015a712ae2b6b9231204a7dbfd4c5975bed392d09245b10a6ad3b0602"
+    },
+    {
+      "code": "601816",
+      "company": "京沪高铁",
+      "year": 2023,
+      "title": "京沪高速铁路股份有限公司2023年年度报告",
+      "announcement_id": "1219911275",
+      "disclosure_date": "2024-04-30",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-04-30/1219911275.PDF",
+      "pages": 172,
+      "sha256": "1d2c76b75bf33637295ff55f6860d3e2e0eb8cf8a06b26ba4b8b4fae1dc6c499"
+    },
+    {
+      "code": "601816",
+      "company": "京沪高铁",
+      "year": 2024,
+      "title": "京沪高速铁路股份有限公司2024年年度报告",
+      "announcement_id": "1223415927",
+      "disclosure_date": "2025-04-30",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-30/1223415927.PDF",
+      "pages": 180,
+      "sha256": "d2862f688d9b9b8c8d8c7bfa77cbe0a48a855f8c255ec6539b561398ade4763d"
+    },
+    {
+      "code": "601816",
+      "company": "京沪高铁",
+      "year": 2025,
+      "title": "601816_2025年_年度报告",
+      "announcement_id": "1225132016",
+      "disclosure_date": "2026-04-21",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-21/1225132016.PDF",
+      "pages": 195,
+      "sha256": "233ce15b196d4949376c03a0a9f2d07bd92dc042572cb2c752971188a01f3bac"
     },
     {
       "code": "601888",
@@ -1542,6 +2543,62 @@
       "sha256": "295c5638af6ce04d2890c073c269c364d3f880fa224ace06df8bc75e0a610ec8"
     },
     {
+      "code": "601899",
+      "company": "紫金矿业",
+      "year": 2021,
+      "title": "紫金矿业集团股份有限公司2021年年度报告",
+      "announcement_id": "1225550236",
+      "disclosure_date": "2022-03-19",
+      "url": "https://static.cninfo.com.cn/finalpage/2022-03-19/1225550236.PDF",
+      "pages": 406,
+      "sha256": "308ba978ecfc0b11ce29dded5e866f0534a00511f3bf3fa9a6fee65925d7a076"
+    },
+    {
+      "code": "601899",
+      "company": "紫金矿业",
+      "year": 2022,
+      "title": "紫金矿业集团股份有限公司2022年年度报告",
+      "announcement_id": "1225550230",
+      "disclosure_date": "2023-03-25",
+      "url": "https://static.cninfo.com.cn/finalpage/2023-03-25/1225550230.PDF",
+      "pages": 427,
+      "sha256": "839e01613d5229a4519addfea97e095de2d3e231ccb23408a9741c74d054025e",
+      "text_issue": "年报管理层讨论与分析文字层编码异常，未抽取经营计划，相关跨年对账需人工复核"
+    },
+    {
+      "code": "601899",
+      "company": "紫金矿业",
+      "year": 2023,
+      "title": "紫金矿业集团股份有限公司2023年年度报告",
+      "announcement_id": "1225550239",
+      "disclosure_date": "2024-03-23",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-03-23/1225550239.PDF",
+      "pages": 377,
+      "sha256": "2007e9f79034ac154c5cdc066f8f9a1145bdb1cd5ef4a12287ab63a3dfa93268"
+    },
+    {
+      "code": "601899",
+      "company": "紫金矿业",
+      "year": 2024,
+      "title": "紫金矿业集团股份有限公司2024年年报报告",
+      "announcement_id": "1225550234",
+      "disclosure_date": "2025-03-22",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-03-22/1225550234.PDF",
+      "pages": 379,
+      "sha256": "004f733e709beea878229ae02b80a952c543129037fc940aaf01b77dfa977a89"
+    },
+    {
+      "code": "601899",
+      "company": "紫金矿业",
+      "year": 2025,
+      "title": "紫金矿业集团股份有限公司2025年年度报告",
+      "announcement_id": "1225550242",
+      "disclosure_date": "2026-03-21",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-21/1225550242.PDF",
+      "pages": 352,
+      "sha256": "01819e1c7daad939d1779a8aa729f50f02151192e609cb28c2c405634a8f343d"
+    },
+    {
       "code": "603105",
       "company": "芯能科技",
       "year": 2021,
@@ -1595,6 +2652,116 @@
       "url": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225185631.PDF",
       "pages": 202,
       "sha256": "7eb2af4d8f8aa277614c54f456a725287716653b3d8888dbcb9f260eccabb8a5"
+    },
+    {
+      "code": "603259",
+      "company": "药明康德",
+      "year": 2021,
+      "title": "2021年年度报告",
+      "announcement_id": "1212651601",
+      "disclosure_date": "2022-03-24",
+      "url": "https://static.cninfo.com.cn/finalpage/2022-03-24/1212651601.PDF",
+      "pages": 294,
+      "sha256": "24d4c2569e9d6f1d389a4435bac565ecc65a9029d678b8b0892919cfd91b5258"
+    },
+    {
+      "code": "603259",
+      "company": "药明康德",
+      "year": 2022,
+      "title": "2022年年度报告",
+      "announcement_id": "1216167817",
+      "disclosure_date": "2023-03-21",
+      "url": "https://static.cninfo.com.cn/finalpage/2023-03-21/1216167817.PDF",
+      "pages": 304,
+      "sha256": "f7d5c0e585cf913086cfba5cfa74ae1d46a3ef3c4170ea7a08a862e804933904"
+    },
+    {
+      "code": "603259",
+      "company": "药明康德",
+      "year": 2023,
+      "title": "2023年年度报告",
+      "announcement_id": "1219331349",
+      "disclosure_date": "2024-03-19",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-03-19/1219331349.PDF",
+      "pages": 299,
+      "sha256": "ed750b30a9d3f58ffbb4649fd2f04d50d7010adb3103cd3206692098162441e3"
+    },
+    {
+      "code": "603259",
+      "company": "药明康德",
+      "year": 2024,
+      "title": "2024年年度报告",
+      "announcement_id": "1222822835",
+      "disclosure_date": "2025-03-18",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-03-18/1222822835.PDF",
+      "pages": 292,
+      "sha256": "33e6a6e147b23bb9d5e7dbddbcba31b19547ff63e5b55d376da1b8aa3014ddeb"
+    },
+    {
+      "code": "603259",
+      "company": "药明康德",
+      "year": 2025,
+      "title": "2025年年度报告",
+      "announcement_id": "1225025225",
+      "disclosure_date": "2026-03-24",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-24/1225025225.PDF",
+      "pages": 249,
+      "sha256": "7f1431d66eae399d4b35639bb650e23287c7f52dacbb47b4b4a197fb5026d6a2"
+    },
+    {
+      "code": "603288",
+      "company": "海天味业",
+      "year": 2021,
+      "title": "海天味业2021年年度报告",
+      "announcement_id": "1212671753",
+      "disclosure_date": "2022-03-25",
+      "url": "https://static.cninfo.com.cn/finalpage/2022-03-25/1212671753.PDF",
+      "pages": 195,
+      "sha256": "e7beb4ebe6c5132d6f77d12edf6533bb49f5b41b8862dd0bba5872c0b2f656a5"
+    },
+    {
+      "code": "603288",
+      "company": "海天味业",
+      "year": 2022,
+      "title": "海天味业2022年年度报告",
+      "announcement_id": "1216595423",
+      "disclosure_date": "2023-04-26",
+      "url": "https://static.cninfo.com.cn/finalpage/2023-04-26/1216595423.PDF",
+      "pages": 191,
+      "sha256": "b23d6decaa7ea3007ce920927c3bbc0c07246f2832abe49e221a715b97cc03c9"
+    },
+    {
+      "code": "603288",
+      "company": "海天味业",
+      "year": 2023,
+      "title": "海天味业2023年年度报告",
+      "announcement_id": "1219879610",
+      "disclosure_date": "2024-04-27",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-04-27/1219879610.PDF",
+      "pages": 206,
+      "sha256": "e34eb13835855354f5557f305a5e54d8c910bc9e74ed9ca29f52c2a5ebeb9b04"
+    },
+    {
+      "code": "603288",
+      "company": "海天味业",
+      "year": 2024,
+      "title": "海天味业2024年年度报告",
+      "announcement_id": "1222994233",
+      "disclosure_date": "2025-04-03",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222994233.PDF",
+      "pages": 208,
+      "sha256": "5a97b13534438f5e85249752ef492fbd9e23af73e67845e47bad1ab7d92e20ee"
+    },
+    {
+      "code": "603288",
+      "company": "海天味业",
+      "year": 2025,
+      "title": "海天味业2025年年度报告",
+      "announcement_id": "1225038237",
+      "disclosure_date": "2026-03-27",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-27/1225038237.PDF",
+      "pages": 215,
+      "sha256": "2c7fba45257decc8edc4a0d8462c51accf146593f8c6097b26ed5ad52cf4115e"
     },
     {
       "code": "603369",
@@ -2606,6 +3773,607 @@
     },
     {
       "code": "300015",
+      "year": 2025,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "601607",
+      "year": 2021,
+      "status": "无可核对计划",
+      "reason": "无上一年度报告可供跨年对照"
+    },
+    {
+      "code": "601607",
+      "year": 2022,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "601607",
+      "year": 2023,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "601607",
+      "year": 2024,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "601607",
+      "year": 2025,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "603259",
+      "year": 2021,
+      "status": "无可核对计划",
+      "reason": "无上一年度报告可供跨年对照"
+    },
+    {
+      "code": "603259",
+      "year": 2022,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "603259",
+      "year": 2023,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "603259",
+      "year": 2024,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "603259",
+      "year": 2025,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "000885",
+      "year": 2021,
+      "status": "无可核对计划",
+      "reason": "无上一年度报告可供跨年对照"
+    },
+    {
+      "code": "000885",
+      "year": 2022,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "000885",
+      "year": 2023,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "000885",
+      "year": 2024,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "000885",
+      "year": 2025,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "000719",
+      "year": 2021,
+      "status": "无可核对计划",
+      "reason": "无上一年度报告可供跨年对照"
+    },
+    {
+      "code": "000719",
+      "year": 2022,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "000719",
+      "year": 2023,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "000719",
+      "year": 2024,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "000719",
+      "year": 2025,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "601398",
+      "year": 2021,
+      "status": "无可核对计划",
+      "reason": "无上一年度报告可供跨年对照"
+    },
+    {
+      "code": "601398",
+      "year": 2022,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "601398",
+      "year": 2023,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "601398",
+      "year": 2024,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "601398",
+      "year": 2025,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "601628",
+      "year": 2021,
+      "status": "无可核对计划",
+      "reason": "无上一年度报告可供跨年对照"
+    },
+    {
+      "code": "601628",
+      "year": 2022,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "601628",
+      "year": 2023,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "601628",
+      "year": 2024,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "601628",
+      "year": 2025,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "300059",
+      "year": 2021,
+      "status": "无可核对计划",
+      "reason": "无上一年度报告可供跨年对照"
+    },
+    {
+      "code": "300059",
+      "year": 2022,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "300059",
+      "year": 2023,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "300059",
+      "year": 2024,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "300059",
+      "year": 2025,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "000333",
+      "year": 2021,
+      "status": "无可核对计划",
+      "reason": "无上一年度报告可供跨年对照"
+    },
+    {
+      "code": "000333",
+      "year": 2022,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "000333",
+      "year": 2023,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "000333",
+      "year": 2024,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "000333",
+      "year": 2025,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "600690",
+      "year": 2021,
+      "status": "无可核对计划",
+      "reason": "无上一年度报告可供跨年对照"
+    },
+    {
+      "code": "600690",
+      "year": 2022,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "600690",
+      "year": 2023,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "600690",
+      "year": 2024,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "600690",
+      "year": 2025,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "600887",
+      "year": 2021,
+      "status": "无可核对计划",
+      "reason": "无上一年度报告可供跨年对照"
+    },
+    {
+      "code": "600887",
+      "year": 2022,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "600887",
+      "year": 2023,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "600887",
+      "year": 2024,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "600887",
+      "year": 2025,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "603288",
+      "year": 2021,
+      "status": "无可核对计划",
+      "reason": "无上一年度报告可供跨年对照"
+    },
+    {
+      "code": "603288",
+      "year": 2022,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "603288",
+      "year": 2023,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "603288",
+      "year": 2024,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "603288",
+      "year": 2025,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "000858",
+      "year": 2021,
+      "status": "无可核对计划",
+      "reason": "无上一年度报告可供跨年对照"
+    },
+    {
+      "code": "000858",
+      "year": 2022,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "000858",
+      "year": 2023,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "000858",
+      "year": 2024,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "000858",
+      "year": 2025,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "600309",
+      "year": 2021,
+      "status": "无可核对计划",
+      "reason": "无上一年度报告可供跨年对照"
+    },
+    {
+      "code": "600309",
+      "year": 2022,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "600309",
+      "year": 2023,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "600309",
+      "year": 2024,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "600309",
+      "year": 2025,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "002371",
+      "year": 2021,
+      "status": "无可核对计划",
+      "reason": "无上一年度报告可供跨年对照"
+    },
+    {
+      "code": "002371",
+      "year": 2022,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "002371",
+      "year": 2023,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "002371",
+      "year": 2024,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "002371",
+      "year": 2025,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "002415",
+      "year": 2021,
+      "status": "无可核对计划",
+      "reason": "无上一年度报告可供跨年对照"
+    },
+    {
+      "code": "002415",
+      "year": 2022,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "002415",
+      "year": 2023,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "002415",
+      "year": 2024,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "002415",
+      "year": 2025,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "000538",
+      "year": 2021,
+      "status": "无可核对计划",
+      "reason": "无上一年度报告可供跨年对照"
+    },
+    {
+      "code": "000538",
+      "year": 2022,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "000538",
+      "year": 2023,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "000538",
+      "year": 2024,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "000538",
+      "year": 2025,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "601899",
+      "year": 2021,
+      "status": "无可核对计划",
+      "reason": "无上一年度报告可供跨年对照"
+    },
+    {
+      "code": "601899",
+      "year": 2022,
+      "status": "无可核对计划",
+      "reason": "2022 年报管理层讨论与分析文字层编码异常，未抽取经营计划，相关跨年对账需人工复核",
+      "plan_reason": "年报管理层讨论与分析文字层编码异常，未抽取经营计划，相关跨年对账需人工复核"
+    },
+    {
+      "code": "601899",
+      "year": 2023,
+      "status": "无可核对计划",
+      "reason": "2022 年报管理层讨论与分析文字层编码异常，未抽取经营计划，相关跨年对账需人工复核"
+    },
+    {
+      "code": "601899",
+      "year": 2024,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "601899",
+      "year": 2025,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "600900",
+      "year": 2021,
+      "status": "无可核对计划",
+      "reason": "无上一年度报告可供跨年对照"
+    },
+    {
+      "code": "600900",
+      "year": 2022,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "600900",
+      "year": 2023,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "600900",
+      "year": 2024,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "600900",
+      "year": 2025,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "601816",
+      "year": 2021,
+      "status": "无可核对计划",
+      "reason": "无上一年度报告可供跨年对照"
+    },
+    {
+      "code": "601816",
+      "year": 2022,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "601816",
+      "year": 2023,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "601816",
+      "year": 2024,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "601816",
+      "year": 2025,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "600570",
+      "year": 2021,
+      "status": "无可核对计划",
+      "reason": "无上一年度报告可供跨年对照"
+    },
+    {
+      "code": "600570",
+      "year": 2022,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "600570",
+      "year": 2023,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "600570",
+      "year": 2024,
+      "status": "已对账",
+      "reason": "已有年度账本"
+    },
+    {
+      "code": "600570",
       "year": 2025,
       "status": "已对账",
       "reason": "已有年度账本"

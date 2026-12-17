@@ -1,7 +1,7 @@
 {
   "first_year": 2021,
   "last_year": 2025,
-  "disclosures_until": "2026-12-16",
+  "disclosures_until": "2026-12-17",
   "companies": [
     {
       "code": "000002",
@@ -227,6 +227,166 @@
       "exchange": "szse",
       "market": "A股",
       "listed_date": "2009-10-30"
+    },
+    {
+      "code": "601607",
+      "name": "上海医药",
+      "org_id": "gssh0600849",
+      "exchange": "sse",
+      "market": "A股",
+      "listed_date": "1994-03-24"
+    },
+    {
+      "code": "603259",
+      "name": "药明康德",
+      "org_id": "9900035584",
+      "exchange": "sse",
+      "market": "A股",
+      "listed_date": "2018-05-08"
+    },
+    {
+      "code": "000885",
+      "name": "城发环境",
+      "org_id": "gssz0000885",
+      "exchange": "szse",
+      "market": "A股",
+      "listed_date": "1999-03-19"
+    },
+    {
+      "code": "000719",
+      "name": "中原传媒",
+      "org_id": "gssz0000719",
+      "exchange": "szse",
+      "market": "A股",
+      "listed_date": "1997-03-31"
+    },
+    {
+      "code": "601398",
+      "name": "工商银行",
+      "org_id": "jjxt0000019",
+      "exchange": "sse",
+      "market": "A股",
+      "listed_date": "2006-10-27"
+    },
+    {
+      "code": "601628",
+      "name": "中国人寿",
+      "org_id": "9900001881",
+      "exchange": "sse",
+      "market": "A股",
+      "listed_date": "2007-01-09"
+    },
+    {
+      "code": "300059",
+      "name": "东方财富",
+      "org_id": "9900010488",
+      "exchange": "szse",
+      "market": "A股",
+      "listed_date": "2010-03-19"
+    },
+    {
+      "code": "000333",
+      "name": "美的集团",
+      "org_id": "9900005965",
+      "exchange": "szse",
+      "market": "A股",
+      "listed_date": "2013-09-18"
+    },
+    {
+      "code": "600690",
+      "name": "海尔智家",
+      "org_id": "gssh0600690",
+      "exchange": "sse",
+      "market": "A股",
+      "listed_date": "1993-11-19"
+    },
+    {
+      "code": "600887",
+      "name": "伊利股份",
+      "org_id": "gssh0600887",
+      "exchange": "sse",
+      "market": "A股",
+      "listed_date": "1996-03-12"
+    },
+    {
+      "code": "603288",
+      "name": "海天味业",
+      "org_id": "9900023228",
+      "exchange": "sse",
+      "market": "A股",
+      "listed_date": "2014-02-11"
+    },
+    {
+      "code": "000858",
+      "name": "五粮液",
+      "org_id": "gssz0000858",
+      "exchange": "szse",
+      "market": "A股",
+      "listed_date": "1998-04-27"
+    },
+    {
+      "code": "600309",
+      "name": "万华化学",
+      "org_id": "gssh0600309",
+      "exchange": "sse",
+      "market": "A股",
+      "listed_date": "2001-01-05"
+    },
+    {
+      "code": "002371",
+      "name": "北方华创",
+      "org_id": "9900006137",
+      "exchange": "szse",
+      "market": "A股",
+      "listed_date": "2010-03-16"
+    },
+    {
+      "code": "002415",
+      "name": "海康威视",
+      "org_id": "9900012688",
+      "exchange": "szse",
+      "market": "A股",
+      "listed_date": "2010-05-28"
+    },
+    {
+      "code": "000538",
+      "name": "云南白药",
+      "org_id": "gssz0000538",
+      "exchange": "szse",
+      "market": "A股",
+      "listed_date": "1993-12-15"
+    },
+    {
+      "code": "601899",
+      "name": "紫金矿业",
+      "org_id": "9900004143",
+      "exchange": "sse",
+      "market": "A股",
+      "listed_date": "2008-04-25"
+    },
+    {
+      "code": "600900",
+      "name": "长江电力",
+      "org_id": "gssh0600900",
+      "exchange": "sse",
+      "market": "A股",
+      "listed_date": "2003-11-18"
+    },
+    {
+      "code": "601816",
+      "name": "京沪高铁",
+      "org_id": "9900041360",
+      "exchange": "sse",
+      "market": "A股",
+      "listed_date": "2020-01-16"
+    },
+    {
+      "code": "600570",
+      "name": "恒生电子",
+      "org_id": "gssh0600570",
+      "exchange": "sse",
+      "market": "A股",
+      "listed_date": "2003-12-16"
     }
   ]
 }
