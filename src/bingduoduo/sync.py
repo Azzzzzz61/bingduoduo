@@ -17,7 +17,10 @@ from .build import assemble_site_data, shards, write_shards
 from .classifications import digest
 from .offline import bundle
 from .publish import commit_paths, recover
-from .collect import COLLECT_VERSION, SHANGHAI_TZ, cache_report, discover_reports
+from .collect import (
+    COLLECT_VERSION, IDENTITY_REVIEWS, SHANGHAI_TZ, IdentityError,
+    cache_report, discover_reports, select_reports,
+)
 from .config import (
     CACHE_DIR,
     CONFIG_PATH,
@@ -76,6 +79,8 @@ def _checkpoint(code: str, year: int, stage: str, inputs: Row, work: Callable[[]
     try:
         output = work()
         if isinstance(output, dict) and "error" in output:
+            if output.get("identity_rejected"):
+                raise IdentityError(output["error"])
             raise ValueError(output["error"])
         save_json(path, dict(ok=True, input_sha=sha, output_sha=digest(output), output=output))
         return output
@@ -116,16 +121,29 @@ def _scan(cfg: ProjectConfig, selected: tuple[CompanyConfig, ...], stage: Path,
 
     index = {r["announcement_id"]: r for r in load_sections_index()} if SECTIONS_INDEX_PATH.exists() else {}
     selected_codes = {company.code for company in selected}
-    rows, sections = [], []
+    rows, sections, candidates = [], [], []
     for row in sorted(locked.values(), key=lambda r: (
-        r["code"], r["year"], r["disclosure_date"], r["announcement_id"]
-    )):
+        "更新前" not in r.get("title", ""), r["disclosure_date"], r["announcement_id"]
+    ), reverse=True):
         code, year, rid = row["code"], row["year"], row["announcement_id"]
         try:
             path = pdf_path_for(rid)
-            report = _checkpoint(code, year, "pdf", dict(report=row, version=COLLECT_VERSION),
-                                 lambda: cache_report(row),
-                                 lambda r: path.is_file() and compute_sha256(path) == r["sha256"])
+            inputs = dict(report=row, version=COLLECT_VERSION, reviews=digest(IDENTITY_REVIEWS))
+            candidates.append(_checkpoint(
+                code, year, "pdf", inputs, lambda: cache_report(row),
+                lambda r: path.is_file() and compute_sha256(path) == r["sha256"],
+            ))
+        except IdentityError as exc:
+            candidates.append(dict(row, error=str(exc), identity_rejected=True))
+        except Exception as exc:
+            failures[code, year] = f"公告 {rid} 缓存失败：{exc}"
+
+    locked_ids = {r["announcement_id"] for r in manifest["reports"]}
+    for report in select_reports(candidates, locked_ids):
+        code, year, rid = report["code"], report["year"], report["announcement_id"]
+        try:
+            if "error" in report:
+                raise ValueError(report["error"])
 
             def locate() -> Row:
                 output = stage / "changes.json"
@@ -215,11 +233,22 @@ def _coverage(stage: Path, engine: Engine, failures: dict[tuple[str, int], str],
 
 def _process(engine: Engine, company: CompanyConfig, rows: list[Row]) -> None:
     reports = [r for r in rows if r["code"] == company.code]
-    latest = {r["year"]: r for r in reports if "更新前" not in r["title"]}
-    for r in reports:
-        latest.setdefault(r["year"], r)
+    # 同年优先可读的最新全文，同日优先明确标注的修订版本。
+    latest = {}
+    for r in sorted(reports, key=lambda r: (
+        r["year"], not r.get("text_issue"), "更新前" not in r["title"], r.get("disclosure_date", ""),
+        any(word in r["title"] for word in ("更新后", "修订", "更正", "更新版")), r["announcement_id"],
+    )):
+        latest[r["year"]] = r
     before = engine.isolated
-    plans = extract_plans_for_company(engine, company, list(latest.values()))
+    readable = []
+    for year, report in latest.items():
+        if report.get("text_issue"):
+            engine.reasons[company.code, year, "plan"] = report["text_issue"]
+            print(f"{company.name} {year} 公告 {report['announcement_id']}：{report['text_issue']}")
+        else:
+            readable.append(report)
+    plans = extract_plans_for_company(engine, company, readable)
     if engine.isolated != before:
         return
     # 人工选择的老版本计划继续绑定对应的老版 PDF。
@@ -228,7 +257,12 @@ def _process(engine: Engine, company: CompanyConfig, rows: list[Row]) -> None:
         latest[plan["report_year"]] = by_id[plan["report_id"]]
     for year, report in latest.items():
         if year - 1 in latest:
-            extract_ledger_for_company_year(engine, latest[year - 1], report, plans)
+            previous = latest[year - 1]
+            blocked = next((r for r in (previous, report) if r.get("text_issue")), None)
+            if blocked:
+                engine.reasons[company.code, year, "ledger"] = f"{blocked['year']} {blocked['text_issue']}"
+                continue
+            extract_ledger_for_company_year(engine, previous, report, plans)
 
 
 def _source_snapshot() -> dict[str, str]:
@@ -342,9 +376,13 @@ def run_sync(
                 _coverage(stage, engine, failures, selected)
             finally:
                 engine.summary()
+            if dry_run:
+                scope = {c.code for c in selected}
+                pairs = {(r["code"], r["year"]) for r in rows if r["code"] in scope}
+                print(f"预演已取得 {len(pairs)} 个公司年度原件，其中 {len(pairs - engine.years)} 个年度未进入估费")
+            save_json(CACHE_DIR / "sync_failures.json",
+                      [dict(code=c, year=y, reason=r) for (c, y), r in failures.items()])
             if failures:
-                save_json(CACHE_DIR / "sync_failures.json",
-                          [dict(code=c, year=y, reason=r) for (c, y), r in failures.items()])
                 print(f"{len(failures)} 个公司年度采集失败，未发布，详见 {CACHE_DIR / 'sync_failures.json'}")
                 return 1
             return 0 if dry_run else _publish(stage, engine)

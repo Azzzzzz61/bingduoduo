@@ -115,6 +115,8 @@ class Engine:
     ledgers: Path = CURATED_LEDGERS_DIR
     max_cost_rmb: Decimal | str | None = None
     reserved_micro: int = 0
+    estimated_batches: int = 0
+    estimated_reserve_micro: int = 0
     defer_state: bool = False
     reasons: dict[tuple[str, int, str], str] = field(default_factory=dict)
     failed: set[tuple[str, int]] = field(default_factory=set)
@@ -145,16 +147,19 @@ class Engine:
         if self.official and self.model == "deepseek-chat":
             self.model = "deepseek-flash"
 
+    def _reservation_micro(self, prompt: str, extra_bytes: int = 0) -> int:
+        pin, pout = (9, 27) if self.model == "deepseek-v4-pro" else (2, 8)
+        base = len((SYSTEM + prompt).encode()) + 1024 + extra_bytes
+        inputs = base * ATTEMPTS + (ATTEMPTS - 1) * REPAIR_BYTES
+        return ATTEMPTS * (pin * inputs + pout * MAX_TOKENS * ATTEMPTS)
+
     def reserve(self, prompt: str) -> None:
         """按项目单价，以 UTF-8 字节上界、消息包装余量及两层重试先扣足微元。"""
         if self.max_cost_rmb is None:
             return
         if not self.official or self.model not in ("deepseek-flash", "deepseek-v4-flash", "deepseek-v4-pro"):
             raise ValueError("该接口或模型没有已配置的费用上界，拒绝调用")
-        pin, pout = (9, 27) if self.model == "deepseek-v4-pro" else (2, 8)
-        base = len((SYSTEM + prompt).encode()) + 1024
-        inputs = base * ATTEMPTS + (ATTEMPTS - 1) * REPAIR_BYTES
-        amount = ATTEMPTS * (pin * inputs + pout * MAX_TOKENS * ATTEMPTS)
+        amount = self._reservation_micro(prompt)
         if Decimal(self.reserved_micro + amount).scaleb(-6) > self.max_cost_rmb:
             raise BudgetExceeded(f"预算暂停，上限 ¥{self.max_cost_rmb}，下一批需预留 ¥{amount / 1e6:.6f}")
         self.reserved_micro += amount
@@ -162,11 +167,13 @@ class Engine:
     def summary(self) -> None:
         pin, pout = (9, 27) if self.model == "deepseek-v4-pro" else (2, 8)
         cost = (pin * self.inputs + pout * self.outputs) / 1_000_000
+        reserve = (f"预计 {self.estimated_batches} 批，按重试上限预计预留 ¥{self.estimated_reserve_micro / 1e6:.6f}"
+                   "（随已核验计划长度变化）" if self.dry_run else f"预留 ¥{self.reserved_micro / 1e6:.6f}")
         print(
             f"{'免费估算（未调用模型）' if self.dry_run else '抽取统计'}："
             f"{len({c for c, _ in self.years})} 家 / {len(self.years)} 个公司年度，"
             f"首次通过 {self.passed}，重试修复 {self.repaired}，隔离 {self.isolated}，跳过 {self.skipped} 批；"
-            f"预留 ¥{self.reserved_micro / 1e6:.6f}，输入 {self.inputs} / 输出 {self.outputs} Token，按每百万 {pin}/{pout} 元估算 ¥{cost:.4f}"
+            f"{reserve}，输入 {self.inputs} / 输出 {self.outputs} Token，按每百万 {pin}/{pout} 元估算 ¥{cost:.4f}"
         )
 
     def chat(self, messages: list[Row], *, retry: bool = False) -> str:
@@ -247,11 +254,15 @@ class Engine:
         prompt: str,
         validate: Callable[[Row], Row],
         hashes: tuple[str, ...] = (),
+        *, estimated_prior_chars: int = 0,
     ) -> Row | None:
         key = f"{kind}-{code}-{year}"
         self.years.add((code, year))
         if self.dry_run:
-            self.inputs += len(SYSTEM + prompt)
+            self.estimated_batches += 1
+            # 未抽取的上年计划按中文字符估算输入字节，实际调用始终按完整提示预留。
+            self.estimated_reserve_micro += self._reservation_micro(prompt, 3 * estimated_prior_chars)
+            self.inputs += len(SYSTEM + prompt) + estimated_prior_chars
             self.outputs += 1500 if kind == "plan" else 2500
             return None
         messages = [{"role": "system", "content": SYSTEM}, {"role": "user", "content": prompt}]
@@ -576,10 +587,9 @@ def extract_ledger_for_company_year(
         f"\n实绩：\n{actual}"
         f"\n次年计划：\n{upcoming}"
     )
-    if engine.dry_run and not prior:
-        engine.inputs += 1500
     checked = engine.batch("ledger", code, year, ids, prompt, validate,
-                           (plan_report["sha256"], result_report["sha256"]))
+                           (plan_report["sha256"], result_report["sha256"]),
+                           estimated_prior_chars=0 if prior else 1500)
     if checked:
         if "reason" in checked:
             engine.reasons[code, year, "ledger"] = checked["reason"]

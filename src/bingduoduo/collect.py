@@ -24,11 +24,14 @@ from .config import (
     CACHE_DIR,
     CATALOG_CACHE_DIR,
     MANIFEST_PATH,
+    ROOT,
     CompanyConfig,
     ProjectConfig,
     compute_sha256,
     load_config,
+    load_json,
     load_manifest,
+    normalize_text,
     pdf_path_for,
     save_json,
 )
@@ -36,7 +39,7 @@ from .config import (
 HEADERS = {"User-Agent": "Mozilla/5.0", "Referer": "https://www.cninfo.com.cn/"}
 CNINFO_QUERY_URL = "https://www.cninfo.com.cn/new/hisAnnouncement/query"
 SHANGHAI_TZ = timezone(timedelta(hours=8))
-COLLECT_VERSION = "2"  # 目录检索和 PDF 身份校验共同使用的断点版本
+COLLECT_VERSION = "3"  # 目录检索和 PDF 身份校验共同使用的断点版本
 
 T = TypeVar("T")
 
@@ -159,7 +162,7 @@ def discover_reports(company: CompanyConfig, cfg: ProjectConfig, *, max_pages: i
     """查询年报公告。巨潮对「年报」和「年度报告」的检索结果并不等价。"""
     title_pattern = re.compile(
         rf"(?:{company.code}_)?(?:(?:[^：:]*股份有限公司|[\u4e00-\u9fffA-Za-z*]{{2,8}}|{re.escape(company.name)})[：:_]?)?"
-        r"\s*(20\d{2})\s*年_?年?度报告(?:全文)?(?:[（(](?:更新前|更新后|修订版|更正版|修订稿|更新版|更正后)[)）])?"
+        r"\s*(20\d{2})\s*年_?(?:年?度|年报)报告(?:全文)?(?:[（(](?:更新前|更新后|修订版|更正版|修订稿|更新版|更正后)[)）])?"
     )
     short = rf"(?:{company.code}_)?{re.escape(company.name)}[：:_]?\s*年报"
     rows: dict[str, dict[str, Any]] = {}
@@ -208,15 +211,47 @@ def discover_reports(company: CompanyConfig, cfg: ProjectConfig, *, max_pages: i
     return list(rows.values())
 
 
-def _check_identity(doc: fitz.Document, row: dict[str, Any]) -> int:
-    """年度须来自前部，后移到公司简介核对时须同页出现代码和简称。"""
+class IdentityError(ValueError):
+    """未锁定的同年度候选可在其他全文通过时排除。"""
+
+
+# 仅登记已逐份查看封面图像的原件。哈希、公告、封面与两处独立文字证据缺一不可。
+IDENTITY_REVIEWS = load_json(ROOT / "config/pdf_identity_reviews.json")
+TEXT_ISSUE = "年报管理层讨论与分析文字层编码异常，未抽取经营计划，相关跨年对账需人工复核"
+
+
+def check_review(doc: fitz.Document, row: dict[str, Any], review: dict[str, Any]) -> None:
+    year, issuer = row["year"], review["issuer"]
+    if (any(row[k] != review[k] for k in ("company", "code", "year"))
+            or row["announcement_id"] not in review["announcement_ids"]
+            or len(doc) < 10 or len(doc) != review["pages"] or row["company"] not in issuer
+            or review["cover_page"] != 1
+            or review["cover"] != f"{issuer} {year}年年度报告 {row['code']}"
+            or not 1 < review["header_page"] <= min(20, len(doc))
+            or not 1 <= review["statement_page"] <= len(doc)):
+        raise ValueError("原件与封面复核记录不符")
+    header = normalize_text(doc[review["header_page"] - 1].get_text())
+    statement = normalize_text(doc[review["statement_page"] - 1].get_text())
+    if (f"{row['company']}{year}年年度报告" not in header
+            or f"{issuer}已审财务报表{year}年度" not in statement):
+        raise ValueError("封面复核记录缺少年报页眉或已审财务报表佐证")
+
+
+def _check_identity(doc: fitz.Document, row: dict[str, Any], *, file_sha: str = "") -> int:
+    """复核原件只接受实算文件哈希。普通年报后移到公司简介时须同页出现代码和简称。"""
+    if file_sha in IDENTITY_REVIEWS:
+        check_review(doc, row, IDENTITY_REVIEWS[file_sha])
+        return len(doc)
+    if "text_issue" in row:
+        raise ValueError("文字层异常原件缺少对应哈希的封面复核记录")
     front = [re.sub(r"\s+", "", doc[i].get_text()) for i in range(min(6, len(doc)))]
     text = "".join(front)
     year = str(row["year"])
     annual = re.search(r"(20\d{2})年(?:年?度报告|报)", text)
     inferred = row.get("title", "").endswith("年报")
     valid_year = annual.group(1) == year if annual else not inferred and year in text
-    if inferred and annual and re.match(r"[（(]?(?:摘要|英文)", text[annual.end():]):
+    if (annual and re.match(r"[（(]?(?:摘要|英文)", text[annual.end():])
+            or "本年度报告摘要来自年度报告全文" in text):
         valid_year = False
     code, name = row["code"], row["company"]
     identity = not inferred and (code in text or name in text)
@@ -227,7 +262,7 @@ def _check_identity(doc: fitz.Document, row: dict[str, Any]) -> int:
                 identity = True
                 break
     if len(doc) < 10 or not valid_year or not identity:
-        raise ValueError("年报封面公司身份或报告年份异常，请人工核对")
+        raise IdentityError("年报封面公司身份或报告年份异常，请人工核对")
     return len(doc)
 
 
@@ -243,6 +278,14 @@ def cache_report(row: dict[str, Any]) -> dict[str, Any]:
 def _cache_report(row: dict[str, Any]) -> dict[str, Any]:
     path = pdf_path_for(row["announcement_id"])
     checkpoint = path.with_suffix(".json")
+
+    def verify_file(file: Path, sha: str) -> dict[str, Any]:
+        with fitz.open(file) as doc:
+            result = dict(row, pages=_check_identity(doc, row, file_sha=sha), sha256=sha)
+            if sha in IDENTITY_REVIEWS:
+                result["text_issue"] = TEXT_ISSUE
+            return result
+
     try:
         saved = json.loads(checkpoint.read_text(encoding="utf-8")) if checkpoint.exists() else {}
         expected_sha = row.get("sha256") or saved.get("sha256")
@@ -256,13 +299,11 @@ def _cache_report(row: dict[str, Any]) -> dict[str, Any]:
                 and compute_sha256(path) == saved["sha256"]
                 and expected_sha == saved["sha256"]
             ):
-                with fitz.open(path) as doc:
-                    pages = _check_identity(doc, row)
-                return {**row, "pages": pages, "sha256": saved["sha256"]}
+                return verify_file(path, saved["sha256"])
 
         path.parent.mkdir(parents=True, exist_ok=True)
 
-        def download() -> int:
+        def download() -> dict[str, Any]:
             tmp_name: str | None = None
             try:
                 PDF_LIMIT.wait()
@@ -277,26 +318,49 @@ def _cache_report(row: dict[str, Any]) -> dict[str, Any]:
                     if fh.read(5) != b"%PDF-":
                         raise ValueError("下载附件不是有效 PDF 文件")
 
-                with fitz.open(tmp_name) as doc:
-                    pages = _check_identity(doc, row)
-
-                if expected_sha and compute_sha256(Path(tmp_name)) != expected_sha:
+                sha = compute_sha256(Path(tmp_name))
+                if expected_sha and sha != expected_sha:
                     raise ValueError("附件内容与锁定 SHA-256 不一致，请核查公告版本")
 
+                result = verify_file(Path(tmp_name), sha)
                 os.replace(tmp_name, path)
                 tmp_name = None
-                return pages
+                return result
             finally:
                 if tmp_name and os.path.exists(tmp_name):
                     os.unlink(tmp_name)
 
         with DOWNLOAD_SLOTS:
-            pages = _retry(download)
-        saved = {**row, "pages": pages, "sha256": compute_sha256(path)}
+            saved = _retry(download)
         save_json(checkpoint, saved)
         return saved
+    except IdentityError as exc:
+        return {**row, "error": str(exc), "identity_rejected": True}
     except (requests.RequestException, OSError, ValueError, RuntimeError) as exc:
         return {**row, "error": str(exc)}
+
+
+def select_reports(results: list[dict[str, Any]], locked_ids: set[str]) -> list[dict[str, Any]]:
+    """保留锁定版本与不同哈希的修订版。只允许未锁定的身份不符候选让位于合格全文。"""
+    valid = {(r["code"], r["year"]) for r in results if "error" not in r}
+    seen = set()
+    selected = []
+    for row in sorted(results, key=lambda r: (
+        r["announcement_id"] in locked_ids, "更新前" not in r.get("title", ""),
+        r["disclosure_date"], r["announcement_id"]
+    ), reverse=True):
+        pair = row["code"], row["year"]
+        key = (*pair, row.get("sha256"))
+        if row["announcement_id"] not in locked_ids:
+            if row.get("identity_rejected") and pair in valid:
+                print(f"排除身份不符候选 {row['announcement_id']}，同年已有合格全文")
+                continue
+            if "error" not in row and key in seen:
+                continue
+        if "error" not in row:
+            seen.add(key)
+        selected.append(row)
+    return sorted(selected, key=lambda r: (r["code"], r["year"], r["disclosure_date"], r["announcement_id"]))
 
 
 def run_collect(locked: bool = False, refresh: bool = False) -> int:
@@ -354,7 +418,7 @@ def run_collect(locked: bool = False, refresh: bool = False) -> int:
     with ThreadPoolExecutor(max_workers=2) as pool:
         results = list(pool.map(cache_report, unique.values()))
 
-    results.sort(key=lambda r: (r["code"], r["year"], r["disclosure_date"], r["announcement_id"]))
+    results = select_reports(results, set(locks))
     covered = {(r["code"], r["year"]) for r in results if "error" not in r}
     pending = {(r["code"], r["year"]) for r in manifest.get("coverage", []) if r["status"] == "未披露"}
     missing = sorted(

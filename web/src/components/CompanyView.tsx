@@ -511,6 +511,7 @@ export function CompanyView({
                     <FileText />
                     <div className="grow">
                       <b>{r.title}</b>
+                      {r.text_issue && <small>{r.text_issue}</small>}
                       <small>
                         {r.disclosure_date} · 公告 {r.announcement_id}
                         {r.pages ? ' · ' + r.pages + ' 页' : ''}

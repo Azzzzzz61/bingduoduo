@@ -181,6 +181,14 @@ def run_verify(skip_pdf_check: bool = False, *, config: Path = CONFIG_PATH,
         if row and (not isinstance(row.get("reason"), str) or not row["reason"].strip()):
             errors.append(f"{code} {year} 缺少覆盖原因")
 
+    # 离线分片复用本模块，但无需加载采集配置。
+    from .collect import IDENTITY_REVIEWS, TEXT_ISSUE, check_review
+
+    for report in reports:
+        reviewed = report.get("sha256") in IDENTITY_REVIEWS
+        if (reviewed and report.get("text_issue") != TEXT_ISSUE) or ("text_issue" in report and not reviewed):
+            errors.append(f"{report['announcement_id']} 文字层异常标记与封面复核记录冲突")
+
     verified_pdfs = 0
     if not skip_pdf_check:
         for report in reports:
@@ -191,6 +199,13 @@ def run_verify(skip_pdf_check: bool = False, *, config: Path = CONFIG_PATH,
             if compute_sha256(path) != report["sha256"]:
                 errors.append(f"PDF SHA-256 哈希不匹配：{report['company']} {report['year']} ({path.name})")
                 continue
+            if report["sha256"] in IDENTITY_REVIEWS:
+                try:
+                    with fitz.open(path) as doc:
+                        check_review(doc, report, IDENTITY_REVIEWS[report["sha256"]])
+                except (KeyError, ValueError, RuntimeError) as exc:
+                    errors.append(f"{report['announcement_id']} 封面复核失败：{exc}")
+                    continue
             verified_pdfs += 1
         print(f"[PASS] PDF 原件缓存: {verified_pdfs}/{len(reports)} 份 SHA-256 校验通过")
     else:
@@ -203,6 +218,10 @@ def run_verify(skip_pdf_check: bool = False, *, config: Path = CONFIG_PATH,
             (r["announcement_id"], r["sha256"]) for r in reports
         }:
             errors.append("章节索引与年报清单不一致")
+        for section in sections_index:
+            report = reports_by_id.get(section["announcement_id"], {})
+            if report.get("text_issue") and (section.get("sections") or section.get("reason") != TEXT_ISSUE):
+                errors.append(f"{section['announcement_id']} 文字层异常原件须注明原因并留空切片")
         section_errors = [s for s in sections_index if "error" in s]
         if section_errors:
             errors.append(f"章节索引存在 {len(section_errors)} 份失败记录")
@@ -237,6 +256,9 @@ def run_verify(skip_pdf_check: bool = False, *, config: Path = CONFIG_PATH,
                 report = reports_by_id.get(rid)
                 if not report:
                     errors.append(f"计划引用未知 report_id：{code} {entry['topic']} ({rid})")
+                    continue
+                if report.get("text_issue"):
+                    errors.append(f"经营计划引用文字层异常原件：{rid}")
                     continue
                 if report["code"] != code or report["year"] != entry["report_year"]:
                     errors.append(
@@ -291,6 +313,9 @@ def run_verify(skip_pdf_check: bool = False, *, config: Path = CONFIG_PATH,
                 result_report = reports_by_id.get(comp["result_report_id"])
                 if not plan_report or not result_report:
                     errors.append(f"账本 {exec_year} 公司 {code} 引用了未知公告 ID")
+                    continue
+                if plan_report.get("text_issue") or result_report.get("text_issue"):
+                    errors.append(f"账本 {exec_year} 公司 {code} 引用文字层异常原件")
                     continue
                 if plan_report["code"] != code or result_report["code"] != code:
                     errors.append(f"账本 {exec_year} 公司 {code} 引用了其他公司的公告")

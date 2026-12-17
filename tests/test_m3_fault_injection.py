@@ -556,6 +556,79 @@ class CollectFaultInjectionTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, message):
                     collect.discover_reports(self.company, self.cfg)
 
+    def test_typo_is_not_a_loose_title_search(self) -> None:
+        annual = "测试公司股份有限公司2024年年报报告"
+        titles = [annual, annual + "摘要", annual + "（英文版）", annual + "更正公告",
+                  "取消" + annual, "2024年半年度报告", "2024年季度报告", "2024年审计报告"]
+        with patch.object(collect, "_announcements", return_value=[
+            self.announcement(str(i), title=title) for i, title in enumerate(titles)
+        ]):
+            rows = collect.discover_reports(self.company, self.cfg)
+        self.assertEqual([(r["year"], r["title"]) for r in rows], [(2024, annual)])
+        for cover in ("2023年年度报告", "2024年年度报告摘要", "2024年年度报告（英文版）"):
+            with fitz.open(write_pdf(self.root / cover, [["测试公司", cover]] + ["正文"] * 11)) as doc:
+                with self.assertRaises(collect.IdentityError):
+                    collect._check_identity(doc, rows[0])
+
+    def test_same_title_fallback_respects_locks_and_failure_types(self) -> None:
+        full = dict(code=self.company.code, company=self.company.name, year=2024, title="2024年年度报告",
+                    announcement_id="1", disclosure_date="2025-03-01", sha256="全文")
+        rejected = dict(full, announcement_id="3", identity_rejected=True, error="摘要")
+        duplicate = dict(full, announcement_id="2")
+        revised = dict(full, announcement_id="4", sha256="修订", disclosure_date="2025-04-01")
+        self.assertEqual(collect.select_reports([rejected, full, duplicate, revised], {"1"}), [full, revised])
+        self.assertEqual(collect.select_reports([rejected], set()), [rejected])
+        self.assertIn(rejected, collect.select_reports([rejected, full], {"3"}))
+        conflict = dict(duplicate, error="锁定哈希不一致")
+        self.assertIn(conflict, collect.select_reports([conflict, full], set()))
+
+        save_json(self.root / "companies.json", {"last_year": self.cfg.last_year})
+        with patch.object(sync, "CACHE_DIR", self.root), \
+                patch.object(sync, "load_manifest", return_value={"reports": []}), \
+                patch.object(sync, "discover_reports", return_value=[rejected, full]), \
+                patch.object(sync, "cache_report", side_effect=lambda row: row) as cache, \
+                patch.object(sync, "run_sections", side_effect=lambda rows, path: save_json(path, rows)):
+            failures = {}
+            self.assertEqual(sync._scan(self.cfg, (self.company,), self.root, failures), [full])
+            self.assertFalse(failures)
+            self.assertEqual([call.args[0]["announcement_id"] for call in cache.call_args_list], ["3", "1"])
+
+    def test_corrupt_text_needs_bound_review_and_blocks_both_ledgers(self) -> None:
+        row = dict(code=self.company.code, company=self.company.name, year=2024, title="2024年年度报告",
+                   announcement_id="1", url="模拟原件")
+        pages = ["乱码"] * 10
+        pages[6] = "测试公司2024 年年度报告"
+        pages[9] = "测试公司股份有限公司 已审财务报表 2022年度"
+        pdf = write_pdf(self.root / "1.pdf", pages)
+        sha = compute_sha256(pdf)
+        review = dict(code=row["code"], company=row["company"], year=2024, announcement_ids=["1"],
+                      cover_page=1, cover="测试公司股份有限公司 2024年年度报告 000001", issuer="测试公司股份有限公司",
+                      pages=10, header_page=7, statement_page=10)
+        save_json(pdf.with_suffix(".json"), dict(row, sha256=sha))
+        with patch.object(collect, "pdf_path_for", return_value=pdf), \
+                patch.dict(collect.IDENTITY_REVIEWS, {}, clear=True):
+            self.assertIn("error", collect.cache_report(row))
+            collect.IDENTITY_REVIEWS[sha] = review
+            self.assertIn("佐证", collect.cache_report(row)["error"])
+            pages[9] = pages[9].replace("2022", "2024")
+            write_pdf(pdf, pages)
+            sha = compute_sha256(pdf)
+            save_json(pdf.with_suffix(".json"), dict(row, sha256=sha))
+            self.assertIn("error", collect.cache_report(row))
+            collect.IDENTITY_REVIEWS[sha] = review
+            self.assertIn("error", collect.cache_report(dict(row, code="000002")))
+            reviewed = collect.cache_report(row)
+            self.assertEqual(reviewed["text_issue"], collect.TEXT_ISSUE)
+        engine = SimpleNamespace(isolated=0, reasons={})
+        before, after = dict(row, year=2023, announcement_id="2"), dict(row, year=2025, announcement_id="3")
+        with patch.object(sync, "extract_plans_for_company", return_value=[]) as plans, \
+                patch.object(sync, "extract_ledger_for_company_year") as ledger:
+            sync._process(engine, self.company, [before, reviewed, after])
+            plans.assert_called_once_with(engine, self.company, [before, after])
+            ledger.assert_not_called()
+        for year in (2024, 2025):
+            self.assertIn("编码异常", engine.reasons[row["code"], year, "ledger"])
+
     def test_short_annual_title_and_supplement(self) -> None:
         invalid = ["年报摘要", "年报英文版", "半年报", "季报", "年报更正", "取消年报", "审计报告"]
         first = [self.announcement(str(i), title="测试公司" + t) for i, t in enumerate(invalid)]
@@ -1459,6 +1532,14 @@ class BudgetGuardTests(unittest.TestCase):
         inputs = base * extract.ATTEMPTS + (extract.ATTEMPTS - 1) * extract.REPAIR_BYTES
         return extract.ATTEMPTS * (pin * inputs + pout * extract.MAX_TOKENS * extract.ATTEMPTS)
 
+    def test_dry_reserve_includes_prior_without_spending(self) -> None:
+        engine = self.make_engine(max_cost="0", dry_run=True)
+        with patch.object(engine, "chat") as chat:
+            engine.batch("ledger", "000001", 2025, ["1", "2"], "预演", dict, estimated_prior_chars=1500)
+            chat.assert_not_called()
+        self.assertEqual((engine.estimated_batches, engine.reserved_micro), (1, 0))
+        self.assertEqual(engine.estimated_reserve_micro, self.reserve_amount("预演" + "文" * 1500))
+
     def test_reserve_formula_boundary_and_unknown_pricing(self) -> None:
         prompt = "测试"
         expected = self.reserve_amount(prompt)
@@ -1681,6 +1762,51 @@ class SectionSliceTests(unittest.TestCase):
                 self.assertIn("跨页续行", body)
                 self.assertNotIn("后续内容", body)
                 self.assertNotIn("后续章节", [row[1] for row in lines])
+
+    def test_numbered_discussion_and_bank_income(self) -> None:
+        for n in (7, 8):
+            doc = self.open_pdf(f"银行{n}.pdf", [
+                ["目录", f"{n}. 讨论与分析"], [f"{n}. 讨论与分析", "分析正文"],
+                [f"{n}.6 展望", "计划正文"], ["展望续行", f"{n}.7 热点问题", "热点正文"],
+                [f"{n + 1}. 股本变动"], ["合并利润表", "利息净收入"], ["净利润", "母公司利润表"],
+                ["董事会报告"],
+            ])
+            lines = list(sections.iter_management_lines(doc))
+            self.assertEqual((lines[0][0], lines[-1][0]), (2, 4))
+            body = [normalize_text(lines[i][1]) for i in sections.resolve_section_ranges(lines)]
+            self.assertEqual(body, [f"{n}.6展望", "计划正文", "展望续行"])
+            self.assertEqual(list(sections.table_pages(doc, range(5, 9), income=True)), [6, 7])
+        tail = self.open_pdf("签署页.pdf", ["正文"] * 10 + ["董事会报告"])
+        self.assertFalse(list(sections.iter_management_lines(tail)))
+
+    def test_guide_and_empty_chapters(self) -> None:
+        mdna = "管理层讨论与分析"
+        doc = self.open_pdf("导览.pdf", [
+            [mdna, "公司发展战略", "生产经营计划", "可能面对的风险"],
+            [mdna, "经营讨论"], ["公司发展战略", "战略内容", "生产经营计划", "经营正文"],
+            ["跨页续行"], ["可能面对的风险", "风险正文"],
+        ], [[1, mdna, 1]])
+        lines = list(sections.iter_management_lines(doc))
+        self.assertEqual(lines[0][0], 2)
+        self.assertEqual([lines[i][1] for i in sections.resolve_section_ranges(lines)],
+                         ["公司发展战略", "战略内容", "生产经营计划", "经营正文", "跨页续行"])
+        for lines in ([mdna], [mdna, "经营计划"]):
+            path = write_pdf(self.root / "空.pdf", [lines])
+            with patch.object(sections, "pdf_path_for", return_value=path), \
+                    patch.object(sections, "SECTIONS_CACHE_DIR", self.root):
+                with self.assertRaisesRegex(ValueError, "仅含标题"):
+                    sections.extract_sections(dict(announcement_id="1", sha256=compute_sha256(path)))
+
+    def test_embedded_value_table_and_chapter(self) -> None:
+        for end in ("内含价值", "04 内含价值报告", "公司治理", "重要事项"):
+            doc = self.open_pdf(end + ".pdf", [
+                ["管理层讨论与分析", "指标", "上年度", "本年度", "内含价值", "表内数据"],
+                ["可能面对的风险", "风险内容", "未来展望", "展望内容"],
+                [end, "独立章节"],
+            ])
+            lines = list(sections.iter_management_lines(doc))
+            self.assertEqual([lines[i][1] for i in sections.resolve_section_ranges(lines)],
+                             ["未来展望", "展望内容"])
 
     def test_income_cut_before_equity_and_repeated_heading(self) -> None:
         for end in ["合并股东权益变动表", "母公司所有者权益变动表", "3、合并所 有 者 权 益 变 动 表"]:

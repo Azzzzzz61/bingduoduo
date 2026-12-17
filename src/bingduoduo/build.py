@@ -176,6 +176,7 @@ def assemble_site_data(*, config: Path = CONFIG_PATH, manifest_path: Path = MANI
         reports_payload = [
             {
                 **_report_ref(r),
+                **({"text_issue": r["text_issue"]} if r.get("text_issue") else {}),
                 "project_tables": project_tables_by_id.get(r["announcement_id"], []),
             }
             for r in comp_reports

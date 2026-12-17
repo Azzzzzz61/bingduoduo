@@ -28,6 +28,7 @@ export interface ReportRef {
 }
 
 export interface CompanyReport extends ReportRef {
+  text_issue?: string;
   project_tables: ProjectTableRef[];
 }
 

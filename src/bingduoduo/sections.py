@@ -21,7 +21,7 @@ from .config import (
 )
 
 # 章节切片格式版本（与本地缓存兼容）
-SECTION_CACHE_VERSION = "7"
+SECTION_CACHE_VERSION = "8.1"
 
 _CN_NUM = "一二三四五六七八九十百"
 _HEADING_LEVELS = [
@@ -46,11 +46,13 @@ _PROJECT_TABLE_RE = re.compile(
     r"(?:境内|境外|海外)主要项目.{2,35}开发计划|(?:20\d\d年)?(?:公司)?(?:主要)?计划.{1,16}(?:项目|一览表)"
 )
 _CHAPTER = rf"第[{_CN_NUM}]+[章节]"
+_DECIMAL_OUTLOOK = re.compile(r"(\d+)\.(\d+)展望")
 _MAJOR_MDNA_RE = re.compile(
+    r"\d+[.．、]讨论[与及]分析|"
     rf"(?:{_CHAPTER})?(?:(?:管理层|经营情况)讨论[与及]分析|董事会报告书?|董事长报告书|业务概览)"
 )
 _NEXT_MAJOR_RE = re.compile(
-    rf"(?:{_CHAPTER})?(?:公司治理(?:报告)?|重要事项|环境[与和]社会责任|"
+    rf"(?:{_CHAPTER}|\d+[.．、]?)?(?:内含价值(?:报告)?|公司治理(?:报告)?|重要事项|环境[与和]社会责任|"
     r"环境、社会与治理(?:[（(]ESG[）)])?|可持续发展报告|企业管治报告|监事会报告|财务报告|审计报告)"
     r"|公司治理、环境和社会"
 )
@@ -73,7 +75,9 @@ def iter_page_lines(page: fitz.Page) -> Iterator[tuple[int, str, list[float]]]:
             # 过滤页脚纯页码
             if seen <= 5 and bbox[1] > page_height * 0.89 and re.fullmatch(r"\d+(?:/\d+)?", key):
                 continue
-            # 过滤页眉年报标题
+            # 部分年报的页脚标题在文字流中排在正文之前。
+            if bbox[1] > page_height * 0.89 and re.fullmatch(r".{0,40}20\d\d年年?度报告（A股）", key):
+                continue
             if bbox[1] < page_height * 0.12 and re.fullmatch(
                 r".{0,40}20\d\d年(?:度|年度)报告(?:全文)?", key
             ):
@@ -90,15 +94,31 @@ def iter_management_lines(doc: fitz.Document) -> Iterator[tuple[int, str, list[f
     if not bookmarks and any(title == "未来发展展望" for title, _ in toc):
         bookmarks = [(title, n) for title, n in toc if title in ("客户经营分析", "主要业务经营分析")]
     first_title, first_page = min(bookmarks, key=lambda item: item[1], default=("", 1))
-    active = bool(first_title and not first_title.startswith("第"))
+    active = False
     numbered = False
+    numeric_chapter = None
 
     for page_idx in range(first_page - 1, len(doc)):
         page = doc[page_idx]
         rows = list(iter_page_lines(page))
+        # 横排常驻导航同时印有多个大章名，不能据其「财务报告」截断正文。
+        nav = {normalize_text(row[1]) for row in rows if row[2][1] < page.rect.height * 0.06}
+        if {"可持续发展报告", "财务报告"} <= nav:
+            rows = [row for row in rows if row[2][1] >= page.rect.height * 0.06]
         keys = [normalize_text(row[1]) for row in rows]
         if page_idx + 1 in contents or "目录" in keys:
             continue
+        # 无书签的导览页集中罗列章名、计划和风险标题，缺少连续正文。
+        if (any(_MAJOR_MDNA_RE.fullmatch(k) for k in keys)
+                and any(classify_heading(k) for k in keys)
+                and ("可能面对的风险" in keys or any(_NEXT_MAJOR_RE.fullmatch(k) for k in keys))
+                and not any(re.search("[。，；]", k) for k in keys if len(k) > 30)):
+            continue
+        # 备查文件和签署页也会单列「董事会报告」，无效书签同样不能开启正文。
+        if not active and page_idx >= len(doc) * 0.9:
+            return
+        if page_idx + 1 == first_page and first_title and not first_title.startswith("第"):
+            active = True
         # 无编号标题可能排在页顶，却在 PDF 文字流中最后出现。
         for key, row in zip(keys, rows):
             if row[2][1] >= page.rect.height * 0.12:
@@ -115,11 +135,18 @@ def iter_management_lines(doc: fitz.Document) -> Iterator[tuple[int, str, list[f
                 else current_key
             )
             previous_key = current_key
+            if numeric_chapter and re.match(rf"^{numeric_chapter + 1}[.．、][\u4e00-\u9fff]", combined_key):
+                return
             if _MAJOR_MDNA_RE.fullmatch(combined_key):
+                number = re.match(r"^(\d+)[.．、]", combined_key)
+                if number:
+                    numeric_chapter = int(number[1])
                 active = True
                 numbered |= combined_key.startswith("第")
             if active and _NEXT_MAJOR_RE.fullmatch(combined_key):
-                if combined_key.startswith("第") or (not numbered and combined_key != "公司治理"):
+                # 表内「内含价值」及段内「公司治理」也会独占一行，只认页顶或书签指向的独立章。
+                standalone = combined_key not in {"内含价值", "公司治理"} or (combined_key, page_idx + 1) in toc
+                if combined_key.startswith("第") or (not numbered and standalone):
                     return
             if active:
                 yield row
@@ -127,6 +154,8 @@ def iter_management_lines(doc: fitz.Document) -> Iterator[tuple[int, str, list[f
 
 def classify_heading(line: str) -> str | None:
     """判断正文行是否属于「未来展望」「经营计划」或「项目计划表」标题。"""
+    if _DECIMAL_OUTLOOK.fullmatch(normalize_text(line)):
+        return "outlook"
     body = _HEADING_PREFIX_RE.sub("", normalize_text(line)).rstrip("：:")
     body = re.sub(r"^\d+(?:\.\d+)+(?=前景展望)", "", body)
     if _OUTLOOK_RE.fullmatch(body):
@@ -176,9 +205,13 @@ def resolve_section_ranges(lines: list[tuple[int, str, list[float]]]) -> dict[in
         if keys[anchor_idx] == "发展战略和未来一年经营计划":
             level = 1
 
+        decimal = _DECIMAL_OUTLOOK.fullmatch(keys[anchor_idx])
         end_idx = len(lines)
         for cursor in range(anchor_idx + 1, len(lines)):
             key = keys[cursor]
+            if decimal and re.match(rf"^{decimal[1]}\.{int(decimal[2]) + 1}[\u4e00-\u9fff]", key):
+                end_idx = cursor
+                break
             if plan_subsection and _MAJOR_MDNA_RE.fullmatch(key):
                 continue  # 计划跨页，页眉重复管理层章节名
             if mixed_plan and (key in _OUTLOOK_END or key in {"风险和应对", "其他"}):
@@ -224,6 +257,9 @@ def extract_sections(report_row: dict[str, Any]) -> dict[str, Any]:
     if compute_sha256(path) != report_row["sha256"]:
         raise ValueError(f"PDF 哈希校验失败：{report_row['announcement_id']}")
 
+    if report_row.get("text_issue"):
+        return {"version": SECTION_CACHE_VERSION, "sha256": report_row["sha256"], "chunks": [],
+                "reason": report_row["text_issue"]}
     cache_path = SECTIONS_CACHE_DIR / f"{report_row['announcement_id']}.json"
     if cache_path.exists():
         cached = json.loads(cache_path.read_text(encoding="utf-8"))
@@ -271,6 +307,8 @@ def extract_sections(report_row: dict[str, Any]) -> dict[str, Any]:
                 }
             )
 
+    if not any(i != anchor for i, (anchor, _) in covered.items()):
+        raise ValueError("未定位展望或计划正文，切片为空或仅含标题，需人工核查")
     payload = {"version": SECTION_CACHE_VERSION, "sha256": report_row["sha256"], "chunks": chunks}
     save_json(cache_path, payload)
     return payload
@@ -287,9 +325,12 @@ def run_sections(records: list[dict[str, Any]] | None = None, output: Path = SEC
         try:
             if "error" in row:
                 raise ValueError(row["error"])
-            chunks = extract_sections(row)["chunks"]
+            payload = extract_sections(row)
+            chunks = payload["chunks"]
             if not chunks:
-                item["reason"] = "管理层讨论与分析中未定位到经营展望或计划章节"
+                if not payload.get("reason"):
+                    raise ValueError("未定位展望或计划正文，需人工核查")
+                item["reason"] = payload["reason"]
             sections = []
             for (kind, title), group in groupby(chunks, key=lambda c: (c["kind"], c["title"])):
                 pages = sorted({chunk["source_page"] for chunk in group})
@@ -399,6 +440,8 @@ def build_result_context(
     path = pdf_path_for(report_row["announcement_id"])
     if compute_sha256(path) != report_row["sha256"]:
         raise ValueError("实绩 PDF 哈希不匹配")
+    if report_row.get("text_issue"):
+        return ""
     with fitz.open(path) as doc:
         management = list(dict.fromkeys(row[0] for row in iter_management_lines(doc)))
         if not management:
