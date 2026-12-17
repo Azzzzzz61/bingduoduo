@@ -48,6 +48,16 @@ function highlight(text: string, rule?: LedgerItem['evaluation'], result = false
   );
 }
 
+// 核心优先模式只延后核对方向性表述，保留原计划原文，不生成无效实绩链接。
+function isDeferred(item: LedgerItem) {
+  return item.status === '方向性' && item.result_page === null && item.result_quote === '';
+}
+
+function actualText(item: LedgerItem) {
+  if (!isDeferred(item)) return item.actual;
+  return item.result_summary || item.actual || '方向性计划，未作逐条实绩核对';
+}
+
 function Evidence({
   report,
   page,
@@ -241,7 +251,7 @@ function Inspector({
               </div>
               <div>
                 <h3>实际结果</h3>
-                <p>{item.actual}</p>
+                <p>{actualText(item)}</p>
               </div>
             </section>
             <p>
@@ -258,18 +268,24 @@ function Inspector({
               rule={item.evaluation}
             />
             <h3>结果原文</h3>
-            <Evidence
-              report={e.result_report}
-              page={item.result_page}
-              quote={item.result_quote}
-              rule={item.evaluation}
-              result
-              empty={
-                item.status === '未到期' || item.status === '方向性'
-                  ? STATUS_META[item.status].description
-                  : undefined
-              }
-            />
+            {isDeferred(item) ? (
+              <blockquote>
+                <small>该计划为方向性表述，仅保留原年报计划原文，暂未作逐条实绩核对</small>
+              </blockquote>
+            ) : (
+              <Evidence
+                report={e.result_report}
+                page={item.result_page}
+                quote={item.result_quote}
+                rule={item.evaluation}
+                result
+                empty={
+                  item.status === '未到期' || item.status === '方向性'
+                    ? STATUS_META[item.status].description
+                    : undefined
+                }
+              />
+            )}
             {item.baseline && (
               <details>
                 <summary>基期原文</summary>
@@ -469,7 +485,7 @@ export function CompanyView({
                     </p>
                     <p>
                       <small>实际结果</small>
-                      {item.actual}
+                      {actualText(item)}
                     </p>
                     <StatusPill status={item.status} />
                   </button>

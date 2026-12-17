@@ -69,6 +69,7 @@ export interface LedgerItem {
   metric: string;
   target: string;
   actual: string;
+  result_summary?: string;
   status: LedgerStatus;
   plan_page: number;
   plan_quote: string;

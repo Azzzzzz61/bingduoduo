@@ -5,7 +5,7 @@ PYTHONPATH := src
 
 help:
 	@echo "饼多多 常用一键命令："
-	@echo "  make verify         全量 QA 校验（50 家公司、261 份 PDF 哈希、2119 条计划与 1750 条四年对账原句）"
+	@echo "  make verify         全量 QA 校验（50 家公司、261 份原件哈希、2,119 条计划与 1,750 条四年对账原句）"
 	@echo "  make build-data     校验并生成前端数据包 web/public/data"
 	@echo "  make dev            更新数据并启动本地前端预览（自动打开浏览器访问 http://localhost:5173）"
 	@echo "  make build          校验数据与前端类型，生成 web/dist/ 和离线版饼多多.html"
@@ -13,9 +13,11 @@ help:
 	@echo "  make test           运行 Python 自动化单元测试"
 	@echo "  make collect-locked 按锁定清单补下或校验本地 PDF 缓存"
 	@echo "  make sections       重新提取年报展望与经营计划章节索引"
-	@echo "  make sync-pilot-dry 免费下载试点年报并估费（可加 LIMIT=1、MAX_COST=5）"
-	@echo "  make sync-pilot     同步试点公司，核验后发布（可加 LIMIT=1、MAX_COST=5）"
-	@echo "  make sync           增量更新已登记公司（可加 MAX_COST=5）"
+	@echo "  make sync-pilot-dry 免费门禁：下载试点年报并估费（可加 WORKERS=5、LIMIT=1、MAX_COST=5）"
+	@echo "  make sync-pilot     并发同步试点公司，整批核验后原子发布（默认核心优先）"
+	@echo "  make sync           增量更新已登记公司（默认核心优先，仅逐条核对硬目标）"
+	@echo "  ARGS='--full-ledger' 全量模式，逐条核对全部计划；与默认核心优先模式互斥"
+	@echo "  WORKERS=5           模型并发数（1–10，默认 5），勿在 ARGS 中重复写 --workers"
 	@echo "  MAX_COST=5          单次同步的模型费用上限（元），超限保留断点并返回退出码 2"
 	@echo "  make schedule-install / schedule-uninstall  开启或关闭周日巡检"
 
@@ -55,7 +57,9 @@ test:
 
 .PHONY: sync sync-pilot sync-pilot-dry schedule-install schedule-uninstall
 sync sync-pilot sync-pilot-dry:
-	PYTHONPATH=$(PYTHONPATH) $(PYTHON) -m bingduoduo sync $(if $(findstring pilot,$@),--pilot) $(if $(findstring dry,$@),--dry-run) $(if $(LIMIT),--limit $(LIMIT)) $(if $(MAX_COST),--max-cost-rmb $(MAX_COST)) $(ARGS)
+	@if [ -n "$(WORKERS)" ] && echo " $(ARGS) " | grep -q -- " --workers "; then \
+		echo "错误：WORKERS 与 ARGS 中的 --workers 不能同时设置" >&2; exit 1; fi
+	PYTHONPATH=$(PYTHONPATH) $(PYTHON) -m bingduoduo sync $(if $(findstring pilot,$@),--pilot) $(if $(findstring dry,$@),--dry-run) $(if $(LIMIT),--limit $(LIMIT)) $(if $(MAX_COST),--max-cost-rmb $(MAX_COST)) $(if $(WORKERS),--workers $(WORKERS)) $(ARGS)
 
 schedule-install:
 	bash scripts/install_launchd.sh
