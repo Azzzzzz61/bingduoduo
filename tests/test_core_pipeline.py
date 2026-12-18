@@ -88,6 +88,20 @@ class CorePipelineTests(unittest.TestCase):
             with self.assertRaises((ValidationError, ValueError)):
                 validate_ledger_file(ledger)
 
+    def test_routing_preserves_source_and_blocks_directional_status(self) -> None:
+        plan = dict(self.plans[0], target_type="方向表述")
+        item = dict(id="000001-2024-01", metric="项目", target=self.sources[0], actual="无验收证据",
+                    status="方向性", target_type="可验事项", counts_in_summary=True, parent_id=None,
+                    evaluation=None, result_page=None, result_quote=None)
+        self.post.return_value = response(dict(items=[item], target_shift=self.shift))
+        self.ledger([plan])
+        self.assertEqual(plan["target_type"], "方向表述")
+        self.assertEqual(self.post.call_count, 1)
+        self.assertEqual(self.engine.isolated, 1)
+        review = load_json(self.root / "review_queue/ledger-000001-2024.json")
+        self.assertIn("分型冲突", review["attempts"][0]["error"])
+        self.assertFalse(self.engine.ledgers.exists())
+
     def test_mixed_retry_only_one_id(self) -> None:
         def item(i: int, text: str) -> Row:
             return dict(id=f"000001-2024-0{i}", metric="项目", target=self.sources[i-1], actual=text,

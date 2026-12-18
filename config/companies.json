@@ -1,7 +1,7 @@
 {
   "first_year": 2021,
   "last_year": 2025,
-  "disclosures_until": "2026-12-17",
+  "disclosures_until": "2026-12-19",
   "companies": [
     {
       "code": "000002",
@@ -387,6 +387,246 @@
       "exchange": "sse",
       "market": "A股",
       "listed_date": "2003-12-16"
+    },
+    {
+      "code": "601288",
+      "name": "农业银行",
+      "org_id": "jjxt0000020",
+      "exchange": "sse",
+      "market": "A股",
+      "listed_date": "2010-07-15"
+    },
+    {
+      "code": "601601",
+      "name": "中国太保",
+      "org_id": "9900004003",
+      "exchange": "sse",
+      "market": "A股",
+      "listed_date": "2007-12-25"
+    },
+    {
+      "code": "601688",
+      "name": "华泰证券",
+      "org_id": "qsgn0000161",
+      "exchange": "sse",
+      "market": "A股",
+      "listed_date": "2010-02-26"
+    },
+    {
+      "code": "601857",
+      "name": "中国石油",
+      "org_id": "9900003825",
+      "exchange": "sse",
+      "market": "A股",
+      "listed_date": "2007-11-05"
+    },
+    {
+      "code": "600938",
+      "name": "中国海油",
+      "org_id": "gshk0000883",
+      "exchange": "sse",
+      "market": "A股",
+      "listed_date": "2022-04-21"
+    },
+    {
+      "code": "300274",
+      "name": "阳光电源",
+      "org_id": "9900021300",
+      "exchange": "szse",
+      "market": "A股",
+      "listed_date": "2011-11-02"
+    },
+    {
+      "code": "600406",
+      "name": "国电南瑞",
+      "org_id": "gssh0600406",
+      "exchange": "sse",
+      "market": "A股",
+      "listed_date": "2003-10-16"
+    },
+    {
+      "code": "600104",
+      "name": "上汽集团",
+      "org_id": "gssh0600104",
+      "exchange": "sse",
+      "market": "A股",
+      "listed_date": "1997-11-25"
+    },
+    {
+      "code": "600660",
+      "name": "福耀玻璃",
+      "org_id": "gssh0600660",
+      "exchange": "sse",
+      "market": "A股",
+      "listed_date": "1993-06-10"
+    },
+    {
+      "code": "688981",
+      "name": "中芯国际",
+      "org_id": "gshk0000981",
+      "exchange": "sse",
+      "market": "A股",
+      "listed_date": "2020-07-16"
+    },
+    {
+      "code": "688041",
+      "name": "海光信息",
+      "org_id": "9900048365",
+      "exchange": "sse",
+      "market": "A股",
+      "listed_date": "2022-08-12"
+    },
+    {
+      "code": "000063",
+      "name": "中兴通讯",
+      "org_id": "gssz0000063",
+      "exchange": "szse",
+      "market": "A股",
+      "listed_date": "1997-11-18"
+    },
+    {
+      "code": "002230",
+      "name": "科大讯飞",
+      "org_id": "9900004565",
+      "exchange": "szse",
+      "market": "A股",
+      "listed_date": "2008-05-12"
+    },
+    {
+      "code": "600809",
+      "name": "山西汾酒",
+      "org_id": "gssh0600809",
+      "exchange": "sse",
+      "market": "A股",
+      "listed_date": "1994-01-06"
+    },
+    {
+      "code": "600436",
+      "name": "片仔癀",
+      "org_id": "gssh0600436",
+      "exchange": "sse",
+      "market": "A股",
+      "listed_date": "2003-06-16"
+    },
+    {
+      "code": "688271",
+      "name": "联影医疗",
+      "org_id": "9900048090",
+      "exchange": "sse",
+      "market": "A股",
+      "listed_date": "2022-08-22"
+    },
+    {
+      "code": "601919",
+      "name": "中远海控",
+      "org_id": "9900003201",
+      "exchange": "sse",
+      "market": "A股",
+      "listed_date": "2007-06-26"
+    },
+    {
+      "code": "600031",
+      "name": "三一重工",
+      "org_id": "gssh0600031",
+      "exchange": "sse",
+      "market": "A股",
+      "listed_date": "2003-07-03"
+    },
+    {
+      "code": "600760",
+      "name": "中航沈飞",
+      "org_id": "gssh0600760",
+      "exchange": "sse",
+      "market": "A股",
+      "listed_date": "1996-10-11"
+    },
+    {
+      "code": "600346",
+      "name": "恒力石化",
+      "org_id": "gssh0600346",
+      "exchange": "sse",
+      "market": "A股",
+      "listed_date": "2001-08-20"
+    },
+    {
+      "code": "603993",
+      "name": "洛阳钼业",
+      "org_id": "gshk0003993",
+      "exchange": "sse",
+      "market": "A股",
+      "listed_date": "2012-10-09"
+    },
+    {
+      "code": "600600",
+      "name": "青岛啤酒",
+      "org_id": "gssh0600600",
+      "exchange": "sse",
+      "market": "A股",
+      "listed_date": "1993-08-27"
+    },
+    {
+      "code": "600845",
+      "name": "宝信软件",
+      "org_id": "gssh0600845",
+      "exchange": "sse",
+      "market": "A股",
+      "listed_date": "1994-03-11"
+    },
+    {
+      "code": "688599",
+      "name": "天合光能",
+      "org_id": "GD155612",
+      "exchange": "sse",
+      "market": "A股",
+      "listed_date": "2020-06-10"
+    },
+    {
+      "code": "002601",
+      "name": "龙佰集团",
+      "org_id": "9900020849",
+      "exchange": "szse",
+      "market": "A股",
+      "listed_date": "2011-07-15"
+    },
+    {
+      "code": "002747",
+      "name": "埃斯顿",
+      "org_id": "9900022936",
+      "exchange": "szse",
+      "market": "A股",
+      "listed_date": "2015-03-20"
+    },
+    {
+      "code": "000998",
+      "name": "隆平高科",
+      "org_id": "gssz0000998",
+      "exchange": "szse",
+      "market": "A股",
+      "listed_date": "2000-12-11"
+    },
+    {
+      "code": "002607",
+      "name": "中公教育",
+      "org_id": "9900021221",
+      "exchange": "szse",
+      "market": "A股",
+      "listed_date": "2011-08-10"
+    },
+    {
+      "code": "600673",
+      "name": "东阳光",
+      "org_id": "gssh0600673",
+      "exchange": "sse",
+      "market": "A股",
+      "listed_date": "1993-09-17"
+    },
+    {
+      "code": "300736",
+      "name": "百邦科技",
+      "org_id": "gfbj0831008",
+      "exchange": "szse",
+      "market": "A股",
+      "listed_date": "2018-01-09"
     }
   ]
 }

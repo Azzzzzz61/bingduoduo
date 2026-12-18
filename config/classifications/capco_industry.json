@@ -15,6 +15,10 @@
         {
           "code": "03",
           "name": "畜牧业"
+        },
+        {
+          "code": "05",
+          "name": "农、林、牧、渔专业及辅助性活动"
         }
       ]
     },
@@ -25,6 +29,10 @@
         {
           "code": "06",
           "name": "煤炭开采和洗选业"
+        },
+        {
+          "code": "07",
+          "name": "石油和天然气开采业"
         },
         {
           "code": "09",
@@ -53,12 +61,24 @@
           "name": "医药制造业"
         },
         {
+          "code": "30",
+          "name": "非金属矿物制品业"
+        },
+        {
+          "code": "34",
+          "name": "通用设备制造业"
+        },
+        {
           "code": "35",
           "name": "专用设备制造业"
         },
         {
           "code": "36",
           "name": "汽车制造业"
+        },
+        {
+          "code": "37",
+          "name": "铁路、船舶、航空航天和其他运输设备制造业"
         },
         {
           "code": "38",
@@ -107,6 +127,10 @@
         {
           "code": "53",
           "name": "铁路运输业"
+        },
+        {
+          "code": "55",
+          "name": "水上运输业"
         },
         {
           "code": "60",
@@ -197,6 +221,26 @@
       ]
     },
     {
+      "code": "O",
+      "name": "居民服务、修理和其他服务业",
+      "industries": [
+        {
+          "code": "81",
+          "name": "机动车、电子产品和日用产品修理业"
+        }
+      ]
+    },
+    {
+      "code": "P",
+      "name": "教育",
+      "industries": [
+        {
+          "code": "83",
+          "name": "教育"
+        }
+      ]
+    },
+    {
       "code": "Q",
       "name": "卫生和社会工作",
       "industries": [
@@ -215,6 +259,16 @@
           "name": "新闻和出版业"
         }
       ]
+    },
+    {
+      "code": "S",
+      "name": "综合",
+      "industries": [
+        {
+          "code": "91",
+          "name": "综合"
+        }
+      ]
     }
   ],
   "mappings": {
@@ -224,6 +278,13 @@
       "industry_code": "70",
       "industry_name": "房地产业",
       "source_page": 1
+    },
+    "000063": {
+      "sector_code": "C",
+      "sector_name": "制造业",
+      "industry_code": "39",
+      "industry_name": "计算机、通信和其他电子设备制造业",
+      "source_page": 2
     },
     "000333": {
       "sector_code": "C",
@@ -260,12 +321,26 @@
       "industry_name": "生态保护和环境治理业",
       "source_page": 10
     },
+    "000998": {
+      "sector_code": "A",
+      "sector_name": "农、林、牧、渔业",
+      "industry_code": "05",
+      "industry_name": "农、林、牧、渔专业及辅助性活动",
+      "source_page": 12
+    },
     "001979": {
       "sector_code": "K",
       "sector_name": "房地产业",
       "industry_code": "70",
       "industry_name": "房地产业",
       "source_page": 15
+    },
+    "002230": {
+      "sector_code": "I",
+      "sector_name": "信息传输、软件和信息技术服务业",
+      "industry_code": "65",
+      "industry_name": "软件和信息技术服务业",
+      "source_page": 21
     },
     "002244": {
       "sector_code": "K",
@@ -316,12 +391,33 @@
       "industry_name": "汽车制造业",
       "source_page": 31
     },
+    "002601": {
+      "sector_code": "C",
+      "sector_name": "制造业",
+      "industry_code": "26",
+      "industry_name": "化学原料和化学制品制造业",
+      "source_page": 31
+    },
+    "002607": {
+      "sector_code": "P",
+      "sector_name": "教育",
+      "industry_code": "83",
+      "industry_name": "教育",
+      "source_page": 31
+    },
     "002714": {
       "sector_code": "A",
       "sector_name": "农、林、牧、渔业",
       "industry_code": "03",
       "industry_name": "畜牧业",
       "source_page": 34
+    },
+    "002747": {
+      "sector_code": "C",
+      "sector_name": "制造业",
+      "industry_code": "34",
+      "industry_name": "通用设备制造业",
+      "source_page": 35
     },
     "002962": {
       "sector_code": "C",
@@ -343,6 +439,20 @@
       "industry_code": "67",
       "industry_name": "资本市场服务",
       "source_page": 44
+    },
+    "300274": {
+      "sector_code": "C",
+      "sector_name": "制造业",
+      "industry_code": "38",
+      "industry_name": "电气机械和器材制造业",
+      "source_page": 50
+    },
+    "300736": {
+      "sector_code": "O",
+      "sector_name": "居民服务、修理和其他服务业",
+      "industry_code": "81",
+      "industry_name": "机动车、电子产品和日用产品修理业",
+      "source_page": 64
     },
     "300750": {
       "sector_code": "C",
@@ -372,6 +482,13 @@
       "industry_name": "资本市场服务",
       "source_page": 85
     },
+    "600031": {
+      "sector_code": "C",
+      "sector_name": "制造业",
+      "industry_code": "35",
+      "industry_name": "专用设备制造业",
+      "source_page": 85
+    },
     "600036": {
       "sector_code": "J",
       "sector_name": "金融业",
@@ -385,6 +502,13 @@
       "industry_code": "70",
       "industry_name": "房地产业",
       "source_page": 86
+    },
+    "600104": {
+      "sector_code": "C",
+      "sector_name": "制造业",
+      "industry_code": "36",
+      "industry_name": "汽车制造业",
+      "source_page": 87
     },
     "600199": {
       "sector_code": "C",
@@ -407,6 +531,27 @@
       "industry_name": "化学原料和化学制品制造业",
       "source_page": 91
     },
+    "600346": {
+      "sector_code": "C",
+      "sector_name": "制造业",
+      "industry_code": "26",
+      "industry_name": "化学原料和化学制品制造业",
+      "source_page": 92
+    },
+    "600406": {
+      "sector_code": "I",
+      "sector_name": "信息传输、软件和信息技术服务业",
+      "industry_code": "65",
+      "industry_name": "软件和信息技术服务业",
+      "source_page": 93
+    },
+    "600436": {
+      "sector_code": "C",
+      "sector_name": "制造业",
+      "industry_code": "27",
+      "industry_name": "医药制造业",
+      "source_page": 94
+    },
     "600519": {
       "sector_code": "C",
       "sector_name": "制造业",
@@ -420,6 +565,27 @@
       "industry_code": "65",
       "industry_name": "软件和信息技术服务业",
       "source_page": 96
+    },
+    "600600": {
+      "sector_code": "C",
+      "sector_name": "制造业",
+      "industry_code": "15",
+      "industry_name": "酒、饮料和精制茶制造业",
+      "source_page": 97
+    },
+    "600660": {
+      "sector_code": "C",
+      "sector_name": "制造业",
+      "industry_code": "30",
+      "industry_name": "非金属矿物制品业",
+      "source_page": 98
+    },
+    "600673": {
+      "sector_code": "S",
+      "sector_name": "综合",
+      "industry_code": "91",
+      "industry_name": "综合",
+      "source_page": 99
     },
     "600690": {
       "sector_code": "C",
@@ -435,6 +601,27 @@
       "industry_name": "住宿业",
       "source_page": 100
     },
+    "600760": {
+      "sector_code": "C",
+      "sector_name": "制造业",
+      "industry_code": "37",
+      "industry_name": "铁路、船舶、航空航天和其他运输设备制造业",
+      "source_page": 101
+    },
+    "600809": {
+      "sector_code": "C",
+      "sector_name": "制造业",
+      "industry_code": "15",
+      "industry_name": "酒、饮料和精制茶制造业",
+      "source_page": 102
+    },
+    "600845": {
+      "sector_code": "I",
+      "sector_name": "信息传输、软件和信息技术服务业",
+      "industry_code": "65",
+      "industry_name": "软件和信息技术服务业",
+      "source_page": 103
+    },
     "600887": {
       "sector_code": "C",
       "sector_name": "制造业",
@@ -447,6 +634,13 @@
       "sector_name": "电力、热力、燃气及水生产和供应业",
       "industry_code": "44",
       "industry_name": "电力、热力生产和供应业",
+      "source_page": 104
+    },
+    "600938": {
+      "sector_code": "B",
+      "sector_name": "采矿业",
+      "industry_code": "07",
+      "industry_name": "石油和天然气开采业",
       "source_page": 104
     },
     "600941": {
@@ -477,6 +671,13 @@
       "industry_name": "房地产业",
       "source_page": 107
     },
+    "601288": {
+      "sector_code": "J",
+      "sector_name": "金融业",
+      "industry_code": "66",
+      "industry_name": "货币金融服务",
+      "source_page": 108
+    },
     "601318": {
       "sector_code": "J",
       "sector_name": "金融业",
@@ -490,6 +691,13 @@
       "industry_code": "66",
       "industry_name": "货币金融服务",
       "source_page": 108
+    },
+    "601601": {
+      "sector_code": "J",
+      "sector_name": "金融业",
+      "industry_code": "68",
+      "industry_name": "保险业",
+      "source_page": 109
     },
     "601607": {
       "sector_code": "F",
@@ -512,11 +720,25 @@
       "industry_name": "土木工程建筑业",
       "source_page": 109
     },
+    "601688": {
+      "sector_code": "J",
+      "sector_name": "金融业",
+      "industry_code": "67",
+      "industry_name": "资本市场服务",
+      "source_page": 109
+    },
     "601816": {
       "sector_code": "G",
       "sector_name": "交通运输、仓储和邮政业",
       "industry_code": "53",
       "industry_name": "铁路运输业",
+      "source_page": 110
+    },
+    "601857": {
+      "sector_code": "B",
+      "sector_name": "采矿业",
+      "industry_code": "07",
+      "industry_name": "石油和天然气开采业",
       "source_page": 110
     },
     "601888": {
@@ -531,6 +753,13 @@
       "sector_name": "采矿业",
       "industry_code": "09",
       "industry_name": "有色金属矿采选业",
+      "source_page": 111
+    },
+    "601919": {
+      "sector_code": "G",
+      "sector_name": "交通运输、仓储和邮政业",
+      "industry_code": "55",
+      "industry_name": "水上运输业",
       "source_page": 111
     },
     "603105": {
@@ -561,13 +790,48 @@
       "industry_name": "酒、饮料和精制茶制造业",
       "source_page": 120
     },
+    "603993": {
+      "sector_code": "B",
+      "sector_name": "采矿业",
+      "industry_code": "09",
+      "industry_name": "有色金属矿采选业",
+      "source_page": 128
+    },
+    "688041": {
+      "sector_code": "C",
+      "sector_name": "制造业",
+      "industry_code": "39",
+      "industry_name": "计算机、通信和其他电子设备制造业",
+      "source_page": 133
+    },
     "688111": {
       "sector_code": "I",
       "sector_name": "信息传输、软件和信息技术服务业",
       "industry_code": "65",
       "industry_name": "软件和信息技术服务业",
       "source_page": 135
+    },
+    "688271": {
+      "sector_code": "C",
+      "sector_name": "制造业",
+      "industry_code": "35",
+      "industry_name": "专用设备制造业",
+      "source_page": 139
+    },
+    "688599": {
+      "sector_code": "C",
+      "sector_name": "制造业",
+      "industry_code": "38",
+      "industry_name": "电气机械和器材制造业",
+      "source_page": 146
+    },
+    "688981": {
+      "sector_code": "C",
+      "sector_name": "制造业",
+      "industry_code": "39",
+      "industry_name": "计算机、通信和其他电子设备制造业",
+      "source_page": 151
     }
   },
-  "sha256": "758cb0c67668191ea61cb8a72b69d36b8ca47bbe5d32fa9edd7f3382400f4223"
+  "sha256": "8079b2fad418c1248a101565b711e3575ef15dd8352b02b904c09a7fc7d734de"
 }

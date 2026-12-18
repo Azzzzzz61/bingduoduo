@@ -29,7 +29,7 @@ from .config import (
     normalize_text,
     pdf_path_for,
 )
-from .schemas import validate_ledger_file, validate_plan_file
+from .schemas import routed_type, validate_ledger_file, validate_plan_file
 
 
 def verify_quote_in_pdf(doc: fitz.Document, page: int, quote: str, context: str) -> None:
@@ -346,15 +346,18 @@ def run_verify(skip_pdf_check: bool = False, *, config: Path = CONFIG_PATH,
                     except ValueError as exc:
                         errors.append(str(exc))
 
-                if any("result_summary" in x for x in comp["items"]):
-                    sources = plan_sources.get((code, comp["plan_report_id"]), [])
+                sources = plan_sources.get((code, comp["plan_report_id"]), [])
+                if (any("result_summary" in x for x in comp["items"])
+                        or any("target_type" in source for source in sources)):
                     if len(sources) != len(comp["items"]):
-                        errors.append(f"{code} {exec_year} 延期账本须保留全部计划")
+                        errors.append(f"{code} {exec_year} 分型账本须保留全部计划")
                     for i, (source, item) in enumerate(zip(sources, comp["items"]), 1):
                         if (item["id"] != f"{code}-{exec_year}-{i:02d}"
                                 or item["plan_page"] != source["source_page"]
                                 or item["plan_quote"] != source["source_quote"]
-                                or ("result_summary" in item and source.get("target_type") != "方向表述")):
+                                or ("result_summary" in item and source.get("target_type") != "方向表述")
+                                or (source.get("target_type") and item["status"] == "方向性"
+                                    and routed_type(source) != "方向表述")):
                             errors.append(f"{code} {exec_year} 第{i}条与原计划或分型不符")
                 for item in comp["items"]:
                     total_ledger_items += 1
@@ -375,6 +378,13 @@ def run_verify(skip_pdf_check: bool = False, *, config: Path = CONFIG_PATH,
                             if "baseline" in item:
                                 base = item["baseline"]
                                 verify_quote_in_pdf(plan_doc, base["page"], base["quote"], item["id"])
+                                if item["metric"] == "全年整车销量" and item["plan_quote"] == item["metric"]:
+                                    end = normalize_text(plan_doc[item["plan_page"] - 1].get_text())
+                                    start = normalize_text(plan_doc[base["page"] - 1].get_text())
+                                    # 续页开头只允许年报名称及页码，不能跨过其他指标摘取数值。
+                                    prefix = re.split(r"年度报告\d+/\d+", start, maxsplit=1)[-1]
+                                    if not end.endswith(item["metric"]) or not prefix.startswith(normalize_text(base["quote"])):
+                                        raise ValueError(f"{item['id']} 跨页销量目标不连续")
                             if "table_category" in item:
                                 verify_category(result_doc, item)
                             if "maturity" in item:

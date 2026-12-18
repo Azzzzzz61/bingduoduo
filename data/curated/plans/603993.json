@@ -1,0 +1,1089 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "603993",
+    "name": "洛阳钼业"
+  },
+  "plans": [
+    {
+      "target_type": "数值",
+      "topic": "TFM铜金属产量",
+      "plan_summary": "2022年TFM铜金属生产指引22.7-26.7万吨",
+      "source_page": 47,
+      "source_quote": "主要产品 2022 年生产指引（万吨） TFM 铜金属 22.7-26.7",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212626342"
+    },
+    {
+      "target_type": "数值",
+      "topic": "钴金属产量",
+      "plan_summary": "2022年钴金属生产指引1.75-2.05万吨",
+      "source_page": 47,
+      "source_quote": "钴金属\n1.75-2.05",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212626342"
+    },
+    {
+      "target_type": "数值",
+      "topic": "钼金属产量",
+      "plan_summary": "2022年钼金属生产指引1.28-1.51万吨",
+      "source_page": 47,
+      "source_quote": "钼金属\n1.28-1.51",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212626342"
+    },
+    {
+      "target_type": "数值",
+      "topic": "钨金属产量",
+      "plan_summary": "2022年钨金属（不含豫鹭矿业）生产指引0.61-0.72万吨",
+      "source_page": 47,
+      "source_quote": "钨金属（不含豫鹭矿业）\n0.61-0.72",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212626342"
+    },
+    {
+      "target_type": "数值",
+      "topic": "铌金属产量",
+      "plan_summary": "2022年铌金属生产指引0.82-0.95万吨",
+      "source_page": 47,
+      "source_quote": "铌金属\n0.82-0.95",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212626342"
+    },
+    {
+      "target_type": "数值",
+      "topic": "磷肥产量",
+      "plan_summary": "2022年磷肥(HA+LA)生产指引104-122万吨",
+      "source_page": 47,
+      "source_quote": "磷肥(HA+LA)\n104-122",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212626342"
+    },
+    {
+      "target_type": "数值",
+      "topic": "NPM铜金属产量",
+      "plan_summary": "2022年NPM铜金属（80%权益）生产指引2.25-2.62万吨",
+      "source_page": 47,
+      "source_quote": "NPM 铜金属（80%权益)\n2.25-2.62",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212626342"
+    },
+    {
+      "target_type": "数值",
+      "topic": "NPM黄金产量",
+      "plan_summary": "2022年NPM黄金（80%权益）生产指引1.73-2.02万盎司",
+      "source_page": 47,
+      "source_quote": "NPM 黄金（80%权益）\n1.73-2.02 万盎司",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212626342"
+    },
+    {
+      "target_type": "数值",
+      "topic": "实物贸易量",
+      "plan_summary": "2022年实物贸易量指引770-910万吨",
+      "source_page": 47,
+      "source_quote": "实物贸易量\n770-910",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212626342"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "生产经营稳定",
+      "plan_summary": "防控疫情、夯实管理基础，保持生产经营稳定，确保完成全年目标",
+      "source_page": 48,
+      "source_quote": "（1）防控疫情，夯实管理基础，保持生产经营稳定，确保完成全年目标",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212626342"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "降本增效",
+      "plan_summary": "通过流程再造巩固降本增效目标",
+      "source_page": 48,
+      "source_quote": "通过流程再造，巩固降本增效目标。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212626342"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "铜钴产能提升",
+      "plan_summary": "推进TFM混合矿、KFM里程碑计划，力争两年内促使铜钴年产能大幅提升",
+      "source_page": 48,
+      "source_quote": "加快重大项目建设投产，巩固刚果（金）的优势资源布局，全力推进TFM 混合矿、KFM 里程碑计划，加强TFM 与KFM 生产建设的资源共享，力争通过两年的时间促使铜钴年产能大幅提升。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212626342"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "钼钨板块",
+      "plan_summary": "钼钨板块重点在指标稳定和综合回收上发力，推进难选矿石技术攻关、萤石综合回收工业生产等",
+      "source_page": 48,
+      "source_quote": "钼钨板块重点在指标稳定和综合回收上发力，推进三道庄、上房沟难选矿石技术攻关、萤石综合回收的工业生产、创收增收项目新突破等工作。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212626342"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "铌磷板块",
+      "plan_summary": "铌磷板块重点做好尾矿库规划和规模扩产的筹划",
+      "source_page": 48,
+      "source_quote": "铌磷板块重点做好尾矿库规划和规模扩产的筹划，开展全产业链长远发展。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212626342"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "铜金板块",
+      "plan_summary": "铜金板块优化供矿和长远规划，加快推进E26L1N投产达产，保证产能，改善入选品位",
+      "source_page": 48,
+      "source_quote": "铜金板块重点在优化供矿和长远规划上发力，完善各矿体规划，加快推进E26L1N 投产达产，保证产能，改善入选品位。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212626342"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "盈利与现金流",
+      "plan_summary": "各业务板块齐头并进，使公司整体盈利能力和经营现金流水平再上新台阶",
+      "source_page": 48,
+      "source_quote": "各业务板块齐头并进，抢抓市场周期，使公司整体盈利能力和经营现金流水平再上新台阶。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212626342"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "矿产与贸易协同",
+      "plan_summary": "深化矿山采掘及加工板块与矿产贸易板块融合，推进IXM与各运营单位产销协同等",
+      "source_page": 48,
+      "source_quote": "公司将继续深化矿山采掘及加工板块与矿产贸易板块的融合，推进IXM 与各运营单位的产销协同、与集团总部各部门的业务协同、与金融机构的投融资协同、与上下游客户的资源协同。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212626342"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "IXM业务拓展",
+      "plan_summary": "支持IXM拓宽产品线、扩大全球市场份额，重点布局新能源产业相关金属和商品领域",
+      "source_page": 48,
+      "source_quote": "公司将继续给予IXM 大力支持以拓宽其产品线、扩大全球市场份额，尤其是重点布局新能源产业相关的金属和商品领域，把IXM 打造成为公司新的盈利增长点，提升公司行业及市场影响力。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212626342"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "投资并购布局",
+      "plan_summary": "重点围绕新能源产业相关和国内短缺资源品种，加大投资和并购力度，培育新的业务和盈利增长点",
+      "source_page": 48,
+      "source_quote": "依托公司在非洲、南美洲和东南亚的已有布局，借助IXM 全球网络，重点围绕新能源产业相关和国内短缺的资源品种，积极搜寻、筛选、调研不同阶段的优质项目，加大投资和并购力度。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212626342"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "ESG与负责任供应链",
+      "plan_summary": "完善可持续发展战略规划，加强矿产品负责任供应链，推动刚果（金）业务对标国际先进标准",
+      "source_page": 48,
+      "source_quote": "同时，公司继续推进可持续发展风险治理工作，着力于持续加强矿产品的负责任供应链，特别是继续推动刚果（金）业务对标国际先进的负责任供应链标准，并通过与业界伙伴合作开发区块链等新技术加强矿产品供应链的透明度。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212626342"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "资产负债表与融资",
+      "plan_summary": "持续加强与金融机构合作，拓宽融资渠道，确保各战略项目所需资金支持",
+      "source_page": 48,
+      "source_quote": "公司将持续加强与金融机构合作，拓宽融资渠道，在兼顾流动性和保障稳健的资产负债表同时，确保各战略项目所需的资金支持。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212626342"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "SAP信息化建设",
+      "plan_summary": "推动SAP一期项目完成，实现总部、中国区8大类专业模块启用；启动SAP二期建设，推进刚果（金）、澳洲及埃珂森SAP全部模块整合",
+      "source_page": 49,
+      "source_quote": "2022 年，公司将继续深入推进整合信息化网络建设，推动SAP 一期项目完成，实现总部、中国区8 大类专业模块启用；同时启动SAP 二期建设，高效推进刚果（金）、澳洲及埃珂森SAP 全部模块整合。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212626342"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "激励体系与人才储备",
+      "plan_summary": "完善多层次薪酬激励体系，适时推出后续员工持股计划和其他持股与激励计划，打造三支关键人才队伍",
+      "source_page": 49,
+      "source_quote": "为将激励对象覆盖到更多的管理、业务、技术核心骨干员工，建立风险共担、利益共享的长效机制，公司已完成第二期回购方案，将适时推出后续员工持股计划和其他持股与激励计划。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212626342"
+    },
+    {
+      "target_type": "数值",
+      "topic": "TFM铜金属产量",
+      "plan_summary": "2023年TFM铜金属产量预算29.00-33.00万吨",
+      "source_page": 57,
+      "source_quote": "主要产品 2023 年生产指引（万吨） TFM 铜金属 29.00-33.00",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216148712"
+    },
+    {
+      "target_type": "数值",
+      "topic": "TFM钴金属产量",
+      "plan_summary": "2023年TFM钴金属产量预算2.10-2.40万吨",
+      "source_page": 57,
+      "source_quote": "TFM 钴金属\n2.10-2.40",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216148712"
+    },
+    {
+      "target_type": "数值",
+      "topic": "KFM铜金属产量",
+      "plan_summary": "2023年KFM铜金属产量预算7.00-9.00万吨",
+      "source_page": 57,
+      "source_quote": "KFM 铜金属\n7.00-9.00",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216148712"
+    },
+    {
+      "target_type": "数值",
+      "topic": "KFM钴金属产量",
+      "plan_summary": "2023年KFM钴金属产量预算2.40-3.00万吨",
+      "source_page": 57,
+      "source_quote": "KFM 钴金属\n2.40-3.00",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216148712"
+    },
+    {
+      "target_type": "数值",
+      "topic": "钼金属产量",
+      "plan_summary": "2023年钼金属产量预算1.20-1.50万吨",
+      "source_page": 57,
+      "source_quote": "钼金属\n1.20-1.50",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216148712"
+    },
+    {
+      "target_type": "数值",
+      "topic": "钨金属产量",
+      "plan_summary": "2023年钨金属（不含豫鹭矿业）产量预算0.65-0.75万吨",
+      "source_page": 57,
+      "source_quote": "钨金属（不含豫鹭矿业）\n0.65-0.75",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216148712"
+    },
+    {
+      "target_type": "数值",
+      "topic": "铌金属产量",
+      "plan_summary": "2023年铌金属产量预算0.84-1.00万吨",
+      "source_page": 57,
+      "source_quote": "铌金属\n0.84-1.00",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216148712"
+    },
+    {
+      "target_type": "数值",
+      "topic": "磷肥产量",
+      "plan_summary": "2023年磷肥(HA+LA)产量预算105.00-125.00万吨",
+      "source_page": 57,
+      "source_quote": "磷肥(HA+LA)\n105.00-125.00",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216148712"
+    },
+    {
+      "target_type": "数值",
+      "topic": "NPM铜金属产量",
+      "plan_summary": "2023年NPM铜金属（80%权益）产量预算2.40-2.70万吨",
+      "source_page": 57,
+      "source_quote": "NPM 铜金属（80%权益)\n2.40-2.70",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216148712"
+    },
+    {
+      "target_type": "数值",
+      "topic": "NPM黄金产量",
+      "plan_summary": "2023年NPM黄金（80%权益）产量预算2.50-2.70万盎司",
+      "source_page": 57,
+      "source_quote": "NPM 黄金（80%权益）\n2.50-2.70（万盎司）",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216148712"
+    },
+    {
+      "target_type": "数值",
+      "topic": "实物贸易量",
+      "plan_summary": "2023年实物贸易量预算570-670万吨",
+      "source_page": 57,
+      "source_quote": "实物贸易量\n570-670",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216148712"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "管理、成本、技术等全方位提升",
+      "plan_summary": "2023年定位“提升年”，实现管理、成本、技术、外延、产能、效益、综合保障等全方位提升",
+      "source_page": 57,
+      "source_quote": "2023 年公司按照“三步走”战略规划，定位为“提升年”，通过苦练内功，强基固本，实现管理、成本、技术、外延、产能、效益、综合保障等全方位提升，从“打基础”实现“上台阶”。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216148712"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "KFM铜钴矿和TFM混合矿投产",
+      "plan_summary": "非洲区加快KFM铜钴矿和TFM混合矿项目建设，力争2023年实现投产",
+      "source_page": 57,
+      "source_quote": "非洲区加快KFM 铜钴矿和TFM 混合矿项目建设，以“保投产、早达产、争超产”作为指挥棒，全速推进里程碑节点，力争2023 年实现投产；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216148712"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "澳洲NPM E31和E31北投产",
+      "plan_summary": "澳洲NPM加快E31和E31北投产，降低E48入矿、加大E26出矿、规划E22可研",
+      "source_page": 57,
+      "source_quote": "澳洲NPM 重点做好矿源规划和供矿搭配，加快E31 和E31 北投产、降低 E48 入矿、加大E26 出矿、规划E22 可研，全面提高入选品位。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216148712"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "巴西磷矿采剥与品位改善",
+      "plan_summary": "巴西加快推进磷矿山西南部采剥，改善磷矿品位",
+      "source_page": 57,
+      "source_quote": "巴西加快推进磷矿山西南部采剥，改善磷矿品位。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216148712"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "技术创新与资源综合利用",
+      "plan_summary": "伴随TFM混合矿投产，提前部署硫化矿、氧化矿和混合矿高效综合利用，针对不同矿体优化工艺",
+      "source_page": 58,
+      "source_quote": "2023 年伴随TFM 混合矿投产，提前部署硫化矿、氧化矿和混合矿高效综合利用，“因地制宜，因矿施策”，针对不同矿体优化不同工艺，创造资源价值最大化。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216148712"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "磁选尾矿铁回收、稀土回收研究",
+      "plan_summary": "对规划中的磁选尾矿铁回收、稀土回收进行再研究，争取实现新突破",
+      "source_page": 58,
+      "source_quote": "对规划中的磁选尾矿铁回收、稀土回收进行再研究，争取实现新突破，成为新的利润增长点。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216148712"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "IXM贸易变革与风控",
+      "plan_summary": "推进IXM变革，构建实货交易、执行、套保一体化运营管理模式，加强自营业务风控",
+      "source_page": 58,
+      "source_quote": "坚定不移推进IXM 变革，全面构建集实货交易、执行、套保一体化运营的管理模式，创建独立的实货贸易体系，加强自营业务的风控能力，对整体风险管控体系进行革新。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216148712"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "降低财务费用与协同",
+      "plan_summary": "管理融资成本、加强运营资本使用效率，切实降低财务费用，扩大协同作用",
+      "source_page": 58,
+      "source_quote": "管理融资成本、加强运营资本的使用效率，切实降低财务费用，进一步扩大协同作用，推进IXM 与各运营单位的产销协同、与集团总部的业务协同、与金融机构的投融资协同、与上下游客户的资源及人才协同，致力于打造一流的销售和实货贸易平台。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216148712"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "ESG体系搭建与碳中和计划",
+      "plan_summary": "2023年全面完成ESG体系搭建并年内覆盖所有业务单元，发布碳中和计划，完成ESG五年战略规划",
+      "source_page": 58,
+      "source_quote": "2023 年要全面完成ESG 体系搭建，年内完成所有业务单元全覆盖，建立统一的洛钼标准，加大ESG 与业务的融合，植入重大建设、并购、生产和融资等业务全流程，用ESG 赋能企业高质量发展。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216148712"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "非洲电池价值链和玻利维亚锂湖项目",
+      "plan_summary": "深化与宁德时代合作，加快推进非洲电池价值链项目和玻利维亚锂湖产业链项目，争取年内落地开建",
+      "source_page": 58,
+      "source_quote": "深入推进外延发展，进一步深化与宁德时代合作，加快推进非洲电池价值链项目和玻利维亚锂湖产业链项目，争取年内落地开建。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216148712"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "新能源金属等新领域突破",
+      "plan_summary": "聚焦新能源金属和其他优势金属，开拓市场，力争年内实现新的突破",
+      "source_page": 58,
+      "source_quote": "聚焦新能源金属和其他优势金属，开拓市场，力争年内实现新的突破，巩固我们在资源收购领域的优势，提振市场信心，增厚发展底气。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216148712"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "第二期员工持股计划",
+      "plan_summary": "推动长期激励机制落地，推进第二期员工持股计划",
+      "source_page": 58,
+      "source_quote": "推动长期激励机制落地，推进第二期员工持股计划，体现成果分享。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216148712"
+    },
+    {
+      "target_type": "数值",
+      "topic": "铜金属产量",
+      "plan_summary": "2024年铜金属产量指引52万-57万吨",
+      "source_page": 59,
+      "source_quote": "铜金属 吨 520,000-570,000",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219391119"
+    },
+    {
+      "target_type": "数值",
+      "topic": "钴金属产量",
+      "plan_summary": "2024年钴金属产量指引6万-7万吨",
+      "source_page": 59,
+      "source_quote": "钴金属 吨 60,000-70,000",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219391119"
+    },
+    {
+      "target_type": "数值",
+      "topic": "钼金属产量",
+      "plan_summary": "2024年钼金属产量指引1.2万-1.5万吨",
+      "source_page": 59,
+      "source_quote": "钼金属 吨 12,000-15,000",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219391119"
+    },
+    {
+      "target_type": "数值",
+      "topic": "钨金属产量",
+      "plan_summary": "2024年钨金属产量指引6,500-7,500吨（不含豫鹭矿业）",
+      "source_page": 59,
+      "source_quote": "钨金属 吨 6,500-7,500",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219391119"
+    },
+    {
+      "target_type": "数值",
+      "topic": "铌金属产量",
+      "plan_summary": "2024年铌金属产量指引9,000-10,000吨",
+      "source_page": 59,
+      "source_quote": "铌金属 吨 9,000-10,000",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219391119"
+    },
+    {
+      "target_type": "数值",
+      "topic": "磷肥产量",
+      "plan_summary": "2024年磷肥产量指引105万-125万吨",
+      "source_page": 59,
+      "source_quote": "磷肥 万吨 105-125",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219391119"
+    },
+    {
+      "target_type": "数值",
+      "topic": "实物贸易量",
+      "plan_summary": "2024年实物贸易量指引500万-600万吨",
+      "source_page": 59,
+      "source_quote": "实物贸易量 万吨 500-600",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219391119"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "年度工作总方针",
+      "plan_summary": "以“精益年”统领全年，贯彻“提质、降本、增效”总方针，抓好非洲区满产达标、巴西开源降本增效和新战略项目落地",
+      "source_page": 59,
+      "source_quote": "2024 年要以“精益年”统领全年工作，贯彻“提质、降本、增效”总方针，重点抓好非洲区产能满产达标、巴西开源降本增效和新战略项目落地三项重点工作，确保达成运营目标、HSE 目标和经营目标。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219391119"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "TFM东区达产达标",
+      "plan_summary": "TFM全力推进东区收尾，一季度达产、二季度达标",
+      "source_page": 60,
+      "source_quote": "TFM 全力推进东区收尾，一季度达产、二季度达标,KFM 保持生产稳定，TFM 和KFM 完成LME 铜商标注册，全年实现铜产量52 万吨以上，钴产量6 万吨以上；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219391119"
+    },
+    {
+      "target_type": "数值",
+      "topic": "铜钴产量目标",
+      "plan_summary": "全年实现铜产量52万吨以上、钴产量6万吨以上",
+      "source_page": 60,
+      "source_quote": "TFM 全力推进东区收尾，一季度达产、二季度达标,KFM 保持生产稳定，TFM 和KFM 完成LME 铜商标注册，全年实现铜产量52 万吨以上，钴产量6 万吨以上；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219391119"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "非洲产能扩建",
+      "plan_summary": "谋划非洲产能扩充，适时启动TFM三期和KFM二期扩建项目",
+      "source_page": 60,
+      "source_quote": "谋划非洲产能扩充，适时启动TFM 三期和KFM 二期扩建项目；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219391119"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "钼钨板块扩能",
+      "plan_summary": "加快推进三道庄协同开采和上房沟扩能，整体推进梨树洼、红石窑沟、小石渣排土场建设",
+      "source_page": 60,
+      "source_quote": "钼钨板块：加快推进三道庄协同开采和上房沟扩能；整体推进梨树洼、红石窑沟、小石渣排土场建设；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219391119"
+    },
+    {
+      "target_type": "数值",
+      "topic": "铌铁产量",
+      "plan_summary": "铌铁产量争取突破1万吨大关，并提升铌回收率",
+      "source_page": 60,
+      "source_quote": "铌磷板块：实现铌回收率的进一步提升，铌铁产量争取突破1 万吨大关；启动磷板块磁铁矿综合回收项目。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219391119"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "磷板块综合回收",
+      "plan_summary": "启动磷板块磁铁矿综合回收项目",
+      "source_page": 60,
+      "source_quote": "铌磷板块：实现铌回收率的进一步提升，铌铁产量争取突破1 万吨大关；启动磷板块磁铁矿综合回收项目。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219391119"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "降本增效",
+      "plan_summary": "通过技术创新和管理提升，形成生产、建设、物流、采购、人力及工程技术“一体化”全流程成本可控",
+      "source_page": 60,
+      "source_quote": "通过技术创新和管理提升，撬开降本增值空间。发挥全球共享、集采、商贸作用，迅速形成生产、建设、物流、采购、人力及工程技术“一体化”全流程成本可控；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219391119"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "资源布局与项目储备",
+      "plan_summary": "聚焦新能源金属和其他优势金属，积极储备优质项目，适时实施逆周期并购",
+      "source_page": 60,
+      "source_quote": "依托公司在非洲、南美洲和东南亚的已有布局，聚焦新能源金属和其他优势金属，重点围绕新能源产业相关和国内短缺的资源品种，积极储备优质项目，适时实施逆周期并购；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219391119"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "电池价值链与锂湖项目",
+      "plan_summary": "深化与宁德时代合作，加快推进非洲电池价值链项目和玻利维亚锂湖产业链项目",
+      "source_page": 60,
+      "source_quote": "深化与宁德时代合作，加快推进非洲电池价值链项目和玻利维亚锂湖产业链项目。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219391119"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "矿产与贸易协同",
+      "plan_summary": "研究全球最大钴生产商和贸易商市场策略，维持市场地位，制定有效销售计划并全面完成销售任务",
+      "source_page": 60,
+      "source_quote": "研究全球最大钴生产商和贸易商的市场策略，维持市场地位，提升话语权；制定有效的产品销售计划和配套机制，全面完成销售任务；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219391119"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "ESG与碳中和",
+      "plan_summary": "落实碳中和计划，持续履行联合国契约组织承诺，保持世界一流的ESG矿业公司地位",
+      "source_page": 60,
+      "source_quote": "落实碳中和计划，持续履行联合国契约组织承诺，保持世界一流的ESG 矿业公司地位；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219391119"
+    },
+    {
+      "target_type": "数值",
+      "topic": "铜金属产量",
+      "plan_summary": "2025年铜金属产量指引60～66万吨",
+      "source_page": 49,
+      "source_quote": "铜金属 万吨 60～66",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222869207"
+    },
+    {
+      "target_type": "数值",
+      "topic": "钴金属产量",
+      "plan_summary": "2025年钴金属产量指引10～12万吨",
+      "source_page": 49,
+      "source_quote": "钴金属 万吨 10～12",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222869207"
+    },
+    {
+      "target_type": "数值",
+      "topic": "钼金属产量",
+      "plan_summary": "2025年钼金属产量指引1.2～1.5万吨",
+      "source_page": 49,
+      "source_quote": "钼金属 万吨 1.2～1.5",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222869207"
+    },
+    {
+      "target_type": "数值",
+      "topic": "钨金属产量",
+      "plan_summary": "2025年钨金属产量指引0.65～0.75万吨",
+      "source_page": 49,
+      "source_quote": "钨金属 万吨 0.65～0.75",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222869207"
+    },
+    {
+      "target_type": "数值",
+      "topic": "铌金属产量",
+      "plan_summary": "2025年铌金属产量指引0.95～1.05万吨",
+      "source_page": 49,
+      "source_quote": "铌金属 万吨 0.95～1.05",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222869207"
+    },
+    {
+      "target_type": "数值",
+      "topic": "磷肥产量",
+      "plan_summary": "2025年磷肥产量指引105～125万吨",
+      "source_page": 49,
+      "source_quote": "磷肥 万吨 105～125",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222869207"
+    },
+    {
+      "target_type": "数值",
+      "topic": "实物贸易量",
+      "plan_summary": "2025年实物贸易量指引400～450万吨",
+      "source_page": 50,
+      "source_quote": "实物贸易量 万吨 400～450",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222869207"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "运营与经营目标",
+      "plan_summary": "通过组织升级和精细化管理全面达成运营、HSE和经营目标",
+      "source_page": 50,
+      "source_quote": "2025 年通过组织升级，创新管理理念和精细化管理思维，全面达成运营目标、HSE 目标和经营目标，为公司新一轮发展奠定坚实基础。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222869207"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "铜钴板块降本增效",
+      "plan_summary": "TFM依托中区10K、15K选冶工艺优化及东区17K工艺调整等技改项目提产能、降成本",
+      "source_page": 50,
+      "source_quote": "TFM 依托中区10K、15K 选冶工艺优化，东区17K 工艺调整等技改项目，进一步提产能，降成本；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222869207"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "KFM扩产项目",
+      "plan_summary": "KFM充分论证研讨，确定新的扩产项目",
+      "source_page": 50,
+      "source_quote": "KFM 加快推进专项活动，改善产品工艺；充分论证研讨，确定新的扩产项目；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222869207"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "刚果（金）电力开发",
+      "plan_summary": "加速推进刚果（金）Heshima水电站等电力开发项目",
+      "source_page": 50,
+      "source_quote": "加大勘探力度，增加资源储备，加速推进刚果（金）Heshima 水电站等电力开发项目，为新一轮产能扩张提供充足电力保障。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222869207"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "钼钨板块技术攻关",
+      "plan_summary": "开展11项重点技术攻关，提升技术指标",
+      "source_page": 50,
+      "source_quote": "发挥洛钼工匠、河洛工匠等创新工作室作用，开展11 项重点技术攻关，提升技术指标。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222869207"
+    },
+    {
+      "target_type": "数值",
+      "topic": "铌铁产量",
+      "plan_summary": "保持铌铁产量过1万吨大关",
+      "source_page": 50,
+      "source_quote": "铌磷板块加强与研究机构合作，推进多项工艺实验，实现铌磷回收率进一步提升，保持铌铁产量过1 万吨大关；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222869207"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "新建排土场和尾矿库",
+      "plan_summary": "确保新建排土场和尾矿库按计划投入使用",
+      "source_page": 50,
+      "source_quote": "确保新建排土场和尾矿库按计划投入使用。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222869207"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "资源布局与并购",
+      "plan_summary": "聚焦新能源金属等优势品种储备优质项目，适时实施逆周期并购",
+      "source_page": 50,
+      "source_quote": "依托公司在非洲、南美洲和东南亚的布局，聚焦新能源金属和其他优势金属，重点围绕新能源产业相关资源品种，积极储备优质项目，适时实施逆周期并购。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222869207"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "埃珂森销售全覆盖",
+      "plan_summary": "实现埃珂森对集团内所有产品销售全覆盖",
+      "source_page": 51,
+      "source_quote": "贸易板块与矿业板块加深融合，加强集团内部销售体系整合，实现埃珂森对集团内所有产品销售全覆盖；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222869207"
+    },
+    {
+      "target_type": "数值",
+      "topic": "埃珂森实物贸易量",
+      "plan_summary": "埃珂森完成实物贸易量400-450万吨",
+      "source_page": 51,
+      "source_quote": "埃珂森聚焦优势产品线，探索新产品销售机会，完成实物贸易量 400-450 万吨，在严控运营风险的前提下提升盈利能力；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222869207"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "ESG第三方认证",
+      "plan_summary": "继续推进重点矿区国际ESG标准的第三方独立认证和审计",
+      "source_page": 51,
+      "source_quote": "进一步完善ESG 管治体系，明确全集团适用的国际标准，强化各个层级专业团队，继续推进重点矿区国际ESG 标准的第三方独立认证和审计；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222869207"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "碳中和战略与KPI更新",
+      "plan_summary": "完成对碳中和战略和KPI更新，落实碳中和计划",
+      "source_page": 51,
+      "source_quote": "根据最新的情况完成对碳中和战略和KPI 更新，落实好碳中和计划，持续履行联合国契约组织承诺，保持世界一流的 ESG 矿业公司地位；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222869207"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "2030社会影响策略",
+      "plan_summary": "发布2030社会影响策略和绩效目标",
+      "source_page": 51,
+      "source_quote": "发布2030 社会影响策略和绩效目标，打造洛钼独有的 ESG 品牌。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222869207"
+    },
+    {
+      "target_type": "数值",
+      "topic": "铜金属产量",
+      "plan_summary": "2026年铜金属产量指引76-82万吨",
+      "source_page": 49,
+      "source_quote": "铜金属 万吨 76-82",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225072765"
+    },
+    {
+      "target_type": "数值",
+      "topic": "钴金属产量",
+      "plan_summary": "2026年钴金属产量指引10-12万吨",
+      "source_page": 49,
+      "source_quote": "钴金属 万吨 10-12",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225072765"
+    },
+    {
+      "target_type": "数值",
+      "topic": "黄金产量",
+      "plan_summary": "2026年黄金产量指引6-8吨（年化产量）",
+      "source_page": 49,
+      "source_quote": "黄金注2 吨 6-8",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225072765"
+    },
+    {
+      "target_type": "数值",
+      "topic": "钼金属产量",
+      "plan_summary": "2026年钼金属产量指引1.15-1.45万吨",
+      "source_page": 49,
+      "source_quote": "钼金属 万吨 1.15-1.45",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225072765"
+    },
+    {
+      "target_type": "数值",
+      "topic": "钨金属产量",
+      "plan_summary": "2026年钨金属产量指引0.65-0.75万吨",
+      "source_page": 49,
+      "source_quote": "钨金属 万吨 0.65-0.75",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225072765"
+    },
+    {
+      "target_type": "数值",
+      "topic": "铌金属产量",
+      "plan_summary": "2026年铌金属产量指引1.0-1.1万吨",
+      "source_page": 49,
+      "source_quote": "铌金属 万吨 1.0-1.1",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225072765"
+    },
+    {
+      "target_type": "数值",
+      "topic": "磷肥产量",
+      "plan_summary": "2026年磷肥产量指引105-125万吨",
+      "source_page": 49,
+      "source_quote": "磷肥 万吨 105-125",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225072765"
+    },
+    {
+      "target_type": "数值",
+      "topic": "实物贸易量",
+      "plan_summary": "2026年实物贸易量指引400-450万吨",
+      "source_page": 49,
+      "source_quote": "实物贸易量 万吨 400-450",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225072765"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "非洲板块铜钴生产",
+      "plan_summary": "完成全年铜钴生产目标，确保产量保持增长",
+      "source_page": 49,
+      "source_quote": "通过工艺改进和技术改造，应对矿石性质变化，确保产量保持增长，完成全年铜钴生产目标；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225072765"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "KFM二期扩建及制酸厂建设",
+      "plan_summary": "加快KFM二期扩建工程及20万吨制酸厂建设",
+      "source_page": 49,
+      "source_quote": "加快KFM二期扩建工程及20万吨制酸厂建设，稳步推进TFM新一轮产能扩张；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225072765"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "N’zilo 2水电站截流",
+      "plan_summary": "确保N’zilo 2水电站上半年实现截流",
+      "source_page": 49,
+      "source_quote": "确保N’zilo 2水电站上半年实现截流，光储项目年内实现发电，以自给绿色能源破解电力瓶颈。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225072765"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "光储项目发电",
+      "plan_summary": "光储项目年内实现发电",
+      "source_page": 49,
+      "source_quote": "确保N’zilo 2水电站上半年实现截流，光储项目年内实现发电，以自给绿色能源破解电力瓶颈。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225072765"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "奥丁矿业开发",
+      "plan_summary": "加快奥丁矿业开发进度，确保年度目标如期兑现",
+      "source_page": 50,
+      "source_quote": "加快奥丁矿业开发进度，确保年度目标如期兑现。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225072765"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "巴西铌磷业务",
+      "plan_summary": "提升铌回收率和磷业务结构",
+      "source_page": 50,
+      "source_quote": "巴西铌磷提升铌回收率和磷业务结构，巴西金矿在稳定日常生产的基础上，按照平台化模式，导入洛钼管理体系；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225072765"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "中国板块产能布局",
+      "plan_summary": "优化三道庄与上房沟产能布局，推进联合开采及上房沟产能提升方案",
+      "source_page": 50,
+      "source_quote": "优化三道庄与上房沟产能布局，推进联合开采，推进上房沟产能提升方案；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225072765"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "共伴生资源综合回收",
+      "plan_summary": "加大白钨等共伴生资源综合回收技术攻关",
+      "source_page": 50,
+      "source_quote": "加大白钨等共伴生资源的综合回收技术攻关，实现资源价值最大化。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225072765"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "并购战略",
+      "plan_summary": "坚持多品种、多国家、多阶段投资布局，巩固铜钴核心地位，择机布局战略性小金属与贵金属",
+      "source_page": 50,
+      "source_quote": "并购战略：坚持“多品种、多国家、多阶段”的投资布局，深化在南美、亚洲、非洲等区域的资源布局，巩固铜钴品类核心地位，择机布局战略性小金属与贵金属，优化全球资产抗风险能力。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225072765"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "黄金产业协同",
+      "plan_summary": "依托巴西、厄瓜多尔黄金项目，建设黄金资产协同矩阵",
+      "source_page": 50,
+      "source_quote": "产业协同：深化黄金赛道布局，依托巴西、厄瓜多尔黄金项目，建设黄金资产协同矩阵，快速形成金矿生产与技术优势，为黄金项目扩张积累经验。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225072765"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "贸易协同",
+      "plan_summary": "做实IXM战略支撑，深化矿产+贸易双轮驱动，实现全产业链利润最大化",
+      "source_page": 50,
+      "source_quote": "贸易协同：做实IXM的战略支撑作用。深化“矿产+贸易”双轮驱动，依托IXM的全球现货网络增强对市场流向的把控；灵活运用期现工具平滑大宗商品周期波动，实现全产业链利润最大化。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225072765"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "平台化建设",
+      "plan_summary": "从九大方面形成完整的平台化能力",
+      "source_page": 50,
+      "source_quote": "持续开展平台化建设：从安全保障、社区治理、公共关系、电力供应、供应链、信息化、自动化和智能化、技术、财务、人力等九大方面，形成完整的平台化能力。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225072765"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "精细化管理与成本管控",
+      "plan_summary": "完善全球一体化智能管控平台，推进成本管理使成本波动实时可见、可溯源、可干预",
+      "source_page": 50,
+      "source_quote": "持续推进精细化管理：完善全球一体化智能管控平台；加快光电智能分选、低品位资源回收等核心技术在各战区应用；继续推进成本管理，让成本波动实时可见、可溯源、可干预。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225072765"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "Wind ESG评级",
+      "plan_summary": "Wind ESG保持AAA级",
+      "source_page": 51,
+      "source_quote": "合规与品牌：用扎实绩效赢得国际认可。Wind ESG保持AAA级；KFM完成铜标志(The Copper Mark)认证；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225072765"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "KFM铜标志认证",
+      "plan_summary": "KFM完成铜标志(The Copper Mark)认证",
+      "source_page": 51,
+      "source_quote": "合规与品牌：用扎实绩效赢得国际认可。Wind ESG保持AAA级；KFM完成铜标志(The Copper Mark)认证；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225072765"
+    }
+  ]
+}

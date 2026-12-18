@@ -21,14 +21,14 @@ from bingduoduo.schemas import validate_companies_config
 class ClassificationTests(unittest.TestCase):
     def test_identity_and_coverage(self) -> None:
         codes = set(load_config().by_code())
-        self.assertEqual(len(codes), 50)
+        self.assertEqual(len(codes), 80)
         capco, csi = snapshots()
         self.assertEqual(codes, set(capco["mappings"]))
         self.assertEqual(codes, set(csi["mappings"]))
-        self.assertEqual(len({row["sector_code"] for row in capco["mappings"].values()}), 16)
-        self.assertEqual(len({row["industry_code"] for row in capco["mappings"].values()}), 28)
+        self.assertEqual(len({row["sector_code"] for row in capco["mappings"].values()}), 19)
+        self.assertEqual(len({row["industry_code"] for row in capco["mappings"].values()}), 37)
         self.assertEqual(Counter(csi["mappings"].values()),
-                         {"沪深300": 36, "中证500": 6, "中证1000": 3, "其他": 5})
+                         {"沪深300": 57, "中证500": 10, "中证1000": 5, "其他": 8})
         for key in ("industry", "cap_tier"):
             raw = load_json(CONFIG_PATH)
             raw["companies"][0][key] = "无效"
@@ -78,18 +78,22 @@ class ShardTests(unittest.TestCase):
         manifest = self.files["manifest.json"]
         directory = self.files["directory.json"]
         self.assertNotIn("companies", manifest)
-        self.assertEqual(manifest["summary"]["company_count"], 50)
-        self.assertEqual(manifest["summary"]["report_count"], 261)
-        self.assertEqual(manifest["summary"]["plan_count"], 2119)
-        self.assertEqual(manifest["summary"]["ledger_item_count"], 1750)
-        self.assertEqual(len(directory), 50)
+        self.assertEqual(manifest["summary"]["company_count"], 80)
+        self.assertEqual(manifest["summary"]["report_count"], 411)
+        self.assertEqual(manifest["summary"]["plan_count"], 3463)
+        self.assertEqual(manifest["summary"]["ledger_item_count"], 2809)
+        self.assertEqual(len(directory), 80)
         self.assertEqual(len(directory), manifest["summary"]["company_count"])
-        self.assertEqual(len(self.files), 56)
+        self.assertEqual(len(self.files), 86)
         self.assertEqual(len(self.files), 2 + len(directory) + len(manifest["execution_years"]))
         for company in directory:
             self.assertFalse({"ledgers", "plans_by_year", "reports"} & company.keys())
             detail = self.files[f"companies/{company['code']}.json"]
-            self.assertTrue(detail["reports"] and detail["plans_by_year"] and detail["ledgers"])
+            self.assertTrue(detail["reports"] and detail["plans_by_year"])
+            if company["code"] == "601688":
+                self.assertEqual(detail["ledgers"], [])
+            else:
+                self.assertTrue(detail["ledgers"])
         for year, stats in manifest["annual_summary"].items():
             index = self.files[f"search/{year}.json"]
             self.assertEqual(len(index), stats["total"])

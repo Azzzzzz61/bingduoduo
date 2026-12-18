@@ -1,0 +1,129 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "600760",
+    "name": "中航沈飞"
+  },
+  "plans": [
+    {
+      "target_type": "可验事项",
+      "topic": "航空防务装备科研生产",
+      "plan_summary": "按行业客户需求和计划确保完成航空防务装备科研生产任务",
+      "source_page": 25,
+      "source_quote": "航空防务装备按行业客户需求和计划确保完成科研生产任务；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212710232"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "民用航空产品交付",
+      "plan_summary": "按客户需求保证民用航空产品优质准时交付",
+      "source_page": 25,
+      "source_quote": "民用航空产品按客户需求保证优质准时交付。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212710232"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "航空防务装备科研生产任务",
+      "plan_summary": "按行业客户需求和计划确保完成航空防务装备科研生产任务",
+      "source_page": 33,
+      "source_quote": "公司航空防务装备按行业客户需求和计划确保完成科研生产任务；民用航空产品按客户需求保证优质准时交付。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216443110"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "民用航空产品交付",
+      "plan_summary": "民用航空产品按客户需求保证优质准时交付",
+      "source_page": 33,
+      "source_quote": "公司航空防务装备按行业客户需求和计划确保完成科研生产任务；民用航空产品按客户需求保证优质准时交付。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216443110"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "航空防务装备科研生产",
+      "plan_summary": "按客户合同要求高质高效完成航空防务装备科研生产任务",
+      "source_page": 31,
+      "source_quote": "公司航空防务装备按客户合同要求高质高效完成科研生产任务；民用航空产品按客户需求优质准时交付。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219467335"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "民用航空产品交付",
+      "plan_summary": "民用航空产品按客户需求优质准时交付",
+      "source_page": 31,
+      "source_quote": "公司航空防务装备按客户合同要求高质高效完成科研生产任务；民用航空产品按客户需求优质准时交付。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219467335"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "航空防务装备科研生产",
+      "plan_summary": "按客户合同要求高质高效完成航空防务装备科研生产任务",
+      "source_page": 28,
+      "source_quote": "公司航空防务装备按客户合同要求高质高效完成科研生产任务；民用航空产品按客户需求优质准时交付。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222973339"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "民用航空产品交付",
+      "plan_summary": "按客户需求优质准时交付民用航空产品",
+      "source_page": 28,
+      "source_quote": "公司航空防务装备按客户合同要求高质高效完成科研生产任务；民用航空产品按客户需求优质准时交付。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222973339"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "年度工作任务",
+      "plan_summary": "聚焦大局、同向发力、系统革新，全力以赴完成好全年各项工作任务",
+      "source_page": 27,
+      "source_quote": "新征程上，公司将对正习近平总书记勉励重托，对标集团党组部署要求，对齐公司改革发展需要，聚焦大局、同向发力、系统革新，全力以赴完成好全年各项工作任务，夺取公司“十四五”改革发展全面胜利，为加快建设现代航空工业体系贡献更大力量。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222973339"
+    },
+    {
+      "target_type": "数值",
+      "topic": "航空装备企业建设目标",
+      "plan_summary": "力争到2025年建设成为国内领军航空装备企业",
+      "source_page": 27,
+      "source_quote": "公司力争到2025 年，建设成为国内领军航空装备企业；到2035 年，建设成为国际一流航空装备企业；到本世纪中叶，建设成为国际领先的创新引领型高科技航空装备企业。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222973339"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "航空防务装备科研生产任务",
+      "plan_summary": "按行业客户需求和计划确保完成航空防务装备科研生产任务",
+      "source_page": 28,
+      "source_quote": "公司航空防务装备按行业客户需求和计划确保完成科研生产任务；民用航空产品按客户需求保证优质准时交付。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225055033"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "民用航空产品交付",
+      "plan_summary": "按客户需求保证民用航空产品优质准时交付",
+      "source_page": 28,
+      "source_quote": "公司航空防务装备按行业客户需求和计划确保完成科研生产任务；民用航空产品按客户需求保证优质准时交付。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225055033"
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "600938",
+    "name": "中国海油"
+  },
+  "plans": [
+    {
+      "target_type": "数值",
+      "topic": "资本支出",
+      "plan_summary": "2023年全年预计资本支出1,000-1,100亿元人民币",
+      "source_page": 117,
+      "source_quote": "全年预计资本支出为1,000-1,100亿元人民币，产量目标为650-660百万桶油当量。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216259494"
+    },
+    {
+      "target_type": "数值",
+      "topic": "油气产量",
+      "plan_summary": "2023年产量目标650-660百万桶油当量",
+      "source_page": 117,
+      "source_quote": "全年预计资本支出为1,000-1,100亿元人民币，产量目标为650-660百万桶油当量。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216259494"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新项目投产",
+      "plan_summary": "2023年计划投产9个新项目",
+      "source_page": 117,
+      "source_quote": "年内计划投产9个新项目，储量替代率将不低于130%。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216259494"
+    },
+    {
+      "target_type": "数值",
+      "topic": "储量替代率",
+      "plan_summary": "2023年储量替代率不低于130%",
+      "source_page": 117,
+      "source_quote": "年内计划投产9个新项目，储量替代率将不低于130%。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216259494"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "健康安全环保",
+      "plan_summary": "2023年保持良好健康安全环保水平",
+      "source_page": 117,
+      "source_quote": "同时，公司将保持良好的健康安全环保水平。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216259494"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "增储上产与提质增效",
+      "plan_summary": "2023年坚持油气增储上产、推动科技自主创新、推进能源绿色转型、实施提质增效升级行动",
+      "source_page": 117,
+      "source_quote": "二零二三年，我们将顺应发展大势，发挥自身优势，坚持油气增储上产，推动科技自主创新，推进能源绿色转型，实施提质增效升级行动，不断提升价值创造能力，为股东带来更大回报。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216259494"
+    },
+    {
+      "target_type": "数值",
+      "topic": "资本支出",
+      "plan_summary": "2024年全年预计资本支出为1,250至1,350亿元人民币",
+      "source_page": 120,
+      "source_quote": "全年预计资本支出为1,250至1,350亿元人民币，产量目标为700至720百万桶油当量，储量替代率目标为不低于130%。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219375212"
+    },
+    {
+      "target_type": "数值",
+      "topic": "油气产量",
+      "plan_summary": "2024年产量目标为700至720百万桶油当量",
+      "source_page": 120,
+      "source_quote": "全年预计资本支出为1,250至1,350亿元人民币，产量目标为700至720百万桶油当量，储量替代率目标为不低于130%。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219375212"
+    },
+    {
+      "target_type": "数值",
+      "topic": "储量替代率",
+      "plan_summary": "2024年储量替代率目标为不低于130%",
+      "source_page": 120,
+      "source_quote": "全年预计资本支出为1,250至1,350亿元人民币，产量目标为700至720百万桶油当量，储量替代率目标为不低于130%。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219375212"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "健康安全环保",
+      "plan_summary": "2024年保持良好的健康安全环保水平",
+      "source_page": 120,
+      "source_quote": "同时，公司将保持良好的健康安全环保水平。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219375212"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "增储上产与提质增效",
+      "plan_summary": "2024年坚持油气增储上产，推动科技自主创新，推进能源绿色转型，实施提质增效升级行动",
+      "source_page": 120,
+      "source_quote": "二零二四年，我们将坚持油气增储上产，推动科技自主创新，推进能源绿色转型，实施提质增效升级行动，不断提升价值创造能力，为股东带来更大回报。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219375212"
+    },
+    {
+      "target_type": "数值",
+      "topic": "资本支出",
+      "plan_summary": "2025年全年预计资本支出1,250至1,350亿元人民币",
+      "source_page": 96,
+      "source_quote": "全年预计资本支出为1,250至1,350亿元人民币，产量目标为760至780百万桶油当量，储量替代率目标为不低于130%。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222929636"
+    },
+    {
+      "target_type": "数值",
+      "topic": "油气产量",
+      "plan_summary": "2025年产量目标760至780百万桶油当量",
+      "source_page": 96,
+      "source_quote": "全年预计资本支出为1,250至1,350亿元人民币，产量目标为760至780百万桶油当量，储量替代率目标为不低于130%。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222929636"
+    },
+    {
+      "target_type": "数值",
+      "topic": "储量替代率",
+      "plan_summary": "2025年储量替代率目标不低于130%",
+      "source_page": 96,
+      "source_quote": "全年预计资本支出为1,250至1,350亿元人民币，产量目标为760至780百万桶油当量，储量替代率目标为不低于130%。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222929636"
+    },
+    {
+      "target_type": "数值",
+      "topic": "股息支付率",
+      "plan_summary": "2025年至2027年全年股息支付率不低于45%",
+      "source_page": 96,
+      "source_quote": "公司将一如既往重视股东回报，在各年度建议股息获股东大会批准的前提下，二零二五年至二零二七年，全年股息支付率不低于45% ；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222929636"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "健康安全环保",
+      "plan_summary": "2025年保持良好健康安全环保水平",
+      "source_page": 96,
+      "source_quote": "同时，公司将保持良好的健康安全环保水平。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222929636"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "增储上产与提质增效",
+      "plan_summary": "2025年坚持油气增储上产、推动科技自主创新、推进能源绿色转型、实施提质增效升级行动",
+      "source_page": 96,
+      "source_quote": "二零二五年，我们将坚持油气增储上产，推动科技自主创新，推进能源绿色转型，实施提质增效升级行动，不断提升价值创造能力，为股东带来更大回报。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222929636"
+    },
+    {
+      "target_type": "数值",
+      "topic": "油气产量",
+      "plan_summary": "2026年全年产量目标为780至800百万桶油当量",
+      "source_page": 91,
+      "source_quote": "公司全年产量目标为780至800百万桶油当量，预计资本支出为1,120至1,220亿元人民币。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225036017"
+    },
+    {
+      "target_type": "数值",
+      "topic": "资本支出",
+      "plan_summary": "2026年预计资本支出为1,120至1,220亿元人民币",
+      "source_page": 91,
+      "source_quote": "公司全年产量目标为780至800百万桶油当量，预计资本支出为1,120至1,220亿元人民币。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225036017"
+    },
+    {
+      "target_type": "数值",
+      "topic": "股息支付率",
+      "plan_summary": "2025年至2027年全年股息支付率不低于45%",
+      "source_page": 91,
+      "source_quote": "同时，公司将一如既往重视股东回报，在各年度建议股息获股东大会批准的前提下，二零二五年至二零二七年，全年股息支付率不低于45% ；公司将根据市场环境变化，秉承回报股东的原则，综合考虑公司股东的意愿、战略规划、经营状况等因素，适时对分红政策进行调整。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225036017"
+    }
+  ]
+}

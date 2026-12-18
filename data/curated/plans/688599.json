@@ -1,0 +1,399 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "688599",
+    "name": "天合光能"
+  },
+  "plans": [
+    {
+      "target_type": "数值",
+      "topic": "电池产能",
+      "plan_summary": "2022年底计划电池年产能达到50GW",
+      "source_page": 63,
+      "source_quote": "2022 年底，计划电池年产能达到50GW,组件年产能达到65GW。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213612954"
+    },
+    {
+      "target_type": "数值",
+      "topic": "组件产能",
+      "plan_summary": "2022年底计划组件年产能达到65GW",
+      "source_page": 63,
+      "source_quote": "2022 年底，计划电池年产能达到50GW,组件年产能达到65GW。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213612954"
+    },
+    {
+      "target_type": "数值",
+      "topic": "组件出货量",
+      "plan_summary": "2022年度组件出货量目标43GW（含自用）",
+      "source_page": 63,
+      "source_quote": "2022 年度组件出货量目标43GW（含自用）。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213612954"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "光伏组件业务",
+      "plan_summary": "布局产业链上游、保障供应链稳定，继续推进大尺寸高效光伏电池、组件的研发、制造生产与销售",
+      "source_page": 63,
+      "source_quote": "1. 光伏组件业务板块：布局产业链上游、保障供应链稳定，继续推进大尺寸高效光伏电池、组件的研发、制造生产与销售。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213612954"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "光伏系统整体解决方案业务",
+      "plan_summary": "进一步研发适配的跟踪支架系统，以降低客户成本、提高电站效率为目标，与组件销售业务产生更强的协同效应",
+      "source_page": 63,
+      "source_quote": "2. 光伏系统整体解决方案业务板块：进一步研发适配的跟踪支架系统，以降低客户成本、提高电站效率为目标，与组件销售业务产生更强的协同效应。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213612954"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "分布式市场",
+      "plan_summary": "继续加大力度提供分布式市场产品的整体解决方案，致力于进一步提高市场占有率",
+      "source_page": 63,
+      "source_quote": "继续加大力度提供分布式市场产品的整体解决方案，致力于进一步提高市场占有率。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213612954"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "智慧能源业务",
+      "plan_summary": "提升储能产品性能与集成整体解决方案的业务能力，提高储能产品和系统销售，提高市场占有率",
+      "source_page": 63,
+      "source_quote": "3. 智慧能源业务板块：提升储能产品性能与集成整体解决方案的业务能力，提高储能产品和系统销售，提高市场占有率。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213612954"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "BIPV业务",
+      "plan_summary": "在BIPV产品和解决方案等新的业务领域取得更进一步发展",
+      "source_page": 63,
+      "source_quote": "在BIPV 产品和解决方案等新的业务领域取得更进一步发展。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213612954"
+    },
+    {
+      "target_type": "数值",
+      "topic": "电池年产能",
+      "plan_summary": "2023年底计划电池年产能达到75GW",
+      "source_page": 57,
+      "source_quote": "2023 年底，计划电池年产能达到75GW，其中TOPCon 先进电池产能达到40GW；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216564140"
+    },
+    {
+      "target_type": "数值",
+      "topic": "TOPCon先进电池产能",
+      "plan_summary": "2023年底计划TOPCon先进电池产能达到40GW",
+      "source_page": 57,
+      "source_quote": "2023 年底，计划电池年产能达到75GW，其中TOPCon 先进电池产能达到40GW；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216564140"
+    },
+    {
+      "target_type": "数值",
+      "topic": "组件年产能",
+      "plan_summary": "2023年底计划组件年产能达到95GW",
+      "source_page": 57,
+      "source_quote": "组件年产能达到95GW；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216564140"
+    },
+    {
+      "target_type": "数值",
+      "topic": "拉晶年产能",
+      "plan_summary": "2023年底计划拉晶年产能达到50GW",
+      "source_page": 57,
+      "source_quote": "拉晶年产能达到50GW，切片年产能达到50GW。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216564140"
+    },
+    {
+      "target_type": "数值",
+      "topic": "切片年产能",
+      "plan_summary": "2023年底计划切片年产能达到50GW",
+      "source_page": 57,
+      "source_quote": "拉晶年产能达到50GW，切片年产能达到50GW。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216564140"
+    },
+    {
+      "target_type": "数值",
+      "topic": "组件出货量",
+      "plan_summary": "2023年度组件出货量目标65GW",
+      "source_page": 57,
+      "source_quote": "2023 年度组件出货量目标65GW。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216564140"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "跟踪支架系统研发",
+      "plan_summary": "研发适配的跟踪支架系统，适应复杂地形、提高可靠性、降低客户成本、提高电站效率，与组件销售协同",
+      "source_page": 57,
+      "source_quote": "进一步研发适配的跟踪支架系统，以适应更复杂地形、提高可靠性、降低客户成本、提高电站效率为目标，与组件销售业务产生更强的协同效应。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216564140"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "分布式市场整体解决方案",
+      "plan_summary": "继续加大力度提供分布式市场产品整体解决方案，提高市场占有率",
+      "source_page": 57,
+      "source_quote": "继续加大力度提供分布式市场产品的整体解决方案，致力于进一步提高市场占有率。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216564140"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "智慧能源/储能业务",
+      "plan_summary": "深耕电化学储能技术创新，建设储能产品核心竞争力，加速全球市场布局，降低度电成本",
+      "source_page": 57,
+      "source_quote": "深耕电化学储能领域技术创新，建设储能产品核心竞争力，加速全球市场布局，降低度电成本，为规模化发展提供坚实基础。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216564140"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "光伏产品业务板块",
+      "plan_summary": "以产品技术为核心竞争力，深度布局产业链上游，保障供应链稳定，推进大尺寸高效电池、组件研发制造与销售",
+      "source_page": 56,
+      "source_quote": "以产品技术为核心竞争力，深度布局产业链上游，保障供应链稳定，继续大力推进大尺寸高效光伏电池、组件的研发、制造生产与销售。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216564140"
+    },
+    {
+      "target_type": "数值",
+      "topic": "拉晶产能",
+      "plan_summary": "2024年底拉晶年产能达到60GW",
+      "source_page": 59,
+      "source_quote": "2024 年底，计划拉晶年产能达到60GW，切片年产能达到60GW，电池年产能达到105GW；组件年产能达到120GW。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219839182"
+    },
+    {
+      "target_type": "数值",
+      "topic": "切片产能",
+      "plan_summary": "2024年底切片年产能达到60GW",
+      "source_page": 59,
+      "source_quote": "2024 年底，计划拉晶年产能达到60GW，切片年产能达到60GW，电池年产能达到105GW；组件年产能达到120GW。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219839182"
+    },
+    {
+      "target_type": "数值",
+      "topic": "电池产能",
+      "plan_summary": "2024年底电池年产能达到105GW",
+      "source_page": 59,
+      "source_quote": "2024 年底，计划拉晶年产能达到60GW，切片年产能达到60GW，电池年产能达到105GW；组件年产能达到120GW。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219839182"
+    },
+    {
+      "target_type": "数值",
+      "topic": "组件产能",
+      "plan_summary": "2024年底组件年产能达到120GW",
+      "source_page": 59,
+      "source_quote": "2024 年底，计划拉晶年产能达到60GW，切片年产能达到60GW，电池年产能达到105GW；组件年产能达到120GW。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219839182"
+    },
+    {
+      "target_type": "数值",
+      "topic": "组件出货量",
+      "plan_summary": "2024年度组件出货量目标80-90GW",
+      "source_page": 59,
+      "source_quote": "2024 度组件出货量目标80-90GW。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219839182"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "双核心业务与全球化",
+      "plan_summary": "以光伏、储能双核心业务驱动，通过光储一体化解决方案差异化竞争，完善全球产能布局并加强全球研发、产供销及服务能力",
+      "source_page": 59,
+      "source_quote": "面对竞争加剧的市场环境，公司基于行业领先的全球化优势，坚持以光伏、储能双核心业务驱动发展，通过光储一体化的智慧能源解决方案实现差异化竞争，在全球范围进一步完善产能布局，持续加强全球研发、产供销及服务能力，做厚海外区域功能，提升区域能力，加强客户粘性，进一步实现业务全球化突破。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219839182"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "光伏制造业创新中心",
+      "plan_summary": "联合18家上下游企业合力打造光伏制造业创新中心，推进光储技术产业协同",
+      "source_page": 59,
+      "source_quote": "公司将联合18 家上下游企业合力打造光伏制造业创新中心，大力推进光储技术的产业协同、龙头企业与上下游企业的合作协同、中国与全球产业链的融合协同，积极促进产业高端化、智能化、绿色化，发挥科技型骨干企业引领支撑作用，为推动光伏产业高质量发展探路。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219839182"
+    },
+    {
+      "target_type": "数值",
+      "topic": "光伏组件出货量",
+      "plan_summary": "2025年度光伏组件业务计划实现出货量70-75GW",
+      "source_page": 60,
+      "source_quote": "2025 年度公司核心经营目标如下：2025 年度光伏组件业务计划实现出货量70-75GW；储能系统业务计划实现出货量8-10GWh；系统解决方案业务与数字能源服务计划实现业务同比增幅不低于20%。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223425055"
+    },
+    {
+      "target_type": "数值",
+      "topic": "储能系统出货量",
+      "plan_summary": "2025年度储能系统业务计划实现出货量8-10GWh",
+      "source_page": 60,
+      "source_quote": "2025 年度公司核心经营目标如下：2025 年度光伏组件业务计划实现出货量70-75GW；储能系统业务计划实现出货量8-10GWh；系统解决方案业务与数字能源服务计划实现业务同比增幅不低于20%。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223425055"
+    },
+    {
+      "target_type": "数值",
+      "topic": "系统解决方案与数字能源服务业务增幅",
+      "plan_summary": "2025年度系统解决方案业务与数字能源服务计划实现业务同比增幅不低于20%",
+      "source_page": 60,
+      "source_quote": "2025 年度公司核心经营目标如下：2025 年度光伏组件业务计划实现出货量70-75GW；储能系统业务计划实现出货量8-10GWh；系统解决方案业务与数字能源服务计划实现业务同比增幅不低于20%。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223425055"
+    },
+    {
+      "target_type": "数值",
+      "topic": "光伏产品出货与销售",
+      "plan_summary": "2025年实现光伏产品的出货和销售均比2024年提升",
+      "source_page": 60,
+      "source_quote": "在保持自身在电池组件产品环节行业第一梯队的地位和产品技术领先性的同时，实现光伏产品的出货和销售均比2024 年提升。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223425055"
+    },
+    {
+      "target_type": "数值",
+      "topic": "系统解决方案与数字能源服务营收占比",
+      "plan_summary": "使更高毛利的系统解决方案、数字能源服务的营收和盈利在未来能够达到公司营收的50%以上",
+      "source_page": 60,
+      "source_quote": "努力在系统解决方案领域发力，打造公司的第二增长曲线，使更高毛利的系统解决方案、数字能源服务的营收和盈利在未来能够达到公司营收的50%以上。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223425055"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "业务转型与新增长极",
+      "plan_summary": "加速向能源解决方案提供商转型，在分布式、集中式、新场景等领域集中发力，培育光储及场景融合、智能微网、虚拟电厂、零碳园区、绿色算力、绿电制氢氨醇等新增长极",
+      "source_page": 60,
+      "source_quote": "公司“以客户为中心，以场景为导向”，持续洞察客户需求，提供绿色能源系统和整体解决方案，将在分布式、集中式、新场景等各领域集中发力，培育光储及场景融合、智能微网、虚拟电厂、零碳园区、绿色算力、绿电制氢氨醇等新增长极。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223425055"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "总体经营方针",
+      "plan_summary": "2026年以“扭亏增盈”为总方针，把握行业供给侧拐点与价格企稳回升窗口期。",
+      "source_page": 66,
+      "source_quote": "公司坚持战略定力，以“扭亏增盈”为总方针，积极把握行业供给侧拐点到来与价格企稳回升的战略窗口期，为穿越本轮周期积蓄势能。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225263857"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "光伏组件业务",
+      "plan_summary": "巩固光伏产品基本盘，保持组件行业第一梯队地位和技术领先性，不再刻意追求市占率绝对领先，聚焦盈利修复和现金流改善。",
+      "source_page": 66,
+      "source_quote": "公司将巩固光伏产品基本盘，在保持组件产品行业第一梯队地位和技术领先性的基础上，不再刻意追求市占率的绝对领先，转而聚焦盈利修复和现金流改善。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225263857"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "组件业务扭亏",
+      "plan_summary": "依托N型i-TOPCon技术先发优势和一体化成本竞争力，通过优化产品结构、深耕高价值海外市场、严控生产成本，推动组件业务扭亏为盈。",
+      "source_page": 66,
+      "source_quote": "依托N 型i-TOPCon 技术先发优势和一体化成本竞争力，通过优化产品结构、深耕高价值海外市场、严控生产成本等措施，推动组件业务实现扭亏为盈。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225263857"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "储能业务",
+      "plan_summary": "做强储能第二增长曲线，发挥全栈自研优势，依托海外在手订单加快高毛利市场交付节奏。",
+      "source_page": 66,
+      "source_quote": "储能业务已进入高速成长通道，公司将充分发挥全栈自研优势，依托已储备的海外在手订单，加快高毛利市场交付节奏；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225263857"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "储能技术能力",
+      "plan_summary": "以建立一流的构网型储能系统能力及直流舱研发、测试、仿真能力为目标，提供满足未来电网需求的先进储能解决方案。",
+      "source_page": 66,
+      "source_quote": "以建立一流的构网型储能系统能力，一流的直流舱研发、测试、仿真能力为目标，使公司能够提供真正满足未来电网需求的先进储能解决方案，向光储融合的全面解决方案领先者迈进。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225263857"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "系统解决方案与数字能源服务",
+      "plan_summary": "依托分布式发电系统交付能力和光储融合产品矩阵，拓展“光伏+”应用场景，包括数据中心绿色算力升级、工商业智慧能源管理，提升解决方案附加值和客户粘性。",
+      "source_page": 66,
+      "source_quote": "依托分布式发电系统交付能力积累和光储融合产品矩阵，积极拓展\"光伏+\"应用场景，包括数据中心绿色算力升级、工商业智慧能源管理等方向，打造差异化竞争优势，提升整体解决方案的附加值和客户粘性。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225263857"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "经营管理",
+      "plan_summary": "通过建设现代化绿色智能工厂、智能调度及运营管理数字化系统提升组织效率，通过文化氛围建设、股权激励机制提升组织活力，打造以实现降负债、提利润结果为导向的高效能组织与文化。",
+      "source_page": 66,
+      "source_quote": "通过建设现代化绿色智能工厂、智能调度及运营管理数字化系统不断提升组织效率；通过文化氛围建设、股权激励机制提升组织活力，打造以实现降负债、提利润结果为导向的高效能组织与文化。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225263857"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "产业协同与海外市场",
+      "plan_summary": "注重与上下游企业合作创新，以江苏群创光伏技术有限公司为实践样板推动研发、制造与应用深度融合；强化海外贸易政策洞察能力，推动中国光伏与全球供应链、全球市场深度融合。",
+      "source_page": 66,
+      "source_quote": "以江苏群创光伏技术有限公司为实践样板，推动研发、制造与应用的深度融合，促进技术标准共建、资源共享，助力构建开放、协同、可持续的产业生态。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225263857"
+    }
+  ]
+}

@@ -5,7 +5,7 @@ PYTHONPATH := src
 
 help:
 	@echo "饼多多 常用一键命令："
-	@echo "  make verify         全量 QA 校验（50 家公司、261 份原件哈希、2,119 条计划与 1,750 条四年对账原句）"
+	@echo "  make verify         全量 QA 校验（80 家公司、411 份原件哈希、3,463 条计划与 2,809 条四年对账原句）"
 	@echo "  make build-data     校验并生成前端数据包 web/public/data"
 	@echo "  make dev            更新数据并启动本地前端预览（自动打开浏览器访问 http://localhost:5173）"
 	@echo "  make build          校验数据与前端类型，生成 web/dist/ 和离线版饼多多.html"

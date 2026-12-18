@@ -94,6 +94,15 @@ LEDGER = (
 )
 
 
+# 保持已核验计划原始分型。只在发给对账模型的副本上做硬指标兜底。
+LEDGER_GUIDANCE = (
+    "执行年末已到期的年度目标 is_expired 必须为 true，即使未达标。只有明确远期目标才为 false，"
+    "此时 actual_value 必须为 null。百分比不可填 scale。"
+    "已标数值或可验事项的计划不可改为方向性。没有明确数值但有验收节点或可比标准的用可验事项。"
+    "证据不足用待核实，不能把型号、年份或项目名称当目标值。"
+    "没有明确未完成子项的连续原句时必须用待核实，不得用未披露、仍在推进或推测填充部分兑现。"
+    "completed 和 missed 必须分别逐字摘自 result_quote 与 partial_evidence.quote。"
+)
 PLAN_RULES = PLAN.replace('"topic":', '"target_type":"数值或可验事项或方向表述","topic":') + (
     "每条必填 target_type。数量、百分比、范围、增速、中文数字及远期数值选数值；"
     "有明确验收节点、投产、交付等选可验事项；仅无验收线的定性表态选方向表述。"
@@ -354,6 +363,10 @@ class Engine:
         digest = _digest(["v4", SYSTEM, self.model, ids, hashes, prompt, routing])
         checkpoint = self.cache / "verified" / key / f"{digest}.json"
         versions = [digest]
+        if kind == "ledger" and prompt.startswith(LEDGER_GUIDANCE):
+            # 兼容仅缺少提示补充的 v4 断点，仍绑定模型、原件、完整切片和路由并重新验证。
+            versions.append(_digest(["v4", SYSTEM, self.model, ids, hashes,
+                                     prompt[len(LEDGER_GUIDANCE):], routing]))
         if legacy is None and routing is None:
             legacy = prompt
         if legacy is not None:
@@ -635,9 +648,6 @@ def extract_plans_for_company(engine: Engine, company: CompanyConfig, reports: l
                     _evidence(doc, slices, p, "source", f"计划第{i}条", errors)
             if errors:
                 raise ValueError("\n".join(errors))
-            for plan in plans:
-                if "target_type" in plan:
-                    plan["target_type"] = routed_type(plan)
             validate_plan_file(result)
             return result
 
@@ -737,14 +747,14 @@ def extract_ledger_for_company_year(
         engine.reasons[code, year, "ledger"] = "上年无可核对计划"
         return
     # 无分型的历史计划默认全量，保留原始字段次序才能重建 v3 指纹。
-    selected = [p for p in prior if not engine.core_only_ledger or routed_type(p) != "方向表述"]
+    prior = [dict(p, target_type=routed_type(p)) if "target_type" in p else p for p in prior]
+    selected = [p for p in prior if not engine.core_only_ledger or p.get("target_type") != "方向表述"]
     if existing and current == ids and len(selected) < len(prior) and not engine.force:
         # 已有逐条详账保持原覆盖，后续默认增量同步不得回退为延期。
         if (len(existing["items"]) == len(prior)
                 and all("result_summary" not in x and x["plan_quote"] == p["source_quote"]
                         and x["plan_page"] == p["source_page"] for x, p in zip(existing["items"], prior))):
             selected = prior
-    selected = [dict(p, target_type=routed_type(p)) if "target_type" in p else p for p in selected]
     wanted = [p["id"] for p in selected]
     pure = bool(prior and not selected)
     include_income = any(
@@ -828,7 +838,7 @@ def extract_ledger_for_company_year(
                     if "locked" in item or "result_summary" in item:
                         errors.append(f"{uid} 模型不得设置人工锁定或延期标记")
                     if (plan.get("target_type") and routed_type(plan) != "方向表述"
-                            and item.get("target_type") == "方向表述"):
+                            and (item.get("target_type") == "方向表述" or item.get("status") == "方向性")):
                         errors.append(f"{uid} 分型冲突，硬目标不得降为方向性")
                 items.append(item)
                 invalid = _schema_errors(item, item_schema)
@@ -905,7 +915,7 @@ def extract_ledger_for_company_year(
         scope = _slices(evidence)
         retry_pages.update({uid: scope for uid in failed})
         sources = "".join(f"=== PDF物理第 {p['source_page']} 页 ===\n{p['source_quote']}\n" for p in subset)
-        content = (f"{LEDGER}\n本轮只修正指定 ID，不返回 target_shift。{code} 执行年 {year}。\n"
+        content = (f"{LEDGER_GUIDANCE}{LEDGER}\n本轮只修正指定 ID，不返回 target_shift。{code} 执行年 {year}。\n"
                    f"原计划：\n{sources}\n已核验计划：{json.dumps(subset, ensure_ascii=False)}"
                    f"\n实绩：\n{evidence}\n核验差异：{error[:3000]}")
         return content, failed
@@ -929,7 +939,7 @@ def extract_ledger_for_company_year(
     body = (f"原计划：\n{original}\n已核验计划：{json.dumps(selected, ensure_ascii=False)}"
             f"\n实绩：\n{actual}\n次年计划：\n{upcoming}")
     legacy = f"{title}\n{LEDGER}\n{body}" if selected == prior else None
-    prompt = f"{LEDGER}\n仅核对给定 ID，目标变化聚焦给定计划。\n{title}\n{body}"
+    prompt = f"{LEDGER_GUIDANCE}{LEDGER}\n仅核对给定 ID，目标变化聚焦给定计划。\n{title}\n{body}"
     engine.schedule(apply, "ledger", code, year, ids, prompt, validate,
                     (plan_report["sha256"], result_report["sha256"]),
                     estimated_prior_chars=0 if prior else 1500, legacy=legacy, local=local,

@@ -21,6 +21,36 @@ def compact(text: str) -> str:
     return re.sub(r"\s+", "", text.replace("％", "%").replace("%-", "%～")).replace(",", "")
 
 
+# 先剔除序号、年代与技术名称，不能吞掉相邻的数量、范围或单位。
+_NON_TARGET = re.compile(
+    r"^(?:[（(]\d+[）)]|\d+[、．]|\d+\.(?!\d))|(?<![\d.])\d+[）)](?=[\u4e00-\u9fff])|(?<=：)\d+、"
+    r"|(?<!\d)(?:19|20)\d{2}年|二[〇零][〇零一二三四五六七八九]{2}年|十[四五]五"
+    r"|\d+周年|\d+大技术路线|[一二两三四五六七八九十]+个(?:方面|重点工作|方向|环节|关键维度|维度|原则|业务方向|市场)"
+    r"|三项(?:制度改革|重点工作)|四个重点(?=来)|\d+年以上长账龄|[0-9]{4}计划[”」]"
+    r"|每一个|一批(?!次)|一体化|一企一策|新一轮|一流|[一二三四五六七八九十]+级(?:市场|区域|机构)"
+    r"|(?<![\d.])(?:[2-6]G(?![Ww瓦])|3D|Wi-?Fi[4-9]|GPT-?\d+(?:\.\d+)?|V\d+(?:\.\d+)+)"
+    r"|(?<![\d.])\d+(?:\+\d+)*\+N|[“「]\d+\+\d+[”」]"
+    r"|(?:平台|港口|战略|模式|体系|版本|产品|方案|工厂|制造|数字化)\d+\.0(?=[，。；、”」和与]|战略|模式|时代|升级|版|$)"
+    r"|(?<![\d.])\d+\.0(?=版|战略|模式|时代|升级|[”」])|(?:^|(?<=[，、/]))[23]\.0(?=[，、/]|$)"
+    r"|[A-Za-z]{2,}\d{3,}(?=品牌|[”」]|[\u4e00-\u9fff]{1,4}啤酒)|(?<![A-Za-z])[A-Z]\d+(?=[，。；、]|$)"
+    r"|[A-Z]\d+[A-Z]\d+[A-Z](?![Ww])|R\d{3}[a-z]|(?:中区|东区|、)\d+K(?=、|选冶|工艺)"
+    r"|(?<=[一-龥])\d{2}(?=及以上产品|产品的档次|作为百亿大单品|[一-龥]酒为发展基准线|、[一-龥]{2}\d+产品的档次)|作为百亿大单品"
+    r"|(?<=构建了全国)\d+(?=多家门店网络的基础上)|\d+\.\d+mm(?=超薄)|\d+G-?PON"
+    r"|(?:[089][05]后)(?=及|和|世代|群体)|0糖(?=轻卡|饮料)"
+    r"|\d+代(?=高压|技术|产品)|[“「]\d+(?=[^\d，。]{0,6}(?:科技战略|技改项目|双一))",
+    re.IGNORECASE,
+)
+_QUANTITY = re.compile(
+    r"\d|前[一二三四五六七八九十百]+(?!年|月|季度|期)|双位数|两位数|[高中低]个?十?位数|翻番|翻倍|过亿|破万亿|[零〇一二两三四五六七八九十百千万亿半]+"
+    r"(?:分之|成(?!为|长)|倍|强|名|万|亿|个|座|台|家|条|吨|套|项|千瓦|公里|平方米|元|艘|辆|人|处|间|批次|款|笔|次|桶|店|种|件|%|个百分点)"
+)
+
+
+def has_quantity(text: str) -> bool:
+    """识别原文中的数量线索，具体指标、数值和单位仍由复算逐项校验。"""
+    return bool(_QUANTITY.search(_NON_TARGET.sub(" ", compact(text))))
+
+
 def _double_digit_growth(item: Row) -> bool:
     """仅将明确要求保持两位数增长的同一收入指标按 10% 下限比较。"""
     rule = item.get("evaluation") or {}
@@ -84,11 +114,80 @@ def maturity_result(item: Row) -> Row:
     return dict(maturity, status=status)
 
 
+def _production_actual(item: Row, header: str) -> Decimal:
+    """产量指引表逐行核对产品与两期列序，只用当年列，吨转万吨不舍入。"""
+    year = int(item["id"].split("-")[1])
+    period = r"(全年产量|产量、实物贸易量)"
+    columns = re.fullmatch(rf"主要产品(单位)?{year}年{period}{year-1}年\2(同比变动(?:（%）)?)?", header)
+    offset = item["result_page"] - item["table_header"]["page"]
+    if not columns or offset != 0 or item["evaluation"]["kind"] != "range":
+        raise ValueError("产量表须核对表头、当年列和同页产品行")
+    unit = item["evaluation"]["unit"]
+    suffix = r"\s+[+-]?\d+(?:\.\d+)?%?" if columns[3] else ""
+    label = re.escape(compact(item["metric"]))
+    units = r"(万吨|吨)" if columns[1] else r"（(万吨|吨)）"
+    row = re.fullmatch(rf"(.+?)\s+({_NUMBER})\s+{_NUMBER}{suffix}", item["result_quote"].strip(), re.S)
+    match = row and re.fullmatch(label + units, compact(row[1]))
+    if not row or not match or (match[1] != unit and (match[1], unit) != ("吨", "万吨")):
+        raise ValueError("产量表产品、单位或列数不符")
+    return Decimal(row[2].replace(",", "")) / (1 if match[1] == unit else 10000)
+
+
+def _expense_actual(item: Row, header: str) -> Decimal:
+    """合并利润表按附注列和年度列取值，期间费用逐项保留正负号。"""
+    year = int(item["id"].split("-")[1])
+    expected = f"合并利润表{year}年1—12月单位：元币种：人民币项目附注{year}年度{year-1}年度"
+    metric = item["metric"]
+    rule = item["evaluation"]
+    if (header != expected or item["table_header"]["page"] != item["result_page"]
+            or metric not in compact(item["plan_quote"]) or rule["kind"] != "scale"
+            or rule["unit"] != "亿元" or rule["operator"] != (">=" if metric == "营业收入" else "<=")):
+        raise ValueError("合并利润表口径、单位或期次错误")
+    labels = ("销售费用", "管理费用", "研发费用", "财务费用") if metric == "期间费用" else ("其中：" + metric,)
+    row = rf"(?:七、\d+\s+)?([+-]?{_NUMBER})\s+[+-]?{_NUMBER}"
+    pattern = r"\s+".join(label + r"\s+" + row for label in labels)
+    cells = re.fullmatch(pattern, item["result_quote"].strip())
+    if not cells:
+        raise ValueError("合并利润表缺少对应项目或两期金额")
+    return sum(Decimal(x.replace(",", "")) for x in cells.groups()) / 100000000
+
+
 def table_actual(item: Row) -> Decimal:
     """按不同表头识别当期列，明细加总另由 verify 逐页核验。"""
     header = compact(item["table_header"]["quote"]).replace(":", "：")
     quote = item["result_quote"]
     unit = item["evaluation"]["unit"]
+    same_page = item["result_page"] == item["table_header"]["page"]
+    if item["metric"] == "营业收入增长率" and unit == "%":
+        values = re.fullmatch(rf"营业收入\s+({_NUMBER})\s+({_NUMBER})\s+([+-]?{_NUMBER})", quote.strip())
+        if (not same_page or header != "科目本期数上年同期数变动比例（%）" or not values
+                or item["evaluation"]["kind"] != "growth" or "营业收入" not in item["plan_quote"]):
+            raise ValueError("营业收入变动比例列不符")
+        current, prior, rate = (Decimal(v.replace(",", "")) for v in values.groups())
+        if prior <= 0 or round((current - prior) * 100 / prior, 2) != rate:
+            raise ValueError("营业收入增长率与两期金额不符")
+        return rate
+    if item["metric"] == "研发投入" and unit == "亿元":
+        value = re.fullmatch(rf"研发投入合计\s+({_NUMBER})", quote.strip())
+        if (not same_page or header != "研发投入情况表√适用□不适用单位：元币种：人民币"
+                or "研发投入" not in item["plan_quote"] or not value or item["evaluation"]["kind"] != "scale"
+                or item["evaluation"]["operator"] != ">="):
+            raise ValueError("研发投入表头或合计行不符")
+        return Decimal(value[1].replace(",", "")) / 100000000
+    if item["metric"] == "资本支出" and unit == "亿元人民币":
+        year = int(item["id"].split("-")[1])
+        years = "".join(str(y) + "年" for y in range(year - 2, year + 1))
+        years = years.translate(str.maketrans("0123456789", "零一二三四五六七八九"))
+        title = f"以下表格列示了过去三年公司实际发生的资本支出：截至十二月三十一日止年度{years}（百万元人民币）"
+        row = re.fullmatch(rf"合计\s+{_NUMBER}\s+{_NUMBER}\s+({_NUMBER})", quote.strip())
+        if (not same_page or header != title or not row or item["evaluation"]["operator"] != "between"
+                or "资本支出" not in item["plan_quote"]):
+            raise ValueError("资本支出表头、年份或合计行不符")
+        return Decimal(row[1].replace(",", "")) / 100
+    if item["metric"] in ("营业收入", "营业成本", "期间费用") and header.startswith("合并利润表"):
+        return _expense_actual(item, header)
+    if header.startswith("主要产品"):
+        return _production_actual(item, header)
     if item["metric"] == "主营业务收入增速" and unit == "%":
         # 只取收入同比列，排除相邻毛利率和成本同比列。
         if (header != "主营业务分产品情况分产品营业收入营业成本毛利率（%）营业收入比上年增减（%）"
@@ -216,7 +315,14 @@ def actual_from_quote(item: Row) -> Decimal:
         rate = re.search(label + r"\d+(?:\.\d+)?亿元[，、]?同比增长(\d+(?:\.\d+)?)%", text)
         if not rate or Decimal(rate[1]) != a:
             raise ValueError("缺少同口径收入同比增速")
-    if "table_header" in item:
+    if item["metric"] == "组件出货量" and e["unit"] == "GW" and "MW" in text:
+        if "组件" not in item["plan_quote"] or "出货量" not in item["plan_quote"] or "table_header" in item:
+            raise ValueError("须引用同口径组件出货计划与当年合计")
+        year = item["id"].split("-")[1]
+        amount = re.fullmatch(rf"{year}年合计组件出货量为?(\d+)MW。?", text)
+        if not amount or Decimal(amount[1]) != a * 1000:
+            raise ValueError("出货量须按当年合计从 MW 换算至 GW")
+    elif "table_header" in item:
         if table_actual(item) != a:
             raise ValueError("表格折算错误")
     elif "calculation" in item or "included_cities" in item:
@@ -239,6 +345,44 @@ def actual_from_quote(item: Row) -> Decimal:
     if not matches(compact(item["actual"]), a, e["unit"]):
         raise ValueError("实绩摘要与复算输入不符")
     return exact
+
+
+def _plan_amount(text: str, metric: str, unit: str) -> str:
+    """仅补足营业目标中紧邻数值的人民币省写，不用于实绩或一般数量。"""
+    if unit != "亿元" or not re.fullmatch(r"(?:[“「]十[四五]五[”」])?营业(?:收入|目标|额)", metric):
+        return text
+    return re.sub(r"(?<![\d.])((?:超过?|突破)\s*\d+(?:\.\d+)?\s*亿)(?=\s*的?营业目标)", r"\1元", text)
+
+
+def _plan_evidence(item: Row) -> str:
+    """有独立表头或次页续句时绑定执行年、行名与单位，原引文保持不变。"""
+    rule, metric, quote = item["evaluation"], item["metric"], item["plan_quote"]
+    base = item.get("baseline")
+    if base and compact(quote) == metric == "全年整车销量":
+        continuation = compact(base["quote"])
+        if (base["page"] != item["plan_page"] + 1 or rule["unit"] != "万辆" or rule["operator"] != ">"
+                or not re.fullmatch(r"超过\d+(?:\.\d+)?万辆", continuation)):
+            raise ValueError("销量与次页续句不符")
+        return continuation
+    if rule["kind"] == "range" and compact(item.get("table_header", {}).get("quote", "")).startswith("主要产品"):
+        unit = rule["unit"]
+        line = compact(quote)
+        if base:
+            year = int(item["id"].split("-")[1])
+            title = f"主要产品{year}年生产指引（万吨）"
+            if unit != "万吨" or base["page"] != item["plan_page"] or compact(base["quote"]) != title:
+                raise ValueError("生产指引单位或期次不符")
+            line = line.removeprefix(title)
+        else:
+            if not line.startswith(compact(metric) + unit):
+                raise ValueError("生产指引行名或单位不符")
+            line = line.replace(compact(metric) + unit, compact(metric), 1)
+        values = re.fullmatch(re.escape(compact(metric)) + r"(\d+(?:\.\d+)?)[-～](\d+(?:\.\d+)?)", line)
+        if (not values or rule["operator"] != ">=" or
+                [Decimal(v) for v in values.groups()] != [Decimal(str(rule[k])) for k in ("target_min", "target_max")]):
+            raise ValueError("生产指引产品或区间不符")
+        return f"{values[1]}～{values[2]}{unit}"
+    return _plan_amount(quote, metric, rule["unit"])
 
 
 def evaluate(item: Row) -> Row:
@@ -266,13 +410,14 @@ def evaluate(item: Row) -> Row:
     if "确保" in target and "争取" in target:
         target = target.split("争取")[0]
     if not _double_digit_growth(item) and not all(
-        matches(item["plan_quote"], n, e["unit"], metric=item["metric"])
-        and matches(target, n, e["unit"]) for n in (low, high)
+        matches(_plan_evidence(item), n, e["unit"], metric=item["metric"])
+        and matches(_plan_amount(target, item["metric"], e["unit"]), n, e["unit"]) for n in (low, high)
     ):
         raise ValueError("计划原句缺少目标值或单位")
     if ("左右" in target or re.search(r"约为?\d", target)) and not e["is_approx"]:
         raise ValueError("约数必须标注")
-    if "超过" in target and "不超过" not in target and op != ">":
+    if op != ">" and (("超过" in target and "不超过" not in target)
+                      or (e["unit"] == "亿元" and re.search(r"(?<!不)超\d+(?:\.\d+)?亿(?:元)?的?营业目标", target))):
         raise ValueError("超过属于严格大于")
     if kind == "rank" and (e["unit"] != "名" or low < 1 or int(low) != low):
         raise ValueError("排名必须使用正整数名次")
@@ -332,11 +477,11 @@ def validate_items(items: list[Row]) -> None:
                     or proof["missed"] not in proof["quote"] or proof["completed"] == proof["missed"]):
                 raise ValueError("须分别引用已完成和未完成事项")
         # 先剔除常见年份、技术版本与建设项目名称，语义归属仍需对照具体子句。
-        clause = re.sub(r"\d{4}年|\d+(?:\.\d+)?万吨[^，。、；]{0,8}(?:中心|车间|项目)|"
-                        r"[A-Za-z]+\d+(?:\.\d+)?", "", compact(x["plan_quote"]))
-        if target == "数值" and not _double_digit_growth(x) and not re.search(
-            r"\d|[一二三四五六七八九十百千]+(?:分之|强|名|万|亿|个|座|倍)", clause
-        ):
+        clause = compact(x["plan_quote"])
+        if x["evaluation"] and x["evaluation"]["kind"] != "group":
+            clause = compact(_plan_evidence(x))
+        clause = re.sub(r"\d+(?:\.\d+)?万吨[^，。、；]{0,8}(?:中心|车间|项目)", "", clause)
+        if target == "数值" and not has_quantity(clause):
             raise ValueError("数值计划必须有原文依据")
         if x["evaluation"] is None:
             if target == "数值" and status not in ("待核实", "未到期"):
