@@ -39,6 +39,7 @@ from .config import (
     load_config,
     load_json,
     load_manifest,
+    normalize_text,
     load_sections_index,
     save_json,
     WEB_DATA_PATH,
@@ -53,7 +54,10 @@ from .extract import (
     extract_plans_for_company,
 )
 from .schemas import validate_companies_config
-from .sections import SECTION_CACHE_VERSION, build_plan_context, run_sections, table_pages
+from .sections import (
+    SECTION_CACHE_VERSION, build_plan_context, classify_heading, extract_sections,
+    iter_management_lines, published_quotes, run_sections, table_pages,
+)
 from .transport import Scheduler
 from .verify import run_verify
 
@@ -175,7 +179,8 @@ def _scan(cfg: ProjectConfig, selected: tuple[CompanyConfig, ...], stage: Path,
                 section = previous
             else:
                 section = _checkpoint(code, year, "sections",
-                                      dict(report=report, version=SECTION_CACHE_VERSION), locate)
+                                      dict(report=report, version=SECTION_CACHE_VERSION,
+                                           quotes=digest(published_quotes(report))), locate)
             rows.append(report)
             sections.append(section)
         except Exception as exc:
@@ -292,18 +297,48 @@ def _process(engine: Engine, company: CompanyConfig, rows: list[Row]) -> None:
         ledgers()
 
 
+def _slice_warnings(chunks: list[Row], lines: list[tuple[int, str, list[float]]]) -> set[str]:
+    """对照管理层原文与实际切片，识别合并总长无法发现的遗漏和污染。"""
+    warnings: set[str] = set()
+    pages: dict[int, list[str]] = {}
+    plans = set()
+    for chunk in chunks:
+        if chunk["kind"] == "evidence":
+            continue
+        page = chunk["source_page"]
+        if chunk["kind"] == "plan":
+            plans.add(page)
+        pages.setdefault(page, []).extend(normalize_text(t) for t, _ in chunk["lines"])
+    if any(b - a >= 5 for a, b in zip(sorted(pages), sorted(pages)[1:])):
+        warnings.add("切片页码跳变（相邻间隔至少5页）")
+    if any(n not in plans and classify_heading(t) == "plan" for n, t, _ in lines):
+        warnings.add("计划标题缺少计划切片")
+    governance = re.compile(r"(?:第[一二三四五六七八九十]+[章节])?公司治理(?:、环境(?:表现)?和社会(?:责任)?|[及暨]企业管治报告)")
+    if (any(governance.fullmatch(normalize_text(t)) for _, t, _ in lines)
+            or any(governance.fullmatch(t) for texts in pages.values() for t in texts)):
+        warnings.add("疑似越界至治理章")
+    header = re.compile(r"(?:第.+[章节])?管理层讨论与分析|.*有限公司|.*年(?:年报|年度报告)|[-\d/]+")
+    if any(all(header.fullmatch(t) for t in texts) for texts in pages.values()):
+        warnings.add("疑似页眉截断")
+    if pages and pages[max(pages)] and pages[max(pages)][-1].endswith(("、", "，", "：")):
+        warnings.add("疑似末页断句")
+    return warnings
+
+
 def _health(rows: list[Row], selected: tuple[CompanyConfig, ...], engine: Engine,
             failures: dict[tuple[str, int], str]) -> None:
     scope = {c.code for c in selected}
     missing = [f"{r['code']}-{r['year']}" for r in load_json(CACHE_DIR / "coverage.json")
                if r["code"] in scope and r["status"] == "未披露"]
-    short, scans = [], []
+    short, scans, issues = [], [], []
+    alerts: dict[str, list[str]] = {}
     for row in rows:
         if row["code"] not in scope:
             continue
         key = f"{row['code']}-{row['year']}/{row['announcement_id']}"
         if row.get("text_issue"):
             scans.append(key)
+            issues.append(key)
             continue
         try:
             context = re.sub(r"=== PDF物理第 [0-9]+ 页 ===|\s+", "", build_plan_context(row))
@@ -312,12 +347,17 @@ def _health(rows: list[Row], selected: tuple[CompanyConfig, ...], engine: Engine
             with fitz.open(pdf_path_for(row["announcement_id"])) as doc:
                 if not table_pages(doc, range(1, len(doc)+1), income=True):
                     scans.append(key)
-        except (RuntimeError, ValueError, OSError, KeyError):
-            scans.append(key)
+                lines = list(iter_management_lines(doc))
+                if lines:
+                    for warning in _slice_warnings(extract_sections(row)["chunks"], lines):
+                        alerts.setdefault(warning, []).append(key)
+        except (RuntimeError, ValueError, OSError, KeyError) as exc:
+            alerts.setdefault("体检异常", []).append(f"{key}（{exc}）")
     print(f"免费门禁体检　采集失败 {len(failures)}，纯方向零调用 {engine.directional_years} 年，"
           f"需调用硬目标 {engine.hard_batches} 批，计划待分型按全量估费 {engine.unknown_batches} 批")
     for label, values in (("未披露（疑似漏采）", missing), ("计划切片偏短（不足60字）", short),
-                          ("无文字层或未识别合并利润表（请排查扫描件）", scans)):
+                          ("无文字层或未识别合并利润表（请排查扫描件）", scans),
+                          ("其中已登记文字层异常，跳过抽取", issues), *sorted(alerts.items())):
         print(f"{label} {len(values)}　{'、'.join(values)}")
 
 

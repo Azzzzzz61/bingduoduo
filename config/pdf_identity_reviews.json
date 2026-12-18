@@ -10,5 +10,18 @@
     "header_page": 7,
     "statement_page": 153,
     "issuer": "紫金矿业集团股份有限公司"
+  },
+  "86011fe7c7b669f4de350a7688273b3c581c64151077961c1850502ebe3b78a7": {
+    "announcement_ids": ["1225122138"],
+    "code": "000998",
+    "company": "隆平高科",
+    "year": 2025,
+    "pages": 392,
+    "cover_page": 1,
+    "cover": "隆平高科 2025年度报告 股票代码 000998",
+    "header_page": 2,
+    "statement_page": 143,
+    "statement_type": "审计意见",
+    "issuer": "袁隆平农业高科技股份有限公司"
   }
 }

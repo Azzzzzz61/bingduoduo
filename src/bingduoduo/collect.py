@@ -39,7 +39,7 @@ from .config import (
 HEADERS = {"User-Agent": "Mozilla/5.0", "Referer": "https://www.cninfo.com.cn/"}
 CNINFO_QUERY_URL = "https://www.cninfo.com.cn/new/hisAnnouncement/query"
 SHANGHAI_TZ = timezone(timedelta(hours=8))
-COLLECT_VERSION = "3"  # 目录检索和 PDF 身份校验共同使用的断点版本
+COLLECT_VERSION = "5"  # 目录检索和 PDF 身份校验共同使用的断点版本
 
 T = TypeVar("T")
 
@@ -161,19 +161,26 @@ def _announcements(company: CompanyConfig, cfg: ProjectConfig, keyword: str,
 def discover_reports(company: CompanyConfig, cfg: ProjectConfig, *, max_pages: int = 100) -> list[dict[str, Any]]:
     """查询年报公告。巨潮对「年报」和「年度报告」的检索结果并不等价。"""
     title_pattern = re.compile(
-        rf"(?:{company.code}_)?(?:(?:[^：:]*股份有限公司|[\u4e00-\u9fffA-Za-z*]{{2,8}}|{re.escape(company.name)})[：:_]?)?"
-        r"\s*(20\d{2})\s*年_?(?:年?度|年报)报告(?:全文)?(?:[（(](?:更新前|更新后|修订版|更正版|修订稿|更新版|更正后)[)）])?"
+        rf"(?:{company.code}_)?(?:(?:[\u4e00-\u9fffA-Za-z（）()·]+有限公司|[\u4e00-\u9fffA-Za-z*]{{2,8}}|{re.escape(company.name)})[：:_]?)?"
+        r"\s*(20\d{2})\s*年_?(?:年?度报告|年报(?:报告)?)(?:全文|挂网版)?(?:[（(](?:更新前|更新后|修订版|更正版|修订稿|更新版|更正后)[)）])?"
     )
     short = rf"(?:{company.code}_)?{re.escape(company.name)}[：:_]?\s*年报"
     rows: dict[str, dict[str, Any]] = {}
     supplement = False
+    summaries: set[int] = set()
     for keyword in ("年度报告", "年报"):
-        if keyword == "年报" and not supplement:
+        if keyword == "年报" and not supplement and summaries <= {r["year"] for r in rows.values()}:
             break
         for item in _announcements(company, cfg, keyword, max_pages):
             title = html.unescape(re.sub(r"<[^>]*>", "", item["announcementTitle"])).strip()
+            # 全文可能只写「年报」，首次检索仅命中同年的「年度报告摘要」。
+            summary = re.search(r"(20\d{2})\s*年.*年度报告摘要", title)
+            if summary:
+                year = int(summary[1])
+                if year in cfg.years and not company.pre_listing(year):
+                    summaries.add(year)
             match = title_pattern.fullmatch(title)
-            if match and re.search(r"摘要|英文|半年报|季报|更正|取消|审计报告", title[:match.start(1)]):
+            if match and re.search(r"摘要|英文|半年报|季报|更正|取消|审计|独董|独立董事|港股|境外|[HhＨｈ]股", title[:match.start(1)]):
                 continue
             if not match and not re.fullmatch(short + "(?:摘要)?", title):
                 continue
@@ -222,18 +229,29 @@ TEXT_ISSUE = "年报管理层讨论与分析文字层编码异常，未抽取经
 
 def check_review(doc: fitz.Document, row: dict[str, Any], review: dict[str, Any]) -> None:
     year, issuer = row["year"], review["issuer"]
+    # 部分封面仅列品牌、年份和代码，另核对签字审计意见中的法定全称和会计期。
+    audit = review.get("statement_type") == "审计意见"
+    cover = (f"{row['company']} {year}年度报告 股票代码 {row['code']}" if audit
+             else f"{issuer} {year}年年度报告 {row['code']}")
     if (any(row[k] != review[k] for k in ("company", "code", "year"))
             or row["announcement_id"] not in review["announcement_ids"]
-            or len(doc) < 10 or len(doc) != review["pages"] or row["company"] not in issuer
+            or len(doc) < 10 or len(doc) != review["pages"] or (not audit and row["company"] not in issuer)
             or review["cover_page"] != 1
-            or review["cover"] != f"{issuer} {year}年年度报告 {row['code']}"
+            or review["cover"] != cover
             or not 1 < review["header_page"] <= min(20, len(doc))
             or not 1 <= review["statement_page"] <= len(doc)):
         raise ValueError("原件与封面复核记录不符")
     header = normalize_text(doc[review["header_page"] - 1].get_text())
     statement = normalize_text(doc[review["statement_page"] - 1].get_text())
-    if (f"{row['company']}{year}年年度报告" not in header
-            or f"{issuer}已审财务报表{year}年度" not in statement):
+    if audit:
+        front = normalize_text(doc[0].get_text())
+        if (f"{year}年度报告股票代码{row['code']}" not in front
+                or f"我们审计了{issuer}（以下简称{row['company']}公司）财务报表" not in statement
+                or f"{year}年12月31日的合并及母公司资产负债表" not in statement):
+            raise ValueError("封面复核记录缺少股票代码或审计意见佐证")
+    elif f"{issuer}已审财务报表{year}年度" not in statement:
+        raise ValueError("封面复核记录缺少年报页眉或已审财务报表佐证")
+    if f"{row['company']}{year}年年度报告" not in header:
         raise ValueError("封面复核记录缺少年报页眉或已审财务报表佐证")
 
 
