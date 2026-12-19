@@ -59,6 +59,8 @@ def build_parser() -> argparse.ArgumentParser:
     route.add_argument("--full-ledger", dest="core_only_ledger", action="store_false", help="逐条核对全部计划")
     sync.add_argument("--force", action="store_true", help="重新抽取选中公司，人工锁定项仅生成候选")
     sync.add_argument("--max-cost-rmb", help="本次模型费用上限（元），含全部重试预留")
+    sync.add_argument("--agent-dir", help="本地 Antigravity 代理抽取工作区目录（零 API 现金，导出任务与严格核验回包）")
+    sync.add_argument("--no-publish", action="store_true", help="仅核验并写入标准断点，不触发原子发布")
     return parser
 
 
@@ -71,6 +73,10 @@ def main(argv: list[str] | None = None) -> int:
                 options["max_workers"] = args.workers
             if not args.core_only_ledger:
                 options["core_only_ledger"] = False
+            if args.agent_dir:
+                options["agent_dir"] = args.agent_dir
+            if args.no_publish:
+                options["publish"] = False
             return run_sync(pilot=args.pilot, dry_run=args.dry_run, limit=args.limit,
                             force=args.force, max_cost_rmb=args.max_cost_rmb, **options)
         if args.command in ("add-company", "add-pilot"):

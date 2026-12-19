@@ -47,7 +47,9 @@ make sync-pilot          # 处理全部试点，已成功且版本相同的跳�
 make sync                # 之后只需这个命令，巡检所有已登记公司
 ```
 
-标准扩充工作流固定为四步：**整批免费门禁 → 纯 Python 并发批跑（`WORKERS=5..10`）→ 精简 `review_pack.md` 复核 → 原子发布**。先用 `make sync-pilot-dry` 或 `make sync-pilot-dry WORKERS=5` 免费采集、切片并估算 Token 与预留费用，再运行 `make sync-pilot WORKERS=5`、`make sync WORKERS=5` 正式抽取。并发数默认由命令行设为 5，可按账号额度和机器情况调到 5–10；`WORKERS` 与 `ARGS=--workers` 不要同时填写。
+标准扩充工作流默认使用 **Antigravity 本地代理抽取通道（零 API 现金支出）**：**整批免费门禁（`make sync-pilot-dry`）→ 导出切片任务包与机器核验闭环（`make sync-pilot-agent`：Plan 用 Gemini Helium High 并发抽取、纯方向年度由 Python 零调用跳过、硬目标对账用 Gemini Helium Extra High 核对、连续两次未过自动升级 Gemini Neon Extra High 复核）→ 原子发布**。该模式无需 `.env` 密钥，所有代理回包都经过与 API 模式完全一致的 PDF 物理页逐字原句、Schema 和财务复算核验后写入标准断点 `data/cache/verified/`，并可通过 `--no-publish` 仅核验落盘而不发布。
+
+同时完整保留 **DeepSeek API 并发通道** 作为备用开关：配置 `.env` 后可用 `make sync-pilot WORKERS=5`、`make sync WORKERS=5` 直接纯 Python 并发批跑（并发数 1–10，默认 5，`WORKERS` 与 `ARGS=--workers` 不要同时填写）。
 
 对账默认采用**核心优先**模式（`--core-only-ledger`）：计划先按 `target_type` 分为数值、可验事项和方向表述。纯方向性年度不调用模型，直接以原计划原句与物理页确定性生成方向性条目；混合年度只把硬目标子集送模型核对，方向性表述延后为「方向性计划，未作逐条实绩核对」，并按原顺序编号与硬目标合并。需要逐条核对全部计划时使用 `ARGS=--full-ledger`（与默认核心优先互斥）。这项分流偏向多送硬目标核对，历史已发布的无分型详账仍按原版本保留。
 

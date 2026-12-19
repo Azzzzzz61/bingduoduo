@@ -243,9 +243,10 @@ flowchart LR
 - `Engine.protected` 对带 `locked` 标记、位于人工清单或没有被引擎摘要归属的既有记录整体保护。普通同步直接跳过受保护条目；`--force` 仍会重新抽取，但只把自动结果与人工版本的差异写入 `data/cache/candidates/{key}.json`（含 `current`、`proposed`、`ids`），不覆盖正式计划或账本。计划按公司年度、账本按公司年度整体保护。
 - 同步开始时记录 `config/companies.json`、正式清单、章节索引及 `data/curated/plans`、`data/curated/ledgers` 的 SHA-256 快照；发布切换前再次比对，若同步期间这些正式数据被外部手动编辑，立即中止发布并提示重新同步，保留人工版本。
 
-### 预算硬上限与退出码
+### 预算硬上限、本地代理模式与退出码
 
-- 命令行支持 `sync --max-cost-rmb <元>`（Make 中可写 `MAX_COST=5`）。每次同步运行使用独立额度，只校验非负有限金额。设置上限后，仅允许官方接口和已登记单价的模型（`deepseek-flash`、`deepseek-v4-flash`、`deepseek-v4-pro`，官方旧名 `deepseek-chat` 会转为 `deepseek-flash`）；未知计价模型或自定义接口带上限调用会直接拒绝，不发起请求。
+- **本地 Antigravity 代理抽取模式（默认零 API 现金通道）**：命令行支持 `sync --agent-dir <目录>`（Make 中用 `make sync-pilot-agent` / `make sync-agent`，默认 `AGENT_DIR=data/cache/agent_batch`），另可附加 `--no-publish` 仅核验落盘而不触发发布。该模式不读取 `.env` 密钥、不发起任何外部 HTTP 模型调用；未命中 `data/cache/verified/` 且非纯方向本地生成的批次会导出为 `<dir>/tasks/{key}.json`（含原版 `SYSTEM`、完整物理页切片 `prompt`、唯一 `digest` 及推荐模型档位：计划 `Gemini Helium (High)`、硬目标对账 `Gemini Helium (XHigh)`）。代理将结构化 JSON 写入 `<dir>/responses/{key}.json`（支持原始对象或带 `digest`/`agent_model` 的信封）后重跑命令，程序用完全相同的 `validate()` 逐字核对 PDF 物理页原句、Schema 与财务复算：通过即写入标准 `data/cache/verified/{key}/{digest}.json` 断点并自动解锁下游纯方向零调用生成与硬目标对账任务导出；失败则写入 `<dir>/errors/{key}.json`（附精确差异与单 ID 纠偏提示，同一任务对新回包累计失败 2 次或命中 `MANUAL` 时自动标记 `escalate_to_neon=true` 升级 `Gemini Neon (XHigh)`）。存在待抽或待修批次时写入 `<dir>/status.json` 并返回退出码 **3**（不发布）；全部清零后自动进入两阶段原子发布并返回退出码 **0**。`--dry-run` 与 `--agent-dir` 互斥。
+- **DeepSeek API 备用通道与预算硬上限**：命令行支持 `sync --max-cost-rmb <元>`（Make 中可写 `MAX_COST=5`）。每次同步运行使用独立额度，只校验非负有限金额。设置上限后，仅允许官方接口和已登记单价的模型（`deepseek-flash`、`deepseek-v4-flash`、`deepseek-v4-pro`，官方旧名 `deepseek-chat` 会转为 `deepseek-flash`）；未知计价模型或自定义接口带上限调用会直接拒绝，不发起请求。
 - 每批调用前按最坏情况以微元预留：按单价（Flash 2/8 元、V4 Pro 9/27 元每百万 Token）、UTF-8 输入字节上界加包装余量、受限纠错上下文、8192 输出上限和最多 3 次修正尝试计算；预留不返还余量。累计预留超过上限时抛出 `BudgetExceeded`，在 `data/cache/budget_pause.json` 记录公司、年份、阶段、输入指纹、已预留微元和原因；`sync` 捕获后保留已完成断点、不发布本批并返回退出码 2。其他配置或运行错误由命令行映射为退出码 1。
 - 单价来自项目维护的公开牌价，供应商调价后必须同步更新；当前未接入真实计费核验，最终费用以账单为准。免费估算模式不调用模型，仅按字符数和固定输出估算。
 

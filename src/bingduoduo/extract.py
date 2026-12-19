@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 import random
 import re
 import time
@@ -20,6 +21,7 @@ import fitz
 from jsonschema import ValidationError
 from jsonschema.validators import validator_for
 
+from .agent_batch import AgentWorkspace
 from .config import (
     CACHE_DIR,
     CURATED_LEDGERS_DIR,
@@ -139,6 +141,7 @@ class Engine:
     max_cost_rmb: Decimal | str | None = None
     max_workers: int = 5
     core_only_ledger: bool = True
+    agent_dir: Path | None = None
     rpm: int = 60
     tpm: int = 2_000_000
     clock: Callable[[], float] = time.monotonic
@@ -146,6 +149,9 @@ class Engine:
     jitter: Callable[[], float] = random.random
     published: dict[str, str] = field(default_factory=dict, init=False, repr=False)
     scheduler: Scheduler | None = field(default=None, init=False, repr=False)
+    agent_workspace: AgentWorkspace | None = field(default=None, init=False, repr=False)
+    agent_pending: dict[str, str] = field(default_factory=dict, init=False)
+    agent_errors: dict[str, Row] = field(default_factory=dict, init=False)
     run_id: str = field(default_factory=lambda: uuid4().hex, init=False)
     _lock: Any = field(default_factory=Lock, init=False, repr=False)
     reviews: set[str] = field(default_factory=set)
@@ -186,7 +192,18 @@ class Engine:
         # 仅原子同步使用正式清单。老数据可能源自人工核验，未留下当前提示词的断点。
         if self.defer_state and not self.force:
             self.published = {r["announcement_id"]: r["sha256"] for r in load_manifest()["reports"]}
-        self.settings = deepseek_settings(require_key=not self.dry_run)
+        if self.agent_dir is not None:
+            if self.dry_run:
+                raise ValueError("--dry-run 与 --agent-dir 不能同时使用")
+            self.agent_workspace = AgentWorkspace(Path(self.agent_dir))
+            model_name = os.environ.get("DEEPSEEK_MODEL", "deepseek-flash").strip() or "deepseek-flash"
+            self.settings = {
+                "DEEPSEEK_API_KEY": "",
+                "DEEPSEEK_BASE_URL": "https://api.deepseek.com",
+                "DEEPSEEK_MODEL": model_name,
+            }
+        else:
+            self.settings = deepseek_settings(require_key=not self.dry_run)
         path = self.cache / "extract_state.json"
         self.state = load_json(path) if path.exists() else {}
         self.base = self.settings["DEEPSEEK_BASE_URL"].rstrip("/")
@@ -217,6 +234,16 @@ class Engine:
         self.reserved_micro += amount
 
     def summary(self) -> None:
+        if self.agent_workspace is not None:
+            pending_plan = sum(1 for kind in self.agent_pending.values() if kind == "plan")
+            pending_ledger = sum(1 for kind in self.agent_pending.values() if kind == "ledger")
+            print(
+                f"本地代理抽取统计：{len({c for c, _ in self.years})} 家 / {len(self.years)} 个公司年度，"
+                f"本轮核验通过 {self.passed}，复用跳过 {self.skipped}，纯方向零调用 {self.directional_years} 年，"
+                f"待抽计划 {pending_plan}，待抽对账 {pending_ledger}，核验待修 {len(self.agent_errors)}，"
+                f"原件异常 {self.isolated}，API 现金支出 ¥0"
+            )
+            return
         pin, pout = (9, 27) if self.model == "deepseek-v4-pro" else (2, 8)
         cost = (pin * self.inputs + pout * self.outputs) / 1_000_000
         reserve = (f"预计 {self.estimated_batches} 批，按重试上限预计预留 ¥{self.estimated_reserve_micro / 1e6:.6f}"
@@ -351,6 +378,69 @@ class Engine:
             if result:
                 apply(result)
 
+    def _agent_batch(
+        self, kind: str, code: str, year: int, key: str, ids: list[str], digest: str, prompt: str,
+        checkpoint: Path, queue: Path, validate: Callable[[Row], Row],
+        repair: Callable[[Row, str], tuple[str, list[str]] | None] | None,
+    ) -> Row | None:
+        """零 API 现金本地代理模式：未交回包则导出任务，已交回包则走完全相同的机器核验。"""
+        ws = self.agent_workspace
+        assert ws is not None
+        errors = (ValidationError, ValueError, KeyError, TypeError, IndexError, ArithmeticError, json.JSONDecodeError)
+        try:
+            loaded = ws.load_response(key, digest)
+        except json.JSONDecodeError as exc:
+            error = f"JSONDecodeError {exc}"
+            ws.export_task(key=key, kind=kind, code=code, year=year, digest=digest,
+                           ids=ids, model=self.model, system=SYSTEM, prompt=prompt)
+            record = ws.record_error(key=key, kind=kind, code=code, year=year, digest=digest,
+                                     ids=ids, error_code="JSON", error=error, failed_ids=[])
+            self.agent_pending[key] = kind
+            self.agent_errors[key] = record
+            return None
+        if loaded is None:
+            ws.export_task(key=key, kind=kind, code=code, year=year, digest=digest,
+                           ids=ids, model=self.model, system=SYSTEM, prompt=prompt)
+            self.agent_pending[key] = kind
+            return None
+        response, agent_model = loaded
+        try:
+            if not isinstance(response, dict):
+                raise ValueError("代理回包必须是 JSON 对象")
+            try:
+                result = validate(response)
+            except (OSError, RuntimeError) as exc:
+                self.source_failure(kind, code, year, ids, exc)
+                return None
+        except errors as exc:
+            error = (f"{exc.json_path} {exc.message}" if isinstance(exc, ValidationError)
+                     else f"{type(exc).__name__} {exc}")
+            reason, failed_ids, _ = signature(error)
+            targeted_prompt = None
+            targeted_ids: list[str] = []
+            if repair and isinstance(response, dict):
+                targeted = repair(response, error)
+                if targeted:
+                    targeted_prompt, targeted_ids = targeted
+            ws.export_task(key=key, kind=kind, code=code, year=year, digest=digest,
+                           ids=ids, model=self.model, system=SYSTEM, prompt=prompt)
+            record = ws.record_error(
+                key=key, kind=kind, code=code, year=year, digest=digest, ids=ids,
+                error_code=reason, error=error, failed_ids=failed_ids or targeted_ids,
+                targeted_prompt=targeted_prompt, targeted_ids=targeted_ids,
+            )
+            self.agent_pending[key] = kind
+            self.agent_errors[key] = record
+            return None
+        saved: Row = {"ids": ids, "digest": digest, "response": response}
+        if agent_model:
+            saved["agent_model"] = agent_model
+        save_json(checkpoint, saved)
+        queue.unlink(missing_ok=True)
+        ws.clear_task(key)
+        self.passed += 1
+        return result
+
     def _batch(
         self, kind: str, code: str, year: int, ids: list[str], prompt: str, validate: Callable[[Row], Row],
         hashes: tuple[str, ...] = (), *, estimated_prior_chars: int = 0,
@@ -381,6 +471,8 @@ class Engine:
                     saved = load_json(path)
                     if saved["ids"] == ids and saved.get("digest") == version:
                         result = validate(saved["response"])
+                        if self.agent_workspace is not None:
+                            self.agent_workspace.clear_task(key)
                         self.skipped += 1
                         return result
                 except (OSError, RuntimeError) as exc:
@@ -401,6 +493,8 @@ class Engine:
                     else:
                         self.hard_batches += 1
             return None
+        if self.agent_workspace is not None and local is None:
+            return self._agent_batch(kind, code, year, key, ids, digest, prompt, checkpoint, queue, validate, repair)
         amount = 0
         if local is None:
             try:
@@ -489,6 +583,8 @@ class Engine:
                     self._event(key, count[0], replace(reply, error=reason), amount if count[0] == 1 else 0, digest)
             save_json(checkpoint, {"ids": ids, "digest": digest, "response": response})
             queue.unlink(missing_ok=True)
+            if self.agent_workspace is not None:
+                self.agent_workspace.clear_task(key)
             if attempt:
                 self.repaired += 1
             else:

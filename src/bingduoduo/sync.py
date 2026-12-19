@@ -286,8 +286,12 @@ def _process(engine: Engine, company: CompanyConfig, rows: list[Row]) -> None:
                 engine.reasons[company.code, year, "ledger"] = f"{blocked['year']} {blocked['text_issue']}"
                 continue
             # 实绩和新计划对照直接取当年原件，只依赖上年的结构化计划。
-            if f"plan-{company.code}-{year-1}" in engine.reviews:
-                engine.reasons[company.code, year, "ledger"] = "上年计划隔离，暂停依赖对账"
+            if f"plan-{company.code}-{year-1}" in engine.reviews or f"plan-{company.code}-{year-1}" in engine.agent_pending:
+                engine.reasons[company.code, year, "ledger"] = (
+                    "上年计划待代理抽取或核验，暂停依赖对账"
+                    if f"plan-{company.code}-{year-1}" in engine.agent_pending
+                    else "上年计划隔离，暂停依赖对账"
+                )
                 continue
             extract_ledger_for_company_year(engine, previous, report, plans)
 
@@ -416,10 +420,13 @@ def _publish(stage: Path, engine: Engine) -> int:
 def run_sync(
     *, pilot: bool = False, dry_run: bool = False, limit: int | None = None, force: bool = False,
     max_cost_rmb: str | None = None, max_workers: int = 5, core_only_ledger: bool = True,
-    codes: set[str] | None = None,
+    codes: set[str] | None = None, agent_dir: Path | str | None = None, publish: bool = True,
 ) -> int:
     if limit is not None and limit < 1:
         raise ValueError("--limit 必须为正整数")
+    if dry_run and agent_dir is not None:
+        raise ValueError("--dry-run 与 --agent-dir 不能同时使用")
+    resolved_agent_dir = Path(agent_dir) if agent_dir is not None else None
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
     with (CACHE_DIR / "sync.lock").open("a") as lock:
         try:
@@ -444,7 +451,8 @@ def run_sync(
             selected = candidates[:limit]
             engine = Engine(dry_run=dry_run, force=force, cache=CACHE_DIR, defer_state=True,
                             max_workers=max_workers, core_only_ledger=core_only_ledger,
-                            max_cost_rmb=max_cost_rmb, plans=stage / "plans", ledgers=stage / "ledgers")
+                            max_cost_rmb=max_cost_rmb, agent_dir=resolved_agent_dir,
+                            plans=stage / "plans", ledgers=stage / "ledgers")
             merge_companies(selected, stage / "companies.json")
             shutil.copytree(CURATED_PLANS_DIR, engine.plans)
             shutil.copytree(CURATED_LEDGERS_DIR, engine.ledgers)
@@ -476,12 +484,28 @@ def run_sync(
                 scope = {c.code for c in selected}
                 pairs = {(r["code"], r["year"]) for r in rows if r["code"] in scope}
                 print(f"预演已取得 {len(pairs)} 个公司年度原件，其中 {len(pairs - engine.years)} 个年度未进入估费")
+            if engine.agent_workspace is not None:
+                status = engine.agent_workspace.write_status(
+                    pending=engine.agent_pending, errors=engine.agent_errors,
+                    passed=engine.passed, skipped=engine.skipped,
+                    directional_years=engine.directional_years, source_failures=len(failures),
+                )
             save_json(CACHE_DIR / "sync_failures.json",
                       [dict(code=c, year=y, reason=r) for (c, y), r in failures.items()])
             if failures:
                 print(f"{len(failures)} 个公司年度采集失败，未发布，详见 {CACHE_DIR / 'sync_failures.json'}")
                 return 1
-            return 0 if dry_run else _publish(stage, engine)
+            if engine.agent_workspace is not None and not status["ready_to_publish"]:
+                print(
+                    f"待本地代理处理：计划 {len(status['pending_plan'])} 批、对账 {len(status['pending_ledger'])} 批"
+                    f"（含核验待修 {len(status['errors'])} 批），详见 {engine.agent_workspace.status_path}"
+                )
+                return 3
+            if dry_run or not publish:
+                if not dry_run and not publish:
+                    print("全部批次已通过机器核验并写入标准断点（已启用 --no-publish，未发布）")
+                return 0
+            return _publish(stage, engine)
         finally:
             # 回退若遇到持久性文件系统故障，保留日志和旧版本，供下次持锁恢复。
             if not journal.exists():
