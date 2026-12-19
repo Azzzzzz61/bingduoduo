@@ -1,0 +1,319 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "000568",
+    "name": "泸州老窖"
+  },
+  "plans": [
+    {
+      "target_type": "数值",
+      "topic": "营业收入增长目标",
+      "plan_summary": "力争2022年实现营业收入同比增长不低于15%。",
+      "source_page": 28,
+      "source_quote": "根据董事会审议通过的《2022年生产经营大纲》，公司将紧紧围绕“提质量、强文化、快突破”的发展主题，力争实现营业收入同比增长不低于15%",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213196184"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "产能保障与数智化改造",
+      "plan_summary": "推进“三项聚能”，在“十四五”期间完成数智化改造。",
+      "source_page": 28,
+      "source_quote": "公司要在“十四五”期间完成数智化改造，形成应对行业激烈竞争的比较优势。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213196184"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "股权与中长期激励落地",
+      "plan_summary": "集中精力推动股权激励、中长期激励计划如期落地。",
+      "source_page": 28,
+      "source_quote": "集中精力推动股权激励、中长期激励计划如期落地，稳步提升员工薪酬福利和物质激励水平；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213196184"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "产品矩阵放量增长",
+      "plan_summary": "国窖系列发挥品牌引领作用，泸州老窖系列形成新增长极，并推进放量增长。",
+      "source_page": 28,
+      "source_quote": "一定要实现放量增长，国窖系列要发挥品牌引领作用，泸州老窖系列要坚定形成新的增长极，",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213196184"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "全国化市场精耕与布局",
+      "plan_summary": "推进基地市场裂变深耕、重点市场强基固本、战略市场拓展突破、空白市场加快布局。",
+      "source_page": 29,
+      "source_quote": "一定要加大市场精耕，推进基地市场裂变深耕、重点市场强基固本、战略市场拓展突破、空白市场加快布局，形成全国化发展和各类市场齐头并进的进攻态势。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213196184"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "海外渠道拓展",
+      "plan_summary": "稳步拓展海外渠道，推动中国白酒走向世界。",
+      "source_page": 28,
+      "source_quote": "稳步拓展海外渠道、讲好浓香国酒故事。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213196184"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业收入增长目标",
+      "plan_summary": "力争2023年实现营业收入同比增长不低于15%。",
+      "source_page": 30,
+      "source_quote": "根据董事会审议通过的《2023 年生产经营大纲》，公司将紧紧围绕“促改革、强协同、重聚焦、齐跨越”的发展主题，力争实现营业收入同比增长不低于15%",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216686514"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "数智化顶层架构升级",
+      "plan_summary": "做好数智化顶层架构规划设计，推进产品、渠道、财业务等数字化升级及五流整合。",
+      "source_page": 30,
+      "source_quote": "做好数智化顶层架构规划设计，推进产品、消费者、渠道客户、员工和组织、财业务数字化升级，推进订单流、资金流、信息流、物流和行政流整合。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216686514"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "全过程采购内控管理",
+      "plan_summary": "建立全过程采购内控管理体系。",
+      "source_page": 30,
+      "source_quote": "建立全过程采购内控管理体系，为公司在激烈的市场竞争中跟上节奏乃至抢占先机奠定坚实基础。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216686514"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "核心市场与品系创新",
+      "plan_summary": "打造核心市场，推进全国性发展战略，推动品系创新和模式创新。",
+      "source_page": 31,
+      "source_quote": "打造核心市场，凝聚核心力量，推进全国性发展战略，推动品系创新和模式创新，打造泸州老窖更多增长极。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216686514"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "质量溯源与科技研发",
+      "plan_summary": "健全涵盖产品全生命周期的质量溯源体系，强化科技研发和成果转化。",
+      "source_page": 31,
+      "source_quote": "不断健全涵盖产品全生命周期的质量溯源体系，强化科技研发和成果转化，打造领先行业的技术创新高地。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216686514"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "核心产品系列增长布局",
+      "plan_summary": "国窖系列保持高速增长，泸州老窖系列形成腰部支撑，创新版块加快市场突破。",
+      "source_page": 31,
+      "source_quote": "国窖系列率先跨越突破，保持高速增长；泸州老窖系列再发力、再突破，形成腰部支撑；创新版块加快营销布局、加快市场突破，尽快实现目标跨越。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216686514"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业收入增长目标",
+      "plan_summary": "力争2024年实现营业收入同比增长不低于15%。",
+      "source_page": 32,
+      "source_quote": "力争实现营业收入同比增长不低于15%",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219872991"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "数字化营销模式升级",
+      "plan_summary": "加速升级数字化营销模式，推进关键策略有效落地，确保年度销售目标达成。",
+      "source_page": 32,
+      "source_quote": "加速升级数字化营销模式，全力推进关键策略有效落地，高质量完成各项关键任务指标，确保年度销售目标达成。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219872991"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "全体系数智化建设",
+      "plan_summary": "推进营销、生产、供应链、管理体系数智化建设，提高数智化覆盖比例。",
+      "source_page": 32,
+      "source_quote": "高质量推进营销、生产、供应链、管理体系的数智化建设，快速提高数智化覆盖比例，实现数智驱动业务、数智驱动管理。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219872991"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "质量安全管理体系",
+      "plan_summary": "全面构建全产业链、全溯源、全生命周期质量安全管理体系。",
+      "source_page": 32,
+      "source_quote": "全面构建全产业链、全溯源、全生命周期质量安全管理体系，稳固保障公司产品品质领先。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219872991"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "科研成果转化",
+      "plan_summary": "加强科技成果输出，加快科研成果转化，强化科研赋能公司发展。",
+      "source_page": 32,
+      "source_quote": "加强科技成果输出，加快科研成果转化，强化科研赋能公司发展。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219872991"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "产业链协同联动",
+      "plan_summary": "强化与产业链上下游合作伙伴联动，并深化内部决策、业务与内控体系协同。",
+      "source_page": 32,
+      "source_quote": "深化内部决策机制、业务体系和内控管理体系等方面的整体设计、协同关联，提升管理效能；强化与产业链上下游合作伙伴的联动性，上下联动、全链发力；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219872991"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "营业收入经营目标",
+      "plan_summary": "2025年经营目标为全年营业收入稳中求进。",
+      "source_page": 32,
+      "source_quote": "推动公司高质量发展，经营目标为全年营业收入稳中求进。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223350383"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "渠道拓点与终端覆盖",
+      "plan_summary": "做好招商选商、渠道拓展、终端陈列，扩大产品覆盖面。",
+      "source_page": 32,
+      "source_quote": "做好招商选商、渠道拓展、终端陈列，通过点的拓展扩大产品覆盖面，保证销售大盘稳定、良性增长。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223350383"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "五码关联与消费开瓶",
+      "plan_summary": "推进五码关联、数智赋能，促进开瓶饮用。",
+      "source_page": 32,
+      "source_quote": "推进五码关联、数智赋能，加大公关工作力度，引领消费导向，促进开瓶饮用。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223350383"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "价盘稳定与渠道利润",
+      "plan_summary": "坚定维护价盘稳定和品牌形象，关注客户利润并保持高于对应竞品的利润空间。",
+      "source_page": 32,
+      "source_quote": "坚定维护价盘稳定、维护品牌形象，确保国窖1573 牢牢站稳“三大高端白酒”位置，泸州老窖系列产品在各自价位段坚如磐石。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223350383"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "产品创新方向",
+      "plan_summary": "重点做到“低度化、年轻化、场景化、数智化”四个坚定不移。",
+      "source_page": 32,
+      "source_quote": "重点做到“低度化、年轻化、场景化、数智化”四个坚定不移，努力跟上创新迭代不断加快的时代步伐，甚至适度超前发展。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223350383"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "动态产能输出与生产保障",
+      "plan_summary": "发挥黄舣酿酒生态园和智能包装中心作用，根据销售需求动态调整产能输出。",
+      "source_page": 32,
+      "source_quote": "“黄舣酿酒生态园”“智能包装中心”充分发挥新质生产力的作用，根据销售需求动态调整产能输出；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223350383"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "科研专利与成果转化",
+      "plan_summary": "使更多研究转化为现实生产力，申请更多专利并争取省级和国家级科研奖项。",
+      "source_page": 32,
+      "source_quote": "要出成果，使更多研究转化为现实生产力；要出奖项，申请更多专利，争取省级和国家级科研奖项；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223350383"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "价盘维护与渠道下沉拓展",
+      "plan_summary": "在稳定市场价盘和渠道利润前提下，推进消费开瓶、渠道拓点、市场扩面及渠道下沉精细运营。",
+      "source_page": 28,
+      "source_quote": "在稳定市场价盘、渠道利润的前提下，全力推进消费开瓶、渠道拓点、市场扩面；有序推进渠道下沉与数智营销精细运营，筑牢市场的基本面；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225240660"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "国际化市场布局",
+      "plan_summary": "稳步推进国际化布局，探索适配本地消费习惯的营销模式。",
+      "source_page": 28,
+      "source_quote": "稳步推进国际化布局，探索适配本地消费习惯的营销模式。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225240660"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "业财一体与数智平台建设",
+      "plan_summary": "通过业财一体、供应链协同、数据中台等平台建设，实现资源高效配置与决策精准实施。",
+      "source_page": 28,
+      "source_quote": "通过业财一体、供应链协同、数据中台等平台建设，实现资源高效配置与决策精准实施。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225240660"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "精益生产与品质保障",
+      "plan_summary": "通过“传统+数智”双轮驱动，提升精益生产水平、产品品质保障与资源利用效率。",
+      "source_page": 28,
+      "source_quote": "通过“传统+数智”双轮驱动，持续提升精益生产水平、数据应用能力、产品品质保障、资源利用效率，持续夯实企业高质量发展的品质根基。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225240660"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "产品结构优化",
+      "plan_summary": "聚焦“双品牌、三品系、大单品”，持续优化产品结构并提升产品辨识度。",
+      "source_page": 28,
+      "source_quote": "聚焦“双品牌、三品系、大单品”，持续优化产品结构，提升产品辨识度；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225240660"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "生产性重点项目建设",
+      "plan_summary": "持续推动公司重大项目平稳有序开展，推进生产性项目建设以增强品质保障。",
+      "source_page": 28,
+      "source_quote": "持续推进生产性项目建设，为公司注入品质保障新动能。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225240660"
+    }
+  ]
+}

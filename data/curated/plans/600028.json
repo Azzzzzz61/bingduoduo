@@ -1,0 +1,609 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "600028",
+    "name": "中国石化"
+  },
+  "plans": [
+    {
+      "target_type": "数值",
+      "topic": "原油产量",
+      "plan_summary": "2022年全年计划生产原油281.20百万桶（其中境外31.28百万桶）。",
+      "source_page": 17,
+      "source_quote": "全年计划生产原油281.20 百万桶，其中境外31.28 百万桶；计划生产天然气12,567 亿立方英尺。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212698707"
+    },
+    {
+      "target_type": "数值",
+      "topic": "天然气产量",
+      "plan_summary": "2022年全年计划生产天然气12,567亿立方英尺。",
+      "source_page": 17,
+      "source_quote": "全年计划生产原油281.20 百万桶，其中境外31.28 百万桶；计划生产天然气12,567 亿立方英尺。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212698707"
+    },
+    {
+      "target_type": "数值",
+      "topic": "原油加工量",
+      "plan_summary": "2022年全年计划加工原油2.58亿吨。",
+      "source_page": 17,
+      "source_quote": "全年计划加工原油2.58 亿吨，生产成品油1.47 亿吨。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212698707"
+    },
+    {
+      "target_type": "数值",
+      "topic": "成品油产量",
+      "plan_summary": "2022年全年计划生产成品油1.47亿吨。",
+      "source_page": 17,
+      "source_quote": "全年计划加工原油2.58 亿吨，生产成品油1.47 亿吨。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212698707"
+    },
+    {
+      "target_type": "数值",
+      "topic": "境内成品油经销量",
+      "plan_summary": "2022年全年计划境内成品油经销量1.74亿吨。",
+      "source_page": 17,
+      "source_quote": "全年计划境内成品油经销量1.74 亿吨。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212698707"
+    },
+    {
+      "target_type": "数值",
+      "topic": "乙烯产量",
+      "plan_summary": "2022年全年计划生产乙烯1,525万吨。",
+      "source_page": 17,
+      "source_quote": "全年计划生产乙烯1,525 万吨。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212698707"
+    },
+    {
+      "target_type": "数值",
+      "topic": "资本支出总额",
+      "plan_summary": "2022年计划资本支出人民币1,980亿元。",
+      "source_page": 17,
+      "source_quote": "资本支出：2022 年本公司计划资本支出人民币1,980 亿元，其中，勘探及开发板块资本支出人民币815 亿元，主要用于顺北、塔河等原油产能建设，川西、东胜、中江等天然气产能建设，龙口LNG 等储运设施建设；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212698707"
+    },
+    {
+      "target_type": "数值",
+      "topic": "勘探及开发板块资本支出",
+      "plan_summary": "2022年勘探及开发板块计划资本支出人民币815亿元。",
+      "source_page": 17,
+      "source_quote": "其中，勘探及开发板块资本支出人民币815 亿元，主要用于顺北、塔河等原油产能建设，川西、东胜、中江等天然气产能建设，龙口LNG 等储运设施建设；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212698707"
+    },
+    {
+      "target_type": "数值",
+      "topic": "炼油板块资本支出",
+      "plan_summary": "2022年炼油板块计划资本支出人民币204亿元。",
+      "source_page": 17,
+      "source_quote": "炼油板块资本支出人民币204 亿元，主要用于安庆、扬子炼油结构调整项目和镇海炼化二期等项目建设；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212698707"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营销及分销板块资本支出",
+      "plan_summary": "2022年营销及分销板块计划资本支出人民币237亿元。",
+      "source_page": 17,
+      "source_quote": "营销及分销板块资本支出人民币237 亿元，主要用于加油（气）站、“油气氢电服”综合加能站和物流设施等项目建设；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212698707"
+    },
+    {
+      "target_type": "数值",
+      "topic": "化工板块资本支出",
+      "plan_summary": "2022年化工板块计划资本支出人民币661亿元。",
+      "source_page": 17,
+      "source_quote": "化工板块资本支出人民币661 亿元，主要用于海南、天津南港等乙烯项目，九江芳烃、上海大丝束碳纤维、仪征PTA、贵州PGA、镇海炼化二期等项目建设；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212698707"
+    },
+    {
+      "target_type": "数值",
+      "topic": "总部及其他资本支出",
+      "plan_summary": "2022年总部及其他计划资本支出人民币63亿元。",
+      "source_page": 17,
+      "source_quote": "总部及其他资本支出人民币63 亿元，主要用于科技研发和信息化等项目建设。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212698707"
+    },
+    {
+      "target_type": "数值",
+      "topic": "原油产量",
+      "plan_summary": "2023年全年计划生产原油280.23百万桶（其中境外29.03百万桶）。",
+      "source_page": 18,
+      "source_quote": "全年计划生产原油280.23 百万桶，其中境外29.03 百万桶；计划天然气生产12,918 亿立方英尺。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216226068"
+    },
+    {
+      "target_type": "数值",
+      "topic": "天然气产量",
+      "plan_summary": "2023年全年计划生产天然气12,918亿立方英尺。",
+      "source_page": 18,
+      "source_quote": "全年计划生产原油280.23 百万桶，其中境外29.03 百万桶；计划天然气生产12,918 亿立方英尺。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216226068"
+    },
+    {
+      "target_type": "数值",
+      "topic": "原油加工量",
+      "plan_summary": "2023年全年计划加工原油2.50亿吨。",
+      "source_page": 18,
+      "source_quote": "全年计划加工原油2.50 亿吨，生产成品油1.46 亿吨。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216226068"
+    },
+    {
+      "target_type": "数值",
+      "topic": "成品油产量",
+      "plan_summary": "2023年全年计划生产成品油1.46亿吨。",
+      "source_page": 18,
+      "source_quote": "全年计划加工原油2.50 亿吨，生产成品油1.46 亿吨。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216226068"
+    },
+    {
+      "target_type": "数值",
+      "topic": "境内成品油经销量",
+      "plan_summary": "2023年全年计划境内成品油经销量1.75亿吨。",
+      "source_page": 18,
+      "source_quote": "全年计划境内成品油经销量1.75 亿吨。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216226068"
+    },
+    {
+      "target_type": "数值",
+      "topic": "乙烯产量",
+      "plan_summary": "2023年全年计划生产乙烯1,400万吨。",
+      "source_page": 18,
+      "source_quote": "全年计划生产乙烯1,400 万吨。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216226068"
+    },
+    {
+      "target_type": "数值",
+      "topic": "资本支出总额",
+      "plan_summary": "2023年计划资本支出人民币1,658亿元。",
+      "source_page": 18,
+      "source_quote": "资本支出：2023 年本公司计划资本支出人民币1,658 亿元，其中，勘探及开发板块资本支出人民币744 亿元，主要用于济阳、塔河等原油产能建设，川西等天然气产能建设以及油气储运设施建设；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216226068"
+    },
+    {
+      "target_type": "数值",
+      "topic": "勘探及开发板块资本支出",
+      "plan_summary": "2023年勘探及开发板块计划资本支出人民币744亿元。",
+      "source_page": 18,
+      "source_quote": "其中，勘探及开发板块资本支出人民币744 亿元，主要用于济阳、塔河等原油产能建设，川西等天然气产能建设以及油气储运设施建设；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216226068"
+    },
+    {
+      "target_type": "数值",
+      "topic": "炼油板块资本支出",
+      "plan_summary": "2023年炼油板块计划资本支出人民币227亿元。",
+      "source_page": 18,
+      "source_quote": "炼油板块资本支出人民币227 亿元，主要用于扬子炼油结构调整项目和镇海炼化扩建等项目建设；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216226068"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营销及分销板块资本支出",
+      "plan_summary": "2023年营销及分销板块计划资本支出人民币166亿元。",
+      "source_page": 18,
+      "source_quote": "营销及分销板块资本支出人民币166 亿元，主要用于综合加能站网络发展、现有终端销售网络改造、非油品业务等项目；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216226068"
+    },
+    {
+      "target_type": "数值",
+      "topic": "化工板块资本支出",
+      "plan_summary": "2023年化工板块计划资本支出人民币466亿元。",
+      "source_page": 18,
+      "source_quote": "化工板块资本支出人民币466 亿元，主要用于镇海、海南、天津南港、茂名等乙烯项目，仪征PTA 以及巴陵己内酰胺搬迁等项目建设；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216226068"
+    },
+    {
+      "target_type": "数值",
+      "topic": "总部及其他资本支出",
+      "plan_summary": "2023年总部及其他计划资本支出人民币55亿元。",
+      "source_page": 18,
+      "source_quote": "总部及其他资本支出人民币55 亿元，主要用于科技研发、信息化等项目建设。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216226068"
+    },
+    {
+      "target_type": "数值",
+      "topic": "原油产量",
+      "plan_summary": "2024年全年计划生产原油279.06百万桶（其中境外26.65百万桶）。",
+      "source_page": 19,
+      "source_quote": "全年计划生产原油279.06 百万桶，其中境外26.65 百万桶；计划生产天然气13,797 亿立方英尺。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219392152"
+    },
+    {
+      "target_type": "数值",
+      "topic": "天然气产量",
+      "plan_summary": "2024年全年计划生产天然气13,797亿立方英尺。",
+      "source_page": 19,
+      "source_quote": "全年计划生产原油279.06 百万桶，其中境外26.65 百万桶；计划生产天然气13,797 亿立方英尺。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219392152"
+    },
+    {
+      "target_type": "数值",
+      "topic": "原油加工量",
+      "plan_summary": "2024年全年计划加工原油2.60亿吨。",
+      "source_page": 19,
+      "source_quote": "全年计划加工原油2.60 亿吨，生产成品油1.59 亿吨。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219392152"
+    },
+    {
+      "target_type": "数值",
+      "topic": "成品油产量",
+      "plan_summary": "2024年全年计划生产成品油1.59亿吨。",
+      "source_page": 19,
+      "source_quote": "全年计划加工原油2.60 亿吨，生产成品油1.59 亿吨。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219392152"
+    },
+    {
+      "target_type": "数值",
+      "topic": "境内成品油经销量",
+      "plan_summary": "2024年全年计划境内成品油经销量1.91亿吨。",
+      "source_page": 19,
+      "source_quote": "全年计划境内成品油经销量1.91 亿吨。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219392152"
+    },
+    {
+      "target_type": "数值",
+      "topic": "乙烯产量",
+      "plan_summary": "2024年全年计划生产乙烯1,435万吨。",
+      "source_page": 19,
+      "source_quote": "全年计划生产乙烯1,435 万吨。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219392152"
+    },
+    {
+      "target_type": "数值",
+      "topic": "资本支出总额",
+      "plan_summary": "2024年计划资本支出人民币1,730亿元。",
+      "source_page": 20,
+      "source_quote": "资本支出：2024 年，本公司计划资本支出人民币1,730 亿元，其中，勘探及开发板块资本支出人民币778 亿元，主要用于济阳、塔河等原油产能建设，川西等天然气产能建设以及油气储运设施建设；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219392152"
+    },
+    {
+      "target_type": "数值",
+      "topic": "勘探及开发板块资本支出",
+      "plan_summary": "2024年勘探及开发板块计划资本支出人民币778亿元。",
+      "source_page": 20,
+      "source_quote": "其中，勘探及开发板块资本支出人民币778 亿元，主要用于济阳、塔河等原油产能建设，川西等天然气产能建设以及油气储运设施建设；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219392152"
+    },
+    {
+      "target_type": "数值",
+      "topic": "炼油板块资本支出",
+      "plan_summary": "2024年炼油板块计划资本支出人民币248亿元。",
+      "source_page": 20,
+      "source_quote": "炼油板块资本支出人民币248 亿元，主要用于镇海炼化扩建、广州石化技术改造、茂名技术改造等项目建设；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219392152"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营销及分销板块资本支出",
+      "plan_summary": "2024年营销及分销板块计划资本支出人民币184亿元。",
+      "source_page": 20,
+      "source_quote": "营销及分销板块资本支出人民币184 亿元，主要用于综合加能站网络发展、现有终端销售网络改造、非油品业务等项目；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219392152"
+    },
+    {
+      "target_type": "数值",
+      "topic": "化工板块资本支出",
+      "plan_summary": "2024年化工板块计划资本支出人民币458亿元。",
+      "source_page": 20,
+      "source_quote": "化工板块资本支出人民币458 亿元，主要用于镇海二期乙烯、茂名乙烯、九江芳烃等项目建设；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219392152"
+    },
+    {
+      "target_type": "数值",
+      "topic": "总部及其他资本支出",
+      "plan_summary": "2024年总部及其他计划资本支出人民币62亿元。",
+      "source_page": 20,
+      "source_quote": "总部及其他资本支出人民币62 亿元，主要用于科技研发、信息化等项目建设。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219392152"
+    },
+    {
+      "target_type": "数值",
+      "topic": "原油产量",
+      "plan_summary": "2025年全年计划生产原油280.15百万桶（其中境外25.26百万桶）。",
+      "source_page": 18,
+      "source_quote": "全年计划生产原油280.15 百万桶，其中境外25.26 百万桶；计划生产天然气14,503 亿立方英尺。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222873281"
+    },
+    {
+      "target_type": "数值",
+      "topic": "天然气产量",
+      "plan_summary": "2025年全年计划生产天然气14,503亿立方英尺。",
+      "source_page": 18,
+      "source_quote": "全年计划生产原油280.15 百万桶，其中境外25.26 百万桶；计划生产天然气14,503 亿立方英尺。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222873281"
+    },
+    {
+      "target_type": "数值",
+      "topic": "原油加工量",
+      "plan_summary": "2025年全年计划加工原油2.55亿吨。",
+      "source_page": 18,
+      "source_quote": "全年计划加工原油2.55 亿吨，生产成品油1.55 亿吨。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222873281"
+    },
+    {
+      "target_type": "数值",
+      "topic": "成品油产量",
+      "plan_summary": "2025年全年计划生产成品油1.55亿吨。",
+      "source_page": 18,
+      "source_quote": "全年计划加工原油2.55 亿吨，生产成品油1.55 亿吨。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222873281"
+    },
+    {
+      "target_type": "数值",
+      "topic": "境内成品油经销量",
+      "plan_summary": "2025年全年计划境内成品油经销量1.78亿吨。",
+      "source_page": 18,
+      "source_quote": "全年计划境内成品油经销量1.78 亿吨。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222873281"
+    },
+    {
+      "target_type": "数值",
+      "topic": "乙烯产量",
+      "plan_summary": "2025年全年计划生产乙烯1,559万吨。",
+      "source_page": 18,
+      "source_quote": "全年计划生产乙烯1,559 万吨。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222873281"
+    },
+    {
+      "target_type": "数值",
+      "topic": "资本支出总额",
+      "plan_summary": "2025年计划资本支出人民币1,643亿元。",
+      "source_page": 18,
+      "source_quote": "资本支出：2025 年，本公司计划资本支出人民币1,643 亿元，其中，勘探及开发板块资本支出人民币767 亿元，主要用于济阳、塔河等原油产能建设，丁山-东溪、川西等天然气产能建设以及油气储运设施建设；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222873281"
+    },
+    {
+      "target_type": "数值",
+      "topic": "勘探及开发板块资本支出",
+      "plan_summary": "2025年勘探及开发板块计划资本支出人民币767亿元。",
+      "source_page": 18,
+      "source_quote": "其中，勘探及开发板块资本支出人民币767 亿元，主要用于济阳、塔河等原油产能建设，丁山-东溪、川西等天然气产能建设以及油气储运设施建设；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222873281"
+    },
+    {
+      "target_type": "数值",
+      "topic": "炼油板块资本支出",
+      "plan_summary": "2025年炼油板块计划资本支出人民币223亿元。",
+      "source_page": 18,
+      "source_quote": "炼油板块资本支出人民币223 亿元，主要用于广州石化技术改造、茂名炼油转型升级等项目建设；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222873281"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营销及分销板块资本支出",
+      "plan_summary": "2025年营销及分销板块计划资本支出人民币145亿元。",
+      "source_page": 18,
+      "source_quote": "营销及分销板块资本支出人民币145 亿元，主要用于综合加能站网络发展、现有终端销售网络改造、非油业务等项目；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222873281"
+    },
+    {
+      "target_type": "数值",
+      "topic": "化工板块资本支出",
+      "plan_summary": "2025年化工板块计划资本支出人民币449亿元。",
+      "source_page": 18,
+      "source_quote": "化工板块资本支出人民币449 亿元，主要用于茂名、镇海、齐鲁乙烯，九江芳烃等项目建设；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222873281"
+    },
+    {
+      "target_type": "数值",
+      "topic": "总部及其他资本支出",
+      "plan_summary": "2025年总部及其他计划资本支出人民币59亿元。",
+      "source_page": 18,
+      "source_quote": "总部及其他资本支出人民币59 亿元，主要用于科技研发、数智化等项目建设。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222873281"
+    },
+    {
+      "target_type": "数值",
+      "topic": "原油产量",
+      "plan_summary": "2026年全年计划生产原油280.91百万桶（其中境外25.31百万桶）。",
+      "source_page": 19,
+      "source_quote": "全年计划生产原油280.91 百万桶，其中境外25.31 百万桶；计划生产天然气14,717 亿立方英尺。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225024063"
+    },
+    {
+      "target_type": "数值",
+      "topic": "天然气产量",
+      "plan_summary": "2026年全年计划生产天然气14,717亿立方英尺。",
+      "source_page": 19,
+      "source_quote": "全年计划生产原油280.91 百万桶，其中境外25.31 百万桶；计划生产天然气14,717 亿立方英尺。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225024063"
+    },
+    {
+      "target_type": "数值",
+      "topic": "原油加工量",
+      "plan_summary": "2026年全年计划加工原油2.50亿吨。",
+      "source_page": 19,
+      "source_quote": "全年计划加工原油2.50 亿吨，生产成品油1.48 亿吨。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225024063"
+    },
+    {
+      "target_type": "数值",
+      "topic": "成品油产量",
+      "plan_summary": "2026年全年计划生产成品油1.48亿吨。",
+      "source_page": 19,
+      "source_quote": "全年计划加工原油2.50 亿吨，生产成品油1.48 亿吨。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225024063"
+    },
+    {
+      "target_type": "数值",
+      "topic": "境内成品油销量",
+      "plan_summary": "2026年全年计划境内成品油销量1.70亿吨。",
+      "source_page": 19,
+      "source_quote": "全年计划境内成品油销量1.70 亿吨。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225024063"
+    },
+    {
+      "target_type": "数值",
+      "topic": "乙烯产量",
+      "plan_summary": "2026年全年计划生产乙烯1,580万吨。",
+      "source_page": 19,
+      "source_quote": "全年计划生产乙烯1,580 万吨。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225024063"
+    },
+    {
+      "target_type": "数值",
+      "topic": "资本支出总额",
+      "plan_summary": "2026年计划资本支出人民币1,316至1,486亿元（含灵活安排170亿元）。",
+      "source_page": 19,
+      "source_quote": "资本支出：2026 年，本公司计划资本支出人民币1,316 至1,486 亿元，",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225024063"
+    },
+    {
+      "target_type": "数值",
+      "topic": "勘探及开发板块资本支出",
+      "plan_summary": "2026年勘探及开发板块计划资本支出人民币723亿元。",
+      "source_page": 19,
+      "source_quote": "其中，勘探及开发板块资本支出人民币723 亿元，主要用于济阳、塔河等原油产能建设，川西、川南等天然气产能建设以及油气储运设施建设；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225024063"
+    },
+    {
+      "target_type": "数值",
+      "topic": "炼油板块资本支出",
+      "plan_summary": "2026年炼油板块计划资本支出人民币173亿元。",
+      "source_page": 19,
+      "source_quote": "炼油板块资本支出人民币173 亿元，主要用于广州石化技术改造、茂名炼油转型升级等项目建设；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225024063"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营销及分销板块资本支出",
+      "plan_summary": "2026年营销及分销板块计划资本支出人民币90亿元。",
+      "source_page": 19,
+      "source_quote": "营销及分销板块资本支出人民币90 亿元，主要用于综合加能站网络发展；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225024063"
+    },
+    {
+      "target_type": "数值",
+      "topic": "化工板块资本支出",
+      "plan_summary": "2026年化工板块计划资本支出人民币282亿元。",
+      "source_page": 19,
+      "source_quote": "化工板块资本支出人民币282 亿元，",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225024063"
+    },
+    {
+      "target_type": "数值",
+      "topic": "总部及其他资本支出",
+      "plan_summary": "2026年总部及其他计划资本支出人民币48亿元，另将根据市场情况灵活安排资本支出170亿元。",
+      "source_page": 20,
+      "source_quote": "总部及其他资本支出人民币48 亿元，主要用于科技研发、数智化等项目建设；公司还将根据市场情况灵活安排资本支出人民币170 亿元。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225024063"
+    }
+  ]
+}

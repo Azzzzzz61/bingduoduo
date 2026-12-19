@@ -1,0 +1,379 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "300498",
+    "name": "温氏股份"
+  },
+  "plans": [
+    {
+      "target_type": "数值",
+      "topic": "肉猪销量目标",
+      "plan_summary": "2022年肉猪（含毛猪和鲜品）销量目标为1800万头左右",
+      "source_page": 61,
+      "source_quote": "2022年，公司肉猪（含毛猪和鲜品）销量目标为1800万头左右，",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212943189"
+    },
+    {
+      "target_type": "数值",
+      "topic": "肉鸡销量目标",
+      "plan_summary": "2022年肉鸡（含毛鸡、鲜品和熟食）销售目标为同比增长5%左右",
+      "source_page": 61,
+      "source_quote": "肉鸡（含毛鸡、鲜品和熟食）销售目标为同比增长5%左右。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212943189"
+    },
+    {
+      "target_type": "数值",
+      "topic": "肉猪综合成本目标",
+      "plan_summary": "力争2022年肉猪综合成本目标控制在8-8.5元/斤",
+      "source_page": 61,
+      "source_quote": "持续开展降本增效专项行动，坚持“成本+利润”考核导向，将业绩考核与奖金分配紧密挂钩，力争2022年肉猪综合成本目标控制在8-8.5元/斤。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212943189"
+    },
+    {
+      "target_type": "数值",
+      "topic": "基层员工持证上岗率",
+      "plan_summary": "2022年加强基层员工培训考核，确保80%以上员工持证上岗",
+      "source_page": 61,
+      "source_quote": "加强基层员工生产流程和业务技能的培训与考核，确保80%以上员工持证上岗；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212943189"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "盈利与降本核心任务",
+      "plan_summary": "2022年以实现盈利为核心任务，打好降本攻坚战，坚定推进改革，提升管理成效",
+      "source_page": 61,
+      "source_quote": "以提升经营能力为原则，以实现盈利为核心任务，打好降本攻坚战，坚定推进改革，提升管理成效，为公司持续稳健发展积聚新动能。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212943189"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "育种与精准营养研发",
+      "plan_summary": "年内加大种猪克隆等育种技术转化应用，加快精准营养技术研究与精准饲喂以控制饲料成本",
+      "source_page": 61,
+      "source_quote": "年内，加大种猪克隆等育种技术的转化应用；加快开展精准营养技术研究，强抓畜禽精准饲喂，有效控制饲料成本；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212943189"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "屠宰与食品产业链延伸",
+      "plan_summary": "加快推进屠宰、食品加工、生鲜营销产业发展，促进公司从传统养殖企业向食品企业转型",
+      "source_page": 61,
+      "source_quote": "同时，加快推进屠宰、食品加工、生鲜营销产业发展，延伸养殖产业链，促进公司从传统养殖企业向食品企业转型。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212943189"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新客户占比目标",
+      "plan_summary": "2023年积极拓展新市场、新客户，年内新客户占比达10%以上",
+      "source_page": 55,
+      "source_quote": "积极拓展新市场、新客户，年内新客户占比达10%以上。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216584900"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "新一期股权激励计划",
+      "plan_summary": "2023年实施新一期股权激励计划，激发干部员工工作热情",
+      "source_page": 56,
+      "source_quote": "实施新一期股权激励计划，激发干部员工的工作热情。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216584900"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "生产标准化与生物安全",
+      "plan_summary": "2023年加快养殖生产标准化建设和生物安全体系建设，保持禽业、猪业生产成绩高水平稳定",
+      "source_page": 55,
+      "source_quote": "加快养殖生产标准化建设，建立科学、高效、实用的生物安全体系，打造畜禽重大疾病防控竞争优势，保持禽业、猪业生产成绩高水平稳定。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216584900"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "育种配套体系优化",
+      "plan_summary": "2023年落实品种优化方案，提质增重、提升繁殖性能和养殖效益",
+      "source_page": 55,
+      "source_quote": "优化育种配套体系，以提质增重、提升繁殖性能和养殖效益最大化为原则落实品种优化方案，构建畜禽种源核心竞争力。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216584900"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "营销数字化与渠道建设",
+      "plan_summary": "2023年构建营销数字化平台，完善客户管理体系",
+      "source_page": 55,
+      "source_quote": "构建营销数字化平台，完善客户管理体系，构筑更紧密的合作关系。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216584900"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "科研体系与成果产出",
+      "plan_summary": "围绕育种、饲料营养、环保、健康养殖等领域，力争每年产出原创性高价值科技成果",
+      "source_page": 55,
+      "source_quote": "重点打造育种、饲料营养、环保、健康养殖等领域核心竞争力，力争每年产出具备原创性、科技含量高、经济价值大的科技成果。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216584900"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "合作养殖资源拓展",
+      "plan_summary": "2023年通过回收、扩建、自建等多种方式发展新的合作养殖资源",
+      "source_page": 55,
+      "source_quote": "通过回收、扩建、政府建设、农户建设、公司自建等多种方式发展新的合作养殖资源，满足公司未来发展需求。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216584900"
+    },
+    {
+      "target_type": "数值",
+      "topic": "研发经费投资增长目标",
+      "plan_summary": "2024年加大研发经费投入，实现研发经费投资同比增长50%以上",
+      "source_page": 66,
+      "source_quote": "加大研发经费投入，实现研发经费投资同比增长50%以上。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219866693"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "供应链四大信息平台建设",
+      "plan_summary": "2024年建设原料采购与物流、供应商、药物疫苗招采和饲料生产管理四大信息平台，实现端到端闭环管理",
+      "source_page": 65,
+      "source_quote": "建设原料采购与物流管理、供应商管理、药物疫苗招采管理和饲料生产管理四大信息平台，实现供应链端到端闭环管理，增强大数据分析的支持力、预警力和评价力，促进降本增效。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219866693"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "猪业生物安全流程系统建设",
+      "plan_summary": "2024年完成猪业生物安全流程系统建设，实现生物安全过程数据清晰化、管控精准化",
+      "source_page": 66,
+      "source_quote": "完成猪业生物安全流程系统建设，确保生物安全过程数据清晰化、管控精准化。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219866693"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "“六五”规划编制",
+      "plan_summary": "2024年结合各业务实际研究合理占比及发展目标，科学编制公司“六五”规划",
+      "source_page": 66,
+      "source_quote": "结合各业务实际情况，充分考虑政策、行业、市场等因素，研究各业务合理占比及发展目标，科学编制公司“六五”规划。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219866693"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "降成本核心任务",
+      "plan_summary": "2024年继续以“降成本”为核心任务，加大创新力度，提升经营能力",
+      "source_page": 64,
+      "source_quote": "2024 年，公司将继续以“降成本”为核心任务，强化思想引领，加大创新力度，提升经营能力，推动企业高质量发展。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219866693"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "种猪选育与后备猪培育",
+      "plan_summary": "2024年推进“高繁、高质、低料肉比”种猪选育，进一步提高优质种猪存栏占比",
+      "source_page": 65,
+      "source_quote": "其次推进“高繁、高质、低料肉比”种猪选育工作；强抓后备猪培育，进一步提高优质种猪存栏占比；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219866693"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "产屠销一体化协同",
+      "plan_summary": "2024年加强产屠销一体化联动，调整考核导向与结算机制，提升产业链整体经济效益",
+      "source_page": 65,
+      "source_quote": "加强产屠销一体化联动，调整生产单位考核导向、利益分享机制、价格结算机制，引导养殖端生产符合屠宰端需求的产品，提升产业链整体经济效益。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219866693"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "现金流考核与负债率管控",
+      "plan_summary": "2024年以“有效经营现金流”为考核指标，严控各子公司资产负债率并对超标子公司问询问责",
+      "source_page": 65,
+      "source_quote": "以“有效经营现金流”为考核指标，提升各子公司对现金流经营管理意识，划定各子公司股本、资本，严控资产负债率，对负债率超标的子公司进行问询、问责。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219866693"
+    },
+    {
+      "target_type": "数值",
+      "topic": "重大安全环保事故管控",
+      "plan_summary": "2025年加强安全生产、食品安全、环保等风险管控，确保重大事故零发生",
+      "source_page": 78,
+      "source_quote": "加强安全生产、食品安全、环保等风险管理关键点把控，确保重大事故零发生。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223241291"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "资产结构与负债率控制",
+      "plan_summary": "2025年优化资产结构、合理控制资产负债率，高效盘活和处置闲置资产",
+      "source_page": 78,
+      "source_quote": "优化资产结构，合理控制资产负债率；加强资产风险防控，高效盘活和处置闲置资产，提高资产利用率。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223241291"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "养殖产能技改与设备更新",
+      "plan_summary": "2025年推动养殖业传统产能技改与设备更新，升级生物安全、饲喂、环控等关键环节",
+      "source_page": 78,
+      "source_quote": "大力推动养殖业传统产能技改与设备更新，推动养殖场生物安全、饲喂、环控等关键环节升级改造，建立畜禽养殖场现代化、标准化管理体系；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223241291"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "畜禽种业战略推进",
+      "plan_summary": "2025年落实“五高”种猪战略，养禽业采取“稳快大、强中速、扩优质”策略强化品种优势",
+      "source_page": 78,
+      "source_quote": "统筹资源落实“五高”种猪战略，全力推动种猪供应链体系建设。养禽业采取“稳快大、强中速、扩优质”策略，强化品种优势。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223241291"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "供应链精细化管理",
+      "plan_summary": "2025年建立饲料原料、运输、动保及低值易耗品等从招标到落地的端到端管理机制",
+      "source_page": 78,
+      "source_quote": "建立饲料原料、成品料运输、药物疫苗、添加剂、试剂盒、阳光商城低值易耗品等从招标到落地的端到端管理机制，深挖内部管理增效空间。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223241291"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "营销渠道下沉与配送试点",
+      "plan_summary": "2025年推动渠道下沉、增加有效客户数量，扩大肉禽产品配送业务并试点肉猪配送模式",
+      "source_page": 78,
+      "source_quote": "加强渠道的规划与体系管理，推动渠道下沉，增加有效客户数量。扩大肉禽产品配送业务，试点肉猪配送模式。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223241291"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "产业链协同绩效考核",
+      "plan_summary": "2025年量化“协同”指标并纳入组织绩效考核，优化产业链上下游合作",
+      "source_page": 79,
+      "source_quote": "量化“协同”指标并纳入组织绩效考核，促进各单位平衡好组织目标与大局利益，确保产业链上下游和各业务板块之间的合作更加顺畅、利益分配更加合理，形成协同发展的良好局面。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223241291"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "数字化与AI技术应用",
+      "plan_summary": "2025年加大智能化装备与数字化管理投入，深化大数据、AI等技术应用",
+      "source_page": 79,
+      "source_quote": "持续加大在智能化装备、数字化管理等方面的投入力度，持续推进流程优化建设，进一步深化大数据、AI 等数字化技术应用，探索、丰富智能化决策和应用场景，打造基于数字化驱动的全方位竞争力。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223241291"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "AI科研项目与强技提质结题",
+      "plan_summary": "2026年启动AI科研新范式项目并开发科研智能体，推动“强技提质”项目达标结题",
+      "source_page": 52,
+      "source_quote": "启动AI 科研新范式项目，开发科研智能体。推动“强技提质”项目达标结题；确立基因育种、疫病防控等领域重大创新攻关项目。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225137588"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "精益生产体系建设",
+      "plan_summary": "2026年构建温氏特色精益生产体系，将精益管理成效与绩效考核挂钩",
+      "source_page": 52,
+      "source_quote": "构建温氏特色精益生产体系，推动精益理念贯穿全员、全业务、全流程。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225137588"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "科学降本与种猪培育",
+      "plan_summary": "2026年加快落实“五高”种猪培育，确保主流品系占比持续提升，提升种猪、种鸡单产水平",
+      "source_page": 52,
+      "source_quote": "加快落实“五高”种猪培育，优化品种品系，确保主流品系占比持续提升；提升种猪、种鸡单产水平。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225137588"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "集中采购与招标降本",
+      "plan_summary": "2026年控好原料集中采购节奏，优化药物疫苗、易耗物资、物流运输招标模式以提升降本成效",
+      "source_page": 52,
+      "source_quote": "踏准原料行情，控好集中采购节奏；持续优化药物疫苗、易耗物资、物流运输招标模式，提升降本成效。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225137588"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "食材食品业务转型升级",
+      "plan_summary": "2026年重构食材食品业务组织架构，完善研销一体、渠道细分和服务体系",
+      "source_page": 52,
+      "source_quote": "重构食材食品业务组织架构，搭建研销一体、渠道细分、服务体系，完善一体化运营架构。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225137588"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "短链创新与白羽鸡全链运营",
+      "plan_summary": "2026年围绕“三直”提升毛猪毛禽直收直配直销比例，加快黑猪培育及白羽鸡全产业链高效运营",
+      "source_page": 52,
+      "source_quote": "围绕“三直”加速短链创新，提升毛猪毛禽直收、直配、直销比例。加快黑猪培育，打造高端产品。推动白羽鸡全产业链高效运营，加速构建盈利模式。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225137588"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "数智装备与AI工具落地",
+      "plan_summary": "2026年加速老旧产能改造升级与新装备应用，加快AI兽医、AI采购、AI饲料排产等工具落地",
+      "source_page": 53,
+      "source_quote": "加速老旧产能改造升级与设备更新，加大“牧视通”、拉塞特机器人、多液体添加设备等新装备应用力度；加快AI 兽医、AI 采购、AI 饲料排产等工具落地，全面提升业务效率与运营成效。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225137588"
+    }
+  ]
+}

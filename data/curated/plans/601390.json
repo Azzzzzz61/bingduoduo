@@ -1,0 +1,289 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "601390",
+    "name": "中国中铁"
+  },
+  "plans": [
+    {
+      "target_type": "数值",
+      "topic": "营业总收入",
+      "plan_summary": "2022年公司计划实现营业总收入约11,200亿元。",
+      "source_page": 44,
+      "source_quote": "2022 年公司计划实现营业总收入约11,200 亿元，营业成本（含利息支出）约10,058 亿元，四项费用约624 亿元，预计新签合同额约29,300 亿元。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212753500"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业成本（含利息支出）",
+      "plan_summary": "2022年公司计划营业成本（含利息支出）约10,058亿元。",
+      "source_page": 44,
+      "source_quote": "2022 年公司计划实现营业总收入约11,200 亿元，营业成本（含利息支出）约10,058 亿元，四项费用约624 亿元，预计新签合同额约29,300 亿元。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212753500"
+    },
+    {
+      "target_type": "数值",
+      "topic": "四项费用",
+      "plan_summary": "2022年公司预计四项费用约624亿元。",
+      "source_page": 44,
+      "source_quote": "营业成本（含利息支出）约10,058 亿元，四项费用约624 亿元，预计新签合同额约29,300 亿元。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212753500"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新签合同额",
+      "plan_summary": "2022年公司预计新签合同额约29,300亿元。",
+      "source_page": 44,
+      "source_quote": "四项费用约624 亿元，预计新签合同额约29,300 亿元。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212753500"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "海外业务与风险防控",
+      "plan_summary": "坚定实施“双优战略”推动海外事业稳健发展，加快投资业务转型升级，防范化解各类重大风险。",
+      "source_page": 44,
+      "source_quote": "坚定实施“双优战略”，推动海外事业稳健发展；提升专业发展能力，加快投资业务转型升级；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212753500"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "改革与科技创新",
+      "plan_summary": "抓实国企改革三年行动，强化科技创新支撑，提升企业盈利创效能力。",
+      "source_page": 44,
+      "source_quote": "深化价值创造理念，提升企业盈利创效能力；抓实改革三年行动，有效释放企业发展活力；强化科技创新支撑，不断激发企业发展动能；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212753500"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业总收入",
+      "plan_summary": "2023年公司计划实现营业总收入约12,000亿元。",
+      "source_page": 51,
+      "source_quote": "2023 年公司计划实现营业总收入约12,000 亿元，营业成本（含利息支出）约10,785 亿元，四项费用约665 亿元，预计新签合同额约32,000 亿元。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216279895"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业成本（含利息支出）",
+      "plan_summary": "2023年公司计划营业成本（含利息支出）约10,785亿元。",
+      "source_page": 51,
+      "source_quote": "2023 年公司计划实现营业总收入约12,000 亿元，营业成本（含利息支出）约10,785 亿元，四项费用约665 亿元，预计新签合同额约32,000 亿元。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216279895"
+    },
+    {
+      "target_type": "数值",
+      "topic": "四项费用",
+      "plan_summary": "2023年公司预计四项费用约665亿元。",
+      "source_page": 51,
+      "source_quote": "营业成本（含利息支出）约10,785 亿元，四项费用约665 亿元，预计新签合同额约32,000 亿元。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216279895"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新签合同额",
+      "plan_summary": "2023年公司预计新签合同额约32,000亿元。",
+      "source_page": 51,
+      "source_quote": "四项费用约665 亿元，预计新签合同额约32,000 亿元。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216279895"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "利润总额与收入增长",
+      "plan_summary": "2023年新签合同额、营业收入、利润总额分别有所增长。",
+      "source_page": 51,
+      "source_quote": "“三增”即新签合同额、营业收入、利润总额分别有所增长；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216279895"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "资产负债率与两金管控",
+      "plan_summary": "2023年资产负债率同比不增高，“两金”占营业收入比重下降。",
+      "source_page": 51,
+      "source_quote": "“两控”即资产负债率同比不增高，“两金”占营业收入比重下降；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216279895"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "盈利效率与研发投入",
+      "plan_summary": "2023年净资产收益率、全员劳动生产率、营业现金比率有所提高，研发投入有所增长。",
+      "source_page": 51,
+      "source_quote": "“四提高”即净资产收益率、全员劳动生产率、营业现金比率有所提高，研发投入有所增长。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216279895"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业总收入",
+      "plan_summary": "2024年公司计划实现营业总收入约13,000亿元。",
+      "source_page": 53,
+      "source_quote": "2024 年公司计划实现营业总收入约13,000 亿元，营业成本（含利息支出）约11,771 亿元，四项费用约666 亿元，预计新签合同额约33,000 亿元。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219446628"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业成本（含利息支出）",
+      "plan_summary": "2024年公司计划营业成本（含利息支出）约11,771亿元。",
+      "source_page": 53,
+      "source_quote": "2024 年公司计划实现营业总收入约13,000 亿元，营业成本（含利息支出）约11,771 亿元，四项费用约666 亿元，预计新签合同额约33,000 亿元。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219446628"
+    },
+    {
+      "target_type": "数值",
+      "topic": "四项费用",
+      "plan_summary": "2024年公司预计四项费用约666亿元。",
+      "source_page": 53,
+      "source_quote": "营业成本（含利息支出）约11,771 亿元，四项费用约666 亿元，预计新签合同额约33,000 亿元。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219446628"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新签合同额",
+      "plan_summary": "2024年公司预计新签合同额约33,000亿元。",
+      "source_page": 53,
+      "source_quote": "四项费用约666 亿元，预计新签合同额约33,000 亿元。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219446628"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "利润总额与一利五率",
+      "plan_summary": "2024年确保利润总额不低于去年水平，资产负债率同比不增高，ROE、全员劳动生产率、营业现金比率及研发投入有所增长。",
+      "source_page": 53,
+      "source_quote": "即确保实现利润总额不低于去年水平，资产负债率同比不增高，净资产收益率、全员劳动生产率、营业现金比率、研发投入在2023 年基础上有所增长。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219446628"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业总收入",
+      "plan_summary": "2025年公司计划实现营业总收入约11,320亿元。",
+      "source_page": 53,
+      "source_quote": "2025 年公司计划实现营业总收入约11,320 亿元，营业成本（含利息支出）约10,211 亿元，四项费用约625 亿元，预计新签合同额约28,000 亿元。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222946654"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业成本（含利息支出）",
+      "plan_summary": "2025年公司计划营业成本（含利息支出）约10,211亿元。",
+      "source_page": 53,
+      "source_quote": "2025 年公司计划实现营业总收入约11,320 亿元，营业成本（含利息支出）约10,211 亿元，四项费用约625 亿元，预计新签合同额约28,000 亿元。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222946654"
+    },
+    {
+      "target_type": "数值",
+      "topic": "四项费用",
+      "plan_summary": "2025年公司预计四项费用约625亿元。",
+      "source_page": 53,
+      "source_quote": "营业成本（含利息支出）约10,211 亿元，四项费用约625 亿元，预计新签合同额约28,000 亿元。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222946654"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新签合同额",
+      "plan_summary": "2025年公司预计新签合同额约28,000亿元。",
+      "source_page": 53,
+      "source_quote": "四项费用约625 亿元，预计新签合同额约28,000 亿元。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222946654"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "现金流与负债管控",
+      "plan_summary": "2025年聚焦“增现金、降负债、控风险”目标任务，抓改革、谋创新、优结构，全力完成“十四五”规划目标任务。",
+      "source_page": 53,
+      "source_quote": "聚焦“增现金、降负债、控风险”目标任务，抓改革、谋创新、优结构、保稳定",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222946654"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业总收入",
+      "plan_summary": "2026年公司计划实现营业总收入约10,118.00亿元。",
+      "source_page": 49,
+      "source_quote": "2026 年公司计划实现营业总收入约10,118.00 亿元，营业成本（含利息支出）约9,191.00 亿元，四项费用约542.79 亿元，预计新签合同额约27,500 亿元。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225056528"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业成本（含利息支出）",
+      "plan_summary": "2026年公司计划营业成本（含利息支出）约9,191.00亿元。",
+      "source_page": 49,
+      "source_quote": "2026 年公司计划实现营业总收入约10,118.00 亿元，营业成本（含利息支出）约9,191.00 亿元，四项费用约542.79 亿元，预计新签合同额约27,500 亿元。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225056528"
+    },
+    {
+      "target_type": "数值",
+      "topic": "四项费用",
+      "plan_summary": "2026年公司预计四项费用约542.79亿元。",
+      "source_page": 49,
+      "source_quote": "营业成本（含利息支出）约9,191.00 亿元，四项费用约542.79 亿元，预计新签合同额约27,500 亿元。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225056528"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新签合同额",
+      "plan_summary": "2026年公司预计新签合同额约27,500亿元。",
+      "source_page": 49,
+      "source_quote": "四项费用约542.79 亿元，预计新签合同额约27,500 亿元。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225056528"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "转型发展与经营基调",
+      "plan_summary": "2026年坚持稳中求进、深化改革、提质增效，为“十五五”良好开局打牢基础，向全域基建和全生命周期服务转型。",
+      "source_page": 49,
+      "source_quote": "2026 年公司将坚持稳中求进、进中求新、深化改革、提质增效，加强统筹谋划，高质量完成全年目标任务，为实现“十五五”良好开局打牢基础。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225056528"
+    }
+  ]
+}

@@ -25,7 +25,7 @@ from .config import (
 )
 
 # 章节切片格式版本（与本地缓存兼容）
-SECTION_CACHE_VERSION = "9.3"
+SECTION_CACHE_VERSION = "9.4"
 
 _CN_NUM = "一二三四五六七八九十百"
 _HEADING_LEVELS = [
@@ -40,11 +40,12 @@ _HEADING_PREFIX_RE = re.compile("|".join(_HEADING_LEVELS))
 
 _OUTLOOK_RE = re.compile(
     r"(?:公司)?(?:对|关于)?(?:公司)?(?:未来发展(?:的)?(?:展望|讨论与分析)|"
-    r"(?:未来)?发展战略(?:和未来一年经营计划)?|未来展望|前景展望与应对措施|二[〇零][一二三四五六七八九][〇零一二三四五六七八九]年展望|"
+    r"(?:未来)?发展战略(?:和未来一年经营计划)?|未来展望|前景展望与应对措施|"
+    r"(?:20\d\d|二[〇零][一二三四五六七八九][〇零一二三四五六七八九])年展望|"
     r"(?:环境|形势)与展望|战略(?:制定及)?执行情况|(?:20\d\d年)?业务展望(?:[及和]面对的经营风险)?)"
 )
 _PLAN_RE = re.compile(
-    r"(?:公司)?(?:20\d\d年度?的?|下年度?|下一年度?|未来一年|明年)?(?:公司)?"
+    r"(?:公司)?(?:20\d\d年度?的?|新年度?|下年度?|下一年度?|未来一年|明年)?(?:公司)?"
     r"(?:主要|重点)?(?:生产经营计划|经营计划(?:与措施)?|经营目标|工作计划|工作安排)|"
     r"(?:本?公司发展战略及|市场环境与)经营计划"
 )
@@ -57,8 +58,8 @@ _CHAIR = re.compile(rf"(?:{_CHAPTER})?董事长报告")
 _ANNUAL_TARGET = re.compile(r"20\d\d年[，,]?(?:本)?(?:公司|集团)计划[^。；]{0,24}\d")
 _MAJOR_MDNA_RE = re.compile(
     r"\d+[.．、]?讨论[与及]分析|"
-    rf"(?:{_CHAPTER}|[{_CN_NUM}]+、|[（(][{_CN_NUM}]+[）)])?"
-    r"(?:(?:管理层|经营层|经营情况)的?讨论[与及]分析|经营业绩回顾与分析)|"
+    rf"(?:{_CHAPTER}|[{_CN_NUM}]+、|[（(][{_CN_NUM}]+[）)]|\d+[.．、]?)?"
+    r"(?:(?:管理层|经营层|经营情况)的?讨论[与及]分析|经营业绩回顾[与及](?:分析|展望))|"
     rf"(?:{_CHAPTER})?(?:董事[局会]报告书?|董事长报告书?|业务概览)"
 )
 _NEXT_MAJOR_RE = re.compile(
@@ -97,10 +98,15 @@ def iter_page_lines(page: fitz.Page) -> Iterator[tuple[int, str, list[float]]]:
             yield (page.number + 1, raw, bbox)
 
 
-def iter_management_lines(doc: fitz.Document, *, header_pages: set[int] | None = None) -> Iterator[tuple[int, str, list[float]]]:
+def iter_management_lines(
+    doc: fitz.Document, *, header_pages: set[int] | None = None, outlook_pages: set[int] | None = None
+) -> Iterator[tuple[int, str, list[float]]]:
     """定位管理层讨论与分析（MD&A）主章节，遍历其间所有正文行。"""
     toc = [(normalize_text(title), n) for _, title, n in doc.get_toc() if n > 0]
     contents = {n for title, n in toc if title == "目录"}
+    toc_outlook = {n for title, n in toc if title == "展望"}
+    if outlook_pages is not None:
+        outlook_pages.update(toc_outlook)
     bookmarks = [(title, n) for title, n in toc if _MAJOR_MDNA_RE.fullmatch(title)]
     # 部分年报只在奇数页侧栏印主标题，书签直接指向经营分析首个子章节。
     if not bookmarks and any(title == "未来发展展望" for title, _ in toc):
@@ -114,10 +120,17 @@ def iter_management_lines(doc: fitz.Document, *, header_pages: set[int] | None =
     for page_idx in range(first_page - 1, len(doc)):
         page = doc[page_idx]
         rows = list(iter_page_lines(page))
-        # 横排常驻导航同时印有多个大章名，不能据其「财务报告」截断正文。
+        # 横排常驻导航同时印有多个大章名，不能据其「财务报告」或「公司治理」截断正文。
         nav = {normalize_text(row[1]) for row in rows if row[2][1] < page.rect.height * 0.06}
-        if {"可持续发展报告", "财务报告"} <= nav:
+        if "财务报告" in nav and ({"可持续发展报告", "公司治理"} & nav):
             rows = [row for row in rows if row[2][1] >= page.rect.height * 0.06]
+        # 目录指向独立「展望」页时，若页顶栏目标题在 PDF 文字流中落到页尾，需归位到页首。
+        if page_idx + 1 in toc_outlook and any(
+            normalize_text(row[1]) == "展望" and row[2][1] < page.rect.height * 0.16 for row in rows
+        ):
+            top_rows = [row for row in rows if row[2][1] < page.rect.height * 0.16]
+            body_rows = [row for row in rows if row[2][1] >= page.rect.height * 0.16]
+            rows = top_rows + body_rows
         keys = [normalize_text(row[1]) for row in rows]
         if (page_idx + 1 in contents or "目录" in keys
                 or ("经营层讨论与分析" in keys and "公司业务概要" in keys
@@ -230,11 +243,22 @@ def heading_depth(normalized_line: str) -> int:
 
 
 def resolve_section_ranges(
-    lines: list[tuple[int, str, list[float]]], *, header_pages: set[int] | None = None
+    lines: list[tuple[int, str, list[float]]], *, header_pages: set[int] | None = None,
+    outlook_pages: set[int] | None = None,
 ) -> dict[int, tuple[int, str]]:
     """计算目标章节覆盖的行索引映射：{行号: (标题行号, 章节类别)}。"""
     keys = [normalize_text(row[1]) for row in lines]
-    anchors = [(idx, classify_heading(row[1])) for idx, row in enumerate(lines)]
+    anchors = [
+        (
+            idx,
+            classify_heading(row[1]) or (
+                "outlook"
+                if outlook_pages and row[0] in outlook_pages and keys[idx] == "展望" and row[2][1] < 160
+                else None
+            ),
+        )
+        for idx, row in enumerate(lines)
+    ]
     anchors = [(idx, kind) for idx, kind in anchors if kind is not None]
     # 有分级标题时沿用父章节的覆盖关系，无编号版式则按栏目标题、跨页页眉裁界。
     plain = not any(heading_depth(keys[idx]) in (1, 2) for idx, _ in anchors)
@@ -252,9 +276,14 @@ def resolve_section_ranges(
             if _ANNUAL_TARGET.search("".join(keys[start:end])):
                 tracks.update({i: (start, "plan") for i in range(start, end)})
     bodies = [_heading_body(key) if len(key) <= 45 else key for key in keys]
+    min_toc_outlook = min(outlook_pages) if outlook_pages else None
     for anchor_idx, kind in anchors:
         if kind == "project_table" and anchor_idx not in tracks:
             # 独立项目表只有在已被选中的展望/计划章节内出现才收录
+            continue
+        # 目录已明确指向「展望」页时，忽略远早于该页的业务回顾流程图/卡片中孤立无编号「经营计划」。
+        if (kind == "plan" and min_toc_outlook is not None and heading_depth(keys[anchor_idx]) == 9
+                and keys[anchor_idx] == "经营计划" and lines[anchor_idx][0] + 5 < min_toc_outlook):
             continue
 
         level = heading_depth(keys[anchor_idx])
@@ -425,12 +454,13 @@ def extract_sections(report_row: dict[str, Any]) -> dict[str, Any]:
             return cached
 
     header_pages: set[int] = set()
+    outlook_pages: set[int] = set()
     with fitz.open(path) as doc:
-        lines = list(iter_management_lines(doc, header_pages=header_pages))
+        lines = list(iter_management_lines(doc, header_pages=header_pages, outlook_pages=outlook_pages))
 
     if not lines:
         raise ValueError("未定位管理层讨论与分析，需人工核查")
-    covered = resolve_section_ranges(lines, header_pages=header_pages)
+    covered = resolve_section_ranges(lines, header_pages=header_pages, outlook_pages=outlook_pages)
     chunks: list[dict[str, Any]] = []
     for group_key, line_indices in groupby(
         sorted(covered),

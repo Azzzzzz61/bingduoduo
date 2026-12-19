@@ -1,0 +1,369 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "300124",
+    "name": "汇川技术"
+  },
+  "plans": [
+    {
+      "target_type": "数值",
+      "topic": "销售收入增速",
+      "plan_summary": "2022年度销售收入同比增长25%-50%",
+      "source_page": 56,
+      "source_quote": "公司2022 年度经营目标：销售收入同比增长25%- 50%，归属于上市公司股东的净利润同比增长10%- 30%。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213108076"
+    },
+    {
+      "target_type": "数值",
+      "topic": "归属于上市公司股东的净利润增速",
+      "plan_summary": "2022年度归属于上市公司股东的净利润同比增长10%-30%",
+      "source_page": 56,
+      "source_quote": "公司2022 年度经营目标：销售收入同比增长25%- 50%，归属于上市公司股东的净利润同比增长10%- 30%。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213108076"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "电梯欧洲工厂建设",
+      "plan_summary": "2022年通过建设欧洲工厂、开发欧标产品等举措拓展海外电梯市场",
+      "source_page": 56,
+      "source_quote": "通过建设欧洲工厂、开发欧标产品等举措贴近客户，抓住海外市场增长机会，扩大产品服务范围；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213108076"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "常州新能源工厂产能扩建",
+      "plan_summary": "2022年完成常州一期工厂建设，同时启动常州二期工厂建设工作",
+      "source_page": 57,
+      "source_quote": "在产能扩建方面，完成常州一期工厂建设，同时启动常州二期工厂的建设工作；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213108076"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "南京机器人工厂规划与建设",
+      "plan_summary": "2022年工业机器人业务增加产线设备并对南京工厂进行规划与建设",
+      "source_page": 57,
+      "source_quote": "一方面根据销售预测增加产线设备，另一方面对南京工厂进行规划与建设；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213108076"
+    },
+    {
+      "target_type": "数值",
+      "topic": "轨道交通新增订单总量",
+      "plan_summary": "2022年经纬轨道努力实现新增订单总量与上年相比翻番的目标",
+      "source_page": 57,
+      "source_quote": "2022 年，经纬轨道在加强市场根据地建设的同时，将不断增强持续获单能力，努力实现新增订单总量与上年相比翻番的目标。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213108076"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "新一代工业互联网平台",
+      "plan_summary": "2022年推出全新一代工业互联网平台并搭建新经营与生态模式",
+      "source_page": 57,
+      "source_quote": "推出全新一代工业互联网平台，基于新一代工业互联网平台和智能硬件搭建新的经营模式和生态模式。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213108076"
+    },
+    {
+      "target_type": "数值",
+      "topic": "销售收入增速",
+      "plan_summary": "2023年度销售收入同比增长20%-40%",
+      "source_page": 53,
+      "source_quote": "公司2023 年度经营目标：销售收入同比增长20%-40%，归属于上市公司股东的净利润同比增长10%-30%。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216560890"
+    },
+    {
+      "target_type": "数值",
+      "topic": "归属于上市公司股东的净利润增速",
+      "plan_summary": "2023年度归属于上市公司股东的净利润同比增长10%-30%",
+      "source_page": 53,
+      "source_quote": "公司2023 年度经营目标：销售收入同比增长20%-40%，归属于上市公司股东的净利润同比增长10%-30%。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216560890"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "匈牙利工厂投入使用",
+      "plan_summary": "2023年匈牙利工厂投入使用，满足欧洲电梯客户快速交付需求",
+      "source_page": 54,
+      "source_quote": "匈牙利工厂投入使用，满足欧洲电梯客户快速交付的需求。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216560890"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "新能源常州二期与欧洲产能",
+      "plan_summary": "2023年提升常州一期产能利用率，推进常州二期建设并启动欧洲产能布局",
+      "source_page": 55,
+      "source_quote": "在产能扩建方面，提升常州一期工厂产能利用率，同时推进常州二期工厂的建设工作，并启动欧洲产能布局。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216560890"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "联合动力IPO进程",
+      "plan_summary": "2023年持续推进联合动力IPO进程",
+      "source_page": 55,
+      "source_quote": "持续推进联合动力IPO 进程。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216560890"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "永磁牵引系统及市域列车样机",
+      "plan_summary": "2023年完成永磁牵引系统国内一线城市项目落地，落实市域列车牵引系统样机装车",
+      "source_page": 55,
+      "source_quote": "统筹抓好新赛道拓展，加快永磁牵引系统整线推广，完成国内一线城市项目落地。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216560890"
+    },
+    {
+      "target_type": "数值",
+      "topic": "轨道交通及时交付率",
+      "plan_summary": "2023年经纬轨道力争实现100%及时交付率",
+      "source_page": 55,
+      "source_quote": "坚持项目计委管理模式，持续提升项目精益管理水平，力争实现100%及时交付率。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216560890"
+    },
+    {
+      "target_type": "数值",
+      "topic": "销售收入增速",
+      "plan_summary": "2024年度销售收入同比增长15%-35%",
+      "source_page": 51,
+      "source_quote": "公司2024 年度经营目标：销售收入同比增长15%-35%，归属于上市公司股东的净利润同比增长5%-20%。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219748593"
+    },
+    {
+      "target_type": "数值",
+      "topic": "归属于上市公司股东的净利润增速",
+      "plan_summary": "2024年度归属于上市公司股东的净利润同比增长5%-20%",
+      "source_page": 51,
+      "source_quote": "公司2024 年度经营目标：销售收入同比增长15%-35%，归属于上市公司股东的净利润同比增长5%-20%。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219748593"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "乘用车第五代平台产品开发",
+      "plan_summary": "2024年启动新能源乘用车第五代动力总成、电控、电机和电源平台产品开发",
+      "source_page": 52,
+      "source_quote": "新能源乘用车业务，将启动第五代代动力总成、电控、电机和电源平台产品的开发，形成纯动、混动动力系统解决方案；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219748593"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "常州与匈牙利工厂产能建设",
+      "plan_summary": "2024年提升常州工厂整体产能，启动并推进匈牙利海外工厂建设工作",
+      "source_page": 52,
+      "source_quote": "在产能扩充方面，提升常州工厂整体产能，同时启动并推进匈牙利海外工厂建设工作。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219748593"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "联合动力IPO进程",
+      "plan_summary": "2024年持续推进联合动力IPO进程",
+      "source_page": 53,
+      "source_quote": "续推进联合动力IPO 进程。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219748593"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "斯图加特研发中心及匈牙利工厂",
+      "plan_summary": "2024年继续推进匈牙利工厂和斯图加特研发中心建设",
+      "source_page": 53,
+      "source_quote": "继续推进匈牙利工厂和斯图加特研发中心建设，支持公司本土化产品的生产与交付和国际领先技术的开发与应用。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219748593"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "储能西安工厂建设投入",
+      "plan_summary": "2024年通过西安工厂建设投入提高储能产品交付效率与产能",
+      "source_page": 54,
+      "source_quote": "公司还将通过西安工厂的建设投入，提高产品交付效率，进一步满足大客户储能产品交付需求，实现高效产能目标。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219748593"
+    },
+    {
+      "target_type": "数值",
+      "topic": "销售收入增速",
+      "plan_summary": "2025年度销售收入同比增长10%-30%",
+      "source_page": 50,
+      "source_quote": "公司2025 年度经营目标：销售收入同比增长10%-30%，归属于上市公司股东的净利润同比增长5%-25%。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223371383"
+    },
+    {
+      "target_type": "数值",
+      "topic": "归属于上市公司股东的净利润增速",
+      "plan_summary": "2025年度归属于上市公司股东的净利润同比增长5%-25%",
+      "source_page": 50,
+      "source_quote": "公司2025 年度经营目标：销售收入同比增长10%-30%，归属于上市公司股东的净利润同比增长5%-25%。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223371383"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "乘用车第六代平台预研",
+      "plan_summary": "2025年下半年启动新能源乘用车第六代动力总成、电控、电机和电源平台产品预研",
+      "source_page": 51,
+      "source_quote": "新能源乘用车业务，2025 年下半年将启动第六代动力总成、电控、电机和电源平台产品的预研工作；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223371383"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "匈牙利工厂建成与海外产能",
+      "plan_summary": "2025年继续提升常州和泰国工厂产能，完成匈牙利工厂建设工作",
+      "source_page": 52,
+      "source_quote": "在产能扩充方面，继续提升常州工厂和泰国工厂的整体产能，完成匈牙利工厂建设工作。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223371383"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "联合动力IPO进程",
+      "plan_summary": "2025年持续推进联合动力IPO进程",
+      "source_page": 52,
+      "source_quote": "持续推进联合动力IPO 进程。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223371383"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "西安储能新工厂建成投产",
+      "plan_summary": "2025年位于西安的储能新工厂正式建成并投产",
+      "source_page": 54,
+      "source_quote": "2025 年，公司位于西安的储能新工厂将正式建成并投产。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223371383"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "iFG汇川工业智脑平台开发",
+      "plan_summary": "2025年开发与建设iFG（汇川工业智脑）平台，为工业客户实现一站式AI赋能与作业服务",
+      "source_page": 54,
+      "source_quote": "iFG（Inovance Factory Genius，汇川工业智脑）平台开发与建设：聚焦工业制造场景，整合公司在工业制造领域长期积累的底层Know-how，开发iFG 平台，为工业客户实现一站式AI 赋能与作业服务。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223371383"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "人形机器人零部件及具身智能",
+      "plan_summary": "2025年加大对人形机器人业务投入，将零部件产品推向市场并开发具身智能解决方案",
+      "source_page": 54,
+      "source_quote": "将零部件产品推向市场，依托公司在零部件核心技术以及工业客户场景方面的优势，持续构建人形机器人零部件产品的核心竞争力。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223371383"
+    },
+    {
+      "target_type": "数值",
+      "topic": "销售收入增速",
+      "plan_summary": "2026年度销售收入同比增长10%-30%",
+      "source_page": 48,
+      "source_quote": "公司2026 年度经营目标：销售收入同比增长10%-30%，归属于上市公司股东的净利润同比增长10%-30%。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225208488"
+    },
+    {
+      "target_type": "数值",
+      "topic": "归属于上市公司股东的净利润增速",
+      "plan_summary": "2026年度归属于上市公司股东的净利润同比增长10%-30%",
+      "source_page": 48,
+      "source_quote": "公司2026 年度经营目标：销售收入同比增长10%-30%，归属于上市公司股东的净利润同比增长10%-30%。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225208488"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "海外收入占比提升",
+      "plan_summary": "2026年推进优势解决方案出海与借船出海，稳步提升海外收入占比",
+      "source_page": 48,
+      "source_quote": "在借船出海方面，持续与中国头部客户达成深度合作，伴随中国企业的出海浪潮，稳步提升海外收入占比。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225208488"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "800V主动液压泵量产上市",
+      "plan_summary": "“800V平台7.5kW碳化硅（SiC）电控内啮合齿轮式”主动液压泵于2026年上半年量产上市",
+      "source_page": 49,
+      "source_quote": "公司自主研发的“800V 平台7.5kW 碳化硅（SiC）电控内啮合齿轮式”主动液压泵将于2026 年上半年量产上市，该产品将构建全新业绩增长曲线，持续提升公司核心竞争力与行业地位。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225208488"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "500kg负载以上机器人等新品推出",
+      "plan_summary": "2026年推出500kg负载以上大六关节机器人及S2.0协议大面阵/线阵相机、智能卡等产品",
+      "source_page": 49,
+      "source_quote": "推动SCARA 机器人代差级产品规划与技术开发，推出 500kg 负载以上大六关节机器人，推出 S2.0 协议大面阵及线阵相机、智能卡，加快机器人与视觉产品融合，探索“手眼一体”新品类；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225208488"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "人形机器人零部件及仿生臂产能",
+      "plan_summary": "2026年在南京、岳阳等基地部署人形机器人零部件与仿生臂等产品的产能",
+      "source_page": 49,
+      "source_quote": "在南京、岳阳等基地部署人形机器人零部件与仿生臂等产品的产能。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225208488"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "iFG平台升级与AI内部应用",
+      "plan_summary": "2026年围绕iFG（汇川工业智脑）平台持续升级，对外赋能产品与方案，对内提升管理效率与质量",
+      "source_page": 50,
+      "source_quote": "公司将围绕iFG（汇川工业智脑）平台，持续升级其能力，对外赋能产品与解决方案，对内提升管理效率与质量。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225208488"
+    }
+  ]
+}

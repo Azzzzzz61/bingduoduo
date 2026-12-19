@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "601111",
+    "name": "中国国航"
+  },
+  "plans": [
+    {
+      "target_type": "方向表述",
+      "topic": "安全生产",
+      "plan_summary": "专心致志抓安全生产，保持安全平稳态势。",
+      "source_page": 29,
+      "source_quote": "一是专心致志抓安全生产，保持安全平稳态势；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212749314"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "减亏控亏与效益攻坚",
+      "plan_summary": "知难而进抓效益攻坚，努力减亏控亏。",
+      "source_page": 29,
+      "source_quote": "三是知难而进抓效益攻坚，努力减亏控亏；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212749314"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "深化改革",
+      "plan_summary": "持之以恒深化改革，充分释放改革效能。",
+      "source_page": 29,
+      "source_quote": "四是持之以恒深化改革，充分释放改革效能；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212749314"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "服务提升与品牌价值",
+      "plan_summary": "务实创新抓服务提升，增强品牌价值化贡献。",
+      "source_page": 29,
+      "source_quote": "五是务实创新抓服务提升，增强品牌价值化贡献；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212749314"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "战略推进与高质量发展",
+      "plan_summary": "坚定不移抓战略推进，着力提升发展质量。",
+      "source_page": 29,
+      "source_quote": "六是坚定不移抓战略推进，着力提升发展质量；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212749314"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "安全生产",
+      "plan_summary": "坚持以最高标准、最严要求抓好安全生产。",
+      "source_page": 27,
+      "source_quote": "一是要坚持以最高标准、最严要求抓好安全生产；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216279406"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "生产恢复",
+      "plan_summary": "以更加精准的措施保障生产恢复。",
+      "source_page": 27,
+      "source_quote": "二是要以更加精准的措施保障生产恢复；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216279406"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "减亏脱困",
+      "plan_summary": "坚决打赢减亏脱困攻坚战。",
+      "source_page": 27,
+      "source_quote": "三是要众志成城坚决打赢减亏脱困攻坚战；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216279406"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "深化改革与创新发展",
+      "plan_summary": "聚焦重点持续推进深化改革与创新发展。",
+      "source_page": 28,
+      "source_quote": "重点持续推进深化改革与创新发展；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216279406"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "服务与产品提升",
+      "plan_summary": "持续提升服务与产品水平。",
+      "source_page": 28,
+      "source_quote": "五是要驰而不息地提升服务与产品水平；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216279406"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "安全生产",
+      "plan_summary": "坚持安全第一不动摇，坚决守牢安全底线。",
+      "source_page": 28,
+      "source_quote": "一是坚持安全第一不动摇，坚决守牢安全底线；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219446535"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "效益质量与盈利水平",
+      "plan_summary": "着力提高效益质量，大幅提升盈利水平。",
+      "source_page": 28,
+      "source_quote": "二是着力提高效益质量，大幅提升盈利水平；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219446535"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "改革创新",
+      "plan_summary": "加大改革创新力度，加快建设世界一流企业。",
+      "source_page": 28,
+      "source_quote": "三是加大改革创新力度，加快建设世界一流企业；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219446535"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "服务品质提升",
+      "plan_summary": "围绕创建“四个一流”，推动服务品质全面提升。",
+      "source_page": 28,
+      "source_quote": "四是围绕创建“四个一流”，推动服务品质全面提升；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219446535"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "安全生产",
+      "plan_summary": "牢固树立安全发展理念，扛牢安全生产政治责任。",
+      "source_page": 26,
+      "source_quote": "一是牢固树立安全发展理念，扛牢安全生产政治责任；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222927869"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "主业经营质效",
+      "plan_summary": "加快提升主业经营质效，持续改善效益水平。",
+      "source_page": 26,
+      "source_quote": "二是加快提升主业经营质效，持续改善效益水平；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222927869"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "战略支撑与深化改革",
+      "plan_summary": "不断提升战略支撑能力，守正创新全面深化改革。",
+      "source_page": 26,
+      "source_quote": "三是不断提升战略支撑能力，守正创新全面深化改革；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222927869"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "旅客服务与品牌价值",
+      "plan_summary": "全面提升旅客服务体验，着力打造品牌价值优势。",
+      "source_page": 26,
+      "source_quote": "四是全面提升旅客服务体验，着力打造品牌价值优势；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222927869"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "安全发展",
+      "plan_summary": "守牢安全发展底线，以高水平安全保障高质量发展。",
+      "source_page": 29,
+      "source_quote": "一是守牢安全发展底线，以高水平安全保障高质量发展；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225039287"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "价值创造与提质增效",
+      "plan_summary": "提升价值创造能力，以提质增效持续打好效益攻坚仗。",
+      "source_page": 29,
+      "source_quote": "二是提升价值创造能力，以提质增效持续打好效益攻坚仗；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225039287"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "深化改革与创新驱动",
+      "plan_summary": "接续推进深化改革，以创新驱动激发活力动能。",
+      "source_page": 29,
+      "source_quote": "三是接续推进深化改革，以创新驱动激发活力动能；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225039287"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "服务体系与品牌建设",
+      "plan_summary": "持续完善服务体系，以“四心”服务打造一流品牌。",
+      "source_page": 29,
+      "source_quote": "四是持续完善服务体系，以“四心”服务打造一流品牌；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225039287"
+    }
+  ]
+}

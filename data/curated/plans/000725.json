@@ -1,0 +1,389 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "000725",
+    "name": "京东方Ａ"
+  },
+  "plans": [
+    {
+      "target_type": "方向表述",
+      "topic": "显示器件",
+      "plan_summary": "聚焦LCD产品结构优化并建立创新应用市场领先优势，加速提升OLED技术能力并优化产品结构。",
+      "source_page": 35,
+      "source_quote": "显示器件：聚焦LCD产品结构优化，加快建立创新应用市场全面领先优势；加速推动OLED技术能力提升，持续优化产品结构，进一步强化竞争优势构建；积极发挥行业龙头优势，持续引领产业健康发展。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212750904"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "物联网创新业务",
+      "plan_summary": "提升智慧终端软硬融合系统设计能力，强化新技术转量产及技术储备，开拓战略客户并落地标杆项目。",
+      "source_page": 35,
+      "source_quote": "物联网创新业务：提升智慧终端软硬融合系统设计能力，强化新技术转量产及创新业务技术储备，并持续开拓战略客户，加强与生态伙伴间合作，强化落地标杆项目，提升品牌影响力，加快实现业务规模增长。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212750904"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "传感器及解决方案",
+      "plan_summary": "持续深耕医疗生物、智慧视窗、消费电子、微波通信、工业传感器等业务方向。",
+      "source_page": 35,
+      "source_quote": "传感器及解决方案：持续深耕医疗生物、智慧视窗、消费电子、微波通信、工业传感器等业务方向，为客户提供性能卓越的产品和服务。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212750904"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "MLED业务",
+      "plan_summary": "打造主动式驱动、COG为核心、SMD/COB协同发展的Mini/Micro LED产品群，拓展应用市场。",
+      "source_page": 35,
+      "source_quote": "MLED：打造以主动式驱动、COG为核心，SMD/COB协同发展的Mini/Micro LED产品群，加强与上下游资源协同，不断丰富产品结构，提升产品竞争力，拓展应用市场，加快业务布局。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212750904"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "智慧医工",
+      "plan_summary": "优化全周期O+O健康服务闭环体系和统一会员管理体系，提升数字医院核心竞争力并稳步推进北京生命科技产业基地建设。",
+      "source_page": 35,
+      "source_quote": "智慧医工：优化全周期O+O健康服务闭环体系，完善统一会员管理体系，拉通平台服务，提升数字医院核心竞争力，同时稳步推进北京生命科技产业基地建设。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212750904"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "数字化变革",
+      "plan_summary": "推进数字化变革系列工作，提升运营效率和经营效益。",
+      "source_page": 35,
+      "source_quote": "以打造“一个、数字化、可视的京东方”为目标，坚定推进数字化变革系列工作，进一步推动运营效率和经营效益的双提升，助力长期、稳定、高质量发展。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212750904"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "双碳工作",
+      "plan_summary": "通过绿色管理、绿色产品、绿色制造、绿色循环、绿色投资、绿色行动等路径有序开展“双碳”工作。",
+      "source_page": 35,
+      "source_quote": "深化落实绿色发展理念，通过绿色管理、绿色产品、绿色制造、绿色循环、绿色投资、绿色行动等路径，有序开展“双碳”工作。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212750904"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "显示器件",
+      "plan_summary": "加速提升OLED技术实力并提高高端产品占比，聚焦LCD产品结构优化与创新应用市场开拓。",
+      "source_page": 32,
+      "source_quote": "显示器件：加速提升OLED 技术实力，持续优化产品性能，提升高端产品占比，加快新应用市场开拓，进一步强化竞争优势构建；聚焦LCD 产品结构优化，加快建立创新应用市场全面领先优势；积极发挥行业龙头优势，持续引领产业健康发展。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216320138"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "物联网创新",
+      "plan_summary": "提升软硬融合与系统设计整合能力，加大战略客户开拓并落地标杆项目，加速业务规模增长。",
+      "source_page": 32,
+      "source_quote": "物联网创新：提升软硬融合、系统设计整合能力，持续加大战略客户开拓力度，加强与生态伙伴间合作，强化落地标杆项目，提升品牌影响力，加速实现业务规模增长。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216320138"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "传感业务",
+      "plan_summary": "持续深耕医疗生物、智慧视窗、消费电子、工业传感器等业务方向。",
+      "source_page": 32,
+      "source_quote": "传感：持续深耕医疗生物、智慧视窗、消费电子、工业传感器等业务方向，为客户提供性能卓越的产品和服务。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216320138"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "MLED业务",
+      "plan_summary": "打造主动式驱动、COG为核心、COB与SMD协同发展的Mini/Micro LED产品群，拓展应用市场。",
+      "source_page": 32,
+      "source_quote": "MLED：打造以主动式驱动、COG 为核心，COB 与SMD 协同发展的Mini/Micro LED 产品群，加强上下游资源协同与整合，不断丰富产品结构，提升产品竞争力，拓展应用市场，加快业务布局。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216320138"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "智慧医工",
+      "plan_summary": "持续深化服务闭环体系建设，强化核心能力，加速智慧医工业务布局。",
+      "source_page": 32,
+      "source_quote": "智慧医工：持续深化“以健康管理为核心、医工产品为牵引、数字医院为支撑的服务闭环体系建设”，强化核心能力，加速业务布局。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216320138"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "数字化变革",
+      "plan_summary": "深入推进数字化变革系列工作，推动运营效率和经营效益双提升。",
+      "source_page": 32,
+      "source_quote": "以打造“一个、数字化、可视的京东方”为目标，精准、深入推进数字化变革系列工作，进一步推动运营效率和经营效益的双提升，助力长期、稳定、高质量发展。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216320138"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "双碳工作",
+      "plan_summary": "通过源头脱碳、过程脱碳、智慧管碳等方式，打造零碳综合能源服务体系。",
+      "source_page": 32,
+      "source_quote": "深化落实绿色发展理念，通过源头脱碳、过程脱碳、智慧管碳等方式，持续强化多源头高效综合利用、供配用储综合调度、数字化管理能力，打造零碳综合能源服务体系。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216320138"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "显示器件",
+      "plan_summary": "聚焦LCD产品结构优化与创新应用市场领先，提升OLED技术实力、高端产品占比并开拓新应用市场。",
+      "source_page": 35,
+      "source_quote": "聚焦LCD产品结构优化，加快建立创新应用市场全面领先优势；加速提升OLED技术实力，持续优化产品性能，做好业务基本盘的同时，不断提升高端产品占比、加快新应用市场开拓，进一步强化竞争优势构建。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219494121"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "物联网创新",
+      "plan_summary": "加大战略客户开拓，深耕物联网细分应用场景，强化落地标杆项目并打造拳头产品，加速业务规模增长。",
+      "source_page": 35,
+      "source_quote": "物联网创新：提升软硬融合、系统设计整合能力，持续加大战略客户开拓力度，加强与生态伙伴间合作，同时深耕物联网细分应用场景，强化落地标杆项目，打造拳头产品，提升品牌影响力，加速实现业务规模增长。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219494121"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "传感业务",
+      "plan_summary": "持续深耕智慧视窗、MEMS传感器、工业传感器方向，并聚焦玻璃基封装等新赛道突破。",
+      "source_page": 35,
+      "source_quote": "传感：持续深耕智慧视窗、MEMS传感器、工业传感器等业务方向，同时聚焦玻璃基封装等新赛道突破，为客户提供性能卓越的产品和服务。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219494121"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "MLED业务",
+      "plan_summary": "打造主动式驱动、COG为核心的Mini/Micro LED产品群，加强上下游协同整合，拓展应用市场。",
+      "source_page": 35,
+      "source_quote": "MLED：打造以主动式驱动、COG为核心，COB与SMD协同发展的Mini/Micro LED产品群，加强上下游资源协同与整合，不断丰富产品结构，提升产品竞争力，拓展应用市场，加快业务布局。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219494121"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "智慧医工",
+      "plan_summary": "深化健康管理、医工产品及数字医院服务闭环体系建设，加速业务布局。",
+      "source_page": 35,
+      "source_quote": "智慧医工：持续深化“以健康管理为核心、医工产品为牵引、数字医院为支撑的服务闭环体系建设”，强化核心能力，加速业务布局。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219494121"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "数字化变革",
+      "plan_summary": "深入推进数字化变革系列工作，推动运营效率和经营效益双提升。",
+      "source_page": 35,
+      "source_quote": "以打造“一个、数字化、可视的京东方”为目标，精准、深入推进数字化变革系列工作，进一步推动运营效率和经营效益的双提升，助力长期、稳定、高质量发展。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219494121"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "双碳工作",
+      "plan_summary": "通过源头脱碳、过程脱碳、智慧管碳等方式，打造零碳综合能源服务体系。",
+      "source_page": 35,
+      "source_quote": "深化落实绿色发展理念，通过源头脱碳、过程脱碳、智慧管碳等方式，持续强化多源头高效综合利用、供配用储综合调度、数字化管理能力，打造零碳综合能源服务体系。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219494121"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "显示器件-LCD",
+      "plan_summary": "LCD聚焦产品结构优化，强化超大尺寸、超高刷新率等高端产品布局。",
+      "source_page": 31,
+      "source_quote": "LCD 方面，聚焦产品结构优化，加速建立创新应用市场优势地位，强化超大尺寸、超高刷新率等高端产品布局；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223193313"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "显示器件-OLED",
+      "plan_summary": "OLED强化技术创新突破，加速LTPO、Tandem等技术量产应用，提升高端产品占比并开拓新应用市场。",
+      "source_page": 31,
+      "source_quote": "OLED 方面，强化技术创新突破，加速LTPO、Tandem 等技术量产应用，做好业务基本盘的同时，不断提升高端产品占比、加快新应用市场开拓，引领新型显示应用生态。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223193313"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "物联网创新",
+      "plan_summary": "打造AI赋能的数字化场景解决方案，拓展战略客户合作并深耕细分应用场景，加速业务规模增长。",
+      "source_page": 31,
+      "source_quote": "打造AI 赋能的数字化场景解决方案，深度融合多模态AI 交互与大模型技术，助力业务模式不断创新。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223193313"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "传感业务",
+      "plan_summary": "聚焦FPXD、智慧视窗、MEMS与工业传感器核心业务，积极拓展玻璃基封装载板等新兴领域。",
+      "source_page": 31,
+      "source_quote": "传感： 深度聚焦于FPXD、智慧视窗、MEMS 传感器、工业传感器等核心业务方向，持续优化产品性能与服务品质，积极拓展玻璃基封装载板等新兴领域，致力于为客户提供性能卓越的解决方案。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223193313"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "MLED业务",
+      "plan_summary": "加强上下游资源协同与整合，丰富MLED产品结构，拓展应用市场并加快业务布局。",
+      "source_page": 31,
+      "source_quote": "持续加强上下游资源协同与整合，不断丰富产品结构，提升产品竞争力，拓展应用市场，加快业务布局。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223193313"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "智慧医工",
+      "plan_summary": "深化服务闭环体系建设，强化核心能力并加速业务布局，构建数字医院高质量发展范式。",
+      "source_page": 31,
+      "source_quote": "智慧医工：持续深化“以健康管理为核心、医工产品为牵引、数字医院为支撑的服务闭环体系建设”，强化核心能力，加速业务布局，构建数字医院高质量发展范式。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223193313"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "数字化变革与AI赋能",
+      "plan_summary": "推进数字化变革打造智能决策中枢，强化AI大模型与制造、产品、运营业务的深度融合。",
+      "source_page": 31,
+      "source_quote": "同时，强化AI 技术对制造、产品、运营的赋能，推进AI 大模型与企业实际业务的深度融合，助力企业实现长期、稳定、高质量发展。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223193313"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "可持续发展与双碳",
+      "plan_summary": "制定可行的碳达峰目标及实施路径，打造绿色工厂、产品和供应链，加快构建零碳综合能源服务体系。",
+      "source_page": 31,
+      "source_quote": "充分响应国家“3060 双碳”战略，制定可行的碳达峰目标及实施路径，坚持绿色发展理念，全面推动产业链绿色转型，加强节能减排与资源循环利用，致力于打造绿色工厂、绿色产品和绿色供应链；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223193313"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "国际化与市场化",
+      "plan_summary": "坚持市场化、国际化、专业化路径，优化全球化发展战略并在更深层次参与全球资源配置。",
+      "source_page": 31,
+      "source_quote": "国际化方面，放眼全球产业与市场，进一步优化全球化发展战略，积极在更大范围、更宽领域、更深层次参与全球资源配置，与此同时，时刻保持对国际政经环境的敏锐洞察与",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223193313"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "显示器件",
+      "plan_summary": "LCD夯实高世代线产能优势并推动低世代线创新应用转型；OLED拓展高收益客户并推动IT、车载等产品开发和上量。",
+      "source_page": 31,
+      "source_quote": "LCD 业务，夯实高世代线产能优势，加速推动低世代线创新应用转型，实现业务整体运营效率行业领先；OLED 业务，围绕高收益客户拓展、多元化市场渗透，推动IT、车载等产品开发和上量。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225068510"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "物联网创新",
+      "plan_summary": "强化“器件-终端”协同力争主流终端业务突破，加快推进创新终端产品差异化与客户多元化拓展。",
+      "source_page": 31,
+      "source_quote": "通过整合显示面板核心资源，强化“器件-终端”协同，力争主流终端业务突破；同时，深度挖掘创新终端市场机遇，加快推进产品差异化、客户多元化拓展，强化价值产出。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225068510"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "传感业务",
+      "plan_summary": "重点突破玻璃基封装载板和工业传感两大赛道，智慧视窗与FPXD业务整合资源加快开拓市场。",
+      "source_page": 31,
+      "source_quote": "传感：重点突破玻璃基封装载板、工业传感两大赛道，打造从元件创新到方案集成的全栈垂直整合能力，提供覆盖智能硬件与场景应用的先进产品及优质服务；智慧视窗、FPXD 等业务进一步整合资源，加快开拓客户与市场。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225068510"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "MLED业务",
+      "plan_summary": "直显业务深耕三大平台打造COB/COG/SMD产品线；背光业务强化一体化服务链条。",
+      "source_page": 31,
+      "source_quote": "直显业务，深耕室内、户外、创新应用三大产品平台，聚力打造COB、COG、SMD 高竞争力产品线；背光业务，强化“LED→背光灯条/灯板→背光源→整机”一体化服务链条，以多产品形态满足不同客户及应用场景需求。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225068510"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "智慧医工",
+      "plan_summary": "以长者和青少年为核心客户，构建分级服务体系，将医疗健康服务延伸到社区和家庭。",
+      "source_page": 31,
+      "source_quote": "智慧医工：以长者和青少年为核心客户，深挖客户诉求及痛点，以医工为牵引，构建分级服务体系，通过软硬融合解决方案和专业健康管理工具，将优质医疗资源、专业连续的服务延伸到社区和家庭。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225068510"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "数智化能力提升",
+      "plan_summary": "推进数字化变革打造智能决策中枢，深化“AI+战略”执行并推动AI与制造、产品、经营深度融合。",
+      "source_page": 31,
+      "source_quote": "同时，不断夯实以AI 技术为代表的平台能力底座，深化“AI+战略”执行，推动AI 技术与生产制造、产品创新、企业经营深度融合，助力公司经营管理效率全面提升。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225068510"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "可持续发展",
+      "plan_summary": "以国家“3060双碳”目标为牵引，制定切实可行的可持续发展战略，打通技术创新、ESG与价值创造闭环。",
+      "source_page": 32,
+      "source_quote": "以国家“3060 双碳”目标为牵引，制定切实可行的企业可持续发展战略。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225068510"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "全球化发展",
+      "plan_summary": "优化全球产业布局，参与全球资源配置，搭建机制保障与合规风控体系。",
+      "source_page": 32,
+      "source_quote": "国际化方面，优化全球产业布局，在更大范围、更宽领域、更深层次参与全球资源配置；专业化方面，搭建适配企业高效运营的机制保障与合规风控体系，不断提升专业团队人才素养与能力，为公司高质量发展提供专业保障。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225068510"
+    }
+  ]
+}

@@ -1,0 +1,339 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "600585",
+    "name": "海螺水泥"
+  },
+  "plans": [
+    {
+      "target_type": "数值",
+      "topic": "资本性支出",
+      "plan_summary": "2022年计划资本性支出235亿元，以自有资金为主",
+      "source_page": 20,
+      "source_quote": "2022 年，本集团计划资本性支出235 亿元，以自有资金为主，将主要用于项目建设、节能环保技改、并购项目及股权投资支出。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212686416"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新增熟料产能（不含并购）",
+      "plan_summary": "2022年预计（不含并购）全年新增熟料产能460万吨",
+      "source_page": 20,
+      "source_quote": "预计（不含并购）全年新增熟料产能460 万吨、水泥产能140 万吨、骨料产能4,400 万吨、商品混凝土产能1,020 万立方米，光伏发电装机容量达到1GW。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212686416"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新增水泥产能（不含并购）",
+      "plan_summary": "2022年预计（不含并购）全年新增水泥产能140万吨",
+      "source_page": 20,
+      "source_quote": "预计（不含并购）全年新增熟料产能460 万吨、水泥产能140 万吨、骨料产能4,400 万吨、商品混凝土产能1,020 万立方米，光伏发电装机容量达到1GW。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212686416"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新增骨料产能（不含并购）",
+      "plan_summary": "2022年预计（不含并购）全年新增骨料产能4,400万吨",
+      "source_page": 20,
+      "source_quote": "预计（不含并购）全年新增熟料产能460 万吨、水泥产能140 万吨、骨料产能4,400 万吨、商品混凝土产能1,020 万立方米，光伏发电装机容量达到1GW。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212686416"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新增商品混凝土产能（不含并购）",
+      "plan_summary": "2022年预计（不含并购）全年新增商品混凝土产能1,020万立方米",
+      "source_page": 20,
+      "source_quote": "预计（不含并购）全年新增熟料产能460 万吨、水泥产能140 万吨、骨料产能4,400 万吨、商品混凝土产能1,020 万立方米，光伏发电装机容量达到1GW。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212686416"
+    },
+    {
+      "target_type": "数值",
+      "topic": "光伏发电装机容量",
+      "plan_summary": "2022年预计（不含并购）光伏发电装机容量达到1GW",
+      "source_page": 20,
+      "source_quote": "预计（不含并购）全年新增熟料产能460 万吨、水泥产能140 万吨、骨料产能4,400 万吨、商品混凝土产能1,020 万立方米，光伏发电装机容量达到1GW。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212686416"
+    },
+    {
+      "target_type": "数值",
+      "topic": "水泥和熟料净销量（不含贸易量）",
+      "plan_summary": "2022年计划全年水泥和熟料净销量（不含贸易量）3.25亿吨，同比基本持平",
+      "source_page": 21,
+      "source_quote": "2022 年，本集团计划全年水泥和熟料净销量（不含贸易量）3.25 亿吨，同比基本持平，预计吨产品成本和吨产品费用基本稳定。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212686416"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "吨产品成本和费用",
+      "plan_summary": "2022年预计吨产品成本和吨产品费用基本稳定",
+      "source_page": 21,
+      "source_quote": "2022 年，本集团计划全年水泥和熟料净销量（不含贸易量）3.25 亿吨，同比基本持平，预计吨产品成本和吨产品费用基本稳定。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212686416"
+    },
+    {
+      "target_type": "数值",
+      "topic": "资本性支出",
+      "plan_summary": "2023年计划资本性支出193.18亿元，以自有资金为主",
+      "source_page": 22,
+      "source_quote": "2023 年，本集团计划资本性支出193.18 亿元，以自有资金为主，将主要用于项目建设、节能环保技改、并购项目支出等。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216237464"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新增熟料产能（海外）",
+      "plan_summary": "2023年预计全年新增熟料产能（海外）180万吨",
+      "source_page": 22,
+      "source_quote": "预计全年新增熟料产能（海外）180 万吨、水泥产能1,020 万吨、骨料产能4,020 万吨、商品混凝土产能780 万立方米。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216237464"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新增水泥产能",
+      "plan_summary": "2023年预计全年新增水泥产能1,020万吨",
+      "source_page": 22,
+      "source_quote": "预计全年新增熟料产能（海外）180 万吨、水泥产能1,020 万吨、骨料产能4,020 万吨、商品混凝土产能780 万立方米。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216237464"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新增骨料产能",
+      "plan_summary": "2023年预计全年新增骨料产能4,020万吨",
+      "source_page": 22,
+      "source_quote": "预计全年新增熟料产能（海外）180 万吨、水泥产能1,020 万吨、骨料产能4,020 万吨、商品混凝土产能780 万立方米。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216237464"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新增商品混凝土产能",
+      "plan_summary": "2023年预计全年新增商品混凝土产能780万立方米",
+      "source_page": 22,
+      "source_quote": "预计全年新增熟料产能（海外）180 万吨、水泥产能1,020 万吨、骨料产能4,020 万吨、商品混凝土产能780 万立方米。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216237464"
+    },
+    {
+      "target_type": "数值",
+      "topic": "水泥和熟料净销量（不含贸易量）",
+      "plan_summary": "2023年计划全年水泥和熟料净销量（不含贸易量）3.07亿吨",
+      "source_page": 22,
+      "source_quote": "2023 年，本集团计划全年水泥和熟料净销量（不含贸易量）3.07 亿吨，预计吨产品成本和吨产品费用保持相对稳定。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216237464"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "吨产品成本和费用",
+      "plan_summary": "2023年预计吨产品成本和吨产品费用保持相对稳定",
+      "source_page": 22,
+      "source_quote": "2023 年，本集团计划全年水泥和熟料净销量（不含贸易量）3.07 亿吨，预计吨产品成本和吨产品费用保持相对稳定。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216237464"
+    },
+    {
+      "target_type": "数值",
+      "topic": "资本性支出",
+      "plan_summary": "2024年计划资本性支出152亿元，以自有资金为主",
+      "source_page": 22,
+      "source_quote": "2024 年，本集团计划资本性支出152 亿元，以自有资金为主，将主要用于项目建设、节能环保技改及并购项目支出等。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219348773"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新增熟料产能",
+      "plan_summary": "2024年预计全年新增熟料产能390万吨",
+      "source_page": 22,
+      "source_quote": "预计全年新增熟料产能390 万吨、水泥产能840 万吨、骨料产能2,550 万吨、商品混凝土产能720 万立方米。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219348773"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新增水泥产能",
+      "plan_summary": "2024年预计全年新增水泥产能840万吨",
+      "source_page": 22,
+      "source_quote": "预计全年新增熟料产能390 万吨、水泥产能840 万吨、骨料产能2,550 万吨、商品混凝土产能720 万立方米。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219348773"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新增骨料产能",
+      "plan_summary": "2024年预计全年新增骨料产能2,550万吨",
+      "source_page": 22,
+      "source_quote": "预计全年新增熟料产能390 万吨、水泥产能840 万吨、骨料产能2,550 万吨、商品混凝土产能720 万立方米。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219348773"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新增商品混凝土产能",
+      "plan_summary": "2024年预计全年新增商品混凝土产能720万立方米",
+      "source_page": 22,
+      "source_quote": "预计全年新增熟料产能390 万吨、水泥产能840 万吨、骨料产能2,550 万吨、商品混凝土产能720 万立方米。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219348773"
+    },
+    {
+      "target_type": "数值",
+      "topic": "水泥和熟料净销量（不含贸易量）",
+      "plan_summary": "2024年计划全年水泥和熟料净销量（不含贸易量）2.99亿吨",
+      "source_page": 22,
+      "source_quote": "2024 年，本集团计划全年水泥和熟料净销量（不含贸易量）2.99 亿吨，预计吨产品成本和吨产品费用保持相对稳定。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219348773"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "吨产品成本和费用",
+      "plan_summary": "2024年预计吨产品成本和吨产品费用保持相对稳定",
+      "source_page": 22,
+      "source_quote": "2024 年，本集团计划全年水泥和熟料净销量（不含贸易量）2.99 亿吨，预计吨产品成本和吨产品费用保持相对稳定。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219348773"
+    },
+    {
+      "target_type": "数值",
+      "topic": "水泥和熟料净销量（不含贸易量）",
+      "plan_summary": "2025年计划全年水泥和熟料净销量（不含贸易量）2.68亿吨",
+      "source_page": 21,
+      "source_quote": "2025 年，本集团计划全年水泥和熟料净销量（不含贸易量）2.68 亿吨，预计吨产品成本和吨产品费用保持相对稳定。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222882790"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "吨产品成本和费用",
+      "plan_summary": "2025年预计吨产品成本和吨产品费用保持相对稳定",
+      "source_page": 21,
+      "source_quote": "2025 年，本集团计划全年水泥和熟料净销量（不含贸易量）2.68 亿吨，预计吨产品成本和吨产品费用保持相对稳定。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222882790"
+    },
+    {
+      "target_type": "数值",
+      "topic": "资本性支出",
+      "plan_summary": "2025年计划资本性支出119.8亿元，以自有资金为主",
+      "source_page": 21,
+      "source_quote": "2025 年，本集团计划资本性支出119.8 亿元，以自有资金为主，将主要用于主业项目发展、上下游产业链延伸、节能环保技改及新质生产力的培育等。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222882790"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新增骨料产能",
+      "plan_summary": "2025年预计全年新增骨料产能1,960万吨",
+      "source_page": 21,
+      "source_quote": "预计全年新增骨料产能1,960 万吨、商品混凝土产能2,780 万立方米。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222882790"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新增商品混凝土产能",
+      "plan_summary": "2025年预计全年新增商品混凝土产能2,780万立方米",
+      "source_page": 21,
+      "source_quote": "预计全年新增骨料产能1,960 万吨、商品混凝土产能2,780 万立方米。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222882790"
+    },
+    {
+      "target_type": "数值",
+      "topic": "水泥和熟料自产品销量",
+      "plan_summary": "2026年计划全年水泥和熟料自产品销量2.60亿吨",
+      "source_page": 20,
+      "source_quote": "2026 年，本集团计划全年水泥和熟料自产品销量2.60 亿吨，预计吨产品成本和吨产品费用保持相对稳定。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225028852"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "吨产品成本和费用",
+      "plan_summary": "2026年预计吨产品成本和吨产品费用保持相对稳定",
+      "source_page": 20,
+      "source_quote": "2026 年，本集团计划全年水泥和熟料自产品销量2.60 亿吨，预计吨产品成本和吨产品费用保持相对稳定。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225028852"
+    },
+    {
+      "target_type": "数值",
+      "topic": "资本性支出",
+      "plan_summary": "2026年计划资本性支出118.20亿元，以自有资金为主",
+      "source_page": 21,
+      "source_quote": "2026 年，本集团计划资本性支出118.20 亿元，以自有资金为主，将主要用于主业项目发展、上下游产业链延伸、节能环保技改及新质生产力的培育等。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225028852"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "降碳与CCER交易布局",
+      "plan_summary": "2026年提升替代燃料使用比例，主动布局CCER交易以将碳资产转化为碳收益",
+      "source_page": 20,
+      "source_quote": "三是系统化开展降碳增效管理，科学提升替代燃料使用比例，优化能源结构调整，主动布局国家核证自愿减排量（CCER）交易，努力通过交易将碳资产转化为碳收益。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225028852"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "骨料商混与消费建材延伸",
+      "plan_summary": "2026年稳步扩大骨料和商混优质产能，培育消费建材产业并加快实现国内主要市场区域全覆盖",
+      "source_page": 20,
+      "source_quote": "二是纵深延伸产业链，稳步扩大骨料和商混优质产能，提升运营质量；大力培育消费建材产业，加快实现国内主要市场区域全覆盖，并综合利用产业链优势，打造“一站式”综合建材服务解决方案供应商。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225028852"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "AI大模型与低碳研发",
+      "plan_summary": "2026年持续加大科技创新投入，拓展建材行业AI大模型应用场景并推动数字化赋能",
+      "source_page": 21,
+      "source_quote": "一方面，持续加大科技创新投入，依托本集团丰富的业务场景，拓展建材行业AI 大模型的应用场景，推动数字化产业赋能生产精细化和绿色化；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225028852"
+    }
+  ]
+}

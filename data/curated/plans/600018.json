@@ -1,0 +1,589 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "600018",
+    "name": "上港集团"
+  },
+  "plans": [
+    {
+      "target_type": "数值",
+      "topic": "集装箱昼夜吞吐能力提升",
+      "plan_summary": "成立业务优化攻关小组，实现集装箱昼夜吞吐能力3%至5%的提升。",
+      "source_page": 31,
+      "source_quote": "成立业务优化攻关小组，全方位提高生产组织和管理效率，实现集装箱昼夜吞吐能力3%至5%的提升；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212726440"
+    },
+    {
+      "target_type": "数值",
+      "topic": "港口班期综合能力排名",
+      "plan_summary": "高标准兑现昼夜计划和服务效率，确保港口班期综合能力世界前三。",
+      "source_page": 31,
+      "source_quote": "高标准兑现昼夜计划和服务效率，确保港口班期综合能力世界前三；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212726440"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "东北亚空箱调运中心建设",
+      "plan_summary": "基本建成东北亚空箱调运中心，提高空箱资源调配能力。",
+      "source_page": 31,
+      "source_quote": "基本建成东北亚空箱调运中心，提高对空箱资源的调配能力；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212726440"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "洋山及重点港口工程建设",
+      "plan_summary": "确保洋山水公铁集疏运系统陆域和市政配套工程按期完工，全面启动罗泾改造与南港滚装码头改建，推进小洋山北侧和洋山二期扩建。",
+      "source_page": 31,
+      "source_quote": "确保洋山水公铁集疏运系统的陆域和市政配套工程按期完工，全面启动罗泾地区的改造工程，全力以赴推进小洋山北侧项目和洋山深水港区二期扩建工程项目，配合做好外高桥铁路进港建设，全面启动南港滚装码头改建工程等。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212726440"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "数据管理框架与大数据中心",
+      "plan_summary": "完成数据管理框架搭建和大数据中心第一阶段建设。",
+      "source_page": 31,
+      "source_quote": "完成数据管理框架搭建和大数据中心第一阶段建设，推进公司数字化转型；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212726440"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "大物流板块专项研究",
+      "plan_summary": "梳理各物流公司定位和功能，完成提升大物流板块发展质量的专项研究。",
+      "source_page": 31,
+      "source_quote": "梳理各物流公司的定位和功能，完成提升大物流板块发展质量的专项研究；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212726440"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "保税LNG加注服务",
+      "plan_summary": "推进上港-达飞保税LNG加注合作项目，力争实现我国港口首次对国际航行船舶加注保税LNG服务。",
+      "source_page": 31,
+      "source_quote": "全力推进上港-达飞保税LNG 加注合作项目，力争在洋山港区实现我国港口首次对国际航行船舶加注保税LNG 服务；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212726440"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "年度节能减排项目",
+      "plan_summary": "落实2022年度节能减排计划，完成岸基供电工程、RTG混合动力改造等项目。",
+      "source_page": 31,
+      "source_quote": "落实2022 年度节能减排计划，完成岸基供电工程、RTG 混合动力改造等项目，有效控制能耗量和能耗成本；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212726440"
+    },
+    {
+      "target_type": "数值",
+      "topic": "电动内集卡试点示范",
+      "plan_summary": "加快推进电动内集卡试点工作，形成50台示范应用。",
+      "source_page": 31,
+      "source_quote": "加快推进电动内集卡试点工作，形成50 台示范应用；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212726440"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "房产项目建设与销售",
+      "plan_summary": "全面完成星江湾项目和长滩项目建设，有序推进房产销售工作。",
+      "source_page": 32,
+      "source_quote": "全面完成星江湾项目和长滩项目建设，有序推进房产销售工作；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212726440"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "海法新港初期运营支持",
+      "plan_summary": "加大对以色列海法新港初期运营的全方位支持，打造东地中海标杆港口。",
+      "source_page": 32,
+      "source_quote": "加大对以色列海法新港初期运营的全方位支持，将海法新港打造成为东地中海地区最具竞争力、影响力和带动力的标杆港口；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212726440"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "全面预算与财务共享中心",
+      "plan_summary": "加强全面预算管理并推进财务共享中心建设，多措并举控制综合资金成本。",
+      "source_page": 32,
+      "source_quote": "加强全面预算管理，逐级下沉管控力度，推进财务共享中心建设，切实增强财务风险的抵御能力；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212726440"
+    },
+    {
+      "target_type": "数值",
+      "topic": "港口班期综合能力排名",
+      "plan_summary": "提升码头服务能力和效率，确保港口班期综合能力世界前三。",
+      "source_page": 38,
+      "source_quote": "着力提升码头服务能力和效率，保障支线服务水平稳中有升，确保港口班期综合能力世界前三；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1217072784"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "税港通扩点复制",
+      "plan_summary": "推动“税港通”在连云港、南京、武汉的扩点复制。",
+      "source_page": 38,
+      "source_quote": "研究落实重点合作项目，推动“税港通”在连云港、南京、武汉的扩点复制；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1217072784"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "罗泾港区改造一期工程",
+      "plan_summary": "推进罗泾港区集装箱码头改造工程，力争2023年年底完成一期工程并开港运营。",
+      "source_page": 38,
+      "source_quote": "全力推进罗泾港区集装箱码头改造工程，力争2023 年年底完成一期工程并开港运营；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1217072784"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "洋山水公铁集疏运系统投产",
+      "plan_summary": "完成集疏运中心陆域及市政配套工程建设，确保洋山水公铁集疏运系统工程按计划进度全面投产。",
+      "source_page": 38,
+      "source_quote": "全力完成集疏运中心（陆域）以及市政配套工程建设，确保洋山水公铁集疏运系统工程按计划进度全面投产，进一步提升洋山四期吞吐能力、优化洋山港水公铁集疏运体系；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1217072784"
+    },
+    {
+      "target_type": "数值",
+      "topic": "散杂货BTOPS3.0开发升级",
+      "plan_summary": "推进散杂货BTOPS3.0五大功能开发，完成整体版本升级。",
+      "source_page": 38,
+      "source_quote": "推进散杂货BTOPS3.0 五大功能开发，完成整体版本升级；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1217072784"
+    },
+    {
+      "target_type": "数值",
+      "topic": "智慧指挥中心平台建设",
+      "plan_summary": "完成吞吐量、机械出勤等八大指标数据接入和开发，完成所有集装箱码头的数字孪生和码头指标数据接入。",
+      "source_page": 38,
+      "source_quote": "持续推进智慧指挥中心平台建设，完成公司吞吐量、机械出勤等八大指标的数据接入和开发，完成所有集装箱码头的数字孪生和码头指标数据的接入，持续优化数据内容和在场箱资源；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1217072784"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "电子签证平台上线",
+      "plan_summary": "推动电子签证平台建设，完成集装箱码头的上线运行。",
+      "source_page": 38,
+      "source_quote": "积极推动电子签证平台建设，完成集装箱码头的上线运行；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1217072784"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "锦江航运分拆上市及哪吒混改",
+      "plan_summary": "推进锦江航运分拆上市和哪吒公司混改工作。",
+      "source_page": 39,
+      "source_quote": "推进锦江航运分拆上市和哪吒公司混改工作；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1217072784"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "物流板块整合降本",
+      "plan_summary": "全面启动物流板块整合，全方位全流程降低上海港路径的物流成本。",
+      "source_page": 39,
+      "source_quote": "全面启动物流板块整合，全方位全流程降低上海港路径的物流成本；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1217072784"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "LNG预冷及甲醇加注业务",
+      "plan_summary": "开展LNG船舶锚地预冷以及甲醇加注业务，完善港口配套服务功能。",
+      "source_page": 39,
+      "source_quote": "开展LNG 船舶锚地预冷以及甲醇加注业务，完善上海港的配套服务功能，继续做好岸电使用推广，继续做好港口环境治理等。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1217072784"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "信用评级与资金管理",
+      "plan_summary": "保持高信用评级，拓宽融资渠道，进一步提高资金管理水平。",
+      "source_page": 39,
+      "source_quote": "保持高信用评级，拓宽融资渠道，进一步提高资金管理水平；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1217072784"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "地产项目销售",
+      "plan_summary": "有序推进星江湾项目和长滩项目的房产销售。",
+      "source_page": 39,
+      "source_quote": "有序推进星江湾项目和长滩项目的房产销售",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1217072784"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "港口班期综合服务水平",
+      "plan_summary": "高标准兑现昼夜计划和服务效率，确保港口班期综合服务水平位居世界前列。",
+      "source_page": 36,
+      "source_quote": "高标准兑现昼夜计划和服务效率，确保港口班期综合服务水平位居世界前列；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219464821"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "罗泾港区改造一期投产及二期方案",
+      "plan_summary": "全力开展罗泾港区改造一期投产运营，加快落实二期建设方案。",
+      "source_page": 36,
+      "source_quote": "全力开展罗泾港区改造一期投产运营，加快落实二期建设方案；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219464821"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "小洋山北作业区建设",
+      "plan_summary": "按计划推进小洋山北作业区建设，统筹规划好洋山港区整体布局。",
+      "source_page": 36,
+      "source_quote": "按计划推进小洋山北作业区建设，统筹规划好洋山港区整体布局；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219464821"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "沿海捎带出口业务突破",
+      "plan_summary": "深化沿海捎带试点政策，力争在沿海捎带出口业务方面取得突破。",
+      "source_page": 36,
+      "source_quote": "继续深化沿海捎带试点政策，力争在沿海捎带出口业务方面取得突破。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219464821"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "国际中转集拼业务",
+      "plan_summary": "推动国际中转集拼业务常态化开展、规模化运作，抢抓跨境电商机遇。",
+      "source_page": 36,
+      "source_quote": "全力推动国际中转集拼业务的常态化开展、规模化运作，抢抓跨境电商发展机遇，全面提升上海港的货源聚集效应；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219464821"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "南港滚装码头改建",
+      "plan_summary": "加快推进南港滚装码头改建，巩固滚装业务市场地位。",
+      "source_page": 36,
+      "source_quote": "加快推进南港滚装码头改建，巩固滚装业务市场地位；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219464821"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "全面预算与融资成本管控",
+      "plan_summary": "提高预算执行水平、合理控制成本支出，拓宽融资渠道进一步降低资金使用成本。",
+      "source_page": 37,
+      "source_quote": "提高预算执行水平，合理控制成本支出，继续强化全面预算管理；多措并举拓宽融资渠道，进一步降低资金使用成本；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219464821"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "BTOPS3.0及集中受理上线",
+      "plan_summary": "推动BTOPS3.0和集中受理上线，扩大F5G应用范围。",
+      "source_page": 37,
+      "source_quote": "推动BTOPS3.0 和集中受理的上线，扩大F5G 应用范围；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219464821"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "重点研发项目评审",
+      "plan_summary": "完成《大型集装箱港口智能绿色交通系统关键技术研究与示范》项目的评审。",
+      "source_page": 37,
+      "source_quote": "按计划推进各项国家重点研发项目，完成《大型集装箱港口智能绿色交通系统关键技术研究与示范》项目的评审；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219464821"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "洋山智能重卡先导示范项目验收",
+      "plan_summary": "持续开展洋山智能重卡示范运营项目，完成交通部先导示范项目的验收。",
+      "source_page": 37,
+      "source_quote": "持续开展洋山智能重卡示范运营项目，完善运营模式，提升安全性能，推动相关法律法规落地，完成交通部先导示范项目的验收；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219464821"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "绿色甲醇加注准备",
+      "plan_summary": "按计划推进绿色甲醇全链路工作和加注服务的各项准备工作。",
+      "source_page": 37,
+      "source_quote": "按计划推进绿色甲醇全链路工作和加注服务的各项准备工作，下好绿色能源加注先手棋；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219464821"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "2024年度节能减排计划",
+      "plan_summary": "落实2024年度节能减排计划，推进岸基供电、新能源内集卡应用等项目。",
+      "source_page": 37,
+      "source_quote": "认真落实2024 年度节能减排计划，持续推进岸基供电、新能源内集卡应用等项目，有效控制能耗量和能耗成本；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219464821"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "集装箱吞吐量目标",
+      "plan_summary": "加强生产组织管理，力争实现集装箱吞吐量新高。",
+      "source_page": 39,
+      "source_quote": "一是，加强生产组织管理，力争实现集装箱吞吐量新高。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222973300"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "沿海捎带业务",
+      "plan_summary": "继续推进沿海捎带业务，推动业务量稳定增长并实现突破。",
+      "source_page": 39,
+      "source_quote": "继续推进沿海捎带业务，推动业务量稳定增长并实现突破；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222973300"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "小洋山北侧工程",
+      "plan_summary": "推进小洋山北侧工程启动东护岸施工和南北联动开工。",
+      "source_page": 39,
+      "source_quote": "推进小洋山北侧工程启动东护岸施工和南北联动开工，",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222973300"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "洋山深水港区二期扩建工程",
+      "plan_summary": "力争洋山深水港区二期扩建工程年内完成项目核准并开工建设。",
+      "source_page": 39,
+      "source_quote": "力争洋山深水港区二期扩建工程年内完成项目核准并开工建设，",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222973300"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "罗东公司产能释放",
+      "plan_summary": "继续做好罗东公司产能释放、航线调整和效率提升。",
+      "source_page": 39,
+      "source_quote": "继续做好罗东公司的产能释放工作，做好航线调整和效率提升；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222973300"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "海铁联运业务拓展",
+      "plan_summary": "稳定现有货源，重点发展天天班列，提升长三角以外区域海铁联运比重。",
+      "source_page": 39,
+      "source_quote": "推进海铁联运业务发展，稳定现有货源，重点发展天天班列，提升长三角以外区域海铁联运的比重。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222973300"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "十五五规划编制",
+      "plan_summary": "全面启动公司“十五五”规划编制工作。",
+      "source_page": 39,
+      "source_quote": "全面启动公司“十五五”规划编制工作，科学谋划、深入思考公司新一轮五年发展方向，扎实开展好规划编制工作。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222973300"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "数字孪生港口模型开发",
+      "plan_summary": "开发数字孪生港口模型，实现港口全流程智能化控制，优化实时调度。",
+      "source_page": 40,
+      "source_quote": "发展智能化管理系统，开发数字孪生港口模型，实现港口全流程智能化控制，优化货物装卸实时调度；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222973300"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "绿色能源加注中心建设",
+      "plan_summary": "拓展岸基供电、LNG和绿色甲醇站点布局，探索氨、氢、生物燃料等新兴绿色燃料服务体系。",
+      "source_page": 40,
+      "source_quote": "大力提升港口绿色能源加注能力，拓展岸基供电、LNG 和绿色甲醇站点布局，探索氨、氢、生物燃料等更多新兴绿色燃料服务体系；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222973300"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "节能减排与能耗管控",
+      "plan_summary": "做好能耗总量管控，推进船舶岸基供电设施建设、非道路机械电动化等节能减排项目。",
+      "source_page": 40,
+      "source_quote": "做好公司能耗总量管控，跟踪各类节能减排政府补贴和低息贷款的申报，有效推进船舶岸基供电设施建设、非道路机械电动化等重点节能减排项目。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222973300"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "商务地产销售与合作",
+      "plan_summary": "推进港口商务地产项目销售，全力推进商业地产合资合作。",
+      "source_page": 40,
+      "source_quote": "继续做好港口商务地产项目，抓住新政利好，千方百计促销售，全力推进商业地产合资合作；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222973300"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "融资与资金成本控制",
+      "plan_summary": "统筹安排重点项目融资工作，努力降低公司资金成本。",
+      "source_page": 40,
+      "source_quote": "统筹安排融资，推进重点项目融资工作，努力降低公司资金成本，争取各类金融优惠政策支持；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222973300"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "小洋山北作业区西I阶段建设",
+      "plan_summary": "推进小洋山北作业区项目西I阶段于2026年底前全面建成。",
+      "source_page": 42,
+      "source_quote": "公司将积极推进小洋山北作业区项目西I 阶段2026 年底前全面建成；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225065811"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "罗泾港区改造二期竣工验收",
+      "plan_summary": "罗泾港区改造二期工程力争2026年底前具备竣工验收条件。",
+      "source_page": 42,
+      "source_quote": "罗泾港区改造二期工程力争2026 年底前具备竣工验收条件；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225065811"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "口岸开放与产能释放",
+      "plan_summary": "加快小洋山北作业区与罗泾港区口岸开放进程，推动码头运营能力如期释放。",
+      "source_page": 42,
+      "source_quote": "加快小洋山北作业区与罗泾港区口岸开放进程等，推动码头运营能力如期释放。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225065811"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "洋山港区一体化建设",
+      "plan_summary": "研究深化洋山港区一体化建设，落实生产组织一体化，拓展多业态同场作业模式。",
+      "source_page": 41,
+      "source_quote": "研究深化洋山港区一体化建设，落实生产组织一体化，拓展多业态同场作业模式；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225065811"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "增值业务拓展",
+      "plan_summary": "重点发展国际中转、沿海捎带、中转集拼、空箱调运、跨境电商等增值业务。",
+      "source_page": 41,
+      "source_quote": "重点发展国际中转、沿海捎带、中转集拼、空箱调运、跨境电商等增值业务；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225065811"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "多式联运中心建设",
+      "plan_summary": "加快建设长江经济带多式联运中心，扩大海铁联运服务范围，拓展空铁业务模式。",
+      "source_page": 42,
+      "source_quote": "加快建设长江经济带多式联运中心，把握内河航运高质量发展机遇；扩大海铁联运服务范围，拓展空铁业务模式，完善外高桥铁路进港业务运营方案；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225065811"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "绿色燃料加注能力建设",
+      "plan_summary": "有序提升绿色燃料加注能力，加快LNG等加注和供应保障设施布局。",
+      "source_page": 42,
+      "source_quote": "有序提升绿色燃料加注能力，加快LNG 等加注和供应保障设施布局；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225065811"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "人工智能融合应用",
+      "plan_summary": "推动人工智能等技术在港口运营、客户服务、决策支持中的融合应用。",
+      "source_page": 42,
+      "source_quote": "抓住人工智能发展浪潮，推动人工智能等技术在港口运营、客户服务、决策支持中的融合应用。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225065811"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "长滩地产去化招商与大厦迁建",
+      "plan_summary": "加快长滩项目剩余住宅去化，推进集中商业招商，实施浦东港务大厦迁建项目。",
+      "source_page": 42,
+      "source_quote": "公司将加快长滩项目剩余住宅去化，推进长滩项目集中商业招商，抓紧实施浦东港务大厦迁建项目",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225065811"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "中长期激励机制",
+      "plan_summary": "健全考核激励体系，推行中长期激励，激发团队活力。",
+      "source_page": 42,
+      "source_quote": "健全考核激励体系，推行中长期激励，激发团队活力；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225065811"
+    }
+  ]
+}

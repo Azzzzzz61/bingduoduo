@@ -1,0 +1,639 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "600019",
+    "name": "宝钢股份"
+  },
+  "plans": [
+    {
+      "target_type": "方向表述",
+      "topic": "经营业绩行业排名",
+      "plan_summary": "2022年努力实现经营业绩国内第一",
+      "source_page": 29,
+      "source_quote": "努力实现“经营业绩国内第一；核心产品市场占有率50%以上；钢铁主业人均钢产量达到1,620 吨/人•年；成本环比削减10.2 亿元以上；数智化转型取得新突破；重大项目实现节点”的经营总目标。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213210388"
+    },
+    {
+      "target_type": "数值",
+      "topic": "核心产品市场占有率",
+      "plan_summary": "2022年核心产品市场占有率达到50%以上",
+      "source_page": 29,
+      "source_quote": "核心产品市场占有率50%以上；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213210388"
+    },
+    {
+      "target_type": "数值",
+      "topic": "人均钢产量",
+      "plan_summary": "2022年钢铁主业人均钢产量达到1,620吨/人•年",
+      "source_page": 29,
+      "source_quote": "钢铁主业人均钢产量达到1,620 吨/人•年；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213210388"
+    },
+    {
+      "target_type": "数值",
+      "topic": "成本削减",
+      "plan_summary": "2022年成本环比削减10.2亿元以上",
+      "source_page": 29,
+      "source_quote": "成本环比削减10.2 亿元以上；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213210388"
+    },
+    {
+      "target_type": "数值",
+      "topic": "产铁量",
+      "plan_summary": "2022年计划产铁4,687万吨",
+      "source_page": 29,
+      "source_quote": "2022 年，公司计划产铁4,687 万吨，产钢5,148 万吨，销售商品坯材4,975 万吨、营业总收入3,315 亿元、营业成本2,971 亿元。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213210388"
+    },
+    {
+      "target_type": "数值",
+      "topic": "产钢量",
+      "plan_summary": "2022年计划产钢5,148万吨",
+      "source_page": 29,
+      "source_quote": "2022 年，公司计划产铁4,687 万吨，产钢5,148 万吨，销售商品坯材4,975 万吨、营业总收入3,315 亿元、营业成本2,971 亿元。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213210388"
+    },
+    {
+      "target_type": "数值",
+      "topic": "商品坯材销量",
+      "plan_summary": "2022年计划销售商品坯材4,975万吨",
+      "source_page": 29,
+      "source_quote": "2022 年，公司计划产铁4,687 万吨，产钢5,148 万吨，销售商品坯材4,975 万吨、营业总收入3,315 亿元、营业成本2,971 亿元。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213210388"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业总收入",
+      "plan_summary": "2022年计划营业总收入3,315亿元",
+      "source_page": 29,
+      "source_quote": "2022 年，公司计划产铁4,687 万吨，产钢5,148 万吨，销售商品坯材4,975 万吨、营业总收入3,315 亿元、营业成本2,971 亿元。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213210388"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业成本",
+      "plan_summary": "2022年计划营业成本2,971亿元",
+      "source_page": 29,
+      "source_quote": "2022 年，公司计划产铁4,687 万吨，产钢5,148 万吨，销售商品坯材4,975 万吨、营业总收入3,315 亿元、营业成本2,971 亿元。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213210388"
+    },
+    {
+      "target_type": "数值",
+      "topic": "固定资产投资预算",
+      "plan_summary": "2022年预算安排固定资产投资资金298.9亿元",
+      "source_page": 29,
+      "source_quote": "2022 年，公司预算安排固定资产投资资金298.9 亿元",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213210388"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "经营业绩行业排名",
+      "plan_summary": "2023年努力实现经营业绩国内第一",
+      "source_page": 32,
+      "source_quote": "努力实现“经营业绩国内第一；‘1+1+N’产品销量2618 万吨；钢铁主业人均钢产量达到1700 吨/人•年；成本环比削减 29 亿元以上，铁水成本保持行业前十，现货发生率6.2%；全面实现超低排放A 级企业创建；数智化转型保持引领；重大项目实现节点目标”的经营总目标。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216644445"
+    },
+    {
+      "target_type": "数值",
+      "topic": "“1+1+N”产品销量",
+      "plan_summary": "2023年“1+1+N”产品销量达到2,618万吨",
+      "source_page": 32,
+      "source_quote": "‘1+1+N’产品销量2618 万吨；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216644445"
+    },
+    {
+      "target_type": "数值",
+      "topic": "人均钢产量",
+      "plan_summary": "2023年钢铁主业人均钢产量达到1,700吨/人•年",
+      "source_page": 32,
+      "source_quote": "钢铁主业人均钢产量达到1700 吨/人•年；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216644445"
+    },
+    {
+      "target_type": "数值",
+      "topic": "成本削减",
+      "plan_summary": "2023年成本环比削减29亿元以上",
+      "source_page": 32,
+      "source_quote": "成本环比削减 29 亿元以上，",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216644445"
+    },
+    {
+      "target_type": "数值",
+      "topic": "铁水成本行业排名",
+      "plan_summary": "2023年铁水成本保持行业前十",
+      "source_page": 32,
+      "source_quote": "铁水成本保持行业前十，",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216644445"
+    },
+    {
+      "target_type": "数值",
+      "topic": "现货发生率",
+      "plan_summary": "2023年现货发生率为6.2%",
+      "source_page": 32,
+      "source_quote": "现货发生率6.2%；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216644445"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "超低排放A级企业创建",
+      "plan_summary": "2023年全面实现超低排放A级企业创建",
+      "source_page": 32,
+      "source_quote": "全面实现超低排放A 级企业创建；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216644445"
+    },
+    {
+      "target_type": "数值",
+      "topic": "产铁量",
+      "plan_summary": "2023年计划产铁4,877万吨",
+      "source_page": 32,
+      "source_quote": "2023 年，公司计划产铁4,877 万吨，产钢5,089 万吨，销售商品坯材5,121 万吨、营业总收入3,383 亿元、营业成本3,135 亿元。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216644445"
+    },
+    {
+      "target_type": "数值",
+      "topic": "产钢量",
+      "plan_summary": "2023年计划产钢5,089万吨",
+      "source_page": 32,
+      "source_quote": "2023 年，公司计划产铁4,877 万吨，产钢5,089 万吨，销售商品坯材5,121 万吨、营业总收入3,383 亿元、营业成本3,135 亿元。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216644445"
+    },
+    {
+      "target_type": "数值",
+      "topic": "商品坯材销量",
+      "plan_summary": "2023年计划销售商品坯材5,121万吨",
+      "source_page": 32,
+      "source_quote": "2023 年，公司计划产铁4,877 万吨，产钢5,089 万吨，销售商品坯材5,121 万吨、营业总收入3,383 亿元、营业成本3,135 亿元。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216644445"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业总收入",
+      "plan_summary": "2023年计划营业总收入3,383亿元",
+      "source_page": 32,
+      "source_quote": "2023 年，公司计划产铁4,877 万吨，产钢5,089 万吨，销售商品坯材5,121 万吨、营业总收入3,383 亿元、营业成本3,135 亿元。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216644445"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业成本",
+      "plan_summary": "2023年计划营业成本3,135亿元",
+      "source_page": 32,
+      "source_quote": "2023 年，公司计划产铁4,877 万吨，产钢5,089 万吨，销售商品坯材5,121 万吨、营业总收入3,383 亿元、营业成本3,135 亿元。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216644445"
+    },
+    {
+      "target_type": "数值",
+      "topic": "固定资产投资预算",
+      "plan_summary": "2023年预算安排固定资产投资资金282.8亿元",
+      "source_page": 33,
+      "source_quote": "2023 年，公司预算安排固定资产投资资金282.8 亿元",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216644445"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "经营业绩行业排名",
+      "plan_summary": "2024年努力实现经营业绩国内第一",
+      "source_page": 33,
+      "source_quote": "努力实现“经营业绩国内第一；‘1+1+N’产品销量3000 万吨，出口销量比例10%以上；成本环比削减30 亿元以上；技术节能量30 万吨标煤；‘场景+AI’应用≥100 个；重大项目实现节点目标”的经营总目标。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219853660"
+    },
+    {
+      "target_type": "数值",
+      "topic": "“1+1+N”产品销量",
+      "plan_summary": "2024年“1+1+N”产品销量3,000万吨",
+      "source_page": 33,
+      "source_quote": "‘1+1+N’产品销量3000 万吨，",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219853660"
+    },
+    {
+      "target_type": "数值",
+      "topic": "出口销量比例",
+      "plan_summary": "2024年出口销量比例10%以上",
+      "source_page": 33,
+      "source_quote": "出口销量比例10%以上；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219853660"
+    },
+    {
+      "target_type": "数值",
+      "topic": "成本削减",
+      "plan_summary": "2024年成本环比削减30亿元以上",
+      "source_page": 33,
+      "source_quote": "成本环比削减30 亿元以上；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219853660"
+    },
+    {
+      "target_type": "数值",
+      "topic": "技术节能量",
+      "plan_summary": "2024年技术节能量30万吨标煤",
+      "source_page": 33,
+      "source_quote": "技术节能量30 万吨标煤；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219853660"
+    },
+    {
+      "target_type": "数值",
+      "topic": "“场景+AI”应用数量",
+      "plan_summary": "2024年“场景+AI”应用≥100个",
+      "source_page": 33,
+      "source_quote": "‘场景+AI’应用≥100 个；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219853660"
+    },
+    {
+      "target_type": "数值",
+      "topic": "产铁量",
+      "plan_summary": "2024年计划产铁4,906万吨",
+      "source_page": 33,
+      "source_quote": "2024 年，公司计划产铁4,906 万吨、产钢5,150 万吨、销售商品坯材5,222 万吨，营业总收入3,302 亿元、营业成本3,034 亿元。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219853660"
+    },
+    {
+      "target_type": "数值",
+      "topic": "产钢量",
+      "plan_summary": "2024年计划产钢5,150万吨",
+      "source_page": 33,
+      "source_quote": "2024 年，公司计划产铁4,906 万吨、产钢5,150 万吨、销售商品坯材5,222 万吨，营业总收入3,302 亿元、营业成本3,034 亿元。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219853660"
+    },
+    {
+      "target_type": "数值",
+      "topic": "商品坯材销量",
+      "plan_summary": "2024年计划销售商品坯材5,222万吨",
+      "source_page": 33,
+      "source_quote": "2024 年，公司计划产铁4,906 万吨、产钢5,150 万吨、销售商品坯材5,222 万吨，营业总收入3,302 亿元、营业成本3,034 亿元。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219853660"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业总收入",
+      "plan_summary": "2024年计划营业总收入3,302亿元",
+      "source_page": 33,
+      "source_quote": "2024 年，公司计划产铁4,906 万吨、产钢5,150 万吨、销售商品坯材5,222 万吨，营业总收入3,302 亿元、营业成本3,034 亿元。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219853660"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业成本",
+      "plan_summary": "2024年计划营业成本3,034亿元",
+      "source_page": 33,
+      "source_quote": "2024 年，公司计划产铁4,906 万吨、产钢5,150 万吨、销售商品坯材5,222 万吨，营业总收入3,302 亿元、营业成本3,034 亿元。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219853660"
+    },
+    {
+      "target_type": "数值",
+      "topic": "固定资产投资预算",
+      "plan_summary": "2024年预算安排固定资产投资资金239.2亿元",
+      "source_page": 33,
+      "source_quote": "2024 年，公司预算安排固定资产投资资金239.2 亿元",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219853660"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "经营业绩行业排名",
+      "plan_summary": "2025年努力实现经营业绩国内第一",
+      "source_page": 31,
+      "source_quote": "努力实现“经营业绩国内第一；‘2+2+N’产品销量3259 万吨，出口销量比例10%以上；全口径人均产钢量1500 吨/人·年；成本环比削减29 亿元以上；‘场景+智能化’应用≥300 个；2025 年碳排放强度相比2020 年下降8%；重大项目实现节点目标”的经营总目标。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223329102"
+    },
+    {
+      "target_type": "数值",
+      "topic": "“2+2+N”产品销量",
+      "plan_summary": "2025年“2+2+N”产品销量3,259万吨",
+      "source_page": 31,
+      "source_quote": "‘2+2+N’产品销量3259 万吨，",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223329102"
+    },
+    {
+      "target_type": "数值",
+      "topic": "出口销量比例",
+      "plan_summary": "2025年出口销量比例10%以上",
+      "source_page": 31,
+      "source_quote": "出口销量比例10%以上；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223329102"
+    },
+    {
+      "target_type": "数值",
+      "topic": "全口径人均产钢量",
+      "plan_summary": "2025年全口径人均产钢量1,500吨/人·年",
+      "source_page": 31,
+      "source_quote": "全口径人均产钢量1500 吨/人·年；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223329102"
+    },
+    {
+      "target_type": "数值",
+      "topic": "成本削减",
+      "plan_summary": "2025年成本环比削减29亿元以上",
+      "source_page": 31,
+      "source_quote": "成本环比削减29 亿元以上；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223329102"
+    },
+    {
+      "target_type": "数值",
+      "topic": "“场景+智能化”应用数量",
+      "plan_summary": "2025年“场景+智能化”应用≥300个",
+      "source_page": 31,
+      "source_quote": "‘场景+智能化’应用≥300 个；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223329102"
+    },
+    {
+      "target_type": "数值",
+      "topic": "碳排放强度降幅",
+      "plan_summary": "2025年碳排放强度相比2020年下降8%",
+      "source_page": 31,
+      "source_quote": "2025 年碳排放强度相比2020 年下降8%；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223329102"
+    },
+    {
+      "target_type": "数值",
+      "topic": "产铁量",
+      "plan_summary": "2025年计划产铁4,879万吨",
+      "source_page": 31,
+      "source_quote": "2025 年，公司计划产铁4,879 万吨、产钢5,261 万吨、销售商品坯材5,224 万吨，营业总收入3,120 亿元、营业成本2,909 亿元。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223329102"
+    },
+    {
+      "target_type": "数值",
+      "topic": "产钢量",
+      "plan_summary": "2025年计划产钢5,261万吨",
+      "source_page": 31,
+      "source_quote": "2025 年，公司计划产铁4,879 万吨、产钢5,261 万吨、销售商品坯材5,224 万吨，营业总收入3,120 亿元、营业成本2,909 亿元。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223329102"
+    },
+    {
+      "target_type": "数值",
+      "topic": "商品坯材销量",
+      "plan_summary": "2025年计划销售商品坯材5,224万吨",
+      "source_page": 31,
+      "source_quote": "2025 年，公司计划产铁4,879 万吨、产钢5,261 万吨、销售商品坯材5,224 万吨，营业总收入3,120 亿元、营业成本2,909 亿元。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223329102"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业总收入",
+      "plan_summary": "2025年计划营业总收入3,120亿元",
+      "source_page": 31,
+      "source_quote": "2025 年，公司计划产铁4,879 万吨、产钢5,261 万吨、销售商品坯材5,224 万吨，营业总收入3,120 亿元、营业成本2,909 亿元。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223329102"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业成本",
+      "plan_summary": "2025年计划营业成本2,909亿元",
+      "source_page": 31,
+      "source_quote": "2025 年，公司计划产铁4,879 万吨、产钢5,261 万吨、销售商品坯材5,224 万吨，营业总收入3,120 亿元、营业成本2,909 亿元。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223329102"
+    },
+    {
+      "target_type": "数值",
+      "topic": "固定资产投资预算",
+      "plan_summary": "2025年预算安排固定资产投资资金239.1亿元",
+      "source_page": 31,
+      "source_quote": "2025 年，公司预算安排固定资产投资资金239.1 亿元",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223329102"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "经营业绩行业排名",
+      "plan_summary": "2026年努力实现经营业绩国内第一",
+      "source_page": 32,
+      "source_quote": "努力实现“经营业绩国内第一；‘2+2+N’产品销量3486万吨，出口销量比例10%以上；全口径人均产钢量1600吨/人·年；吨钢成本环比削减100元/吨以上；‘场景+AI’应用≥500个；2026年碳排放强度达到1.94t/t；重大项目实现节点目标”的经营总目标。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225257227"
+    },
+    {
+      "target_type": "数值",
+      "topic": "“2+2+N”产品销量",
+      "plan_summary": "2026年“2+2+N”产品销量3,486万吨",
+      "source_page": 32,
+      "source_quote": "‘2+2+N’产品销量3486万吨，",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225257227"
+    },
+    {
+      "target_type": "数值",
+      "topic": "出口销量比例",
+      "plan_summary": "2026年出口销量比例10%以上",
+      "source_page": 32,
+      "source_quote": "出口销量比例10%以上；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225257227"
+    },
+    {
+      "target_type": "数值",
+      "topic": "全口径人均产钢量",
+      "plan_summary": "2026年全口径人均产钢量1,600吨/人·年",
+      "source_page": 32,
+      "source_quote": "全口径人均产钢量1600吨/人·年；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225257227"
+    },
+    {
+      "target_type": "数值",
+      "topic": "吨钢成本削减",
+      "plan_summary": "2026年吨钢成本环比削减100元/吨以上",
+      "source_page": 32,
+      "source_quote": "吨钢成本环比削减100元/吨以上；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225257227"
+    },
+    {
+      "target_type": "数值",
+      "topic": "“场景+AI”应用数量",
+      "plan_summary": "2026年“场景+AI”应用≥500个",
+      "source_page": 32,
+      "source_quote": "‘场景+AI’应用≥500个；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225257227"
+    },
+    {
+      "target_type": "数值",
+      "topic": "碳排放强度",
+      "plan_summary": "2026年碳排放强度达到1.94t/t",
+      "source_page": 32,
+      "source_quote": "2026年碳排放强度达到1.94t/t；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225257227"
+    },
+    {
+      "target_type": "数值",
+      "topic": "产铁量",
+      "plan_summary": "2026年计划产铁4,854万吨",
+      "source_page": 32,
+      "source_quote": "2026年，公司计划产铁4,854万吨、产钢5,151万吨、销售商品坯材5,357万吨，营业总收入3,300亿元、营业成本3,046亿元。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225257227"
+    },
+    {
+      "target_type": "数值",
+      "topic": "产钢量",
+      "plan_summary": "2026年计划产钢5,151万吨",
+      "source_page": 32,
+      "source_quote": "2026年，公司计划产铁4,854万吨、产钢5,151万吨、销售商品坯材5,357万吨，营业总收入3,300亿元、营业成本3,046亿元。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225257227"
+    },
+    {
+      "target_type": "数值",
+      "topic": "商品坯材销量",
+      "plan_summary": "2026年计划销售商品坯材5,357万吨",
+      "source_page": 32,
+      "source_quote": "2026年，公司计划产铁4,854万吨、产钢5,151万吨、销售商品坯材5,357万吨，营业总收入3,300亿元、营业成本3,046亿元。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225257227"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业总收入",
+      "plan_summary": "2026年计划营业总收入3,300亿元",
+      "source_page": 32,
+      "source_quote": "2026年，公司计划产铁4,854万吨、产钢5,151万吨、销售商品坯材5,357万吨，营业总收入3,300亿元、营业成本3,046亿元。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225257227"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业成本",
+      "plan_summary": "2026年计划营业成本3,046亿元",
+      "source_page": 32,
+      "source_quote": "2026年，公司计划产铁4,854万吨、产钢5,151万吨、销售商品坯材5,357万吨，营业总收入3,300亿元、营业成本3,046亿元。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225257227"
+    },
+    {
+      "target_type": "数值",
+      "topic": "投资资金预算",
+      "plan_summary": "2026年计划安排投资资金210.35亿元",
+      "source_page": 33,
+      "source_quote": "2026年，宝钢股份计划安排资金210.35亿元。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225257227"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "宝山基地硅钢后续工程投产",
+      "plan_summary": "2026年宝山基地重点推进硅钢后续工程全线投产",
+      "source_page": 33,
+      "source_quote": "宝山基地重点推进硅钢后续工程全线投产、一高炉大修系统年修、推进无缝钢管精品基地分期建设；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225257227"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "青山基地取向硅钢产线投产",
+      "plan_summary": "2026年青山基地实现高端取向硅钢绿色制造结构优化工程相关产线投产",
+      "source_page": 33,
+      "source_quote": "青山基地实现高端取向硅钢绿色制造结构优化工程相关产线投产，开展CSP连铸、轧钢工序改造前期工作；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225257227"
+    }
+  ]
+}

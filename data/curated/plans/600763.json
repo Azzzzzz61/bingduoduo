@@ -1,0 +1,359 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "600763",
+    "name": "通策医疗"
+  },
+  "plans": [
+    {
+      "target_type": "方向表述",
+      "topic": "蒲公英医院项目扩张",
+      "plan_summary": "短期大力发展蒲公英医院，发挥投入小、培育期短优势，根据团队进度控制开业实现高效扩张。",
+      "source_page": 30,
+      "source_quote": "短期内，大力发展蒲公英医院，发挥其投入相对小、培育期短、见效快等多重优势，满足上市公司短期利润快速增长需要，能够实现快速扩张。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213168936"
+    },
+    {
+      "target_type": "数值",
+      "topic": "紫金港医院新增牙椅",
+      "plan_summary": "紫金港医院建成后计划在杭州新增牙椅（床位）超500张。",
+      "source_page": 31,
+      "source_quote": "紫金港医院是公司重点布局的头面部医学中心，面积达58868.65 平方米，定位以口腔医疗服务为主兼有疾病预防、保健、科研、教学等多重功能，建成后计划将为公司在杭州新增牙椅（床位）超500 张，补全紫金港区域的空白，进一步提升杭州口腔医院集团的接诊能力，保持公司中期增长源动力。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213168936"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "滨江“未来医院”项目建设",
+      "plan_summary": "2022年重点推进滨江“未来医院”项目建设，打造全数字化口腔诊疗体验。",
+      "source_page": 31,
+      "source_quote": "位于滨江的“未来医院”项目亦是2022 年公司完善杭州区域布局的重点项目，公司计划以未来口腔医院为蓝图建设滨江医院，客户将在该医院中体验全数字化的客户旅程。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213168936"
+    },
+    {
+      "target_type": "数值",
+      "topic": "滨江“未来医院”新增牙椅",
+      "plan_summary": "滨江“未来医院”建成后计划在杭州新增牙椅43台。",
+      "source_page": 31,
+      "source_quote": "该院建成后将在杭州新增牙椅43 台，更重要的是成为未来各个医院升级的看板。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213168936"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "武汉存济首家蒲公英分院开业",
+      "plan_summary": "武汉存济口腔医院首家蒲公英分院将于2022年开业。",
+      "source_page": 32,
+      "source_quote": "实现盈亏平衡，其首家蒲公英分院也将于今年开业。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213168936"
+    },
+    {
+      "target_type": "数值",
+      "topic": "三叶儿童口腔会员存有量",
+      "plan_summary": "2022年三叶儿童口腔全年目标会员量存有量超5万名。",
+      "source_page": 32,
+      "source_quote": "2022 年三叶医院诊所规模进一步发展，全年目标计划会员量存有量超5 万名，服务儿童家庭门诊人次超30 万人次。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213168936"
+    },
+    {
+      "target_type": "数值",
+      "topic": "三叶儿童口腔门诊人次",
+      "plan_summary": "2022年三叶儿童口腔全年目标服务儿童家庭门诊人次超30万人次。",
+      "source_page": 32,
+      "source_quote": "2022 年三叶医院诊所规模进一步发展，全年目标计划会员量存有量超5 万名，服务儿童家庭门诊人次超30 万人次。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213168936"
+    },
+    {
+      "target_type": "数值",
+      "topic": "业绩增长目标",
+      "plan_summary": "2023年确保业绩增长不低于25%。",
+      "source_page": 31,
+      "source_quote": "公司紧密围绕战略规划制订经营计划，确保业绩增长不低于25%。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216652357"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "全面推行“三三制”工作模式",
+      "plan_summary": "2023年在集团、区域总院和分院建立三个层级的三人组管理团队。",
+      "source_page": 31,
+      "source_quote": "2023 年公司全面推行“三三制”的工作模式，在集团、区域总院和分院，建立三个层级的三人组管理团队。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216652357"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "杭口集团总部平台化转型",
+      "plan_summary": "将杭口集团总部转型为医院运营平台，建立电商、呼叫、会员卡、广告、价格和媒体六大中心。",
+      "source_page": 32,
+      "source_quote": "杭口集团总部将转型为医院运营平台，建立电商平台、呼叫中心、杭口平台卡部、广告中心、价格中心和媒体中心六大中心，统筹体系内、外各医院平台化工作。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216652357"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "阿米巴经营与成本核算",
+      "plan_summary": "继续落实阿米巴经营理念，合理划小成本费用核算单位并完善团队费用归集。",
+      "source_page": 32,
+      "source_quote": "继续落实阿米巴经营理念，合理划小成本费用核算单位，更为准确地反映各团队的真实经营情况。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216652357"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "种植牙集采响应与定价规范",
+      "plan_summary": "推出低价种植业务并调整种植牙收费体系为“耗材和服务费”透明标价。",
+      "source_page": 32,
+      "source_quote": "第一，向患者推出低价种植业务，推动通策高中低口腔超市的概念，提升市场占有率；第二，调整种植牙收费体系，“耗材和服务费”的标价方式更为透明的体现院区种植项目的收费标准。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216652357"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "滨江“未来医院”项目建设",
+      "plan_summary": "2023年重点推进滨江“未来医院”项目，打造全数字化口腔诊疗体验。",
+      "source_page": 33,
+      "source_quote": "位于滨江的“未来医院”项目亦是2023 年公司完善杭州区域布局的重点项目，公司计划以未来口腔医院为蓝图建设滨江医院，客户将在该医院中体验全数字化的客户旅程。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216652357"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "三叶儿童口腔组织体系建设",
+      "plan_summary": "2023年三叶儿童口腔成立运营部、医生委员会和会员部。",
+      "source_page": 34,
+      "source_quote": "2023 年，三叶要成立运营部、医生委员会和会员部。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216652357"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "建设6大平台运营中心",
+      "plan_summary": "杭口集团转型为平台化运营中心，建设广告、媒体、电商、呼叫、会员卡、价格六大中心。",
+      "source_page": 32,
+      "source_quote": "根据公司的战略规划，杭口集团将转型为平台化运营中心，建设杭口集团广告、媒体、电商、呼叫、会员卡、价格六大中心。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219833162"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "分级体系与诊疗流程标准化",
+      "plan_summary": "持续开展分级体系构建专项培训，搭建医院质量管理组织体系并优化信息系统。",
+      "source_page": 32,
+      "source_quote": "为实现工作目标，将持续开展院区医务管理培训、诊疗流程标准化培训、疑难病例讨论会等系列培训及会议，搭建医院质量管理组织体系架构，梳理管理流程，达成院区能基于医生队伍的专业能力和运营能力，给患者提供全方位服务的工作目标。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219833162"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "蒲公英医院KPI考核体系",
+      "plan_summary": "2024年推进所有蒲公英医院以诸暨口腔医院为标杆，建立包含收入、利润和最低利润率要求的年度KPI体系。",
+      "source_page": 32,
+      "source_quote": "2024 年，公司将推进所有蒲公英医院以诸暨口腔医院（具体数据如下图所示）为标杆，对蒲公英分院的考核将以医院五年的发展规划为指引，形成包括收入、利润和最低利润率要求的年度KPI 指标体系。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219833162"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "优质标的并购与加盟探索",
+      "plan_summary": "通过收购优质性价比口腔标的和加盟方式拓展全国市场。",
+      "source_page": 32,
+      "source_quote": "另一方面通过全国战略做广度，通策的口腔版图不会仅靠自建医院完成，更多通过收购优质性价比的口腔标的和加盟完成。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219833162"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "全员营销与品牌推广",
+      "plan_summary": "开展“月月有主题，周周有活动”全员营销活动并建立跨院区运营会议机制。",
+      "source_page": 33,
+      "source_quote": "为了扩大公司及各医院品牌知名度，培养员工的营销意识，加强员工对公司品牌的认可，促进员工参与营销的积极性和创造性,新的一年“拥抱政策、惠及大众——月月有主题，周周有活动”宣传，开展全员营销活动。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219833162"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "成立CM管理中心与试点",
+      "plan_summary": "2024年成立CM管理中心，融合客服、咨询与客户终身管理职能，并推动三家试点医院先行探索验证。",
+      "source_page": 34,
+      "source_quote": "2024 年，公司以客户为中心，成立CM 管理中心，融合客户服务、咨询和客户终身管理等职能，通过对客户需求的采集和梳理，形成任务清单，并组织医院各模块响应需求，整合跨职能、跨团队的资源，为最有价值的客户提供个性化的服务。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219833162"
+    },
+    {
+      "target_type": "数值",
+      "topic": "医生分级认证",
+      "plan_summary": "2025年完成2,500名医生分级认证（专家/资深/主治/住院）。",
+      "source_page": 33,
+      "source_quote": "完成2,500 名医生分级认证（专家/资深/主治/住院），AI 排班系统实现医生与病例精准匹配，椅效大幅提升20%。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223313625"
+    },
+    {
+      "target_type": "数值",
+      "topic": "AI排班椅效提升",
+      "plan_summary": "通过AI排班系统实现医生与病例精准匹配，椅效大幅提升20%。",
+      "source_page": 33,
+      "source_quote": "完成2,500 名医生分级认证（专家/资深/主治/住院），AI 排班系统实现医生与病例精准匹配，椅效大幅提升20%。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223313625"
+    },
+    {
+      "target_type": "数值",
+      "topic": "医生集团2.0跨院调度",
+      "plan_summary": "启动“医生集团2.0”计划，动态调度300名医生跨院协作支援未盈利医院及基层市场。",
+      "source_page": 33,
+      "source_quote": "启动“医生集团2.0”计划，动态调度300 名医生跨院协作，支援未盈利医院及基层市场，",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223313625"
+    },
+    {
+      "target_type": "数值",
+      "topic": "One ID与跨院调阅率",
+      "plan_summary": "完成客户与医生One ID全集团覆盖，打通HIS、CRM、质控平台数据壁垒，实现诊疗记录跨院调阅率100%。",
+      "source_page": 34,
+      "source_quote": "完成客户One ID 与医生One ID 全集团覆盖，打通HIS、CRM、质控平台数据壁垒，实现诊疗记录跨院调阅率100%。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223313625"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "AI数据中台上线",
+      "plan_summary": "上线AI数据中台（Deepseek），赋能智能客服和病例质控等场景。",
+      "source_page": 34,
+      "source_quote": "上线AI 数据中台（Deepseek），赋能智能客服、病例质控等场景，诊疗效率提升，审批流程压缩。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223313625"
+    },
+    {
+      "target_type": "数值",
+      "topic": "供应链子公司集采降本",
+      "plan_summary": "成立供应链子公司，实现集中采购耗材成本再降10%。",
+      "source_page": 34,
+      "source_quote": "落实产业链整合，成立供应链子公司，集中采购耗材成本再降10%。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223313625"
+    },
+    {
+      "target_type": "数值",
+      "topic": "设备闲置率控制",
+      "plan_summary": "推广Vamed后勤管理模式，将设备闲置率降至10%以下。",
+      "source_page": 34,
+      "source_quote": "推广Vamed 后勤管理模式，实现设备全生命周期管理，闲置率降至10%以下，坪效提升。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223313625"
+    },
+    {
+      "target_type": "数值",
+      "topic": "滨江院区AI影像识别准确率",
+      "plan_summary": "滨江院区引入CBCT影像AI分析技术，实现龋齿、颌骨病变自动识别准确率≥95%。",
+      "source_page": 34,
+      "source_quote": "引入CBCT 影像AI 分析技术，实现龋齿、颌骨病变自动识别，准确率≥95%。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223313625"
+    },
+    {
+      "target_type": "数值",
+      "topic": "滨江院区牙椅动态调度与利用率",
+      "plan_summary": "滨江院区周末释放60%牙椅资源至学生及家庭用户，提升资源利用率30%。",
+      "source_page": 34,
+      "source_quote": "动态资源调度：利用AI 分析滨江人群就诊偏好，优化排班策略，工作日优先服务老年患者，周末释放60%牙椅资源至学生及家庭用户，提升资源利用率30%。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223313625"
+    },
+    {
+      "target_type": "数值",
+      "topic": "紫金港院区专科医师培训",
+      "plan_summary": "紫金港院区打造全息影像教学中心，年培训专科医师500人次。",
+      "source_page": 35,
+      "source_quote": "打造全息影像教学中心，利用AR/VR 技术模拟复杂手术场景，年培训专科医师500 人次；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223313625"
+    },
+    {
+      "target_type": "数值",
+      "topic": "紫金港院区老年筛查服务",
+      "plan_summary": "紫金港院区开展“AI口腔健康进万家”行动，年服务目标5万人次。",
+      "source_page": 35,
+      "source_quote": "联合街道开展“AI 口腔健康进万家”行动，为老年群体提供免费龋齿筛查及远程健康管理，年服务目标5 万人次；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223313625"
+    },
+    {
+      "target_type": "数值",
+      "topic": "紫金港院区家庭联名会员",
+      "plan_summary": "紫金港院区推出家庭联名会员计划，服务覆盖3万户家庭。",
+      "source_page": 35,
+      "source_quote": "推出家庭联名会员计划，绑定智能设备实现全家口腔数据共享，服务覆盖3 万户家庭。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223313625"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "运营效率与服务品质提升",
+      "plan_summary": "2026年聚焦医疗服务本源，优化诊疗路径与资源配置，持续提升运营效率与服务品质。（切片中(三)经营计划正文为空，取自(二)公司发展战略）",
+      "source_page": 22,
+      "source_quote": "2026 年，公司将坚持运用第一性原理，聚焦医疗服务本源，优化诊疗路径与资源配置，持续提升运营效率与服务品质。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225117888"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "下沉市场拓展与普惠产品矩阵",
+      "plan_summary": "通过网格化营销体系和多层次普惠产品矩阵全力攻坚下沉市场，扩大市场份额与客户基数。",
+      "source_page": 22,
+      "source_quote": "一方面，通过网格化营销体系深度覆盖目标区域，精准触达广泛客群；另一方面，构建多层次普惠产品矩阵，以高性价比服务降低消费门槛，在扩大市场份额的同时，实现客户基数的跨越式增长。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225117888"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "AI赋能诊疗与分级诊疗网络",
+      "plan_summary": "通过AI技术赋能诊疗、优化分级诊疗网络布局并创新口腔医疗服务模式。",
+      "source_page": 22,
+      "source_quote": "与此同时，公司将通过AI 技术赋能诊疗、优化分级诊疗网络布局、创新口腔医疗服务模式，着力打造中国口腔医疗管理的行业标杆。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225117888"
+    }
+  ]
+}

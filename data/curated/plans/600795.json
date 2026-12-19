@@ -1,0 +1,439 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "600795",
+    "name": "国电电力"
+  },
+  "plans": [
+    {
+      "target_type": "数值",
+      "topic": "新能源资源获取",
+      "plan_summary": "2022年计划获取新能源资源超过1000万千瓦。",
+      "source_page": 32,
+      "source_quote": "2022 年公司将加快新能源开发，2022 年计划获取新能源资源超过1000 万千瓦，核准930.96 万千瓦，开工665.94 万千瓦，投产484.21 万千瓦。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213109234"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新能源核准",
+      "plan_summary": "2022年计划核准新能源930.96万千瓦。",
+      "source_page": 32,
+      "source_quote": "2022 年计划获取新能源资源超过1000 万千瓦，核准930.96 万千瓦，开工665.94 万千瓦，投产484.21 万千瓦。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213109234"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新能源开工",
+      "plan_summary": "2022年计划开工新能源665.94万千瓦。",
+      "source_page": 32,
+      "source_quote": "核准930.96 万千瓦，开工665.94 万千瓦，投产484.21 万千瓦。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213109234"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新能源投产",
+      "plan_summary": "2022年计划投产新能源484.21万千瓦。",
+      "source_page": 32,
+      "source_quote": "开工665.94 万千瓦，投产484.21 万千瓦。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213109234"
+    },
+    {
+      "target_type": "数值",
+      "topic": "十四五新增新能源装机",
+      "plan_summary": "“十四五”期间新增新能源装机3500万千瓦。",
+      "source_page": 32,
+      "source_quote": "“十四五”期间新增新能源装机3500 万千瓦，公司清洁能源装机占比达到40%以上；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213109234"
+    },
+    {
+      "target_type": "数值",
+      "topic": "清洁能源装机占比",
+      "plan_summary": "“十四五”期间公司清洁能源装机占比达到40%以上。",
+      "source_page": 32,
+      "source_quote": "“十四五”期间新增新能源装机3500 万千瓦，公司清洁能源装机占比达到40%以上；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213109234"
+    },
+    {
+      "target_type": "数值",
+      "topic": "原煤需求量",
+      "plan_summary": "2022年全年原煤需求量约1.90亿吨。",
+      "source_page": 32,
+      "source_quote": "公司2022 年全年原煤需求量约1.90 亿吨",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213109234"
+    },
+    {
+      "target_type": "数值",
+      "topic": "年度长协合同覆盖率",
+      "plan_summary": "2022年煤炭年度长协合同覆盖率达到100%。",
+      "source_page": 32,
+      "source_quote": "公司年度长协合同覆盖率达到100%，预计煤炭采购价格将稳中有降。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213109234"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "电力市场交易份额",
+      "plan_summary": "推动电力交易份额稳步提升，确保交易电量市场占比高于容量占比。",
+      "source_page": 32,
+      "source_quote": "推动电力交易份额稳步提升，确保交易电量市场占比高于容量占比，确保电量基本盘稳定。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213109234"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新能源资源获取",
+      "plan_summary": "2023年计划获取新能源资源超过1400万千瓦。",
+      "source_page": 34,
+      "source_quote": "2023 年计划获取新能源资源超过1400 万千瓦，核准1200 万千瓦，开工960 万千瓦，投产800 万千瓦。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216418390"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新能源核准",
+      "plan_summary": "2023年计划核准新能源1200万千瓦。",
+      "source_page": 34,
+      "source_quote": "2023 年计划获取新能源资源超过1400 万千瓦，核准1200 万千瓦，开工960 万千瓦，投产800 万千瓦。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216418390"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新能源开工",
+      "plan_summary": "2023年计划开工新能源960万千瓦。",
+      "source_page": 34,
+      "source_quote": "核准1200 万千瓦，开工960 万千瓦，投产800 万千瓦。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216418390"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新能源投产",
+      "plan_summary": "2023年计划投产新能源800万千瓦。",
+      "source_page": 34,
+      "source_quote": "开工960 万千瓦，投产800 万千瓦。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216418390"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "煤电交易电价与绿电营销",
+      "plan_summary": "争取高电价交易品种，推进新能源绿电、绿证协同发力，争取煤电交易电价继续顶格上浮。",
+      "source_page": 34,
+      "source_quote": "争取高电价交易品种，推进新能源绿电、绿证协同发力，争取煤电交易电价继续顶格上浮。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216418390"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "低成本融资",
+      "plan_summary": "持续推广绿债、可再生能源贷款等低成本融资方式，降低资金成本率。",
+      "source_page": 34,
+      "source_quote": "持续推广绿债、可再生能源贷款等低成本融资方式，降低资金成本率。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216418390"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "智能管控平台与数据贯通",
+      "plan_summary": "加快全业务域智能管控平台建设，完成全量数据贯通，实现多业务数据互联互通。",
+      "source_page": 34,
+      "source_quote": "加快推进全业务域智能管控平台建设，完成全量数据贯通，打破“信息壁垒”，实现生产、安全、运营等多业务数据的互联互通。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216418390"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "核心技术攻关",
+      "plan_summary": "重点开展低成本CCUS、深远海风电开发、多能互补、规模储能储热等核心技术攻关。",
+      "source_page": 34,
+      "source_quote": "重点开展低成本CCUS、深远海风电开发、多能互补、规模储能储热等核心技术攻关",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216418390"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新能源资源获取",
+      "plan_summary": "2024年计划获取新能源资源超过1400万千瓦。",
+      "source_page": 36,
+      "source_quote": "2024 年计划获取新能源资源超过1400 万千瓦,核准1200 万千瓦，开工830 万千瓦，投产860 万千瓦。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219624099"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新能源核准",
+      "plan_summary": "2024年计划核准新能源1200万千瓦。",
+      "source_page": 36,
+      "source_quote": "2024 年计划获取新能源资源超过1400 万千瓦,核准1200 万千瓦，开工830 万千瓦，投产860 万千瓦。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219624099"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新能源开工",
+      "plan_summary": "2024年计划开工新能源830万千瓦。",
+      "source_page": 36,
+      "source_quote": "核准1200 万千瓦，开工830 万千瓦，投产860 万千瓦。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219624099"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新能源投产",
+      "plan_summary": "2024年计划投产新能源860万千瓦。",
+      "source_page": 36,
+      "source_quote": "开工830 万千瓦，投产860 万千瓦。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219624099"
+    },
+    {
+      "target_type": "数值",
+      "topic": "煤电机组深度调峰",
+      "plan_summary": "深入推进煤电机组“三改联动”，推动更多机组实现20%负荷深调水平。",
+      "source_page": 36,
+      "source_quote": "深入推进煤电机组“三改联动”，增加调峰能力、供热能力，更多机组实现20%负荷深调水平；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219624099"
+    },
+    {
+      "target_type": "数值",
+      "topic": "电价上浮目标",
+      "plan_summary": "合理完善中长期电力市场分析预测，争取实现电价上浮20%目标。",
+      "source_page": 36,
+      "source_quote": "合理完善中长期电力市场分析预测，争取实现电价上浮20%目标，稳固全年电力收入“基本盘”。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219624099"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "高价电交易与容量电费",
+      "plan_summary": "积极争取省间现货、跨区外送等高价电交易，足额争取容量电费。",
+      "source_page": 36,
+      "source_quote": "积极争取省间现货、跨区外送等高价电交易，足额争取容量电费，提价保量，维护电价收益水平。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219624099"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "新能源前沿技术与战新产业",
+      "plan_summary": "推进深远海大容量风电、规模储能储热、离网制氢制氨等项目实施，提升战新产业营收占比。",
+      "source_page": 36,
+      "source_quote": "加快推进深远海大容量风电、规模储能储热、离网制氢制氨等项目实施，抢占新能源技术制高点",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219624099"
+    },
+    {
+      "target_type": "数值",
+      "topic": "火电核准备案",
+      "plan_summary": "2025年计划火电核准备案200万千瓦。",
+      "source_page": 34,
+      "source_quote": "2025 年计划火电核准备案200 万千瓦，开工147 万千瓦，投产764 万千瓦；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223099977"
+    },
+    {
+      "target_type": "数值",
+      "topic": "火电开工",
+      "plan_summary": "2025年计划火电开工147万千瓦。",
+      "source_page": 34,
+      "source_quote": "2025 年计划火电核准备案200 万千瓦，开工147 万千瓦，投产764 万千瓦；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223099977"
+    },
+    {
+      "target_type": "数值",
+      "topic": "火电投产",
+      "plan_summary": "2025年计划火电投产764万千瓦。",
+      "source_page": 34,
+      "source_quote": "2025 年计划火电核准备案200 万千瓦，开工147 万千瓦，投产764 万千瓦；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223099977"
+    },
+    {
+      "target_type": "数值",
+      "topic": "水电核准备案",
+      "plan_summary": "2025年计划水电核准备案272.15万千瓦。",
+      "source_page": 34,
+      "source_quote": "水电核准备案272.15 万千瓦，开工363.10 万千瓦，投产136.50 万千瓦；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223099977"
+    },
+    {
+      "target_type": "数值",
+      "topic": "水电开工",
+      "plan_summary": "2025年计划水电开工363.10万千瓦。",
+      "source_page": 34,
+      "source_quote": "水电核准备案272.15 万千瓦，开工363.10 万千瓦，投产136.50 万千瓦；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223099977"
+    },
+    {
+      "target_type": "数值",
+      "topic": "水电投产",
+      "plan_summary": "2025年计划水电投产136.50万千瓦。",
+      "source_page": 34,
+      "source_quote": "水电核准备案272.15 万千瓦，开工363.10 万千瓦，投产136.50 万千瓦；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223099977"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新能源核准备案",
+      "plan_summary": "2025年计划新能源核准备案1141.81万千瓦。",
+      "source_page": 34,
+      "source_quote": "新能源核准备案1141.81 万千瓦，开工519.62 万千瓦，投产641.59 万千瓦。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223099977"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新能源开工",
+      "plan_summary": "2025年计划新能源开工519.62万千瓦。",
+      "source_page": 34,
+      "source_quote": "新能源核准备案1141.81 万千瓦，开工519.62 万千瓦，投产641.59 万千瓦。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223099977"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新能源投产",
+      "plan_summary": "2025年计划新能源投产641.59万千瓦。",
+      "source_page": 34,
+      "source_quote": "新能源核准备案1141.81 万千瓦，开工519.62 万千瓦，投产641.59 万千瓦。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223099977"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "CCUS与科技创新",
+      "plan_summary": "加大CCUS领域和煤炭绿色智能开发方面的资金投入与项目布局，打造行业标杆。",
+      "source_page": 34,
+      "source_quote": "加大CCUS 领域和煤炭绿色智能开发方面的资金投入、项目布局，打造CCUS 领域行业标杆，培育更多新质生产力。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223099977"
+    },
+    {
+      "target_type": "数值",
+      "topic": "火电投产",
+      "plan_summary": "2026年计划投产火电345万千瓦。",
+      "source_page": 37,
+      "source_quote": "2026 年计划投产火电345 万千瓦、水电379.65 万千瓦、新能源677.27 万千瓦。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225103091"
+    },
+    {
+      "target_type": "数值",
+      "topic": "水电投产",
+      "plan_summary": "2026年计划投产水电379.65万千瓦。",
+      "source_page": 37,
+      "source_quote": "2026 年计划投产火电345 万千瓦、水电379.65 万千瓦、新能源677.27 万千瓦。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225103091"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新能源投产",
+      "plan_summary": "2026年计划投产新能源677.27万千瓦。",
+      "source_page": 37,
+      "source_quote": "2026 年计划投产火电345 万千瓦、水电379.65 万千瓦、新能源677.27 万千瓦。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225103091"
+    },
+    {
+      "target_type": "数值",
+      "topic": "绿电消费占比与碳履约",
+      "plan_summary": "及时全面完成碳交易履约，保持全产业100%绿电消费。",
+      "source_page": 37,
+      "source_quote": "持续加强碳资产管理，及时全面完成碳交易履约，保持全产业100%绿电消费，提升碳资产收益能力。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225103091"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "大同湖东等机组投产",
+      "plan_summary": "完成大同湖东等机组高质量投产，推进存量机组“三改联动”。",
+      "source_page": 37,
+      "source_quote": "完成大同湖东等机组高质量投产，推进存量机组“三改联动”，提升现役机组深度调峰与快速响应能力",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225103091"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "适网建设与控降非停",
+      "plan_summary": "制定2026年火电机组适网建设方案，持续推进控降非停专项行动，确保容量电价收益。",
+      "source_page": 37,
+      "source_quote": "火电企业开展火电机组适网能力考核分析，制定2026 年适网建设方案，持续推进控降非停专项行动",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225103091"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "风机控制系统国产化",
+      "plan_summary": "推进全机型风机控制系统国产化改造，开展远海风电与新能源大基地等科研攻关。",
+      "source_page": 37,
+      "source_quote": "强化科技创新主体地位，推进全机型风机控制系统国产化改造，开展风功率预测准确度提升、发电效率提升、远海风电、新能源大基地等项目科研攻关",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225103091"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "成本管控与低成本融资",
+      "plan_summary": "深入推行作业成本法，强化燃料全流程对标管理，加大多渠道低成本融资力度。",
+      "source_page": 37,
+      "source_quote": "加大多渠道、多品种、多结构低成本融资力度，强化设备采购源头降本管理，推动采购向价值创造转变。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225103091"
+    }
+  ]
+}

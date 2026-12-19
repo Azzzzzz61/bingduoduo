@@ -289,6 +289,42 @@ class AgentBatchTests(unittest.TestCase):
             self.assertEqual(rc3, 0)
             pub.assert_called_once()
 
+    def test_batch4_layout_and_identity_regression(self) -> None:
+        from bingduoduo import collect, sections
+
+        # 1) 全角简称与带明确年份的「YYYY年年报」身份校验
+        pages = [Mock(get_text=Mock(return_value="京东方科技集团股份有限公司2025年年度报告全文"))] + [
+            Mock(get_text=Mock(return_value="正文")) for _ in range(8)
+        ] + [Mock(get_text=Mock(return_value="股票代码 000725 股票简称 京东方A"))]
+        self.assertEqual(
+            collect._check_identity(pages, {"code": "000725", "company": "京东方Ａ", "year": 2025, "title": "2025年年度报告"}),
+            10,
+        )
+        ccb_pages = [Mock(get_text=Mock(return_value="2022年年报 中国建设银行股份有限公司"))] + [
+            Mock(get_text=Mock(return_value="601939 建设银行")) for _ in range(9)
+        ]
+        self.assertEqual(
+            collect._check_identity(ccb_pages, {"code": "601939", "company": "建设银行", "year": 2022, "title": "建设银行2022年年报"}),
+            10,
+        )
+
+        # 2) 新版标题与切片规则识别（年度展望 / 新年度经营计划 / 经营业绩回顾及展望 / 独立展望页过滤远早孤立经营计划）
+        self.assertEqual(sections.classify_heading("2025 年展望"), "outlook")
+        self.assertEqual(sections.classify_heading("（三）新年度经营计划"), "plan")
+        self.assertTrue(sections._MAJOR_MDNA_RE.fullmatch("经营业绩回顾及展望"))
+        self.assertTrue(sections._MAJOR_MDNA_RE.fullmatch("5管理层讨论与分析"))
+        lines = [
+            (82, "业务回顾", [40.0, 50.0, 100.0, 60.0]),
+            (82, "经营计划", [140.0, 575.0, 200.0, 585.0]),
+            (82, "资源配置", [210.0, 575.0, 270.0, 585.0]),
+            (125, "展望", [40.0, 60.0, 90.0, 80.0]),
+            (125, "2023年，本集团将坚持稳中求进总基调。", [40.0, 120.0, 400.0, 135.0]),
+        ]
+        tracks = sections.resolve_section_ranges(lines, outlook_pages={125})
+        self.assertNotIn(1, tracks)
+        self.assertIn(3, tracks)
+        self.assertIn(4, tracks)
+
 
 if __name__ == "__main__":
     unittest.main()

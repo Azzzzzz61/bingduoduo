@@ -239,8 +239,15 @@ def _coverage(stage: Path, engine: Engine, failures: dict[tuple[str, int], str],
                 if not reason and old.get("status") == status:
                     reason = old["reason"]
                 if not reason:
-                    reason = "尚未执行抽取" if engine.dry_run else "缺少对账结果或规范留空原因"
-                    if not engine.dry_run:
+                    pending = getattr(engine, "agent_pending", ())
+                    pending_agent = (
+                        f"ledger-{code}-{year}" in pending
+                        or f"plan-{code}-{year}" in pending
+                    )
+                    if engine.dry_run or pending_agent:
+                        reason = "待本地代理抽取或核验" if pending_agent else "尚未执行抽取"
+                    else:
+                        reason = "缺少对账结果或规范留空原因"
                         status = "采集失败"
                         failures[pair] = reason
             record = dict(code=code, year=year, status=status, reason=reason)

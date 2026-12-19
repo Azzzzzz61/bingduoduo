@@ -51,7 +51,7 @@ class SchemaAndDataTests(unittest.TestCase):
     def test_companies_config_is_valid(self) -> None:
         raw = load_json(CONFIG_PATH)
         validate_companies_config(raw)
-        self.assertEqual(len(raw["companies"]), 80)
+        self.assertEqual(len(raw["companies"]), 120)
         self.assertTrue(BASELINE <= {c["code"] for c in raw["companies"]})
 
     def test_market(self) -> None:
@@ -75,10 +75,10 @@ class SchemaAndDataTests(unittest.TestCase):
         data = assemble_site_data()
         self.assertTrue({"2022", "2023", "2024", "2025"} <= data["annual_summary"].keys())
         for year, expected in {
-            "2022": (680, 31, 62, 82),
-            "2023": (694, 39, 70, 83),
-            "2024": (740, 34, 59, 77),
-            "2025": (695, 31, 52, 80),
+            "2022": (945, 52, 98, 127),
+            "2023": (950, 61, 104, 123),
+            "2024": (987, 48, 89, 113),
+            "2025": (957, 48, 77, 110),
         }.items():
             row = data["annual_summary"][year]
             self.assertEqual((row["total_plan_count"], row["H"], row["D"], row["Q"]), expected)
@@ -168,8 +168,8 @@ class SchemaAndDataTests(unittest.TestCase):
                    for c in data["companies"]}
         entries = {code: entry for code, entry in entries.items() if entry is not None}
         self.assertNotIn("600941", entries)
-        self.assertEqual(len(entries), 77)
-        self.assertEqual(sum(len(l["items"]) for l in entries.values()), 695)
+        self.assertEqual(len(entries), 117)
+        self.assertEqual(sum(len(l["items"]) for l in entries.values()), 957)
         vanke = entries["000002"]
         self.assertEqual(vanke["stats"]["numeric_plan_rate"], 2/15)
         self.assertEqual([f"{x['progress']['ratio']:.1%}" for x in vanke["items"][:2]],
@@ -185,8 +185,8 @@ class SchemaAndDataTests(unittest.TestCase):
         self.assertEqual(entries["601012"]["stats"]["coverage_rate"], 0.5)
         self.assertFalse(entries["002273"]["stats"]["ranking_eligible"])
         self.assertTrue(vanke["stats"]["ranking_eligible"])
-        self.assertAlmostEqual(data["annual_summary"]["2025"]["equal_weight_rate"], 73/135)
-        self.assertAlmostEqual(data["annual_summary"]["2025"]["hit_rate"], 31/52)
+        self.assertAlmostEqual(data["annual_summary"]["2025"]["equal_weight_rate"], 242/405)
+        self.assertAlmostEqual(data["annual_summary"]["2025"]["hit_rate"], 48/77)
 
     def test_v2_rejects_false_status_values_and_evidence(self) -> None:
         raw = load_json(CURATED_LEDGERS_DIR / "2025.json")
@@ -200,14 +200,14 @@ class SchemaAndDataTests(unittest.TestCase):
             x["evaluation"][key] = value
             with self.subTest(code=code, key=key), self.assertRaises(ValueError):
                 validate_ledger_file(ledger)
-        item = raw["companies"][0]["items"][0]
+        item = next(c for c in raw["companies"] if c["code"] == "000002")["items"][0]
         for status in ("部分兑现", "达标", "待核实"):
             with self.assertRaises(ValueError):
                 validate_items([dict(item, status=status)])
 
     def test_v2_deduplication_and_boundary(self) -> None:
         data = load_json(CURATED_LEDGERS_DIR / "2025.json")
-        root = data["companies"][0]["items"][0]
+        root = next(c for c in data["companies"] if c["code"] == "000002")["items"][0]
         child = dict(root, id="明细", counts_in_summary=False, parent_id=root["id"])
         validate_items([root, child])
         s = compute_ledger_stats([root, child], "2.0")
@@ -277,7 +277,7 @@ class SchemaAndDataTests(unittest.TestCase):
 
     def test_all_plan_files_are_valid(self) -> None:
         plan_files = sorted(CURATED_PLANS_DIR.glob("*.json"))
-        self.assertEqual(len(plan_files), 80)
+        self.assertEqual(len(plan_files), 120)
         self.assertEqual({p.stem for p in plan_files}, set(load_config().by_code()))
         total = 0
         for path in plan_files:
@@ -300,7 +300,7 @@ class SchemaAndDataTests(unittest.TestCase):
             2025: all_codes - {"600941", "601688", "000998"},
         }
         coverage = {(r["code"], r["year"]): r for r in load_manifest()["coverage"]}
-        self.assertEqual(len(coverage), 400)
+        self.assertEqual(len(coverage), 600)
         self.assertEqual(coverage[("000998", 2025)]["plan_reason"], TEXT_ISSUE)
         for year in range(2021, 2025):
             self.assertTrue(coverage[("601688", year)]["plan_reason"].strip())
@@ -331,7 +331,7 @@ class SchemaAndDataTests(unittest.TestCase):
 
     def test_ledger_requires_result_evidence_for_resolved_status(self) -> None:
         ledger = copy.deepcopy(load_json(CURATED_LEDGERS_DIR / "2024.json"))
-        item = ledger["companies"][0]["items"][0]
+        item = next(c for c in ledger["companies"] if c["code"] == "000002")["items"][0]
         item["status"] = "未达标"
         item["result_page"] = None
         item["result_quote"] = None
@@ -340,7 +340,7 @@ class SchemaAndDataTests(unittest.TestCase):
 
     def test_ledger_rejects_half_result_evidence(self) -> None:
         ledger = copy.deepcopy(load_json(CURATED_LEDGERS_DIR / "2024.json"))
-        item = ledger["companies"][0]["items"][0]
+        item = next(c for c in ledger["companies"] if c["code"] == "000002")["items"][0]
         item["status"] = "待核实"
         item["result_page"] = 10
         item["result_quote"] = None
@@ -367,10 +367,10 @@ class SchemaAndDataTests(unittest.TestCase):
         cfg = load_config()
         self.assertEqual(payload["summary"]["company_count"], len(cfg.companies))
         self.assertEqual(payload["summary"]["report_count"], len(load_manifest()["reports"]))
-        self.assertEqual(payload["summary"]["company_count"], 80)
-        self.assertEqual(payload["summary"]["report_count"], 411)
-        self.assertEqual(payload["summary"]["plan_count"], 3463)
-        self.assertEqual(payload["summary"]["ledger_item_count"], 2809)
+        self.assertEqual(payload["summary"]["company_count"], 120)
+        self.assertEqual(payload["summary"]["report_count"], 612)
+        self.assertEqual(payload["summary"]["plan_count"], 4740)
+        self.assertEqual(payload["summary"]["ledger_item_count"], 3839)
         self.assertEqual(payload["summary"]["plan_count"], sum(
             len(load_json(p)["plans"]) for p in CURATED_PLANS_DIR.glob("*.json")))
         self.assertEqual(payload["summary"]["ledger_item_count"], sum(

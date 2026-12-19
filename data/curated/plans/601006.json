@@ -1,0 +1,309 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "601006",
+    "name": "大秦铁路"
+  },
+  "plans": [
+    {
+      "target_type": "数值",
+      "topic": "旅客发送量",
+      "plan_summary": "2022年预计旅客发送量3,800万人。",
+      "source_page": 21,
+      "source_quote": "2. 经营目标：2022 年预计旅客发送量3,800 万人；货物发送量7 亿吨；大秦线货物运输量4.3 亿吨；换算周转量3,980 亿吨公里。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213159020"
+    },
+    {
+      "target_type": "数值",
+      "topic": "货物发送量",
+      "plan_summary": "2022年预计货物发送量7亿吨。",
+      "source_page": 21,
+      "source_quote": "2. 经营目标：2022 年预计旅客发送量3,800 万人；货物发送量7 亿吨；大秦线货物运输量4.3 亿吨；换算周转量3,980 亿吨公里。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213159020"
+    },
+    {
+      "target_type": "数值",
+      "topic": "大秦线货物运输量",
+      "plan_summary": "2022年预计大秦线货物运输量4.3亿吨。",
+      "source_page": 21,
+      "source_quote": "货物发送量7 亿吨；大秦线货物运输量4.3 亿吨；换算周转量3,980 亿吨公里。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213159020"
+    },
+    {
+      "target_type": "数值",
+      "topic": "换算周转量",
+      "plan_summary": "2022年预计换算周转量3,980亿吨公里。",
+      "source_page": 21,
+      "source_quote": "大秦线货物运输量4.3 亿吨；换算周转量3,980 亿吨公里。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213159020"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业收入预算",
+      "plan_summary": "2022年营业收入预算为795亿元。",
+      "source_page": 21,
+      "source_quote": "2022 年营业收入预算为795 亿元。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213159020"
+    },
+    {
+      "target_type": "数值",
+      "topic": "资本性支出",
+      "plan_summary": "2022年计划安排资本性支出约47亿元。",
+      "source_page": 23,
+      "source_quote": "2022 年，公司除日常性经营支出外，计划安排资本性支出约47 亿元。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213159020"
+    },
+    {
+      "target_type": "数值",
+      "topic": "旅客发送量",
+      "plan_summary": "2023年预计旅客发送量5,600万人。",
+      "source_page": 22,
+      "source_quote": "2. 经营目标：2023 年预计旅客发送量5,600 万人；货物发送量6.8 亿吨；换算周转量3,900 亿吨公里。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216613042"
+    },
+    {
+      "target_type": "数值",
+      "topic": "货物发送量",
+      "plan_summary": "2023年预计货物发送量6.8亿吨。",
+      "source_page": 22,
+      "source_quote": "2. 经营目标：2023 年预计旅客发送量5,600 万人；货物发送量6.8 亿吨；换算周转量3,900 亿吨公里。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216613042"
+    },
+    {
+      "target_type": "数值",
+      "topic": "换算周转量",
+      "plan_summary": "2023年预计换算周转量3,900亿吨公里。",
+      "source_page": 22,
+      "source_quote": "货物发送量6.8 亿吨；换算周转量3,900 亿吨公里。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216613042"
+    },
+    {
+      "target_type": "数值",
+      "topic": "大秦线货物运输量",
+      "plan_summary": "2023年预计大秦线货物运输量4.2亿吨。",
+      "source_page": 22,
+      "source_quote": "其中，大秦线货物运输量4.2 亿吨。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216613042"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业收入预算",
+      "plan_summary": "2023年营业收入预算为785亿元。",
+      "source_page": 22,
+      "source_quote": "2023 年营业收入预算为785 亿元。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216613042"
+    },
+    {
+      "target_type": "数值",
+      "topic": "资本性支出",
+      "plan_summary": "2023年计划安排资本性支出约54亿元。",
+      "source_page": 23,
+      "source_quote": "2023 年，公司除日常性经营支出外，计划安排资本性支出约54 亿元。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216613042"
+    },
+    {
+      "target_type": "数值",
+      "topic": "旅客发送量",
+      "plan_summary": "2024年预计旅客发送量4,300万人。",
+      "source_page": 21,
+      "source_quote": "2. 经营目标：2024 年预计旅客发送量4,300 万人；货物发送量7.2 亿吨；换算周转量3,950 亿吨公里。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219855615"
+    },
+    {
+      "target_type": "数值",
+      "topic": "货物发送量",
+      "plan_summary": "2024年预计货物发送量7.2亿吨。",
+      "source_page": 21,
+      "source_quote": "2. 经营目标：2024 年预计旅客发送量4,300 万人；货物发送量7.2 亿吨；换算周转量3,950 亿吨公里。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219855615"
+    },
+    {
+      "target_type": "数值",
+      "topic": "换算周转量",
+      "plan_summary": "2024年预计换算周转量3,950亿吨公里。",
+      "source_page": 21,
+      "source_quote": "货物发送量7.2 亿吨；换算周转量3,950 亿吨公里。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219855615"
+    },
+    {
+      "target_type": "数值",
+      "topic": "大秦线货物运输量",
+      "plan_summary": "2024年预计大秦线货物运输量4.1亿吨。",
+      "source_page": 21,
+      "source_quote": "其中，大秦线货物运输量4.1 亿吨。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219855615"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业收入预算",
+      "plan_summary": "2024年营业收入预算为795亿元。",
+      "source_page": 21,
+      "source_quote": "2024 年营业收入预算为795 亿元。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219855615"
+    },
+    {
+      "target_type": "数值",
+      "topic": "资本性支出",
+      "plan_summary": "2024年计划安排资本性支出约55亿元。",
+      "source_page": 22,
+      "source_quote": "2024 年，公司除日常性经营支出外，计划安排资本性支出约55 亿元。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219855615"
+    },
+    {
+      "target_type": "数值",
+      "topic": "旅客发送量",
+      "plan_summary": "2025年预计旅客发送量4,500万人。",
+      "source_page": 23,
+      "source_quote": "2. 经营目标：2025 年预计旅客发送量4,500 万人；货物发送量7.1 亿吨；换算周转量3,700 亿吨公里。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223452300"
+    },
+    {
+      "target_type": "数值",
+      "topic": "货物发送量",
+      "plan_summary": "2025年预计货物发送量7.1亿吨。",
+      "source_page": 23,
+      "source_quote": "2. 经营目标：2025 年预计旅客发送量4,500 万人；货物发送量7.1 亿吨；换算周转量3,700 亿吨公里。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223452300"
+    },
+    {
+      "target_type": "数值",
+      "topic": "换算周转量",
+      "plan_summary": "2025年预计换算周转量3,700亿吨公里。",
+      "source_page": 23,
+      "source_quote": "货物发送量7.1 亿吨；换算周转量3,700 亿吨公里。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223452300"
+    },
+    {
+      "target_type": "数值",
+      "topic": "大秦线货物运输量",
+      "plan_summary": "2025年预计大秦线货物运输量4亿吨。",
+      "source_page": 23,
+      "source_quote": "其中，大秦线货物运输量4 亿吨。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223452300"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业收入预算",
+      "plan_summary": "2025年全年营业收入预算为780亿元。",
+      "source_page": 23,
+      "source_quote": "全年营业收入预算为780 亿元。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223452300"
+    },
+    {
+      "target_type": "数值",
+      "topic": "资本性支出",
+      "plan_summary": "2025年计划安排资本性支出约54亿元。",
+      "source_page": 24,
+      "source_quote": "2025 年，公司除日常性经营支出外，计划安排资本性支出约54 亿元。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223452300"
+    },
+    {
+      "target_type": "数值",
+      "topic": "旅客发送量",
+      "plan_summary": "2026年计划旅客发送量4,800万人。",
+      "source_page": 24,
+      "source_quote": "旅客发送量（万人） 4,800",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225257951"
+    },
+    {
+      "target_type": "数值",
+      "topic": "换算周转量",
+      "plan_summary": "2026年计划换算周转量3,750亿吨公里。",
+      "source_page": 24,
+      "source_quote": "换算周转量（亿吨公里） 3,750",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225257951"
+    },
+    {
+      "target_type": "数值",
+      "topic": "货物发送量",
+      "plan_summary": "2026年计划货物发送量6.8亿吨。",
+      "source_page": 24,
+      "source_quote": "货物发送量（亿吨） 6.8",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225257951"
+    },
+    {
+      "target_type": "数值",
+      "topic": "大秦线货物运输量",
+      "plan_summary": "2026年计划大秦线货物运输量3.9亿吨。",
+      "source_page": 24,
+      "source_quote": "大秦线货物运输量（亿吨） 3.9",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225257951"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业收入预算",
+      "plan_summary": "2026年计划营业收入770亿元。",
+      "source_page": 24,
+      "source_quote": "营业收入（亿元） 770",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225257951"
+    },
+    {
+      "target_type": "数值",
+      "topic": "资本性支出",
+      "plan_summary": "2026年计划安排资本性支出约40亿元。",
+      "source_page": 26,
+      "source_quote": "2026 年，公司除日常性经营支出外，计划安排资本性支出约40 亿元。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225257951"
+    }
+  ]
+}

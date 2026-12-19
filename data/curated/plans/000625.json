@@ -1,0 +1,389 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "000625",
+    "name": "长安汽车"
+  },
+  "plans": [
+    {
+      "target_type": "数值",
+      "topic": "年度汽车产销量目标",
+      "plan_summary": "2022年力争实现产销汽车超过245万辆。",
+      "source_page": 31,
+      "source_quote": "公司董事会2022 年的经营目标是：力争实现产销汽车超过245 万辆。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213168425"
+    },
+    {
+      "target_type": "数值",
+      "topic": "年度资本开支投资计划",
+      "plan_summary": "2022年公司及控股子公司投资计划为804,959万元，其中固定资产投资324,567万元，股权投资480,392万元。",
+      "source_page": 31,
+      "source_quote": "2022 年公司及控股子公司投资计划为804,959 万元，其中，固定资产投资324,567 万元，股权投资480,392万元。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213168425"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "LUMIN新车推出",
+      "plan_summary": "小型车市场2022年计划推出LUMIN。",
+      "source_page": 30,
+      "source_quote": "3、小型车市场：未来计划推出4 款全新产品，2022 年计划推出LUMIN，满足国民精品代步出行需求。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213168425"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "阿维塔11量产",
+      "plan_summary": "基于CHN平台的第一款车型阿维塔11即将实现量产。",
+      "source_page": 30,
+      "source_quote": "基于CHN 平台的第一款车型阿维塔11 即将实现量产。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213168425"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2025年战略销量目标",
+      "plan_summary": "到2025年总销量计划达到400万辆，其中长安自主品牌300万辆，含新能源销量105万辆，占比35%。",
+      "source_page": 30,
+      "source_quote": "到2025 年，长安汽车总销量计划达到400 万辆，其中，长安自主品牌300 万辆，含新能源销量105 万辆，占比35%；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213168425"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2030年战略销量目标",
+      "plan_summary": "到2030年总销量计划达到550万辆，自主品牌450万辆，含新能源270万辆（占比60%），海外销量占比30%。",
+      "source_page": 30,
+      "source_quote": "2030 年，长安汽车总销量计划达到550 万辆，其中，长安自主品牌450 万辆，含新能源销量270 万辆，占比60%，海外销量占比30%。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213168425"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "碳达峰与碳中和目标",
+      "plan_summary": "计划在2027年实现碳达峰，2045年实现碳中和。",
+      "source_page": 30,
+      "source_quote": "长安汽车计划在2027 年实现碳达峰，2045 年实现碳中和。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213168425"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "成本管理与降本目标",
+      "plan_summary": "抓成本管理，优化资源配置，力争实现降本目标。",
+      "source_page": 31,
+      "source_quote": "四是抓成本管理，不断优化资源配置，力争实现降本目标；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213168425"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "风险管控与产业安全",
+      "plan_summary": "注重风险管控，强化风险意识，确保产业安全。",
+      "source_page": 31,
+      "source_quote": "八是注重风险管控，强化风险意识，确保产业安全。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213168425"
+    },
+    {
+      "target_type": "数值",
+      "topic": "年度汽车产销量目标",
+      "plan_summary": "2023年力争实现产销汽车超过253万辆。",
+      "source_page": 35,
+      "source_quote": "公司董事会2023 年的经营目标是：力争实现产销汽车超过253 万辆。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216442229"
+    },
+    {
+      "target_type": "数值",
+      "topic": "年度资本开支投资计划",
+      "plan_summary": "2023年公司及控股子公司投资计划为864,859万元，其中固定资产投资479,265万元。",
+      "source_page": 35,
+      "source_quote": "为实现公司战略目标，2023 年公司及控股子公司投资计划为864,859 万元，其中，固定资产投资479,265 万元，",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216442229"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "OX序列首款产品上市",
+      "plan_summary": "2023年第四季度，OX序列首款产品将正式上市。",
+      "source_page": 35,
+      "source_quote": "2023 年第四季度，OX 序列首款产品将正式上市，",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216442229"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2025年战略销量目标",
+      "plan_summary": "到2025年力争实现集团销售350-400万辆，其中长安品牌销售280-300万辆。",
+      "source_page": 34,
+      "source_quote": "到2025 年，力争实现集团销售350-400 万辆，其中长安品牌销售280-300 万辆。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216442229"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2030年战略销量目标",
+      "plan_summary": "到2030年力争实现集团销售500万辆，其中长安品牌销售400万辆。",
+      "source_page": 34,
+      "source_quote": "到2030 年，力争实现集团销售500 万辆，其中长安品牌销售400 万辆，",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216442229"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "海外战略基地建设",
+      "plan_summary": "加速推进海外战略基地建设，开拓海外市场。",
+      "source_page": 35,
+      "source_quote": "加速推进海外战略基地建设，奋力开拓海外市场。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216442229"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "重大风险防范与效率提升",
+      "plan_summary": "坚决防范化解重大风险，坚持创新驱动，将效率打造成为核心竞争力。",
+      "source_page": 35,
+      "source_quote": "三是坚决防范化解重大风险，保障生产经营目标达成；四是坚持创新驱动，将效率打造成为核心竞争力；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216442229"
+    },
+    {
+      "target_type": "数值",
+      "topic": "年度汽车产销量目标",
+      "plan_summary": "2024年力争实现产销汽车超过265万辆。",
+      "source_page": 31,
+      "source_quote": "公司董事会2024 年经营目标是：力争实现产销汽车超过265 万辆。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219647347"
+    },
+    {
+      "target_type": "数值",
+      "topic": "年度资本开支投资计划",
+      "plan_summary": "2024年公司及控股子公司投资计划为1,072,120万元，其中固定资产投资458,026万元，股权投资614,094万元。",
+      "source_page": 32,
+      "source_quote": "2024 年公司及控股子公司投资计划为1,072,120 万元，其中，固定资产投资458,026 万元，股权投资614,094 万元。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219647347"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2030年战略销量目标",
+      "plan_summary": "2030年力争实现销售500万辆，自主板块400万辆，新能源销量300-350万辆，海外销量120万辆。",
+      "source_page": 31,
+      "source_quote": "2030 年，长安汽车力争实现销售500 万辆，其中自主板块400 万辆，新能源销量300-350 万辆，海外销量120 万辆。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219647347"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "新能源与燃油车双提升",
+      "plan_summary": "坚持新能源汽车与传统燃油车“两端发力、共存共进”，确保双提升。",
+      "source_page": 31,
+      "source_quote": "公司将坚持新能源汽车与传统燃油车“两端发力、共存共进”的经营策略，适应市场变化，提供在不同细分市场有竞争力的产品，满足广大用户不同场景的用车需求，确保新能源汽车、传统燃油车双提升。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219647347"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "全球化与海外市场拓展",
+      "plan_summary": "稳住国内基本盘的同时，把全球化放在更重要的战略位置。",
+      "source_page": 31,
+      "source_quote": "公司将在稳住国内基本盘的基础上，把全球化放在更重要的战略位置。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219647347"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "合资企业合作模式升级",
+      "plan_summary": "坚持双向赋能，打造新型合作模式，保障合资企业可持续发展。",
+      "source_page": 32,
+      "source_quote": "六是坚持双向赋能，打造新型合作模式，全力保障合资企业可持续发展；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219647347"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "重大风险防范化解",
+      "plan_summary": "坚持底线思维，防范化解重大风险。",
+      "source_page": 32,
+      "source_quote": "八是坚持底线思维，筑牢红线底线，防范化解重大风险；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219647347"
+    },
+    {
+      "target_type": "数值",
+      "topic": "年度汽车产销量目标",
+      "plan_summary": "2025年力争实现产销汽车超过280万辆。",
+      "source_page": 31,
+      "source_quote": "公司董事会2025 年经营目标是：力争实现产销汽车超过280 万辆。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223057073"
+    },
+    {
+      "target_type": "数值",
+      "topic": "年度资本开支投资计划",
+      "plan_summary": "2025年公司及控股子公司投资计划为1,074,211万元，其中固定资产投资394,236万元，股权投资679,975万元。",
+      "source_page": 31,
+      "source_quote": "2025 年公司及控股子公司投资计划为1,074,211 万元，其中，固定资产投资394,236 万元，股权投资679,975 万元。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223057073"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "新能源技术差异化布局",
+      "plan_summary": "围绕“智慧新蓝鲸”“金钟罩电池”，持续打造新能源技术差异化尖点。",
+      "source_page": 31,
+      "source_quote": "围绕“智慧新蓝鲸”“金钟罩电池”，持续打造新能源技术差异化尖点。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223057073"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "工厂数智化转型",
+      "plan_summary": "加速推动旗下所有工厂向数智工厂转型。",
+      "source_page": 31,
+      "source_quote": "数智制造升级方面，加速推动旗下所有工厂向数智工厂转型，为向客户提供千人千面的个性化定制产品提供支撑。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223057073"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "全球化本地运营布局",
+      "plan_summary": "协同布局欧洲、中东非等市场，加速构建区域本地化运营体系和能力。",
+      "source_page": 31,
+      "source_quote": "协同布局欧洲、中东非等市场，坚定全球化战略布局，加速构建区域本地化运营体系和能力。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223057073"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "供应链安全与成本领先",
+      "plan_summary": "强化供应链安全与韧性，确保成本领先。",
+      "source_page": 31,
+      "source_quote": "五是强化供应链安全与韧性，确保成本领先；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223057073"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "安全质量合规与风险管理",
+      "plan_summary": "坚持底线思维，全面提升安全、质量、合规、风险管理体系能力。",
+      "source_page": 31,
+      "source_quote": "十二是坚持底线思维，全面提升安全、质量、合规、风险管理体系能力；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223057073"
+    },
+    {
+      "target_type": "数值",
+      "topic": "年度资本开支投资计划",
+      "plan_summary": "2026年计划投资额为144.7亿元，其中固定资产投资44.7亿元，长期股权投资（含基金）100.0亿元。",
+      "source_page": 29,
+      "source_quote": "为实现公司战略目标，2026 年计划投资额为144.7 亿元，其中：固定资产投资44.7 亿元，长期股权投资（含基金）100.0 亿元。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225093372"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2030年战略销量目标",
+      "plan_summary": "到2030年力争实现总销量500万辆，自主品牌400万辆，数智化新汽车300万辆，海外市场150万辆。",
+      "source_page": 28,
+      "source_quote": "到2030 年，公司力争实现总销量500 万辆的目标，其中自主品牌销量计划达400 万辆，数智化新汽车销量目标为300 万辆，海外市场销量目标为150 万辆。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225093372"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新能源新品投放计划",
+      "plan_summary": "深化“香格里拉”计划，未来三年累计投放43款新品，2028年形成全市场全品类布局。",
+      "source_page": 28,
+      "source_quote": "深化“香格里拉”计划布局：以阿维塔、深蓝、长安启源三大数智电动汽车品牌为支柱，构建差异化竞争优势，未来三年累计投放43 款新品；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225093372"
+    },
+    {
+      "target_type": "数值",
+      "topic": "十五五期间研发投入强度",
+      "plan_summary": "“十五五”期间坚持每年5%以上的研发投入。",
+      "source_page": 28,
+      "source_quote": "“十五五”期间，长安汽车将坚持每年5%以上的研发投入；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225093372"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "具身智能与飞行汽车量产目标",
+      "plan_summary": "力争2028年实现人形机器人量产、2030年推出商用航线飞行汽车。",
+      "source_page": 28,
+      "source_quote": "同时，长安将加速推动具身智能人形机器人、飞行汽车等新兴产业布局和产业化落地，力争在2028 年实现人形机器人量产、2030 年推出商用航线飞行汽车。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225093372"
+    },
+    {
+      "target_type": "数值",
+      "topic": "海外新品投放与市场覆盖",
+      "plan_summary": "加快“海纳百川”计划，未来三年累计投放26款新品，计划2030年前覆盖全球主要市场。",
+      "source_page": 28,
+      "source_quote": "未来三年累计将投放26 款新品，计划2030 年前覆盖全球主要市场。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225093372"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "全球产能与供应链韧性",
+      "plan_summary": "优化全球产能布局并提升全球制造能力，强化供应链韧性与资源保障能力。",
+      "source_page": 29,
+      "source_quote": "四是坚持优化全球产能布局，全球制造能力持续提升；五是坚持强化供应链韧性，资源保障能力不断提高；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225093372"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "AI赋能数智转型与风险管理",
+      "plan_summary": "坚持AI赋能推进数智转型，强化企业风险管理并完善公司治理体系。",
+      "source_page": 29,
+      "source_quote": "十一是坚持AI 赋能，数智转型全面推进；十二是强化企业风险管理，公司治理体系更加完善；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225093372"
+    }
+  ]
+}

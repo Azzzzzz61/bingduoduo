@@ -10,6 +10,7 @@ import re
 import sys
 import threading
 import time
+import unicodedata
 from email.utils import parsedate_to_datetime
 from concurrent.futures import Future, ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
@@ -39,7 +40,7 @@ from .config import (
 HEADERS = {"User-Agent": "Mozilla/5.0", "Referer": "https://www.cninfo.com.cn/"}
 CNINFO_QUERY_URL = "https://www.cninfo.com.cn/new/hisAnnouncement/query"
 SHANGHAI_TZ = timezone(timedelta(hours=8))
-COLLECT_VERSION = "5"  # 目录检索和 PDF 身份校验共同使用的断点版本
+COLLECT_VERSION = "6"  # 目录检索和 PDF 身份校验共同使用的断点版本
 
 T = TypeVar("T")
 
@@ -162,14 +163,17 @@ def discover_reports(company: CompanyConfig, cfg: ProjectConfig, *, max_pages: i
     """查询年报公告。巨潮对「年报」和「年度报告」的检索结果并不等价。"""
     title_pattern = re.compile(
         rf"(?:{company.code}_)?(?:(?:[\u4e00-\u9fffA-Za-z（）()·]+有限公司|[\u4e00-\u9fffA-Za-z*]{{2,8}}|{re.escape(company.name)})[：:_]?)?"
-        r"\s*(20\d{2})\s*年_?(?:年?度报告|年报(?:报告)?)(?:全文|挂网版)?(?:[（(](?:更新前|更新后|修订版|更正版|修订稿|更新版|更正后)[)）])?"
+        r"\s*(20\d{2})\s*年_?(?:年?度报告?|年报(?:报告)?)(?:[（(]?(?:全文|挂网版)[)）]?)?(?:[（(](?:更新前|更新后|修订版|更正版|修订稿|更新版|更正后)[)）])?"
     )
     short = rf"(?:{company.code}_)?{re.escape(company.name)}[：:_]?\s*年报"
     rows: dict[str, dict[str, Any]] = {}
     supplement = False
     summaries: set[int] = set()
-    for keyword in ("年度报告", "年报"):
-        if keyword == "年报" and not supplement and summaries <= {r["year"] for r in rows.values()}:
+    for keyword in ("年度报告", "年报", "年度报"):
+        missing_summary = not (summaries <= {r["year"] for r in rows.values()})
+        if keyword == "年报" and not supplement and not missing_summary:
+            break
+        if keyword == "年度报" and not missing_summary:
             break
         for item in _announcements(company, cfg, keyword, max_pages):
             title = html.unescape(re.sub(r"<[^>]*>", "", item["announcementTitle"])).strip()
@@ -262,20 +266,22 @@ def _check_identity(doc: fitz.Document, row: dict[str, Any], *, file_sha: str = 
         return len(doc)
     if "text_issue" in row:
         raise ValueError("文字层异常原件缺少对应哈希的封面复核记录")
-    front = [re.sub(r"\s+", "", doc[i].get_text()) for i in range(min(6, len(doc)))]
+    front = [unicodedata.normalize("NFKC", re.sub(r"\s+", "", doc[i].get_text())) for i in range(min(6, len(doc)))]
     text = "".join(front)
     year = str(row["year"])
-    annual = re.search(r"(20\d{2})年(?:年?度报告|报)", text)
-    inferred = row.get("title", "").endswith("年报")
+    annual = re.search(r"(20\d{2})年(?:年?度报告|年?报)", text)
+    title = row.get("title", "")
+    inferred = title.endswith("年报") and not re.search(r"20\d{2}\s*年", title)
     valid_year = annual.group(1) == year if annual else not inferred and year in text
     if (annual and re.match(r"[（(]?(?:摘要|英文)", text[annual.end():])
             or "本年度报告摘要来自年度报告全文" in text):
         valid_year = False
-    code, name = row["code"], row["company"]
+    code = unicodedata.normalize("NFKC", row["code"])
+    name = unicodedata.normalize("NFKC", row["company"])
     identity = not inferred and (code in text or name in text)
     if not identity:
         for i in range(min(20, len(doc))):
-            page = front[i] if i < len(front) else re.sub(r"\s+", "", doc[i].get_text())
+            page = front[i] if i < len(front) else unicodedata.normalize("NFKC", re.sub(r"\s+", "", doc[i].get_text()))
             if code in page and name in page:
                 identity = True
                 break
