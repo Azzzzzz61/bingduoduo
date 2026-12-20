@@ -2,13 +2,13 @@
 
 把上市公司每年年报里「画的饼」（经营计划）和下一年年报里「交的卷」（实际进展）拉到同一张台面上逐条对账，每一条结论都精确锚定公开年报 PDF 原文与页码。
 
-当前覆盖 **80 家公司**，按中上协 2026 年上半年分类覆盖全部 19 个门类、37 个大类。指数分组采用 2026-12-15 中证宽基成分，详见[分类表与来源](docs/architecture.md#分类快照)。
+当前覆盖 **120 家公司**，按中上协 2026 年上半年分类覆盖全部 19 个门类、44 个大类。指数分组采用 2026-12-15 中证宽基成分（沪深300 85 家、中证500 18 家、中证1000 9 家、其他 8 家），详见[分类表与来源](docs/architecture.md#分类快照)。
 
-- **411 份** 2021–2025 年公开年报原件（含修订版本，巨潮来源 + SHA-256 锁定）
-- **3,463 条** 2021–2025 历年经营计划
-- **2,809 条** 2022–2025 年度对账，四个执行年统一采用 v2。总览按有核验结果的公司等权计算，榜单只纳入至少核验两项数值目标的公司。
+- **612 份** 2021–2025 年公开年报原件（含修订版本，巨潮来源 + SHA-256 锁定）
+- **4,740 条** 2021–2025 历年经营计划
+- **3,839 条** 2022–2025 年度对账，四个执行年统一采用 v2。总览按有核验结果的公司等权计算，榜单只纳入至少核验两项数值目标的公司。
 
-四年分别收录 74、78、79、77 家公司的账本。中国移动 2021 年尚未在 A 股上市，2024 年报未提取到可核对的下一年计划，因此缺少 2022 和 2025 年账本。紫金矿业 2022 年报管理层讨论与分析文字层编码异常，保留原件，跳过该年计划及 2022、2023 年对账。隆平高科 2025 年年报文字层编码异常，保留原件，跳过该年计划及对账。中国海油、海光信息、联影医疗在 2021 年尚未上市，缺少 2022 年账本。华泰证券 2021–2024 年经营计划章节指向经营层讨论与分析，所取切片没有可核对计划，四年均记录留空原因。
+四年分别收录 114、118、119、117 家公司的账本。中国移动 2021 年尚未在 A 股上市，2024 年报未提取到可核对的下一年计划，因此缺少 2022 和 2025 年账本。紫金矿业 2022 年报管理层讨论与分析文字层编码异常，保留原件，跳过该年计划及 2022、2023 年对账。隆平高科 2025 年年报文字层编码异常，保留原件，跳过该年计划及对账。中国海油、海光信息、联影医疗在 2021 年尚未上市，缺少 2022 年账本。华泰证券 2021–2024 年经营计划章节指向经营层讨论与分析，所取切片没有可核对计划，四年均记录留空原因。
 
 ---
 
@@ -31,10 +31,19 @@ node web/build-offline.mjs --codes 000002,600048 --out /tmp/两家公司.html
 
 ## 免费估算，再试一家公司
 
-先按下文装好依赖。新名单放在 [试点清单](config/pilot_companies.json)，共 20 家公司。免费试跑会联网下载巨潮年报、检查 PDF 和切片，不需要密钥，也不会改变正式名单或离线网页。
+先按下文装好依赖。待扩充名单放在 [试点清单](config/pilot_companies.json)（当前保留已完成发布的 Batch 4 共 40 家公司，扩充下一批时替换为待纳入名单即可）。免费试跑会联网下载巨潮年报、检查 PDF 和切片，不需要密钥，也不会改变正式名单或离线网页。
 
 ```sh
-make sync-pilot-dry
+make sync-pilot-dry    # 免费门禁：下载、体检与估算（零模型调用）
+make sync-pilot-agent  # 默认零 API 现金通道：导出任务包 / 严格机器核验回包 / 达标后原子发布
+make sync-agent        # 对已登记公司运行本地代理抽取模式
+```
+
+标准扩充工作流默认使用 **Antigravity 本地代理抽取通道（零 API 现金支出）**：**整批免费门禁（`make sync-pilot-dry`）→ 导出切片任务包与机器核验闭环（`make sync-pilot-agent`：Plan 用 Gemini Helium High 并发抽取、纯方向年度由 Python 零调用跳过、硬目标对账用 Gemini Helium Extra High 核对、连续两次未过或命中 `MANUAL` 自动升级 Gemini Neon Extra High 复核）→ 原子发布**。该模式无需 `.env` 密钥，所有代理回包都经过与 API 模式完全一致的 PDF 物理页逐字原句、Schema 和财务复算核验后写入标准断点 `data/cache/verified/`，并可通过 `ARGS=--no-publish` 仅核验落盘而不发布。
+
+同时完整保留 **DeepSeek API 并发通道** 作为备用开关：如需纯脚本无人值守批跑，先配置 `.env`：
+
+```sh
 cp -n .env.example .env
 open -e .env
 ```
@@ -43,13 +52,11 @@ open -e .env
 
 ```sh
 make sync-pilot LIMIT=1  # 只处理一家，已有核验断点可复用
-make sync-pilot          # 处理全部试点，已成功且版本相同的跳过
-make sync                # 之后只需这个命令，巡检所有已登记公司
+make sync-pilot          # 处理全部试点，已成功且版本相同的跳过（默认 WORKERS=5）
+make sync                # 巡检所有已登记公司
 ```
 
-标准扩充工作流默认使用 **Antigravity 本地代理抽取通道（零 API 现金支出）**：**整批免费门禁（`make sync-pilot-dry`）→ 导出切片任务包与机器核验闭环（`make sync-pilot-agent`：Plan 用 Gemini Helium High 并发抽取、纯方向年度由 Python 零调用跳过、硬目标对账用 Gemini Helium Extra High 核对、连续两次未过自动升级 Gemini Neon Extra High 复核）→ 原子发布**。该模式无需 `.env` 密钥，所有代理回包都经过与 API 模式完全一致的 PDF 物理页逐字原句、Schema 和财务复算核验后写入标准断点 `data/cache/verified/`，并可通过 `--no-publish` 仅核验落盘而不发布。
-
-同时完整保留 **DeepSeek API 并发通道** 作为备用开关：配置 `.env` 后可用 `make sync-pilot WORKERS=5`、`make sync WORKERS=5` 直接纯 Python 并发批跑（并发数 1–10，默认 5，`WORKERS` 与 `ARGS=--workers` 不要同时填写）。
+API 备用通道支持通过 `WORKERS=5`（1–10，默认 5，`WORKERS` 与 `ARGS=--workers` 不要同时填写）调整模型并发数。
 
 对账默认采用**核心优先**模式（`--core-only-ledger`）：计划先按 `target_type` 分为数值、可验事项和方向表述。纯方向性年度不调用模型，直接以原计划原句与物理页确定性生成方向性条目；混合年度只把硬目标子集送模型核对，方向性表述延后为「方向性计划，未作逐条实绩核对」，并按原顺序编号与硬目标合并。需要逐条核对全部计划时使用 `ARGS=--full-ledger`（与默认核心优先互斥）。这项分流偏向多送硬目标核对，历史已发布的无分型详账仍按原版本保留。
 
@@ -107,13 +114,13 @@ make sections
 ├── config/companies.json       # 公司身份配置
 ├── config/classifications/     # 中上协行业和中证指数锁定快照
 ├── data/
-│   ├── manifest/reports.json   # 锁定的 411 份年报原件清单（URL + SHA-256）
-│   ├── curated/plans/          # 按公司拆分的 2021–2025 历年经营计划（80 份）
+│   ├── manifest/reports.json   # 锁定的 612 份年报原件清单（URL + SHA-256）
+│   ├── curated/plans/          # 按公司拆分的 2021–2025 历年经营计划（120 份）
 │   ├── curated/ledgers/        # 按执行年份组织的年度对账账本（2022–2025）
 │   ├── processed/sections.json # 年报展望/计划章节页码索引
-│   └── cache/                  # [Git 忽略] 本地 PDF、切片、阶段断点、隔离队列、脱敏遥测与事务日志
-├── src/bingduoduo/             # Python 数据管道包（collect / sections / verify / build）
-├── tests/                      # Python 自动化测试（make test）
+│   └── cache/                  # [Git 忽略] 本地 PDF、切片、阶段断点、隔离队列、本地代理工作区、脱敏遥测与事务日志
+├── src/bingduoduo/             # Python 数据管道包（collect / sections / extract / agent_batch / evaluation / verify / build / sync / publish）
+├── tests/                      # Python 自动化测试（make test，165 项用例）
 ├── web/                        # 「饼多多」Web 前端（Vite + React + TypeScript）
 ├── docs/architecture.md        # 详细架构说明、状态口径与扩充指南
 ├── AGENTS.md                   # Antigravity 项目协作规范与数据零幻觉红线
@@ -128,13 +135,15 @@ make sections
 
 | 命令 | 用途 |
 | :--- | :--- |
-| `make verify` | 全量 QA 质检：校验配置、411 份 PDF 哈希、3463 条计划原句、2809 条四年对账原句与万科完成率复算 |
-| `make test` | 运行 `tests/` 下的 Python 自动化单元测试 |
+| `make verify` | 全量 QA 质检：校验配置、612 份 PDF 哈希、4,740 条计划原句、3,839 条四年对账原句与基准复算 |
+| `make test` | 运行 `tests/` 下的 165 项 Python 自动化单元测试 |
 | `make build-data` | 先跑全量校验，再生成前端分片 `web/public/data/` |
 | `make dev` | 刷新数据包并启动 Vite 本地开发服务器预览网页 |
 | `make build` | 校验数据和前端类型，生成离线版 `饼多多.html` 和部署版 `web/dist/`（可部署至 Vercel / Cloudflare Pages / GitHub Pages） |
 | `make collect-locked` | 按 `data/manifest/reports.json` 复现或校验本地 PDF 缓存 |
 | `make sections` | 重新定位各份 PDF 中的未来发展展望与经营计划章节 |
-| `make sync-pilot` / `make sync` | 增量同步试点或正式名单，默认核心优先、核验后原子发布；可加 `WORKERS=5`、`LIMIT=1`、`MAX_COST=5`，`ARGS=--full-ledger` 逐条核对全部计划 |
+| `make sync-pilot-dry` | 免费门禁：下载试点年报、切片体检与估算（零模型调用） |
+| `make sync-pilot-agent` / `make sync-agent` | 默认零 API 现金本地代理抽取模式（默认 `AGENT_DIR=data/cache/agent_batch`），严格机器核验后原子发布，可加 `ARGS=--no-publish` |
+| `make sync-pilot` / `make sync` | DeepSeek API 并发备用通道，默认核心优先、核验后原子发布；可加 `WORKERS=5`、`LIMIT=1`、`MAX_COST=5`，`ARGS=--full-ledger` 逐条核对全部计划 |
 
 更详细的架构说明、六类状态判定口径以及如何扩充新年份或新行业，请参阅 [docs/architecture.md](docs/architecture.md)。

@@ -32,7 +32,8 @@ make build-data       # 校验并生成前端分片数据包 web/public/data/
 make dev              # 更新数据并启动本地前端预览（http://localhost:5173）
 make build            # 全链路构建（数据校验分片 + TypeScript 检查 + Vite 生产打包 + 离线单文件 饼多多.html）
 make sync-pilot-dry   # 免费门禁：下载试点年报、切片体检与估算（零模型调用）
-make sync-pilot-agent # 本地 Antigravity 代理抽取模式（导出待抽任务包 / 严格机器核验导入 / 达标后原子发布）
+make sync-pilot-agent # 本地 Antigravity 代理抽取模式（默认零 API 现金：导出待抽任务包 / 严格机器核验导入 / 达标后原子发布）
+make sync-agent       # 对已登记公司运行本地代理抽取模式
 make sync-pilot       # DeepSeek API 并发抽取备用通道（默认核心优先、5 路并发）
 ```
 
@@ -44,9 +45,9 @@ make sync-pilot       # DeepSeek API 并发抽取备用通道（默认核心优�
 
 ## 5. 多模型协同分工与交接约定（Google AI Ultra 主力版）
 
-本项目遵循 Orca 全局协作规范（`~/.config/orca-collab/policy.md` v1.2），并结合 Google AI Ultra 会员额度与「饼多多」零幻觉年报管道特点，确立以下项目级分工：
+本项目遵循 Orca 全局协作规范（`~/.config/orca-collab/policy.md` v1.4），并结合 Google AI Ultra 会员额度与「饼多多」零幻觉年报管道特点，确立以下项目级分工：
 
-- **Antigravity · Gemini Neon（Extra High / `xhigh` · 主力研发与终审）**：
+- **Antigravity · Gemini Neon（主聊默认 `xhigh` / CLI 派单 `high` · 主力研发与终审）**：
   - 承接需求沟通、产品与视觉定调、前端组件与样式开发、常规后端与管道开发、选股配置与免费门禁、**常规采集/切片版式适配**、单元测试、文档更新、Git 自检提交；
   - 承接批量抽取中失败 2 次的**疑难隔离批次 PDF 原文复核**，以及涉及 UI/交互变动时的 HTTP 分片版 + 离线单文件 `饼多多.html` 双模式浏览器截图终验；长里程碑结束后及时 `/compact`。
 - **Antigravity · Gemini Helium（批量年报抽取并发主力 · Ultra 订阅额度零 API 现金）**：
@@ -57,7 +58,7 @@ make sync-pilot       # DeepSeek API 并发抽取备用通道（默认核心优�
 - **Codex（Astra 6.3 High · 纯红线守门员）**：
   - 严格收缩至红线与高风险场景：财务/完成率复算公式变更、核心数据 Schema 与校验契约变更、复杂并发限速与两阶段原子发布状态机改造、复杂底层架构调研；
   - 同一验收项 Antigravity 连续修复 2 次失败（两败熔断）或拟放宽校验时必须停写升级 Codex；
-  - 重大里程碑合并前按 Codex 额度情况做可选轻量 `git diff` 交叉审查（只审不重写，额度紧张时自动跳过）。
+  - 常规里程碑不做顺手 `git diff` 轻审，Codex 额度仅留给上述红线、大架构把关与两败熔断场景。
 - **DeepSeek（暂停常规编码派单 · 保留 API 抽取备用开关）**：
   - 当前 Ultra 周期内暂停 `dsh` 常规编码与批量选股派单；
   - 完整保留 `extract.py` 中的 DeepSeek Flash API 并发抽取通道作为备用开关（如 Ultra 额度紧张或需纯脚本无人值守大批量跑批时，通过 `make sync-pilot` 一键切回）。
