@@ -3,8 +3,9 @@ import type { CompanyDetail, CompanyRecord } from '../types/report';
 import type { ReactNode } from 'react';
 
 export function Loading({ failed, retry }: { failed?: boolean; retry: () => void }) {
+  const isOffline = typeof window !== 'undefined' && Boolean(window.__BINGDUODUO_BUNDLE__);
   return (
-    <section className="card loading" role="status">
+    <section className="card loading" role="status" aria-live="polite">
       {failed ? (
         <>
           <span>数据加载失败，请检查网络或离线包。</span>
@@ -12,7 +13,7 @@ export function Loading({ failed, retry }: { failed?: boolean; retry: () => void
         </>
       ) : (
         <>
-          正在加载…
+          <span>{isOffline ? '正在解压离线年报档案…' : '正在加载年报数据…'}</span>
           <i />
           <i />
           <i />
@@ -21,6 +22,7 @@ export function Loading({ failed, retry }: { failed?: boolean; retry: () => void
     </section>
   );
 }
+
 export function Details({
   companies,
   children,

@@ -77,6 +77,20 @@ export interface LedgerItem {
   result_quote: string | null;
 }
 
+export interface CompanyMaturity {
+  id: string;
+  metric: string;
+  target: string;
+  origin_year: number;
+  status: LedgerStatus;
+  actual: string;
+  plan_report: ReportRef;
+  plan_page: number;
+  plan_quote: string;
+  baseline: { page: number; quote: string };
+  result: { page: number; quote: string };
+}
+
 export interface TargetShift {
   topic: string;
   summary: string;
@@ -127,19 +141,7 @@ export interface CompanyLedger {
   stats: LedgerStats;
   target_shift: TargetShift;
   items: LedgerItem[];
-  maturities: {
-    id: string;
-    metric: string;
-    target: string;
-    origin_year: number;
-    status: LedgerStatus;
-    actual: string;
-    plan_report: ReportRef;
-    plan_page: number;
-    plan_quote: string;
-    baseline: { page: number; quote: string };
-    result: { page: number; quote: string };
-  }[];
+  maturities: CompanyMaturity[];
 }
 
 export interface PlanEntry {
@@ -159,9 +161,31 @@ export interface PlanYearGroup {
 
 export type Market = 'A股' | '港股' | '美股' | '日股' | '欧股';
 export type Tier = '沪深300' | '中证500' | '中证1000' | '其他';
+export type Archetype = 'steady_doer' | 'low_delivery' | 'directional_only' | 'mixed';
+export type SampleTier = 'primary' | 'small' | 'no_resolved';
+
 export type SearchHit = Pick<LedgerItem, 'metric' | 'id' | 'target' | 'actual' | 'status'> & {
   code: string;
 };
+
+export interface CompanyLifetime {
+  years_covered: number;
+  years_with_D: number;
+  total_items: number;
+  status_counts: Record<LedgerStatus, number>;
+  Q: number;
+  D: number;
+  H: number;
+  hit_rate: number | null;
+  numeric_plan_count: number;
+  numeric_plan_rate: number | null;
+  directional_rate: number | null;
+  unverified_rate: number | null;
+  ranking_eligible: boolean;
+  archetype: Archetype;
+  downgrade_years: number;
+  real_shift_years: number[];
+}
 
 export interface CompanyRecord {
   market: Market;
@@ -174,21 +198,187 @@ export interface CompanyRecord {
   sector_code: string;
   stats: Record<number, LedgerStats>;
   shifts: Record<number, Pick<TargetShift, 'topic' | 'summary'>>;
+  lifetime?: CompanyLifetime;
   exchange: 'sse' | 'szse' | 'bse';
 }
+
 export interface CompanyDetail extends CompanyRecord {
   reports: CompanyReport[];
   ledgers: CompanyLedger[];
   plans_by_year: PlanYearGroup[];
 }
 
+export interface PreviewRankingHighItem {
+  code: string;
+  name: string;
+  industry_name: string;
+  position: number;
+  hit_rate: number;
+  H: number;
+  D: number;
+  Q: number;
+  tied_count: number;
+}
+
+export interface PreviewRankingLowItem {
+  code: string;
+  name: string;
+  industry_name: string;
+  hit_rate: number;
+  H: number;
+  D: number;
+  Q: number;
+  missed: number;
+  tied_count: number;
+}
+
+export interface PreviewRankingMeta {
+  eligible_count: number;
+  full_score_count: number;
+  zero_score_count: number;
+  top_tied_count: number;
+}
+
+export interface PreviewShiftItem {
+  code: string;
+  topic?: string;
+  summary?: string;
+}
+
+export interface YearPreview {
+  ranking: { code: string; position: number }[];
+  ranking_high?: PreviewRankingHighItem[];
+  ranking_low?: PreviewRankingLowItem[];
+  ranking_meta?: PreviewRankingMeta;
+  shifts: PreviewShiftItem[];
+}
+
+export interface SectorInsight {
+  sector_code: string;
+  sector_name: string;
+  company_count: number;
+  companies_with_D: number;
+  total_items: number;
+  Q: number;
+  D: number;
+  H: number;
+  hit_rate: number | null;
+  numeric_rate: number | null;
+  directional_rate: number | null;
+  unverified_rate: number | null;
+  status_counts: Record<LedgerStatus, number>;
+}
+
+export interface IndustryInsight extends SectorInsight {
+  industry_code: string;
+  industry_name: string;
+  sample_tier: SampleTier;
+  single_company: boolean;
+}
+
+export interface IndexTierInsight {
+  tier: Tier;
+  company_count: number;
+  companies_with_D: number;
+  zero_numeric_companies: number;
+  total_items: number;
+  Q: number;
+  D: number;
+  H: number;
+  hit_rate: number | null;
+  equal_weight_hit_rate: number | null;
+  numeric_rate: number | null;
+  directional_rate: number | null;
+  unverified_rate: number | null;
+}
+
+export interface TopicInsight {
+  topic: string;
+  total_items: number;
+  numeric_rate: number | null;
+  Q: number;
+  D: number;
+  H: number;
+  hit_rate: number | null;
+  unverified_rate: number | null;
+  directional_rate: number | null;
+}
+
+export interface UnverifiedReason {
+  reason: string;
+  count: number;
+  share: number;
+}
+
+export interface LifetimeRankingHighItem {
+  code: string;
+  name: string;
+  industry_name: string;
+  sector_name: string;
+  position: number;
+  hit_rate: number;
+  H: number;
+  D: number;
+  Q: number;
+  years_with_D: number;
+  tied_count: number;
+  archetype: Archetype;
+}
+
+export interface LifetimeRankingLowItem {
+  code: string;
+  name: string;
+  industry_name: string;
+  sector_name: string;
+  hit_rate: number;
+  H: number;
+  D: number;
+  Q: number;
+  missed: number;
+  years_with_D: number;
+  tied_count: number;
+  archetype: Archetype;
+}
+
+export interface ConsistentDowngradeCompany {
+  code: string;
+  name: string;
+  industry_name: string;
+  downgrade_years: number;
+  real_shift_years: number[];
+  hit_rate: number | null;
+  H: number;
+  D: number;
+}
+
+export interface LifetimePreviews {
+  ranking_eligible_count: number;
+  top_delivery: LifetimeRankingHighItem[];
+  low_delivery: LifetimeRankingLowItem[];
+  directional_only_count: number;
+  zero_numeric_count: number;
+  archetype_counts: Record<Archetype, number>;
+  consistent_downgrades: {
+    ge_2_years_count: number;
+    all_4_years_count: number;
+    all_4_years_companies: ConsistentDowngradeCompany[];
+  };
+}
+
+export interface SiteInsights {
+  sectors: SectorInsight[];
+  industries: IndustryInsight[];
+  index_tiers: IndexTierInsight[];
+  topics: TopicInsight[];
+  unverified_reasons: UnverifiedReason[];
+  lifetime_previews: LifetimePreviews;
+}
+
 export interface SiteData {
   version: string;
   annual_summary: Record<number, LedgerStats>;
-  previews: Record<
-    number,
-    { ranking: { code: string; position: number }[]; shifts: { code: string }[] }
-  >;
+  previews: Record<number, YearPreview>;
+  insights?: SiteInsights;
   scope?: string;
   classifications: Record<'capco' | 'csi', { standard: string; as_of: string }>;
   sectors: { code: string; name: string; industries: { code: string; name: string }[] }[];
@@ -223,7 +413,9 @@ const tones: Record<LedgerStatus, string> = {
   待核实: 'unverified',
   未到期: 'not-due',
 };
+
 export const STATUS_META = {} as Record<LedgerStatus, StatusDefinition & { tone: string }>;
+
 export function configureStatuses(definitions: StatusDefinition[]) {
   STATUS_ORDER.splice(0, STATUS_ORDER.length, ...definitions.map((s) => s.key));
   for (const s of definitions) STATUS_META[s.key] = { ...s, tone: tones[s.key] };

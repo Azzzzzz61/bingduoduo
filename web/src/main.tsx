@@ -5,7 +5,14 @@ import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import './styles/tokens.css';
 import './styles/glass.css';
-import './styles/app.css';
+import './styles/base.css';
+import './styles/layout.css';
+import './styles/overview.css';
+import './styles/industries.css';
+import './styles/browse.css';
+import './styles/dialogs.css';
+import './styles/company.css';
+import './styles/compare.css';
 import { LucideProvider } from 'lucide-react';
 import { App } from './App';
 

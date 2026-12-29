@@ -1,30 +1,43 @@
 :root {
   --ink: #1d1d1f;
   --ink-secondary: #48484a;
-  --ink-tertiary: #6e6e73;
+  --ink-tertiary: #636366;
   --graphite: #2c2c2e;
   --graphite-hover: #1c1c1e;
   --graphite-soft: rgba(29, 29, 31, 0.07);
   --graphite-ring: rgba(29, 29, 31, 0.18);
   --separator: rgba(60, 60, 67, 0.12);
   --separator-strong: rgba(60, 60, 67, 0.22);
+
   --text-display: 1.75rem;
   --text-metric: 1.625rem;
   --text-title: 1.125rem;
   --text-subtitle: 0.9375rem;
+  --text-body: 0.9375rem;
   --text-sm: 0.8125rem;
   --text-xs: 0.75rem;
+
   --radius-2xl: 24px;
   --radius-xl: 20px;
   --radius-lg: 14px;
   --radius-md: 10px;
   --radius-sm: 6px;
   --radius-pill: 9999px;
+
   --font-sans:
     -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Display', 'PingFang SC',
     'Hiragino Sans GB', 'Microsoft YaHei', system-ui, sans-serif;
   --font-mono: 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-  /* L0 环境底景：冷浅灰 + 极克制银灰微光（不喧宾夺主，但让玻璃产生折射层次） */
+
+  /* 语义化层叠顺序 */
+  --z-sticky: 10;
+  --z-toolbar: 20;
+  --z-sidebar-backdrop: 30;
+  --z-sidebar: 40;
+  --z-inspector: 45;
+  --z-toast: 60;
+
+  /* L0 环境底景：冷浅灰 + 极克制银灰微光 */
   --canvas: #f2f2f7;
   --toolbar-mist: linear-gradient(to bottom, var(--canvas) 14px, transparent);
   --canvas-ambient:
@@ -45,7 +58,7 @@
     ),
     #f2f2f7;
 
-  /* L2 常规液态玻璃（侧边栏 / 悬浮工具栏 / 胶囊控制条） */
+  /* L2 常规液态玻璃 */
   --glass-bg: linear-gradient(155deg, rgba(255, 255, 255, 0.74) 0%, rgba(255, 255, 255, 0.54) 100%);
   --glass-blur: blur(26px) saturate(185%) brightness(1.03);
   --glass-border: 1px solid rgba(255, 255, 255, 0.68);
@@ -53,54 +66,64 @@
     inset 0 1px 0 rgba(255, 255, 255, 0.92), inset 0 -0.5px 0 rgba(29, 29, 31, 0.05),
     0 1px 2px rgba(0, 0, 0, 0.04), 0 10px 30px -10px rgba(0, 0, 0, 0.08);
 
-  /* L3 高阶液态玻璃（下拉菜单 / 模态弹窗 / 抽屉 / 悬浮提示） */
+  /* L3 高阶液态玻璃 */
   --glass-popover-bg: linear-gradient(
     155deg,
     rgba(255, 255, 255, 0.88) 0%,
     rgba(255, 255, 255, 0.74) 100%
   );
   --glass-popover-blur: blur(32px) saturate(195%) brightness(1.02);
-  --dialog-bg: rgba(255, 255, 255, 0.95);
+  --dialog-bg: rgba(255, 255, 255, 0.96);
   --dialog-blur: blur(28px) saturate(185%);
   --backdrop-blur: blur(6px);
   --glass-popover-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.96), inset 0 0 0 0.5px rgba(255, 255, 255, 0.5),
     0 4px 14px rgba(0, 0, 0, 0.06), 0 20px 50px -12px rgba(0, 0, 0, 0.14);
 
-  /* L1 实底内容卡片投影（极轻、去硬框） */
+  /* L1 实底内容卡片 */
   --card-border: 1px solid rgba(60, 60, 67, 0.08);
   --card-shadow: 0 1px 2px rgba(0, 0, 0, 0.03), 0 6px 20px -10px rgba(0, 0, 0, 0.05);
-}
-:root {
-  /* 主流体弹簧曲线：用于浮层展开、抽屉滑入、Segmented 滑块位移、面板切换 */
-  --spring-sheet: cubic-bezier(0.32, 0.72, 0, 1);
-  /* 轻弹性曲线：用于下拉菜单、胶囊反馈、Toast 弹入 */
-  --spring-pop: cubic-bezier(0.22, 1.14, 0.36, 1);
-  /* 退场曲线：干脆利落不拖泥带水 */
-  --ease-exit: cubic-bezier(0.4, 0, 1, 1);
 
+  /* 弹簧动效曲线 */
+  --spring-sheet: cubic-bezier(0.32, 0.72, 0, 1);
+  --spring-pop: cubic-bezier(0.22, 1.14, 0.36, 1);
+  --ease-exit: cubic-bezier(0.4, 0, 1, 1);
   --dur-fast: 150ms;
-  --dur-normal: 260ms;
-  --dur-sheet: 340ms;
+  --dur-normal: 240ms;
+  --dur-sheet: 300ms;
+
+  --surface: #fff;
+  --surface-subtle: rgba(118, 118, 128, 0.06);
+  --track: rgba(118, 118, 128, 0.1);
+  --shade: rgba(29, 29, 31, 0.24);
+  --raised: 0 1px 4px rgba(0, 0, 0, 0.13), 0 1px 1px rgba(0, 0, 0, 0.06);
+  --ring: 0 0 0 3px var(--graphite-ring);
+  --gap: 24px;
+  --pad: 24px;
+  --rail: 224px;
+  --panel: clamp(365px, 32vw, 505px);
 }
+
 .status-pill--reached,
 .status-dot--reached,
-.promise-bar-seg--reached {
+.promise-bar-seg--reached,
+.rate-dot--reached {
   --bar: #28a745;
   --bg: rgba(40, 167, 69, 0.11);
   --text: #186a2e;
 }
-.incomplete,
 .status-pill--partial,
 .status-dot--partial,
-.promise-bar-seg--partial {
+.promise-bar-seg--partial,
+.rate-dot--partial {
   --bar: #e59400;
   --bg: rgba(229, 148, 0, 0.13);
   --text: #8a5300;
 }
 .status-pill--missed,
 .status-dot--missed,
-.promise-bar-seg--missed {
+.promise-bar-seg--missed,
+.rate-dot--missed {
   --bar: #dc3545;
   --bg: rgba(220, 53, 69, 0.11);
   --text: #a61d2b;
@@ -114,7 +137,8 @@
 }
 .status-pill--unverified,
 .status-dot--unverified,
-.promise-bar-seg--unverified {
+.promise-bar-seg--unverified,
+.rate-dot--neutral {
   --bar: #8e8e93;
   --bg: rgba(142, 142, 147, 0.13);
   --text: #48484a;
@@ -126,18 +150,7 @@
   --bg: rgba(43, 142, 163, 0.11);
   --text: #195f6e;
 }
-:root {
-  --surface: #fff;
-  --surface-subtle: rgba(118, 118, 128, 0.06);
-  --track: rgba(118, 118, 128, 0.1);
-  --shade: rgba(29, 29, 31, 0.17);
-  --raised: 0 1px 4px rgba(0, 0, 0, 0.13), 0 1px 1px rgba(0, 0, 0, 0.06);
-  --ring: 0 0 0 3px var(--graphite-ring);
-  --gap: 28px;
-  --pad: 24px;
-  --rail: 224px;
-  --panel: clamp(365px, 32vw, 505px);
-}
+
 @media (prefers-reduced-transparency: reduce) {
   :root {
     --glass-bg: #f8f8fa;

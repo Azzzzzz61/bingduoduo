@@ -1,0 +1,486 @@
+* {
+  box-sizing: border-box;
+  font-variant-numeric: tabular-nums;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background: var(--canvas-ambient);
+  background-attachment: fixed;
+  color: var(--ink);
+  font: var(--text-body)/1.68 var(--font-sans);
+  overflow-wrap: anywhere;
+}
+
+/* 不对 html/body 施加 overflow:hidden，改由遮罩 touch-action:none 与面板 overscroll-behavior:contain 隔离滚动，彻底根治 Chromium 移动端在 scrollY>0 时固定浮层被裁剪/偏移的问题。 */
+
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: 16px;
+  z-index: calc(var(--z-toast) + 10);
+  padding: 10px 16px;
+  border-radius: var(--radius-pill);
+  background: var(--graphite);
+  color: var(--surface);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  transition: top var(--dur-fast);
+}
+.skip-link:focus {
+  top: 14px;
+}
+
+h1,
+h2,
+h3,
+p,
+blockquote {
+  margin: 0;
+}
+
+h1 {
+  font-size: var(--text-display);
+  letter-spacing: -0.025em;
+  line-height: 1.22;
+  text-wrap: balance;
+}
+
+h1 small {
+  display: inline;
+  font-family: var(--font-mono);
+}
+
+h2 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: var(--text-title);
+  letter-spacing: -0.015em;
+  line-height: 1.35;
+}
+
+h3 {
+  font-size: var(--text-subtitle);
+  margin: 18px 0 5px;
+}
+
+h2,
+h3,
+b,
+strong {
+  font-weight: 600;
+}
+
+small,
+footer,
+kbd,
+em,
+.hint,
+.subtitle,
+.more {
+  font: var(--text-sm)/1.55 var(--font-sans);
+  color: var(--ink-tertiary);
+}
+
+small {
+  display: block;
+}
+
+p {
+  color: var(--ink-secondary);
+  text-wrap: pretty;
+}
+
+.subtitle {
+  margin-top: 6px;
+}
+
+svg {
+  flex-shrink: 0;
+}
+
+.flex,
+.between,
+.actions,
+.row,
+.more,
+button,
+.button,
+.toolbar,
+.sidebar a,
+.hint {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.between {
+  justify-content: space-between;
+}
+
+.grow {
+  flex: 1;
+  min-width: 0;
+}
+
+.wrap {
+  flex-wrap: wrap;
+}
+
+.right {
+  text-align: right;
+}
+
+.stack,
+.detail {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap);
+}
+
+.duo {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: 22px;
+}
+
+a,
+button,
+input,
+summary {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  text-decoration: none;
+  border: none;
+  transition:
+    background-color var(--dur-fast),
+    transform var(--dur-normal) var(--spring-pop),
+    box-shadow var(--dur-fast);
+}
+
+button,
+.button {
+  justify-content: center;
+  border-radius: var(--radius-pill);
+  background: var(--surface-subtle);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  padding: 0 15px;
+  min-height: 36px;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+button:hover,
+.button:hover,
+.sidebar a:hover,
+.group a.row:hover,
+.target:hover {
+  background-color: var(--graphite-soft);
+}
+
+button:disabled {
+  opacity: 0.42;
+  cursor: default;
+}
+
+.primary {
+  background: var(--graphite);
+  color: var(--surface);
+}
+.primary:hover {
+  background: var(--graphite-hover);
+}
+
+button:active,
+a:active,
+summary:active {
+  transform: scale(0.96);
+  transition-duration: 100ms;
+}
+
+.row:active {
+  transform: scale(0.985);
+}
+
+:focus-visible {
+  outline: 0;
+  box-shadow: var(--ring);
+}
+
+input {
+  padding: 9px 14px;
+  border-radius: var(--radius-pill);
+  background: var(--surface-subtle);
+  cursor: text;
+}
+input:focus {
+  background: var(--surface);
+  box-shadow: var(--ring);
+  outline: 0;
+}
+
+select {
+  color: var(--ink);
+  font: inherit;
+  font-size: var(--text-sm);
+  border: 0;
+  border-radius: var(--radius-pill);
+  padding: 0 14px;
+  min-height: 40px;
+  background: var(--surface-subtle);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.more {
+  color: var(--ink-secondary);
+  gap: 3px;
+  font-weight: 500;
+}
+.more:hover,
+.report a:hover {
+  text-decoration: underline;
+}
+.inline-link {
+  display: inline-flex;
+  vertical-align: baseline;
+}
+
+.card {
+  background: var(--surface);
+  border: var(--card-border);
+  box-shadow: var(--card-shadow);
+  padding: var(--pad);
+  border-radius: var(--radius-xl);
+  min-width: 0;
+}
+
+.empty {
+  display: grid;
+  place-items: center;
+  gap: 14px;
+  text-align: center;
+  min-height: 180px;
+  color: var(--ink-secondary);
+  align-content: center;
+}
+
+.empty-inline {
+  padding: 18px 8px;
+  font-size: var(--text-sm);
+  color: var(--ink-tertiary);
+}
+
+.empty-inline-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 28px 12px;
+  text-align: center;
+}
+
+/* 分段控制器 */
+.segment {
+  position: relative;
+  display: inline-grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  align-self: flex-start;
+  max-width: 100%;
+  padding: 4px;
+  border-radius: var(--radius-pill);
+  background: var(--track);
+  border: none;
+  box-shadow: inset 0 1px 2px var(--graphite-soft);
+}
+.segment i {
+  position: absolute;
+  inset: 4px auto 4px 4px;
+  background: var(--surface);
+  box-shadow: var(--raised);
+  border-radius: inherit;
+  transition: transform var(--dur-sheet) var(--spring-sheet);
+}
+.segment button {
+  padding: 0 14px;
+  position: relative;
+  min-height: 29px;
+  background: transparent;
+  color: var(--ink-secondary);
+}
+.segment button[aria-pressed='true'] {
+  font-weight: 600;
+  color: var(--ink);
+}
+.segment button:hover {
+  background: var(--surface-subtle);
+}
+
+/* 缩进分组列表 */
+.group {
+  margin: 12px -6px -12px;
+}
+.row {
+  position: relative;
+  gap: 14px;
+  min-height: 52px;
+  padding: 14px 6px;
+  border-radius: var(--radius-md);
+}
+.row + .row:before {
+  content: '';
+  position: absolute;
+  inset: 0 6px auto;
+  height: 1px;
+  background: var(--separator);
+}
+.row > svg {
+  color: var(--ink-tertiary);
+}
+
+/* 状态胶囊、承诺条与语义色点 */
+.promise-bar {
+  display: flex;
+  height: 8px;
+  gap: 2px;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background: var(--surface-subtle);
+}
+.promise-bar--lg {
+  height: 14px;
+}
+.promise-bar--xs {
+  height: 5px;
+  gap: 1px;
+}
+.promise-bar-seg,
+.status-dot,
+.rate-dot {
+  background: var(--bar);
+}
+.status-dot,
+.rate-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex: none;
+  display: inline-block;
+}
+.status-pill {
+  display: inline-flex;
+  gap: 7px;
+  align-items: center;
+  white-space: nowrap;
+  color: var(--text);
+  background: var(--bg);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+}
+
+.rate-value {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+.rate-frac {
+  display: inline;
+  font-size: var(--text-xs);
+  color: var(--ink-tertiary);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  font-size: var(--text-xs);
+  font-weight: 500;
+  background: var(--surface-subtle);
+  color: var(--ink-secondary);
+  white-space: nowrap;
+}
+.badge--muted {
+  background: rgba(142, 142, 147, 0.13);
+  color: var(--ink-tertiary);
+}
+.badge--warn {
+  background: rgba(229, 148, 0, 0.13);
+  color: #8a5300;
+}
+
+.chip {
+  min-height: 34px;
+  padding: 0 12px;
+  font-size: var(--text-xs);
+  background: var(--surface);
+  border: 1px solid var(--separator);
+  color: var(--ink-secondary);
+}
+.chip[aria-pressed='true'] {
+  background: var(--graphite);
+  border-color: var(--graphite);
+  color: var(--surface);
+}
+
+.copy-link-btn {
+  background: var(--surface);
+  border: 1px solid var(--separator);
+  color: var(--ink-secondary);
+}
+
+.actions button,
+.inspector button,
+dialog button,
+.comparison button,
+.menu {
+  padding: 0 10px;
+}
+
+.position {
+  font: 500 15px var(--font-mono);
+  color: var(--ink-tertiary);
+  text-align: center;
+  min-width: 24px;
+}
+
+.loading span {
+  font-size: var(--text-sm);
+  color: var(--ink-secondary);
+}
+.loading i {
+  display: block;
+  background: var(--surface-subtle);
+  height: 16px;
+  margin-top: 14px;
+  border-radius: var(--radius-pill);
+  animation: shimmer 1.4s ease-in-out infinite;
+}
+.loading i:last-child {
+  width: 62%;
+}
+
+.toast {
+  position: fixed;
+  inset: auto 0 34px;
+  margin: auto;
+  width: fit-content;
+  max-width: 90vw;
+  padding: 12px 22px;
+  z-index: var(--z-toast);
+  animation: pop var(--dur-normal) var(--spring-pop);
+}
+
+.error-boundary {
+  max-width: 560px;
+  margin: 40px auto;
+}

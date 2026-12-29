@@ -1,0 +1,122 @@
+/* 模态弹窗、全局搜索（Spotlight）与判定方法弹窗 */
+dialog {
+  width: min(680px, 94vw);
+  padding: var(--pad);
+  color: var(--ink);
+  max-height: 84dvh;
+  overflow: hidden;
+  animation: pop var(--dur-normal) var(--spring-pop);
+}
+dialog.methodology {
+  width: min(720px, 94vw);
+}
+dialog[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+.dialog-body {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding-inline: 6px;
+  margin-inline: -6px;
+}
+.dialog-body > .group {
+  margin-bottom: 14px;
+}
+
+.methodology .dialog-body > p {
+  margin-bottom: 10px;
+}
+
+.picker-input {
+  margin: 14px 0;
+}
+
+.spotlight-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--separator);
+}
+.spotlight-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.spotlight-chips .chip {
+  min-height: 30px;
+  padding: 0 10px;
+}
+.spotlight-summary {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: var(--text-xs);
+  color: var(--ink-secondary);
+}
+
+.results {
+  max-height: 52dvh;
+  margin-top: 12px;
+  padding-bottom: 16px;
+  mask-image: linear-gradient(var(--surface) calc(100% - 14px), transparent);
+}
+.results > small {
+  margin: 8px 6px;
+}
+.results a.grow {
+  border-radius: var(--radius-md);
+  padding: 6px;
+}
+.results a:hover,
+.results a[aria-current='true'] {
+  background: var(--graphite-soft);
+}
+.results p {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  margin-top: 4px;
+  font-size: var(--text-sm);
+}
+.results mark {
+  background: rgba(229, 148, 0, 0.22);
+  color: var(--ink);
+  font-weight: 600;
+  border-radius: 3px;
+  padding: 0 2px;
+}
+
+.load-more-btn {
+  width: 100%;
+  margin: 8px 0;
+}
+
+.search-shortcuts {
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+  border-top: 1px solid var(--separator);
+  padding-top: 12px;
+  color: var(--ink-secondary);
+  font-size: var(--text-xs);
+}
+.search-shortcuts kbd {
+  display: inline-block;
+  margin-right: 3px;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-mono);
+}
+
+@media (max-width: 710px) {
+  dialog .row {
+    flex-wrap: wrap;
+  }
+  .search-shortcuts {
+    display: none;
+  }
+}

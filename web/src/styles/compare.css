@@ -1,0 +1,121 @@
+/* 公司对比视图（含移动横向滑动、首列吸顶与多折线叠加图） */
+.compare-swatch {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  flex: none;
+}
+
+.multi-chart-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.multi-chart-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+  font-size: var(--text-sm);
+  color: var(--ink-secondary);
+}
+.multi-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.multi-legend-item i {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+}
+.multi-chart-wrap {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.multi-chart {
+  width: 100%;
+  min-width: 320px;
+  max-height: 210px;
+  display: block;
+}
+
+.comparison-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin-inline: -4px;
+  padding-inline: 4px;
+}
+
+.comparison table {
+  width: 100%;
+  border-spacing: 0;
+  text-align: left;
+  margin: 0;
+  border-collapse: separate;
+}
+.comparison th,
+.comparison td {
+  padding: 14px 10px;
+  border-bottom: 1px solid var(--separator);
+  vertical-align: middle;
+}
+.comparison th {
+  width: 132px;
+  min-width: 108px;
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--ink-secondary);
+  position: sticky;
+  left: 0;
+  background: var(--surface);
+  z-index: 2;
+  box-shadow: 1px 0 0 var(--separator);
+}
+.comparison td {
+  min-width: 152px;
+}
+.comparison td a:hover {
+  text-decoration: underline;
+}
+.comparison tr:last-child > * {
+  border-bottom: 0;
+}
+.comparison .promise-bar {
+  margin-bottom: 6px;
+}
+
+.spark {
+  width: 100%;
+  min-width: 140px;
+  max-width: 210px;
+  display: block;
+  background: var(--surface-subtle);
+  border-radius: var(--radius-md);
+}
+
+.comparison-footnote {
+  margin-top: 12px;
+  font-size: var(--text-xs);
+}
+
+@media (max-width: 710px) {
+  .comparison {
+    padding-inline: 12px;
+  }
+  .comparison th {
+    width: 96px;
+    min-width: 92px;
+    padding: 12px 8px;
+    font-size: var(--text-xs);
+  }
+  .comparison td {
+    min-width: 148px;
+    padding: 12px 10px;
+    font-size: var(--text-sm);
+  }
+  .comparison small {
+    font-size: var(--text-xs);
+  }
+}
