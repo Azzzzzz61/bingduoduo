@@ -25,7 +25,7 @@ from .config import (
 )
 
 # 章节切片格式版本（与本地缓存兼容）
-SECTION_CACHE_VERSION = "9.5"
+SECTION_CACHE_VERSION = "9.7"
 
 _CN_NUM = "一二三四五六七八九十百"
 _HEADING_LEVELS = [
@@ -65,11 +65,12 @@ _MAJOR_MDNA_RE = re.compile(
 _NEXT_MAJOR_RE = re.compile(
     rf"(?:{_CHAPTER}|[{_CN_NUM}]+、|\d+[.．、]?)?(?:内含价值(?:报告)?|"
     r"公司治理(?:报告|[及暨]企业管治报告|、环境(?:表现)?[与和]社会(?:责任)?)?|(?:其他)?重要事项|"
-    r"环境[与和]社会责任|环境、社会和(?:公司)?治理信息|"
-    r"环境、社会与治理(?:[（(]ESG[）)])?|可持续发展报告|企业管治报告|监事会报告|财务报告|审计报告|可持续发展信息)"
+    r"环境[与和]社会责任|环境、社会[和与、](?:公司)?治理(?:信息|[（(]ESG[）)])?|"
+    r"可持续发展(?:报告|信息|工作)|企业管治报告|监事会报告|财务报告|审计报告|股份变动[与和]股东情况)"
 )
 _OUTLOOK_END = {"业务概览", "财务概览", "执行新保险合同准则", "资金需求、融资渠道和融资能力",
-                "风险和应对", "可能面对的风险", "面对的经营风险", "可能面对的主要风险及应对举措"}
+                "风险和应对", "可能面对的风险", "面对的经营风险", "可能面对的主要风险及应对举措",
+                "社会责任", "环境、社会、治理", "可持续发展工作"}
 _TEXT_FLAGS = fitz.TEXTFLAGS_DICT & ~fitz.TEXT_PRESERVE_IMAGES
 
 
@@ -288,10 +289,13 @@ def _heading_body(line: str) -> str:
 
 def classify_heading(line: str) -> str | None:
     """判断正文行是否属于「未来展望」「经营计划」或「项目计划表」标题。"""
+    key = normalize_text(line)
     body = _heading_body(line)
-    if _OUTLOOK_RE.fullmatch(body) or (body == "展望" and _DECIMAL.match(normalize_text(line))):
+    if _OUTLOOK_RE.fullmatch(body) or (
+        body == "展望" and (_DECIMAL.match(key) or heading_depth(key) == 1)
+    ):
         return "outlook"
-    if _PLAN_RE.fullmatch(body) and normalize_text(line).rstrip("：:") != "工作计划":
+    if _PLAN_RE.fullmatch(body) and key.rstrip("：:") != "工作计划":
         return "plan"
     if _PROJECT_TABLE_RE.fullmatch(body):
         return "project_table"
@@ -324,6 +328,14 @@ def resolve_section_ranges(
         for idx, row in enumerate(lines)
     ]
     anchors = [(idx, kind) for idx, kind in anchors if kind is not None]
+    # 无书签且无标准编号展望标题时，兜底识别页首独立栏目标题「展望」（须紧随同页正文）。
+    if not anchors:
+        anchors = [
+            (idx, "outlook")
+            for idx, row in enumerate(lines)
+            if keys[idx] == "展望" and row[2][1] < 100
+            and idx + 1 < len(lines) and lines[idx + 1][0] == row[0] and len(keys[idx + 1]) >= 20
+        ]
     # 有分级标题时沿用父章节的覆盖关系，无编号版式则按栏目标题、跨页页眉裁界。
     plain = not any(heading_depth(keys[idx]) in (1, 2) for idx, _ in anchors)
     management_pages = {row[0] for row, key in zip(lines, keys) if _MAJOR_MDNA_RE.fullmatch(key)}
@@ -341,6 +353,10 @@ def resolve_section_ranges(
                 tracks.update({i: (start, "plan") for i in range(start, end)})
     bodies = [_heading_body(key) if len(key) <= 45 else key for key in keys]
     min_toc_outlook = min(outlook_pages) if outlook_pages else None
+    formal_outlook = min(
+        (lines[i][0] for i, k in anchors if k == "outlook" and heading_depth(keys[i]) in (1, 2)),
+        default=None,
+    )
     for anchor_idx, kind in anchors:
         if kind == "project_table" and anchor_idx not in tracks:
             # 独立项目表只有在已被选中的展望/计划章节内出现才收录
@@ -348,6 +364,11 @@ def resolve_section_ranges(
         # 目录已明确指向「展望」页时，忽略远早于该页的业务回顾流程图/卡片中孤立无编号「经营计划」。
         if (kind == "plan" and min_toc_outlook is not None and heading_depth(keys[anchor_idx]) == 9
                 and keys[anchor_idx] == "经营计划" and lines[anchor_idx][0] + 5 < min_toc_outlook):
+            continue
+        # 已有带章节编号的公司级展望主章节时，忽略早于主章节的业务条线内低层级/无编号「20xx年展望」子标题。
+        if (kind == "outlook" and formal_outlook is not None and heading_depth(keys[anchor_idx]) >= 3
+                and re.fullmatch(r"(?:20\d\d|二[〇零][一二三四五六七八九]{2})年展望", bodies[anchor_idx])
+                and lines[anchor_idx][0] < formal_outlook):
             continue
 
         level = heading_depth(keys[anchor_idx])
@@ -379,6 +400,10 @@ def resolve_section_ranges(
             if (bodies[cursor] in _OUTLOOK_END or bodies[cursor].startswith("可能面对的风险（")
                     or re.fullmatch(r"可能面[对临]的风险(?:及对策|和应对措施)?", bodies[cursor])
                     or re.fullmatch("二[〇零][一二三四五六七八九][〇零一二三四五六七八九]年概览", key)):
+                # 展望主标题下首行即进入低层级风险子节（后接对应措施）时，不提前截断为空。
+                if (kind == "outlook" and heading_depth(key) > level
+                        and all(re.fullmatch(r"[□√☑适用不]+", k) for k in keys[anchor_idx + 1 : cursor])):
+                    continue
                 end_idx = cursor
                 break
             if decimal and re.match(rf"^{re.escape(sibling)}(?=20\d\d年|[\u4e00-\u9fff])", key):
