@@ -1,0 +1,379 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "688008",
+    "name": "澜起科技"
+  },
+  "plans": [
+    {
+      "target_type": "方向表述",
+      "topic": "PCIe 4.0 Retimer客户导入与放量",
+      "plan_summary": "2022年争取将PCIe 4.0 Retimer芯片导入更多客户，扩大产品销售规模。",
+      "source_page": 54,
+      "source_quote": "公司争取将PCIe 4.0 Retimer芯片导入更多的客户，增加产品销售规模，为公司贡献新的收入和利润增长点。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213226085"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "津逮®服务器平台客户拓展与收入增长",
+      "plan_summary": "2022年加大津逮®CPU市场推广，导入更多终端用户，努力实现该产品线营业收入稳健增长。",
+      "source_page": 54,
+      "source_quote": "公司将持续加大市场推广和销售力度，争取将津逮®CPU导入到更多的终端用户及应用领域，积累典型案例，抢占更多的市场份额，努力实现该产品线营业收入稳健增长。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213226085"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "DDR5第二子代及PCIe 5.0 Retimer量产版研发",
+      "plan_summary": "2022年完成DDR5第二子代内存接口芯片、PCIe 5.0 Retimer芯片量产版本研发，做好量产前质量认证等准备。",
+      "source_page": 54,
+      "source_quote": "互连类芯片产品线：完成DDR5的第二子代内存接口芯片、PCIe 5.0 Retimer芯片量产版本的研发，做好量产前的质量认证等准备工作；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213226085"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "第四代津逮®CPU研发与量产",
+      "plan_summary": "2022年完成第四代津逮®CPU研发并实现量产。",
+      "source_page": 54,
+      "source_quote": "津逮®服务器平台产品线：完成第四代津逮®CPU的研发并实现量产；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213226085"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "第一代AI芯片工程样片流片",
+      "plan_summary": "2022年完成第一代AI芯片工程样片的流片。",
+      "source_page": 54,
+      "source_quote": "AI芯片：完成第一代AI芯片工程样片的流片。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213226085"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "DDR5第一代CKD芯片工程样片流片",
+      "plan_summary": "2022年启动CKD芯片研发，目标2022年底前完成DDR5第一代CKD芯片工程样片流片。",
+      "source_page": 54,
+      "source_quote": "公司计划于2022年正式启动该产品的研发工作，目标是2022年底前完成DDR5第一代CKD芯片工程样片的流片。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213226085"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "DDR5第一代MCR RCD/DB芯片工程样片流片",
+      "plan_summary": "2022年启动MCR RCD/DB芯片研发，目标2022年底前完成DDR5第一代MCR RCD/DB芯片工程样片流片。",
+      "source_page": 54,
+      "source_quote": "公司计划于2022年正式启动该产品的研发工作，目标是2022年底前完成DDR5第一代MCR RCD/DB芯片工程样片的流片。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213226085"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "第一代MXC芯片工程样片流片",
+      "plan_summary": "2022年启动MXC芯片研发，目标2022年底前完成第一代MXC芯片工程样片流片。",
+      "source_page": 55,
+      "source_quote": "公司计划于2022年正式启动该产品的研发工作，目标是2022年底前完成第一代MXC芯片工程样片的流片。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213226085"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "互连芯片新产品推广与客户导入",
+      "plan_summary": "2023年加大互连芯片新产品市场推广力度，积极开展客户导入以贡献新的收入增长点。",
+      "source_page": 60,
+      "source_quote": "加大对新产品的市场推广力度，积极开展客户导入工作，为公司贡献新的收入增长点。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216669836"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "津逮®服务器平台客户拓展与收入增长",
+      "plan_summary": "2023年加大津逮®CPU市场推广和销售力度，导入更多终端用户，努力实现该产品线营业收入稳健增长。",
+      "source_page": 60,
+      "source_quote": "公司将持续加大市场推广和销售力度，争取将津逮®CPU导入到更多的终端用户及应用领域，积累典型案例，努力实现该产品线营业收入稳健增长。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216669836"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "四款互连芯片量产版本研发",
+      "plan_summary": "2023年完成DDR5第二子代内存接口芯片、第一子代MRCD/MDB芯片、第一子代CKD芯片、第一代MXC芯片量产版本的研发并做好量产前质量认证准备。",
+      "source_page": 61,
+      "source_quote": "互连类芯片：完成DDR5第二子代内存接口芯片、第一子代MRCD/MDB芯片、第一子代CKD芯片、第一代MXC芯片量产版本的研发，做好量产前的质量认证等准备工作。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216669836"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "下一代互连芯片迭代研发",
+      "plan_summary": "2023年推进DDR5第三子代内存接口芯片、第二子代MRCD/MDB及CKD芯片、PCIe 6.0 Retimer芯片、第二代MXC芯片研发。",
+      "source_page": 61,
+      "source_quote": "推进DDR5第三子代内存接口芯片、第二子代MRCD/MDB芯片、第二子代CKD芯片、PCIe 6.0 Retimer芯片、第二代MXC芯片的研发。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216669836"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "第五代津逮®CPU研发",
+      "plan_summary": "2023年开展第五代津逮®CPU产品研发工作。",
+      "source_page": 61,
+      "source_quote": "津逮®服务器平台：开展第五代津逮®CPU产品研发工作。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216669836"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "第一代AI芯片验证测试与客户端导入",
+      "plan_summary": "2023年完成第一代AI芯片工程样品验证和测试，推进设计更新、客户端设计导入及下一代AI芯片研发。",
+      "source_page": 61,
+      "source_quote": "AI芯片：完成第一代AI芯片工程样品的验证和测试工作，根据测试结果和客户反馈意见，进行设计更新和样品制备，积极推进客户端设计导入，",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216669836"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "第一代时钟发生器工程样片研发",
+      "plan_summary": "2023年启动时钟发生器研发，目标在2023年底之前完成第一代时钟发生器工程样片的研发。",
+      "source_page": 61,
+      "source_quote": "公司目标是在2023年底之前完成第一代时钟发生器工程样片的研发。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216669836"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "DDR5相关产品销售收入保持增长",
+      "plan_summary": "2024年加强产品迭代升级与质量控制，推动DDR5相关产品销售收入保持增长。",
+      "source_page": 67,
+      "source_quote": "根据市场需求及行业趋势，公司将加强产品迭代升级及质量控制，巩固行业领先地位，推动DDR5相关产品销售收入保持增长；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219553327"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "津逮®服务器平台销售收入大幅增长",
+      "plan_summary": "2024年加大津逮®服务器平台市场推广，努力实现该产品线销售收入较2023年大幅增长。",
+      "source_page": 67,
+      "source_quote": "将津逮®CPU导入到更多的终端用户及应用领域，努力实现该产品线销售收入较2023年大幅增长。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219553327"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "高性能“运力”芯片新品规模出货",
+      "plan_summary": "2024年稳步推进PCIe 5.0 Retimer、MRCD/MDB、CKD、MXC等新产品逐步规模出货并加大市场推广。",
+      "source_page": 67,
+      "source_quote": "稳步推进多款高性能“运力”芯片规模出货前的相关准备工作，包括PCIe 5.0 Retimer芯片、MRCD/MDB芯片、CKD芯片、MXC芯片等，这些新产品预计从2024年开始跟随行业生态逐步规模出货，",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219553327"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "DDR5第四、第五子代RCD芯片研发",
+      "plan_summary": "2024年推进DDR5第四子代RCD芯片量产版本研发，完成第五子代RCD芯片工程研发。",
+      "source_page": 67,
+      "source_quote": "（1）DDR5内存接口芯片：推进DDR5第四子代RCD芯片量产版本的研发，完成DDR5第五子代RCD芯片的工程研发。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219553327"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "MRCD/MDB、MXC及PCIe 6.0 Retimer工程样片流片",
+      "plan_summary": "2024年完成DDR5第二子代MRCD/MDB芯片、第二代MXC芯片工程样片流片，完成PCIe 6.0 Retimer芯片工程样片流片和样品制备。",
+      "source_page": 67,
+      "source_quote": "（2）高性能“运力”芯片：完成DDR5第二子代MRCD/MDB芯片、第二代MXC芯片工程样片的流片，完成PCIe 6.0 Retimer芯片工程样片的流片和样品制备。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219553327"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "时钟发生器芯片量产版本研发",
+      "plan_summary": "2024年推进时钟发生器芯片测试验证，完成量产版本研发。",
+      "source_page": 68,
+      "source_quote": "（3）时钟芯片：推进时钟发生器芯片的测试验证工作，完成量产版本的研发。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219553327"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "第六代津逮®CPU研发",
+      "plan_summary": "2024年推进第六代津逮®CPU的研发。",
+      "source_page": 68,
+      "source_quote": "（4）津逮®服务器平台：推进第六代津逮®CPU的研发。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219553327"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "下一代AI芯片架构与前端设计",
+      "plan_summary": "2024年结合第一代AI芯片研发积累，开展下一代AI芯片的产品架构和前端设计工作。",
+      "source_page": 68,
+      "source_quote": "公司将结合在第一代AI芯片工程样片的研发过程中积累的技术基础和工程经验，开展下一代芯片的产品架构和前端设计工作。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219553327"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "内存接口芯片迭代与收入稳健增长",
+      "plan_summary": "2025年引领DDR5新子代产品迭代升级，稳固行业领先地位，推动产品销售收入稳健增长。",
+      "source_page": 76,
+      "source_quote": "作为内存接口芯片国际标准的牵头制定者，公司将继续引领DDR5新子代产品的迭代升级，稳固行业领先地位，推动产品销售收入稳健增长。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223058389"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "高性能运力芯片新品销售收入显著增长",
+      "plan_summary": "2025年积极开拓PCIe Retimer、MRCD/MDB、CKD、MXC等新产品应用领域并加强与云厂商合作，实现新产品销售收入显著增长。",
+      "source_page": 76,
+      "source_quote": "公司将积极开拓相关产品解决方案的应用领域，推动与云计算服务商建立战略合作关系，实现高性能运力芯片新产品销售收入显著增长。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223058389"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "津逮®服务器平台业务拓展",
+      "plan_summary": "2025年进一步拓展津逮®服务器平台产品布局，加强客户导入，提升业务规模。",
+      "source_page": 76,
+      "source_quote": "伴随行业需求逐步回暖，公司将进一步拓展津逮®服务器平台产品布局，加强客户导入，提升业务规模。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223058389"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "DDR5第五、第六子代RCD芯片研发",
+      "plan_summary": "2025年推进DDR5第五子代RCD芯片量产版本研发，启动第六子代RCD芯片工程研发。",
+      "source_page": 77,
+      "source_quote": "（1）DDR5内存接口芯片：推进DDR5第五子代RCD芯片量产版本的研发，启动第六子代RCD芯片的工程研发，保持技术领先优势。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223058389"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "MRCD/MDB及PCIe/CXL Retimer研发推进",
+      "plan_summary": "2025年推进DDR5第二子代MRCD/MDB量产版研发并启动第三子代工程研发，推进PCIe 6.x/CXL 3.x Retimer送样优化并开展PCIe 7.0 Retimer工程研发。",
+      "source_page": 77,
+      "source_quote": "①推进DDR5第二子代MRCD/MDB芯片量产版本的研发，并启动第三子代产品的工程研发；②推进PCIe 6.x/CXL 3.x Retimer芯片的送样及优化，开展PCIe 7.0 Retimer芯片的工程研发；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223058389"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "CXL 2.0 MXC量产准备与CXL 3.x MXC流片",
+      "plan_summary": "2025年完成CXL 2.0 MXC芯片验证、质量认证及量产前准备，并完成CXL 3.x MXC芯片工程样片流片。",
+      "source_page": 77,
+      "source_quote": "③完成CXL 2.0 MXC芯片的验证、质量认证和量产前准备工作，完成CXL 3.x MXC芯片工程样片的流片；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223058389"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "时钟缓冲芯片量产版研发及新品布局",
+      "plan_summary": "2025年完成时钟缓冲芯片量产版本研发，继续研发更多场景时钟发生器芯片，启动去抖时钟芯片工程研发。",
+      "source_page": 77,
+      "source_quote": "（3）时钟芯片：进一步丰富时钟芯片的产品型号，包括：完成时钟缓冲芯片量产版本的研发，继续研发满足更多应用场景需求的时钟发生器芯片，启动去抖时钟芯片的工程研发。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223058389"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "DDR5迭代放量与MRCD/MDB、CKD渗透",
+      "plan_summary": "2026年推进DDR5 RCD子代迭代，提升第三、第四子代出货规模，把握MRCD/MDB、CKD芯片等新品市场渗透机遇。",
+      "source_page": 86,
+      "source_quote": "我们将持续推进DDR5 RCD芯片子代迭代，提升第三、第四子代产品出货规模；重点把握MRCD/MDB、CKD芯片等新产品的市场渗透机遇，",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225057736"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "PCIe/CXL客户导入与收入持续增长",
+      "plan_summary": "2026年加快新一代PCIe Retimer、CXL MXC芯片客户供应链导入，推动相关产品收入持续增长。",
+      "source_page": 86,
+      "source_quote": "加快新一代PCIe Retimer、CXL MXC芯片在更多客户供应链的导入，为后续规模放量奠定基础；同时，我们将进一步加强市场拓展，推动相关产品收入持续增长。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225057736"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "DDR5新子代工程研发与DDR6启动",
+      "plan_summary": "2026年完成DDR5第六子代RCD、第三子代MRCD/MDB芯片工程研发，参与DDR6标准制定并启动DDR6第一子代内存互连产品工程研发。",
+      "source_page": 86,
+      "source_quote": "完成DDR5第六子代RCD、第三子代MRCD/MDB芯片的工程研发；积极参与JEDEC组织对DDR6内存接口芯片标准的制定，并启动DDR6第一子代内存互连产品的工程研发。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225057736"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "PCIe 6.x/CXL 3.x Retimer及CXL 3.x MXC量产版研发",
+      "plan_summary": "2026年完成PCIe 6.x/CXL 3.x Retimer、CXL 3.x MXC芯片量产版本的研发。",
+      "source_page": 86,
+      "source_quote": "完成PCIe 6.x/CXL 3.x Retimer、CXL 3.x MXC芯片量产版本的研发；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225057736"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "PCIe 7.0 Retimer与PCIe Switch工程样片流片",
+      "plan_summary": "2026年完成PCIe 7.0 Retimer、PCIe Switch芯片工程样片的流片。",
+      "source_page": 86,
+      "source_quote": "完成PCIe 7.0 Retimer、PCIe Switch芯片工程样片的流片。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225057736"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "高速以太网PHY Retimer工程样片流片",
+      "plan_summary": "2026年推进高速以太网PHY Retimer芯片研发，计划完成工程样片流片。",
+      "source_page": 86,
+      "source_quote": "我们将积极推进高速以太网PHY Retimer芯片的研发，并计划完成工程样片的流片。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225057736"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "首批及第二批时钟缓冲芯片量产版研发",
+      "plan_summary": "2026年计划完成首批及第二批时钟缓冲芯片量产版本的研发。",
+      "source_page": 86,
+      "source_quote": "（4）时钟芯片领域：计划完成首批及第二批时钟缓冲芯片量产版本的研发。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225057736"
+    }
+  ]
+}

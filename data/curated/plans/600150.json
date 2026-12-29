@@ -1,0 +1,339 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "600150",
+    "name": "中国船舶"
+  },
+  "plans": [
+    {
+      "target_type": "数值",
+      "topic": "2022年营业收入目标",
+      "plan_summary": "2022年全年计划完成营业收入621.75亿元。",
+      "source_page": 25,
+      "source_quote": "2022年经营目标：全年完成营业收入621.75亿元。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213222874"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2022年民品造船完工计划",
+      "plan_summary": "2022年计划民品造船完工68艘/677.63万载重吨。",
+      "source_page": 25,
+      "source_quote": "民品造船完工：68 艘/677.63 万载重吨；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213222874"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2022年柴油机完工量计划",
+      "plan_summary": "2022年计划柴油机完工量650台/567万马力。",
+      "source_page": 25,
+      "source_quote": "柴油机完工量：650 台/567 万马力；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213222874"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2022年修船完工量计划",
+      "plan_summary": "2022年计划修船完工量340艘。",
+      "source_page": 25,
+      "source_quote": "柴油机完工量：650 台/567 万马力；修船完工量：340 艘。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213222874"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "2022年大型邮轮工程推进",
+      "plan_summary": "以保障首制船进度为目标，扎实推进大型邮轮工程建造。",
+      "source_page": 25,
+      "source_quote": "要以保障首制船进度为目标，扎实推进大型邮轮工程。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213222874"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "2022年成本工程管控",
+      "plan_summary": "纵深推进成本工程，从效率提升、精细管理、资源整合等多维度深化成本管控。",
+      "source_page": 25,
+      "source_quote": "要坚持纵深推进成本工程，从效率提升、精细管理、资源整合等多维度持续深化成本管控，提升盈利空间。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213222874"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "2022年动力业务板块股权调整",
+      "plan_summary": "按部署要求积极推进动力业务板块股权调整工作，依法合规完成决策审议及信息披露程序。",
+      "source_page": 26,
+      "source_quote": "积极推进动力业务板块股权调整工作，依法合规完成决策审议程序及相关信息披露工作",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213222874"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2023年营业收入目标",
+      "plan_summary": "2023年全年计划完成营业收入607亿元。",
+      "source_page": 27,
+      "source_quote": "2023 年经营目标：全年完成营业收入607 亿元。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216666070"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2023年民品造船完工计划",
+      "plan_summary": "2023年计划民品造船完工68艘/613.55万载重吨。",
+      "source_page": 28,
+      "source_quote": "2023 年完工计划：民品造船完工：68 艘/613.55 万载重吨；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216666070"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2023年修船完工量计划",
+      "plan_summary": "2023年计划修船完工量300艘。",
+      "source_page": 28,
+      "source_quote": "修船完工量：300 艘；应用产业产值9.2 亿元。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216666070"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2023年应用产业产值目标",
+      "plan_summary": "2023年计划实现应用产业产值9.2亿元。",
+      "source_page": 28,
+      "source_quote": "修船完工量：300 艘；应用产业产值9.2 亿元。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216666070"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "2023年底邮轮首制船交船",
+      "plan_summary": "定期开展手持订单履约风险评估，确保在2023年底实现大型邮轮首制船交船任务。",
+      "source_page": 28,
+      "source_quote": "三是定期开展手持订单履约风险评估，确保实现年底邮轮首制船交船的重大历史性任务。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216666070"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "2023年成本工程与精细化管理",
+      "plan_summary": "扎实推动成本工程建设，持续提升生产精细化管理水平。",
+      "source_page": 28,
+      "source_quote": "一是要扎实推动成本工程建设，持续提升生产精细化管理水平，确保实现全年目标。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216666070"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年营业收入目标",
+      "plan_summary": "2024年计划完成营业收入722亿元。",
+      "source_page": 36,
+      "source_quote": "2024年经营目标：完成营业收入722亿元；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219874852"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年民品造船完工计划",
+      "plan_summary": "2024年计划民品造船完工82艘/673.84万载重吨。",
+      "source_page": 36,
+      "source_quote": "2024年完工计划：民品造船完工82艘/673.84万载重吨；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219874852"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年修船完工计划",
+      "plan_summary": "2024年计划修船完工280艘/20.5亿元。",
+      "source_page": 36,
+      "source_quote": "修船完工280艘/20.5亿元；应用产业产值19.08亿元。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219874852"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年应用产业产值目标",
+      "plan_summary": "2024年计划实现应用产业产值19.08亿元。",
+      "source_page": 36,
+      "source_quote": "修船完工280艘/20.5亿元；应用产业产值19.08亿元。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219874852"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "2024年第二艘大型邮轮建造",
+      "plan_summary": "在首制邮轮基础上，推动第二艘邮轮更高效建造。",
+      "source_page": 37,
+      "source_quote": "在首制邮轮基础上，推动第二艘邮轮更高效建造。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219874852"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "2024年成本费用率压降",
+      "plan_summary": "紧紧围绕成本费用率压降目标，持续开展降本增效工作。",
+      "source_page": 37,
+      "source_quote": "一要紧紧围绕成本费用率压降目标，持续开展降本增效工作。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219874852"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "2024年绿色燃料船型研发升级",
+      "plan_summary": "提升产业链供应链韧性，持续推进主建船型的绿色燃料方案、迭代升级和谱系拓展。",
+      "source_page": 37,
+      "source_quote": "三是提升产业链供应链韧性，持续推进主建船型的绿色燃料方案、迭代升级和谱系拓展，引领行业发展。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219874852"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2025年营业收入目标",
+      "plan_summary": "2025年全年计划完成营业收入805亿元。",
+      "source_page": 29,
+      "source_quote": "2025 年经营目标：全年完成营业收入805 亿元；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223419094"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2025年民品造船完工计划",
+      "plan_summary": "2025年计划实现民品造船完工89艘/634.31万载重吨。",
+      "source_page": 29,
+      "source_quote": "2025 年完工计划：实现民品造船完工89 艘/634.31 万载重吨，",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223419094"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2025年修船完工计划",
+      "plan_summary": "2025年计划修船完工270艘/19.35亿元。",
+      "source_page": 29,
+      "source_quote": "修船完工270 艘/19.35 亿元，应用产业产值16.10 亿元。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223419094"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2025年应用产业产值目标",
+      "plan_summary": "2025年计划实现应用产业产值16.10亿元。",
+      "source_page": 29,
+      "source_quote": "修船完工270 艘/19.35 亿元，应用产业产值16.10 亿元。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223419094"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "2025年大型邮轮示范工程论证",
+      "plan_summary": "深化品牌船型迭代与自研船型核心技术攻关，在2025年完成大型邮轮示范工程论证。",
+      "source_page": 30,
+      "source_quote": "深化品牌船型迭代与自研船型核心技术攻关，完成大型邮轮示范工程论证，进一步提升市场竞争力；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223419094"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "2025年重大资产重组项目",
+      "plan_summary": "聚焦价值创造、深化国企改革，2025年全力以赴完成重大资产重组项目。",
+      "source_page": 30,
+      "source_quote": "增强业务板块整合和协同效应，提高国际化经营能力和管理水平，充分激发高质量发展活力动力，全力以赴完成重大资产重组项目。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223419094"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "2025年第二艘大型邮轮降本提效",
+      "plan_summary": "深化第二艘大型邮轮供应链建设，压降成本并提升建造效率。",
+      "source_page": 30,
+      "source_quote": "深化第二艘大型邮轮供应链建设，大幅压降成本，大幅提升效率；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223419094"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2026年营业收入目标",
+      "plan_summary": "2026年全年计划完成营业收入超1650亿元。",
+      "source_page": 30,
+      "source_quote": "2026 年经营目标：全年完成营业收入超1650 亿元；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225261150"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2026年民品造船完工计划",
+      "plan_summary": "2026年计划实现民品造船完工168艘/1650万载重吨。",
+      "source_page": 30,
+      "source_quote": "2026 年完工计划：实现民品造船完工168 艘/1650 万载重吨，",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225261150"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2026年配套机电及其他业务产值目标",
+      "plan_summary": "2026年计划实现船舶配套、机电装备及其他业务产值超170亿元。",
+      "source_page": 30,
+      "source_quote": "船舶配套、机电装备及其他业务产值超170 亿元。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225261150"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "2026年“十五五”发展规划编制",
+      "plan_summary": "做好公司“十五五”发展规划，持续夯实管理基础并提升全级次合规意识。",
+      "source_page": 30,
+      "source_quote": "一是做好公司“十五五”发展规划,持续夯实管理基础，全面提升公司全级次合规意识，确保“知底线、远红线”。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225261150"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "2026年深海及新型海工装备布局",
+      "plan_summary": "加快发展浮式绿色能源储存装置、深远海开发装备、深远海养殖装备及极地资源开发装备等新型海工装备。",
+      "source_page": 30,
+      "source_quote": "加快发展浮式绿色能源储存装置、深远海开发装备、深远海养殖装备以及极地资源开发装备等新型海工装备，培育壮大新兴产业和未来产业。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225261150"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "2026年数智赋能与自动化产线建设",
+      "plan_summary": "推进研发、采购、生产、质量全流程信息化及AI融合创新，加速工业机器人应用及自动化生产线建设。",
+      "source_page": 30,
+      "source_quote": "加速工业机器人应用及自动化生产线建设的落实落地，持续打造新质生产力。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225261150"
+    }
+  ]
+}

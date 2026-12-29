@@ -1,0 +1,219 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "600066",
+    "name": "宇通客车"
+  },
+  "plans": [
+    {
+      "target_type": "数值",
+      "topic": "2022年收入计划",
+      "plan_summary": "2022年公司收入计划为256.17亿元。",
+      "source_page": 23,
+      "source_quote": "2022 年，面对“需求收缩、供给冲击和预期转弱”三重压力，考虑疫情影响，公司收入计划为256.17亿元，成本计划为201.47 亿元，费用计划为43.78 亿元。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212711340"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2022年成本计划",
+      "plan_summary": "2022年公司成本计划为201.47亿元。",
+      "source_page": 23,
+      "source_quote": "2022 年，面对“需求收缩、供给冲击和预期转弱”三重压力，考虑疫情影响，公司收入计划为256.17亿元，成本计划为201.47 亿元，费用计划为43.78 亿元。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212711340"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2022年费用计划",
+      "plan_summary": "2022年公司费用计划为43.78亿元。",
+      "source_page": 23,
+      "source_quote": "2022 年，面对“需求收缩、供给冲击和预期转弱”三重压力，考虑疫情影响，公司收入计划为256.17亿元，成本计划为201.47 亿元，费用计划为43.78 亿元。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212711340"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2022年在建项目预计合同额",
+      "plan_summary": "工厂及设备设施升级改造在建项目2022年预计合同额为3.66亿元。",
+      "source_page": 23,
+      "source_quote": "公司还需继续对公司工厂及设备设施进行升级改造，在建项目2022 年预计合同额3.66 亿元，新增项目预计合同额13.34亿元。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212711340"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2022年新增项目预计合同额",
+      "plan_summary": "工厂及设备设施升级改造新增项目2022年预计合同额为13.34亿元。",
+      "source_page": 23,
+      "source_quote": "公司还需继续对公司工厂及设备设施进行升级改造，在建项目2022 年预计合同额3.66 亿元，新增项目预计合同额13.34亿元。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212711340"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2023年收入计划",
+      "plan_summary": "2023年公司收入计划为246.13亿元。",
+      "source_page": 23,
+      "source_quote": "2023 年，随着国内外经济逐步恢复，公司收入计划为246.13 亿元，营业成本及费用计划为235.16亿元。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216236735"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2023年营业成本及费用计划",
+      "plan_summary": "2023年公司营业成本及费用计划为235.16亿元。",
+      "source_page": 23,
+      "source_quote": "2023 年，随着国内外经济逐步恢复，公司收入计划为246.13 亿元，营业成本及费用计划为235.16亿元。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216236735"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2023年在建项目预计合同额",
+      "plan_summary": "工厂及设备设施升级改造在建项目2023年预计合同额为1.06亿元。",
+      "source_page": 23,
+      "source_quote": "公司还需继续对公司工厂及设备设施进行升级改造，在建项目2023年预计合同额1.06 亿元，新增项目预计合同额3.69 亿元。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216236735"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2023年新增项目预计合同额",
+      "plan_summary": "工厂及设备设施升级改造新增项目2023年预计合同额为3.69亿元。",
+      "source_page": 23,
+      "source_quote": "公司还需继续对公司工厂及设备设施进行升级改造，在建项目2023年预计合同额1.06 亿元，新增项目预计合同额3.69 亿元。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216236735"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年收入计划",
+      "plan_summary": "2024年公司收入计划为329.00亿元。",
+      "source_page": 22,
+      "source_quote": "2024 年，随着国内外经济持续恢复，公司收入计划为329.00 亿元，营业成本及费用计划为298.59亿元。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219492560"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年营业成本及费用计划",
+      "plan_summary": "2024年公司营业成本及费用计划为298.59亿元。",
+      "source_page": 22,
+      "source_quote": "2024 年，随着国内外经济持续恢复，公司收入计划为329.00 亿元，营业成本及费用计划为298.59亿元。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219492560"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年在建项目预计合同额",
+      "plan_summary": "工厂及设备设施升级改造在建项目2024年预计合同额为0.34亿元。",
+      "source_page": 22,
+      "source_quote": "公司还需继续对公司工厂及设备设施进行升级改造，在建项目2024年预计合同额0.34 亿元，新增项目预计合同额5.92 亿元。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219492560"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年新增项目预计合同额",
+      "plan_summary": "工厂及设备设施升级改造新增项目2024年预计合同额为5.92亿元。",
+      "source_page": 22,
+      "source_quote": "公司还需继续对公司工厂及设备设施进行升级改造，在建项目2024年预计合同额0.34 亿元，新增项目预计合同额5.92 亿元。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219492560"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2025年收入计划",
+      "plan_summary": "2025年公司收入计划为421.33亿元。",
+      "source_page": 22,
+      "source_quote": "2025 年，公司收入计划为421.33 亿元，营业成本及费用计划为372.03 亿元。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222974533"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2025年营业成本及费用计划",
+      "plan_summary": "2025年公司营业成本及费用计划为372.03亿元。",
+      "source_page": 22,
+      "source_quote": "2025 年，公司收入计划为421.33 亿元，营业成本及费用计划为372.03 亿元。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222974533"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2025年在建项目预计合同额",
+      "plan_summary": "工厂及设备设施升级改造在建项目2025年预计合同额为1.46亿元。",
+      "source_page": 22,
+      "source_quote": "公司还需继续对公司工厂及设备设施进行升级改造，在建项目2025 年预计合同额1.46 亿元，新增项目预计合同额7.43 亿元。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222974533"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2025年新增项目预计合同额",
+      "plan_summary": "工厂及设备设施升级改造新增项目2025年预计合同额为7.43亿元。",
+      "source_page": 22,
+      "source_quote": "公司还需继续对公司工厂及设备设施进行升级改造，在建项目2025 年预计合同额1.46 亿元，新增项目预计合同额7.43 亿元。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222974533"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "2026年销量同比增长",
+      "plan_summary": "2026年公司预计销量实现同比增长。",
+      "source_page": 22,
+      "source_quote": "2026 年，公司预计销量、收入均同比增长。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225050742"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "2026年收入同比增长",
+      "plan_summary": "2026年公司预计收入实现同比增长。",
+      "source_page": 22,
+      "source_quote": "2026 年，公司预计销量、收入均同比增长。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225050742"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2026年在建项目预计合同额",
+      "plan_summary": "工厂及设备设施升级改造在建项目2026年预计合同额为3.90亿元（自有资金）。",
+      "source_page": 22,
+      "source_quote": "在建项目2026 年预计合同额3.90 亿元，新增项目预计合同额6.46 亿元，所需资金来源为公司自有资金。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225050742"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2026年新增项目预计合同额",
+      "plan_summary": "工厂及设备设施升级改造新增项目2026年预计合同额为6.46亿元（自有资金）。",
+      "source_page": 22,
+      "source_quote": "在建项目2026 年预计合同额3.90 亿元，新增项目预计合同额6.46 亿元，所需资金来源为公司自有资金。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225050742"
+    }
+  ]
+}

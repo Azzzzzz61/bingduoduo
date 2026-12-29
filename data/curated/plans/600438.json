@@ -1,0 +1,199 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "600438",
+    "name": "通威股份"
+  },
+  "plans": [
+    {
+      "target_type": "数值",
+      "topic": "农牧板块营业收入目标",
+      "plan_summary": "2022年公司饲料、食品及相关产业链业务力争实现营业收入同比增长10%以上，超过270亿元。",
+      "source_page": 33,
+      "source_quote": "2022 年，公司饲料、食品及相关产业链业务力争实现营业收入同比增长10%以上，超过270亿元。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213101598"
+    },
+    {
+      "target_type": "数值",
+      "topic": "高纯晶硅产销量目标",
+      "plan_summary": "2022年高纯晶硅业务力争实现超过18万吨的产销量。",
+      "source_page": 33,
+      "source_quote": "2022 年，高纯晶硅业务力争实现超过18 万吨的产销量",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213101598"
+    },
+    {
+      "target_type": "数值",
+      "topic": "太阳能电池产销量目标",
+      "plan_summary": "2022年太阳能电池业务力争实现超过40GW的产销量。",
+      "source_page": 33,
+      "source_quote": "太阳能电池业务力争实现超过40GW的产销量",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213101598"
+    },
+    {
+      "target_type": "数值",
+      "topic": "“渔光一体”新增投资建设规模",
+      "plan_summary": "2022年光伏发电业务力争新增投资建设“渔光一体”项目1GW。",
+      "source_page": 33,
+      "source_quote": "光伏发电业务力争新增投资建设“渔光一体”项目1GW。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213101598"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "太阳能电池新技术中试线研发攻关",
+      "plan_summary": "2022年加大对1GW TOPCon、1GW HJT中试线的研发攻关，改善新技术综合性价比，为规模化量产提供验证。",
+      "source_page": 33,
+      "source_quote": "加大对1GW TOPCon、1GW HJT中试线的研发攻关，改善新技术综合性价比，为后期规模化量产提供充分验证",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213101598"
+    },
+    {
+      "target_type": "数值",
+      "topic": "农牧产业营业收入增速目标",
+      "plan_summary": "2023年农牧产业力争实现饲料、食品及相关产业链营业收入同比增长10%以上。",
+      "source_page": 33,
+      "source_quote": "1、农牧产业：力争实现饲料、食品及相关产业链营业收入同比增长10%以上。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216551537"
+    },
+    {
+      "target_type": "数值",
+      "topic": "高纯晶硅出货量目标",
+      "plan_summary": "2023年光伏新能源产业力争实现高纯晶硅业务出货30万吨。",
+      "source_page": 34,
+      "source_quote": "2、光伏新能源产业：力争实现高纯晶硅业务出货30 万吨",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216551537"
+    },
+    {
+      "target_type": "数值",
+      "topic": "太阳能电池出货量目标",
+      "plan_summary": "2023年光伏新能源产业力争实现太阳能电池业务出货70GW（含自用）。",
+      "source_page": 34,
+      "source_quote": "太阳能电池业务出货70GW（含自用）",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216551537"
+    },
+    {
+      "target_type": "数值",
+      "topic": "光伏组件出货量目标",
+      "plan_summary": "2023年光伏新能源产业力争实现组件业务出货35GW。",
+      "source_page": 34,
+      "source_quote": "太阳能电池业务出货70GW（含自用），组件业务出货35GW；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216551537"
+    },
+    {
+      "target_type": "数值",
+      "topic": "“渔光一体”新增投资建设规模",
+      "plan_summary": "2023年光伏发电业务新增投资建设“渔光一体”项目1GW。",
+      "source_page": 34,
+      "source_quote": "光伏发电业务新增投资建设“渔光一体”项目1GW。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216551537"
+    },
+    {
+      "target_type": "数值",
+      "topic": "农牧产业营业收入增速目标",
+      "plan_summary": "2024年农牧产业力争实现饲料、食品及相关产业链营业收入同比增长10%以上。",
+      "source_page": 37,
+      "source_quote": "1、农牧产业：力争实现饲料、食品及相关产业链营业收入同比增长10%以上。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219915221"
+    },
+    {
+      "target_type": "数值",
+      "topic": "高纯晶硅出货量目标",
+      "plan_summary": "2024年光伏新能源产业力争实现高纯晶硅业务出货55万吨。",
+      "source_page": 37,
+      "source_quote": "2、光伏新能源产业：力争实现高纯晶硅业务出货55 万吨",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219915221"
+    },
+    {
+      "target_type": "数值",
+      "topic": "太阳能电池出货量目标",
+      "plan_summary": "2024年光伏新能源产业力争实现太阳能电池业务出货90GW（含自用）。",
+      "source_page": 37,
+      "source_quote": "太阳能电池业务出货90GW（含自用）",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219915221"
+    },
+    {
+      "target_type": "数值",
+      "topic": "光伏组件出货量目标",
+      "plan_summary": "2024年光伏新能源产业力争实现组件业务出货50GW。",
+      "source_page": 37,
+      "source_quote": "太阳能电池业务出货90GW（含自用），组件业务出货50GW",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219915221"
+    },
+    {
+      "target_type": "数值",
+      "topic": "“渔光一体”新增投资建设规模",
+      "plan_summary": "2024年光伏发电业务新增投资建设“渔光一体”项目1GW。",
+      "source_page": 37,
+      "source_quote": "光伏发电业务新增投资建设“渔光一体”项目1GW。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219915221"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "三大核心产业领先优势巩固",
+      "plan_summary": "2025年继续执行“聚势聚焦、执行到位、高效经营”经营方针，持续巩固水产饲料、高纯晶硅、太阳能电池三大产业领先优势。",
+      "source_page": 38,
+      "source_quote": "2025 年，公司将继续执行“聚势聚焦、执行到位、高效经营”的经营方针，持续巩固水产饲料、高纯晶硅、太阳能电池三大产业领先优势",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223425884"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "光伏业务协同与组件市占率提升",
+      "plan_summary": "2025年发挥光伏各业务板块协同优势，进一步提升组件业务的品牌影响力和市占率。",
+      "source_page": 38,
+      "source_quote": "同时大力发挥公司光伏各业务板块的协同优势，进一步提升组件业务的品牌影响力和市占率，持续提升公司价值，提高股东回报。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223425884"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "经营策略优化与风险管控",
+      "plan_summary": "2026年继续秉持“聚势聚焦、执行到位、高效经营”经营方针，进一步优化经营策略，强化风险管控。",
+      "source_page": 39,
+      "source_quote": "2026 年，公司将继续秉持“聚势聚焦、执行到位、高效经营”的经营方针，在深刻把握行业发展趋势的基础上，进一步优化经营策略，强化风险管控，致力于实现高质量、可持续的发展。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225259224"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "订单质量提升与现金流管理优化",
+      "plan_summary": "2026年重点围绕提升订单质量与优化现金流管理两大核心，推动各业务板块稳健运营。",
+      "source_page": 39,
+      "source_quote": "公司将重点围绕提升订单质量与优化现金流管理两大核心，推动各业务板块稳健运营，提升公司价值。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225259224"
+    }
+  ]
+}

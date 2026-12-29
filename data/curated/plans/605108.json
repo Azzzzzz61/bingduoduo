@@ -1,0 +1,329 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "605108",
+    "name": "同庆楼"
+  },
+  "plans": [
+    {
+      "target_type": "方向表述",
+      "topic": "新店跨区域布局",
+      "plan_summary": "2022年优先沿沪宁线和浙江、湖北两省主要城市布置新店网点，同时积极向其他省外地区拓展，受疫情不确定性影响整体放缓速度。",
+      "source_page": 28,
+      "source_quote": "根据公司年度规划，公司将沿沪宁线和浙江、湖北两省的主要城市作为优先布置网点的地区，同时积极向其他省外地区拓展，形成更大范围的跨区域经营",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213225956"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "老门店装修升级与厨房改造",
+      "plan_summary": "2022年计划对部分老门店重新装修升级，继续改造未改造的厨房，提升厨部工作效率和出品水平。",
+      "source_page": 28,
+      "source_quote": "2022 年公司计划对部分老门店进行重新装修升级，未改造的厨房继续改造，通过不断推进厨房变革，夯实厨部精细化管理，提升厨部工作效率及出品水平；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213225956"
+    },
+    {
+      "target_type": "数值",
+      "topic": "食品业务SKU开发目标",
+      "plan_summary": "2022年建立完善名厨名菜、名厨名点等九大产品系列并持续迭代，争取年内完成不低于100个SKU产品。",
+      "source_page": 29,
+      "source_quote": "建立和完善名厨名菜、名厨名点、名厨腊味、名厨调味汁等九大产品系列，并基于用户调研不断进行产品迭代，争取年内完成不低于100 个SKU 产品。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213225956"
+    },
+    {
+      "target_type": "数值",
+      "topic": "江苏市场商超门店入驻目标",
+      "plan_summary": "2022年在夯实安徽区域市场的同时全面进入江苏市场，年内计划入驻江苏市场各大超市近100家门店。",
+      "source_page": 29,
+      "source_quote": "在夯实安徽区域市场的同时，全面进入江苏市场，年内计划入驻江苏市场各大超市近100 家门店。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213225956"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "搭建同庆楼APP会员销售通道",
+      "plan_summary": "搭建同庆楼APP平台的会员销售通道，利用餐饮门店客群资源推动食品业绩倍增。",
+      "source_page": 29,
+      "source_quote": "搭建同庆楼APP平台的会员销售通道，充分利用同庆楼大型餐饮门店客群资源，推动食品业绩的倍增。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213225956"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "全面推进数据化经营",
+      "plan_summary": "2022年重点推进全面数据化经营，共享餐饮、酒店、食品三大板块客户资源并搭建私域流量平台。",
+      "source_page": 29,
+      "source_quote": "2022 年，公司将重点推进全面数据化经营，将餐饮、酒店、食品三大业务板块客户资源共享，搭建私域流量平台，在现有会员存量的基础上增加线上获客和经营能力；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213225956"
+    },
+    {
+      "target_type": "数值",
+      "topic": "餐饮业务新店开业数量",
+      "plan_summary": "2023年餐饮业务计划完成4-8家新店开业。",
+      "source_page": 30,
+      "source_quote": "餐饮业务：2023 年公司计划完成4-8 家新店开业",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216592136"
+    },
+    {
+      "target_type": "数值",
+      "topic": "餐饮业务新店物业储备",
+      "plan_summary": "2023年餐饮业务计划拓展10家门店物业作为新店储备。",
+      "source_page": 30,
+      "source_quote": "拓展10 家门店物业作为新店储备。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216592136"
+    },
+    {
+      "target_type": "数值",
+      "topic": "宾馆业务新店开业数量",
+      "plan_summary": "2023年宾馆业务计划完成2-4家新店开业。",
+      "source_page": 30,
+      "source_quote": "宾馆业务：2023 年公司计划完成2-4 家新店开业",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216592136"
+    },
+    {
+      "target_type": "数值",
+      "topic": "宾馆业务委托管理项目数量",
+      "plan_summary": "2023年宾馆业务计划发展经营委托管理项目1-3家。",
+      "source_page": 30,
+      "source_quote": "发展经营委托管理项目1-3 家，聚焦长三角，挺进大湾区。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216592136"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "筹建三大食品工厂及物流配送基地",
+      "plan_summary": "2023年筹建臭鳜鱼、面点、大厨菜三大食品工厂及配套物流配送基地，提升食品供应能力。",
+      "source_page": 30,
+      "source_quote": "筹建臭鳜鱼、面点、大厨菜三大食品工厂及配套物流配送基地等，全面提升食品公司的供应能力。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216592136"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "食品业务全渠道体系建设",
+      "plan_summary": "2023年深度运营渠道，打造线下商超直营+线上带货代销运营+经销商赋能为一体的销售渠道。",
+      "source_page": 30,
+      "source_quote": "深度运营渠道，打造线下商超直营+线上带货代销运营+经销商赋能为一体的销售渠道",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216592136"
+    },
+    {
+      "target_type": "数值",
+      "topic": "餐饮业务拓店数量",
+      "plan_summary": "2024年餐饮业务继续布局长三角、环太湖及上海、杭州等重点城市，计划拓店8-12家。",
+      "source_page": 36,
+      "source_quote": "走进上海、杭州等重点城市，计划拓店8-12 家",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219837315"
+    },
+    {
+      "target_type": "数值",
+      "topic": "餐饮业务新店物业储备",
+      "plan_summary": "2024年餐饮业务计划拓展20家门店物业作为新店储备。",
+      "source_page": 36,
+      "source_quote": "拓展20 家门店物业作为新店储备。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219837315"
+    },
+    {
+      "target_type": "数值",
+      "topic": "宾馆业务新店开业数量",
+      "plan_summary": "2024年宾馆业务计划完成4-6家新店开业。",
+      "source_page": 36,
+      "source_quote": "宾馆业务：2024 年公司计划完成4-6 家新店开业",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219837315"
+    },
+    {
+      "target_type": "数值",
+      "topic": "宾馆业务在建项目数量",
+      "plan_summary": "2024年宾馆业务计划在建项目2-4家。",
+      "source_page": 36,
+      "source_quote": "宾馆业务：2024 年公司计划完成4-6 家新店开业，在建项目2-4 家；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219837315"
+    },
+    {
+      "target_type": "数值",
+      "topic": "食品商超店中店开设数量",
+      "plan_summary": "2024年与头部商超永辉、大润发、盒马等联合开设店中店约300家。",
+      "source_page": 37,
+      "source_quote": "并与头部商超如永辉、大润发、盒马等联合开设店中店约300 家。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219837315"
+    },
+    {
+      "target_type": "数值",
+      "topic": "鲜肉大包社区店开设数量",
+      "plan_summary": "2024年同庆楼鲜肉大包计划开设社区店约400家。",
+      "source_page": 37,
+      "source_quote": "同庆楼鲜肉大包计划开设社区店约400 家。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219837315"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "食品业务抖音线上渠道拓展",
+      "plan_summary": "2024年食品业务线上重点发展抖音渠道，通过短视频内容精准销售提升线上业绩。",
+      "source_page": 37,
+      "source_quote": "线上我们重点发展抖音渠道，重新定位人群，做好品牌价值传递，通过短视频内容，围绕目标客户不断测试，精准销售",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219837315"
+    },
+    {
+      "target_type": "数值",
+      "topic": "餐饮业务新增门店数量",
+      "plan_summary": "2025年餐饮业务聚焦长三角核心市场，计划新增3-5家门店。",
+      "source_page": 42,
+      "source_quote": "战略布局，计划新增3-5 家门店",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223491964"
+    },
+    {
+      "target_type": "数值",
+      "topic": "餐饮老门店升级改造数量",
+      "plan_summary": "2025年对20家老门店明档、厨房、宴会厅等区域进行升级改造。",
+      "source_page": 42,
+      "source_quote": "对20 家老门店明档、厨房、宴会厅等区域进行升级改造，提升产品竞争力",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223491964"
+    },
+    {
+      "target_type": "数值",
+      "topic": "宾馆直营店开业数量",
+      "plan_summary": "2025年宾馆业务计划实现3-4家直营店开业。",
+      "source_page": 42,
+      "source_quote": "计划实现3-4 家直营店开业",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223491964"
+    },
+    {
+      "target_type": "数值",
+      "topic": "宾馆酒店客房版块对外营业数量",
+      "plan_summary": "2025年宾馆业务计划实现5家酒店客房版块对外营业。",
+      "source_page": 42,
+      "source_quote": "计划实现3-4 家直营店开业、5 家酒店客房版块对外营业",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223491964"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "宾馆加盟业务零突破",
+      "plan_summary": "2025年宾馆业务计划实现加盟业务零突破。",
+      "source_page": 42,
+      "source_quote": "5 家酒店客房版块对外营业、加盟业务实现零突破。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223491964"
+    },
+    {
+      "target_type": "数值",
+      "topic": "鲜肉大包新增加盟店数量",
+      "plan_summary": "2025年同庆楼鲜肉大包聚焦重点城市，计划新增100家-150家加盟店。",
+      "source_page": 43,
+      "source_quote": "聚焦重点城市，计划新增100 家-150 家加盟店，扩大市场占有率。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223491964"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "食品业务成立计划部调控产销",
+      "plan_summary": "2025年在供应保障上成立计划部精准调控产销，优化库存与发货流程并深化全链条降本增效。",
+      "source_page": 43,
+      "source_quote": "在供应保障上，成立计划部精准调控产销，优化库存与发货流程，深化全链条降本增效",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223491964"
+    },
+    {
+      "target_type": "数值",
+      "topic": "餐饮业务新增门店数量",
+      "plan_summary": "2026年餐饮业务聚焦长三角地区，计划新增门店2-4家，并同步升级改造现有门店。",
+      "source_page": 36,
+      "source_quote": "拓店与门店升级方面，聚焦长三角地区，计划新增门店2-4 家；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225157652"
+    },
+    {
+      "target_type": "数值",
+      "topic": "宾馆直营店新增数量",
+      "plan_summary": "2026年宾馆业务计划新增1-2家直营店。",
+      "source_page": 36,
+      "source_quote": "拓店与运营提质：2026 年计划新增1-2 家直营店",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225157652"
+    },
+    {
+      "target_type": "数值",
+      "topic": "宾馆酒店客房板块对外营业数量",
+      "plan_summary": "2026年宾馆业务计划新增2家酒店客房板块对外营业，同时稳步拓展加盟业务。",
+      "source_page": 36,
+      "source_quote": "2026 年计划新增1-2 家直营店、2 家酒店客房板块对外营业，同时稳步拓展加盟业务；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225157652"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "名厨粽3.0产品发布会",
+      "plan_summary": "2026年食品业务节令美食系列将举办名厨粽3.0产品发布会，推出八大菜系菜肴粽及甜品粽系列并布局多省市节礼大客户。",
+      "source_page": 36,
+      "source_quote": "节令美食系列，名厨粽举办3.0 产品发布会，聚焦一颗粽子一道菜，同时推出八大菜系菜肴粽及甜品粽系列",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225157652"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "食品核心大单品培育与市场冲刺",
+      "plan_summary": "2026年食品业务深化小笼汤包、臭鳜鱼核心品类并新增徽州腊味，推动小笼汤包冲刺全渠道TOP1。",
+      "source_page": 37,
+      "source_quote": "小笼汤包冲刺全渠道TOP1，臭鳜鱼打造“徽州第一名菜”心智，升级料理包、让顾客在家就能吃到大酒店的名菜。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225157652"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "食品商超与电商全渠道网络建设",
+      "plan_summary": "2026年商超渠道深耕华东头部商超，线上电商聚焦京东、淘系并坚持直播+达播+分销协同。",
+      "source_page": 37,
+      "source_quote": "商超渠道深耕华东头部商超，推行经销商代运营与直营深耕。线上电商渠道，一类电商聚焦京东、淘系",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225157652"
+    }
+  ]
+}
