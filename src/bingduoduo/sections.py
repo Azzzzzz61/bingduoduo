@@ -25,7 +25,7 @@ from .config import (
 )
 
 # 章节切片格式版本（与本地缓存兼容）
-SECTION_CACHE_VERSION = "9.7"
+SECTION_CACHE_VERSION = "9.8"
 
 _CN_NUM = "一二三四五六七八九十百"
 _HEADING_LEVELS = [
@@ -57,7 +57,7 @@ _DECIMAL = re.compile(r"^(\d+(?:[.．](?!20\d\d年)\d{1,3})+)(?=20\d\d年|[^\d.�
 _CHAIR = re.compile(rf"(?:{_CHAPTER})?董事长报告")
 _ANNUAL_TARGET = re.compile(r"20\d\d年[，,]?(?:本)?(?:公司|集团)计划[^。；]{0,24}\d")
 _MAJOR_MDNA_RE = re.compile(
-    r"\d+[.．、]?讨论[与及]分析|"
+    r"(?:\d+[.．、]?)?讨论[与及]分析|"
     rf"(?:{_CHAPTER}|[{_CN_NUM}]+、|[（(][{_CN_NUM}]+[）)]|\d+[.．、]?)?"
     r"(?:(?:管理层|经营层|经营情况)的?讨论[与及]分析|经营业绩回顾[与及](?:分析|展望))|"
     rf"(?:{_CHAPTER})?(?:董事[局会]报告书?|董事长报告书?|业务概览)"
@@ -66,9 +66,9 @@ _NEXT_MAJOR_RE = re.compile(
     rf"(?:{_CHAPTER}|[{_CN_NUM}]+、|\d+[.．、]?)?(?:内含价值(?:报告)?|"
     r"公司治理(?:报告|[及暨]企业管治报告|、环境(?:表现)?[与和]社会(?:责任)?)?|(?:其他)?重要事项|"
     r"环境[与和]社会责任|环境、社会[和与、](?:公司)?治理(?:信息|[（(]ESG[）)])?|"
-    r"可持续发展(?:报告|信息|工作)|企业管治报告|监事会报告|财务报告|审计报告|股份变动[与和]股东情况)"
+    r"可持续发展(?:报告|信息|工作)|企业管治报告|监事会报告|财务报告|审计报告|股[份本]变动[及与和]股东情况)"
 )
-_OUTLOOK_END = {"业务概览", "财务概览", "执行新保险合同准则", "资金需求、融资渠道和融资能力",
+_OUTLOOK_END = {"业务概览", "财务概览", "财务报表分析", "执行新保险合同准则", "资金需求、融资渠道和融资能力",
                 "风险和应对", "可能面对的风险", "面对的经营风险", "可能面对的主要风险及应对举措",
                 "社会责任", "环境、社会、治理", "可持续发展工作"}
 _TEXT_FLAGS = fitz.TEXTFLAGS_DICT & ~fitz.TEXT_PRESERVE_IMAGES
@@ -130,7 +130,7 @@ def iter_management_lines(
         rows = list(iter_page_lines(page))
         # 横排常驻导航同时印有多个大章名，不能据其「财务报告」或「公司治理」截断正文。
         nav = {normalize_text(row[1]) for row in rows if row[2][1] < page.rect.height * 0.06}
-        if ({"财务报告", "审计报告及财务报告"} & nav) and (
+        if ({"财务报告", "审计报告及财务报告", "财务报告及其他"} & nav) and (
             {"可持续发展报告", "公司治理", "公司治理、环境与社会", "公司治理、环境和社会"} & nav
         ):
             rows = [row for row in rows if row[2][1] >= page.rect.height * 0.06]
@@ -159,6 +159,10 @@ def iter_management_lines(
                 dotted_toc or (has_mdna_and_next and ("页次" in keys or chapter_count >= 3))
             ))
         )
+        # 书签直指无编号管理层章首（可能是章节导览扉页）时先激活章节，避免被小目录跳过。
+        if (page_idx + 1 == first_page and first_title and not first_title.startswith("第")
+                and page_idx + 1 not in contents and "目录" not in keys):
+            active = True
         if is_toc:
             if not bookmarks and not active:
                 for k in keys:
@@ -185,11 +189,13 @@ def iter_management_lines(
                             toc_offset = cand
                             break
             continue
-        # 无书签的导览页集中罗列章名、计划和风险标题，缺少连续正文。
+        # 无书签的导览页集中罗列章名、计划和风险标题，缺少连续正文；章首小目录同理跳过。
         if (any(_MAJOR_MDNA_RE.fullmatch(k) for k in keys)
                 and any(classify_heading(k) for k in keys)
-                and ("可能面对的风险" in keys or any(_NEXT_MAJOR_RE.fullmatch(k) for k in keys))
+                and ("可能面对的风险" in keys or "财务报表分析" in keys or any(_NEXT_MAJOR_RE.fullmatch(k) for k in keys))
                 and no_prose):
+            continue
+        if active and no_prose and dotted_toc and any(_MAJOR_MDNA_RE.fullmatch(k) for k in keys):
             continue
         # 备查文件和签署页也会单列「董事会报告」，无效书签同样不能开启正文。
         if not active and page_idx >= len(doc) * 0.9:
@@ -357,6 +363,16 @@ def resolve_section_ranges(
         (lines[i][0] for i, k in anchors if k == "outlook" and heading_depth(keys[i]) in (1, 2)),
         default=None,
     )
+    level1_outlook = min(
+        (lines[i][0] for i, k in anchors if k == "outlook" and heading_depth(keys[i]) == 1),
+        default=None,
+    )
+    level1_by_idx: dict[int, str] = {}
+    current_l1 = ""
+    for i, key in enumerate(keys):
+        if heading_depth(key) == 1 and len(key) <= 55:
+            current_l1 = key
+        level1_by_idx[i] = current_l1
     for anchor_idx, kind in anchors:
         if kind == "project_table" and anchor_idx not in tracks:
             # 独立项目表只有在已被选中的展望/计划章节内出现才收录
@@ -369,6 +385,13 @@ def resolve_section_ranges(
         if (kind == "outlook" and formal_outlook is not None and heading_depth(keys[anchor_idx]) >= 3
                 and re.fullmatch(r"(?:20\d\d|二[〇零][一二三四五六七八九]{2})年展望", bodies[anchor_idx])
                 and lines[anchor_idx][0] < formal_outlook):
+            continue
+        # 已有一级编号公司级展望主章时，忽略早于主章的行业情况二级「（四）未来展望」或业务分部四级「（6）未来发展展望」。
+        if (kind == "outlook" and level1_outlook is not None and lines[anchor_idx][0] < level1_outlook
+                and ((heading_depth(keys[anchor_idx]) == 2 and bodies[anchor_idx] == "未来展望"
+                      and "所处行业情况" in level1_by_idx.get(anchor_idx, ""))
+                     or (heading_depth(keys[anchor_idx]) == 4
+                         and bodies[anchor_idx] in ("未来展望", "未来发展展望")))):
             continue
 
         level = heading_depth(keys[anchor_idx])

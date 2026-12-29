@@ -229,6 +229,7 @@ class IdentityError(ValueError):
 # 仅登记已逐份查看封面图像的原件。哈希、公告、封面与两处独立文字证据缺一不可。
 IDENTITY_REVIEWS = load_json(ROOT / "config/pdf_identity_reviews.json")
 TEXT_ISSUE = "年报管理层讨论与分析文字层编码异常，未抽取经营计划，相关跨年对账需人工复核"
+_CN_DIGITS = str.maketrans("〇零一二三四五六七八九", "00123456789")
 
 
 def check_review(doc: fitz.Document, row: dict[str, Any], review: dict[str, Any]) -> None:
@@ -269,10 +270,13 @@ def _check_identity(doc: fitz.Document, row: dict[str, Any], *, file_sha: str = 
     front = [unicodedata.normalize("NFKC", re.sub(r"\s+", "", doc[i].get_text())) for i in range(min(6, len(doc)))]
     text = "".join(front)
     year = str(row["year"])
-    annual = re.search(r"(20\d{2})年(?:年?度报告|年?报)", text)
+    annual = re.search(
+        r"(20\d{2}|二[〇零][一二三四五六七八九][〇零一二三四五六七八九])年(?:年?度报告|年?报)",
+        text,
+    )
     title = row.get("title", "")
     inferred = title.endswith("年报") and not re.search(r"20\d{2}\s*年", title)
-    valid_year = annual.group(1) == year if annual else not inferred and year in text
+    valid_year = annual.group(1).translate(_CN_DIGITS) == year if annual else not inferred and year in text
     if (annual and re.match(r"[（(]?(?:摘要|英文)", text[annual.end():])
             or "本年度报告摘要来自年度报告全文" in text):
         valid_year = False

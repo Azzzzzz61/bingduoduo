@@ -47,9 +47,9 @@
       "market": "A股"
     },
     {
-      "code": "601021",
-      "name": "春秋航空",
-      "org_id": "9900023129",
+      "code": "600905",
+      "name": "三峡能源",
+      "org_id": "9900016549",
       "exchange": "sse",
       "market": "A股"
     },
@@ -103,9 +103,9 @@
       "market": "A股"
     },
     {
-      "code": "000100",
-      "name": "TCL科技",
-      "org_id": "gssz0000100",
+      "code": "300433",
+      "name": "蓝思科技",
+      "org_id": "9900023791",
       "exchange": "szse",
       "market": "A股"
     },
@@ -173,10 +173,10 @@
       "market": "A股"
     },
     {
-      "code": "601238",
-      "name": "广汽集团",
-      "org_id": "9900006006",
-      "exchange": "sse",
+      "code": "000661",
+      "name": "长春高新",
+      "org_id": "gssz0000661",
+      "exchange": "szse",
       "market": "A股"
     },
     {
@@ -201,9 +201,9 @@
       "market": "A股"
     },
     {
-      "code": "600875",
-      "name": "东方电气",
-      "org_id": "gssh0600875",
+      "code": "601727",
+      "name": "上海电气",
+      "org_id": "9900005766",
       "exchange": "sse",
       "market": "A股"
     },
