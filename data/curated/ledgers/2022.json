@@ -747,14 +747,15 @@
           "id": "000157-2022-02",
           "metric": "科研创新与产品4.0A工程",
           "target": "持续深入推进产品4.0A工程，做好绿色化、数字化、智能化专项，保持产品技术性能引领优势",
-          "actual": "2022年报披露研制下线127款重大新产品、开展关键核心技术研究330项且“数字化、智能化、绿色化”项目占比近77%，但未单独提及“产品4.0A工程”项目名称及专项验收结果，证据不足暂无法判定",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "id": "000157-2022-03",
@@ -2694,14 +2695,15 @@
           "id": "000725-2022-06",
           "metric": "数字化变革与效率效益双提升",
           "target": "以打造“一个、数字化、可视的京东方”为目标，推进数字化变革系列工作，推动运营效率和经营效益的双提升",
-          "actual": "2022年报仅定性提及持续深化数字化管理体系，未提供数字化变革对运营效率与经营效益双提升的量化或同口径验收证据（原句中“一个”非量化目标值），暂无法判定。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "id": "000725-2022-07",
@@ -3765,14 +3767,15 @@
           "id": "000999-2022-07",
           "metric": "品牌OTC与电商O2O新渠道拓展",
           "target": "品牌OTC 业务将持续丰富产品线，提升消费者沟通效率。同时，进一步夯实传统渠道与终端的基础能力，把握新入口发展机遇，持续拓展电商、O2O 等新渠道，巩固感冒、胃肠、皮肤等品类优势。",
-          "actual": "2022年年报披露主要呼吸品类产品在O2O等新零售渠道处于领先地位并开展电商平台运营，但计划无定量验收门槛（O2O为渠道名称而非数值目标），暂标待核实。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
-          "result_page": 16,
-          "result_quote": "2022 年，999 感冒灵、999 强力枇杷露、999 抗病毒口服液增长快速，在O2O 等新零售渠道处于领先地位。"
+          "result_page": null,
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "id": "000999-2022-08",
@@ -4479,14 +4482,15 @@
           "id": "002023-2022-06",
           "metric": "飞机客改货扩产提效与A321方案论证",
           "target": "新增生产线扩大产能、缩短单架次飞机改装周期达到国际一流水平、构建改装包等供应链产品研发制造能力并着手论证A321客改货执行方案",
-          "actual": "2022年年报披露改装周期大幅缩减至国内一流水平、与EFW签署A321客改货合作意向书，但仍计划年内新增专用改装生产线，且未披露改装包研发制造能力落地情况，暂标待核实",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "id": "002023-2022-07",
@@ -4875,14 +4879,15 @@
           "id": "002044-2022-07",
           "metric": "创新专项套餐及服务包推出",
           "target": "陆续推出脑认知、脑卒中、肺健康、心理健康、泌尿三项、胃健康、肝健康等多领域创新专项套餐及服务包",
-          "actual": "原计划“三项”为项目名非量化验收阈值。第19–20页披露推出脑睿佳（脑认知、脑卒中）、肺结宁（肺结节）、美年心理健康服务等专项产品，但未披露泌尿三项（男性健康）与肝健康专项套餐/服务包上线情况，亦无明确未推出反证，暂判待核实。",
-          "status": "待核实",
-          "target_type": "数值",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "plan_page": 35,
@@ -5079,14 +5084,15 @@
           "id": "002050-2022-03",
           "metric": "汽车零部件供应链与交付保障",
           "target": "加大对供应链的建设和管理力度，抓好成本管控，积极响应客户的需要，保障项目的产品质量和交付。",
-          "actual": "2022年报称汽零业务在保障项目产品质量和交付的同时加强供应链建设管理、抓好成本管控，且汽零营业收入达75.14亿元（同比上升56.46%），但未披露交付准时率、不良率或降本幅度等可核验量化指标。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
-          "result_page": 12,
-          "result_quote": "三花汽车零部件业务在保障项目的产品质量和交付的同时，积极推进战略核心产品迭代开发，拓宽产品线，巩固基本盘，持续构筑竞争优势。同时时刻关注市场需求和竞争格局的变化，加强对供应链的建设和管理力度，抓好成本管控，积极响应客户的需求。"
+          "result_page": null,
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "id": "002050-2022-04",
@@ -6696,14 +6702,15 @@
           "id": "002311-2022-04",
           "metric": "畜禽动保专业服务团队建设",
           "target": "快速建成几千人的专业畜禽服务团队，提供预防、诊断、配药、售后等服务",
-          "actual": "2022年报未披露畜禽动保专业服务团队具体人数及建成进度，无法核验是否达成“几千人”团队规模。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "id": "002311-2022-05",
@@ -8243,14 +8250,15 @@
           "id": "002557-2022-03",
           "metric": "渠道精耕与新渠道拓展",
           "target": "加速推进渠道精耕战略，打造百万终端，实现线下渠道数字化；推进TO-B、餐饮、社区团购等新渠道突破",
-          "actual": "该计划捆绑多渠道及远期“百万终端”愿景，无单一年度量化达标线。2022年报披露渠道数字化平台掌控终端网点超20万家，并探索TO-B团购、餐饮、O2O、会员店、零食量贩等新场景（第15页），但未披露社区团购突破及市场份额/渗透率定量结果，暂判待核实。",
-          "status": "待核实",
-          "target_type": "数值",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "id": "002557-2022-04",
@@ -9502,14 +9510,15 @@
           "id": "002920-2022-05",
           "metric": "L3/L4级别自动驾驶布局",
           "target": "继续深耕智能驾驶辅助领域，进一步布局L3、L4级别的自动驾驶，为客户提供智能驾驶解决方案。",
-          "actual": "2022年年报实绩切片披露了L2、L2+级ADAS与IPU02/IPU04域控制器进展，未披露L3/L4级别自动驾驶的专项验收或量产节点（L3、L4为技术分级代号而非数值目标），暂标待核实。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "id": "002920-2022-06",
@@ -11399,14 +11408,15 @@
           "id": "300308-2022-04",
           "metric": "高端硅光/相干导入与1.6T/CPO/2.5D/3D前沿研发",
           "target": "加快400G/800G硅光模块和400G相干等高端产品导入，继续开发1.6T硅光芯片、CPO、2.5D/3D光电混合封装等技术",
-          "actual": "2022年报第31页披露已完成自研100G/200G/400G相干光模块开发与量产发货、验证了1.6T OSFP-XD方案可行性、多个高速硅光产品已导入重点客户，但未明确披露1.6T硅光芯片、CPO及2.5D/3D光电混合封装等前沿技术的开发进展。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "id": "300308-2022-05",
@@ -12222,14 +12232,15 @@
           "id": "300759-2022-05",
           "metric": "英国三地分部实验或生产面积扩充",
           "target": "英国Hoddesdon、Liverpool和Rushden分部扩大实验或生产面积",
-          "actual": "2022年报实绩部分未披露Liverpool和Rushden分部面积扩充情况，提及Hoddesdon亦未涉面积扩建（仅披露并购英国Cramlington基地）。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "plan_page": 39,
@@ -12237,14 +12248,15 @@
           "id": "300759-2022-06",
           "metric": "美国San Diego和Exton分部实验室扩充",
           "target": "美国San Diego和Exton分部进一步扩充实验室面积",
-          "actual": "2022年报实绩部分未披露San Diego和Exton分部实验室面积扩充进展。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "plan_page": 39,
@@ -15928,14 +15940,15 @@
           "id": "600176-2022-01",
           "metric": "总体经营计划与战略推进",
           "target": "围绕“一核二链三高四化”推进“十四五”战略，确保“再造一个巨石”收官及八项重点工作",
-          "actual": "原计划因含“一核二链三高四化”数字代号被路由进硬目标池，不构成量化阈值；年报披露桐乡智能制造基地落成，但整体战略及八项工作无统一验收口径，暂列待核实。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         }
       ],
       "target_shift": {
@@ -18666,14 +18679,15 @@
           "id": "600547-2022-03",
           "metric": "重点采选与基建项目进度",
           "target": "加快西和中宝小东沟金矿600t/d采选工程、归来庄公司-150m至-300m扩界项目、鑫汇公司6号井开拓工程以及贝拉德罗金矿第七期堆浸垫等重点项目进度。",
-          "actual": "2022年报所供实绩切片未分别披露上述四个具体工程项目的建设进度或完成节点（600t/d、-150m等系项目规格名，非可比考核目标值），无法核实。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "id": "600547-2022-04",
@@ -20520,14 +20534,15 @@
           "id": "600787-2022-05",
           "metric": "全面落实中国放心库2.0实施方案",
           "target": "2022年全面落实中国放心库2.0实施方案，以客户为中心升级中国放心库",
-          "actual": "2022年报披露深入开展中国放心库2.0建设，仓储数据汇总系统一期完成上线验收，但未明确披露实施方案全部内容的完成验收标准，证据不足暂无法判定（注：“2.0”为版本名称非量化数值，调整为可验事项）",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "id": "600787-2022-06",
@@ -22157,14 +22172,15 @@
           "id": "600989-2022-08",
           "metric": "采购集中与大客户销售拓展",
           "target": "原材料采购继续向大型优质企业集中，产品销售继续向大型优质终端客户发展。",
-          "actual": "2022年年报实绩切片未披露原材料采购集中度提升或大型优质终端客户占比的同口径验收数据，暂无法判定。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         }
       ],
       "target_shift": {
@@ -24129,14 +24145,15 @@
           "id": "601233-2022-04",
           "metric": "2022年绿色低碳路线图与行业标准制定",
           "target": "建立公司“30/60”企业低碳发展、碳中和技术路线图，推动尽快完成行业标准《聚酯涤纶行业绿色工厂评价要求》制定；",
-          "actual": "2022年报第12页证实公司已制定“3060”双碳工作技术路线图，但实绩切片未披露行业标准《聚酯涤纶行业绿色工厂评价要求》的制定进度，双项证据不全，暂记待核实。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "plan_page": 35,
@@ -24506,14 +24523,15 @@
           "id": "601336-2022-02",
           "metric": "营销体制改革、产品创新与风险防控",
           "target": "加快探索营销体制改革，加大产品创新力度，重点改善队伍质量、业务品质、投产效益，切实加强风险防控",
-          "actual": "2022年年报披露了部分相关经营指标（如个险月均人均综合产能3,237元、同比提高18.8%，月均合格率15.0%、同比下降4.1个百分点；个人寿险13个月继续率82.6%、同比下降1.1个百分点，25个月继续率77.2%、同比下降6.6个百分点，退保率1.8%、同比下降0.2个百分点），但未按同口径披露营销体制改革、产品创新、投产效益改善及风险防控的验收结果与明确完成判定，且利润表缺可读文字层，证据不足暂无法判定。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         }
       ],
       "target_shift": {
@@ -25837,14 +25855,15 @@
           "id": "601766-2022-01",
           "metric": "2022年经营思路与业绩稳定目标",
           "target": "聚焦“七个新突破”、把握“两个关键”、激发“三大动力”、抓好“八方面重点工作”，保持经营业绩的稳定。",
-          "actual": "2022年报自评“较好地完成了年度经营目标”，全年营业收入2,229.39亿元（同比微降1.24%）、归母净利润116.53亿元（同比增长13.11%）；但原计划仅列纲领性口号（“七个新突破”等非可比数值），未拆解可逐项客观核验的验收指标，暂标待核实。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
-          "result_page": 30,
-          "result_quote": "有效应对了超预期因素冲击，较好地完成了年度经营目标。"
+          "result_page": null,
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         }
       ],
       "target_shift": {
@@ -26813,14 +26832,15 @@
           "id": "601898-2022-05",
           "metric": "煤炭销售规模与市场份额",
           "target": "全面落实“两个全覆盖”合同新政，努力稳定煤炭销售规模和市场份额",
-          "actual": "2022年报披露严格执行煤炭中长期合同“两个全覆盖”，全年商品煤销售量26,295万吨、自产商品煤销量12,034万吨（+7.3%），但未披露市场份额具体数值变动，无法完整核验市场份额目标。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         }
       ],
       "target_shift": {
@@ -27594,14 +27614,15 @@
           "id": "601995-2022-01",
           "metric": "“三化一家”战略部署",
           "target": "2022年是中金公司深化战略落实和数字化转型的关键之年，公司将以推进落实“数字化、区域化、国际化” 和“中金一家” 的“三化一家” 战略部署为重点，加大资源投入、完善网络布局、加快转型发展、夯实中后台能力，力争规模体量和发展质量再上新台阶。",
-          "actual": "2022年年报披露坚定不移贯彻“三化一家”战略并分述国际化、区域化、数字化和中金一家进展，但计划无定量验收门槛（“三化一家”非数值目标），暂标待核实。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
-          "result_page": 43,
-          "result_quote": "我们将坚定不移贯彻“三化一家”战略。"
+          "result_page": null,
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "id": "601995-2022-02",
@@ -28444,14 +28465,15 @@
           "id": "603345-2022-04",
           "metric": "低线市场与新渠道拓展",
           "target": "加强西南、华南、西北三四线城市及县乡开发，加强电商、特通、直营、商超O2O开发力度",
-          "actual": "2022年报第29-30页披露华南/西南/西北大区及特通直营/新零售/电商收入均增长（受并表因素影响），但未单列三四线城市、县乡市场及商超O2O拓展与占比变化，暂判待核实。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "id": "603345-2022-05",
@@ -30385,14 +30407,15 @@
           "id": "688008-2022-01",
           "metric": "PCIe 4.0 Retimer客户导入与放量",
           "target": "2022年争取将PCIe 4.0 Retimer芯片导入更多客户并增加产品销售规模",
-          "actual": "2022年报仅介绍PCIe 4.0/5.0 Retimer芯片产品形态与应用场景，未披露PCIe 4.0 Retimer客户导入数量或销售收入规模变化，证据不足暂标待核实",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "plan_page": 54,
@@ -31061,14 +31084,15 @@
           "id": "688256-2022-03",
           "metric": "边缘端产品线丰富与市场拓展",
           "target": "2022年稳固思元220芯片及加速卡商业化成就，丰富不同场景的产品类型",
-          "actual": "2022年报披露边缘智能芯片及加速卡实现收入0.38亿元，因主要客户库存调控消化导致收入较上年同期下降显著，且未披露2022年新增边缘产品型号的明确落地验收清单",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "id": "688256-2022-04",

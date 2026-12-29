@@ -1194,14 +1194,15 @@
           "id": "000425-2025-07",
           "metric": "新能源三条技术路线与核心部件",
           "target": "重点聚焦纯电、混动、氢能3 条技术路线，形成主机产品差异化竞争力。",
-          "actual": "2025年报实绩切片披露了纯电动装载机、纯电动/混动正面吊等研发项目及新能源系统构型图谱2.0迭代，但未披露氢能技术路线相关进展，三条路线证据不全。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         }
       ],
       "target_shift": {
@@ -1411,14 +1412,15 @@
           "id": "000568-2025-04",
           "metric": "价盘稳定与品牌价位段占位",
           "target": "坚定维护价盘稳定、维护品牌形象，确保国窖1573牢牢站稳“三大高端白酒”位置，泸州老窖系列产品在各自价位段坚如磐石",
-          "actual": "2025年报未披露国窖1573高端白酒市场排名、价盘走势、渠道利润或与对应竞品利润空间对比的同口径数据，且原计划中“1573”为产品型号而非量化目标值，暂无法判定。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "plan_page": 32,
@@ -1426,14 +1428,15 @@
           "id": "000568-2025-05",
           "metric": "产品创新（四个坚定不移）",
           "target": "重点做到“低度化、年轻化、场景化、数智化”四个坚定不移",
-          "actual": "2025年报未披露“低度化、年轻化、场景化、数智化”四项工作的具体验收标准或年度落地实绩（仅在行业趋势与人才工程中提及相关概念），暂无法判定。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "id": "000568-2025-06",
@@ -1544,14 +1547,15 @@
           "id": "000625-2025-04",
           "metric": "旗下工厂向数智工厂转型",
           "target": "加速推动旗下所有工厂向数智工厂转型",
-          "actual": "2025年报切片仅提及新动力工厂6条CTP电池包产线及泰国罗勇工厂投产，未披露旗下所有工厂向数智工厂转型的数量、进度或验收结果（原句中“千人千面”并非量化目标值），暂无法判定。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "id": "000625-2025-05",
@@ -2411,14 +2415,15 @@
           "id": "000725-2025-08",
           "metric": "碳达峰路径与绿色工厂/产品/供应链",
           "target": "制定可行的碳达峰目标及实施路径，致力于打造绿色工厂、绿色产品和绿色供应链",
-          "actual": "2025年报披露18条显示器件生产线全部获评“国家级绿色工厂”称号，但未披露公司级碳达峰目标及实施路径是否制定完成，亦未披露绿色产品与绿色供应链同口径验收结果，且无明确未完成反证（原句“3060”为国家战略代称而非公司量化目标值），暂记待核实。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "id": "000725-2025-09",
@@ -5374,14 +5379,15 @@
           "id": "002236-2025-02",
           "metric": "五全能力基座与全域6D感知技术升级",
           "target": "构建“五全”能力基座，实现全域6D感知技术“三提升”，全面拓展全频域感知能力。",
-          "actual": "原计划中“6D”为技术架构代号而非量化指标，按规范设可验事项且evaluation为null；2025年年报切片未提及“五全”能力基座或全域6D感知技术“三提升”的完成验收证据，暂无法核验。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "id": "002236-2025-03",
@@ -5421,14 +5427,15 @@
           "id": "002236-2025-05",
           "metric": "柔性供应与降本增效",
           "target": "供应链通过柔性供应缩短交付时间，进一步降本。",
-          "actual": "2025年年报切片未披露柔性供应缩短交付时间或相应供应链降本成效的具体证据，暂无法核验。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         }
       ],
       "target_shift": {
@@ -6207,14 +6214,15 @@
           "id": "002311-2025-05",
           "metric": "轻资产养猪与工厂化养虾拓展",
           "target": "轻资产养猪模式和工厂化养虾业务须在具备独特竞争力或核心竞争力前提下扩展规模",
-          "actual": "2025年报继续表述探索轻资产养猪模式与工厂化养虾业务，未披露明确可验收的规模扩展或核心竞争力达成标准。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         }
       ],
       "target_shift": {
@@ -6930,14 +6938,15 @@
           "id": "002422-2025-07",
           "metric": "已上市创新药商业化销售推进",
           "target": "快速推进芦康沙妥珠单抗、塔戈利单抗及西妥昔单抗N01的商业化销售",
-          "actual": "原计划含药品代号N01被路由进硬目标池，不构成量化阈值；年报披露三者完成31个省挂网并首次入选国家医保目录（四款创新药合计销售5.43亿元），暂列待核实。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "plan_page": 66,
@@ -7543,14 +7552,15 @@
           "id": "002557-2025-03",
           "metric": "新兴渠道与线上业务拓展",
           "target": "推进零食量贩、会员店、餐饮、营养餐、O2O、即时零售、水果渠道拓展及抖音、快手平台突破",
-          "actual": "原计划无单一量化达标阈值。2025年报第16–17页披露零食连锁、会员店、即时零售销售收入较快增长及抖音直播全域运营，但未披露餐饮渠道、营养餐业务、O2O、水果渠道及快手平台的突破结果，暂判待核实。",
-          "status": "待核实",
-          "target_type": "数值",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "id": "002557-2025-04",
@@ -8945,14 +8955,15 @@
           "id": "003035-2025-03",
           "metric": "亏损治理与低效资产处置",
           "target": "按“一项目一策略”推进生物质等项目生产运行、盘活资产、战略退出，全力推动低效资产处置和运营提升。",
-          "actual": "2025年报第24页披露阳山南电已选任破产管理人并出表、南能昌菱破产重整推进、藤县项目已盈利；第34页披露赤水分公司资产组、贺州51%股权、藤县60%股权、漳浦扬绿100%股权挂牌转让目前均尚未有摘牌方。因计划无量化退出完成线，暂标待核实。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "id": "003035-2025-04",
@@ -9290,14 +9301,15 @@
           "id": "300014-2025-02",
           "metric": "循环经济绿色产业链与供应链安全",
           "target": "构建“研发-生产-销售-回收-二次利用”循环经济绿色产业链，提升产业链和供应链韧性和安全水平，保证产业体系自主可控、安全可靠",
-          "actual": "2025年年报披露建立“电池制造－电池使用－电池回收－再生利用－材料再生”循环经济体系并于2025年6月启动全球锂电回收平台，但未披露“二次利用”及供应链自主可控的量化验收依据，暂标待核实",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "id": "300014-2025-03",
@@ -10074,14 +10086,15 @@
           "id": "300251-2025-01",
           "metric": "向“IP的创造者和运营商”转型",
           "target": "推进从“高端内容提供商”向“IP的创造者和运营商”的第二次历史性转型",
-          "actual": "2025年报第11页将其定性为长期性、系统性、渐进性战略，报告期各板块处于前期筹备、稳步推进与夯实基础阶段，尚未形成可验收的转型完成节点结论。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "plan_page": 23,
@@ -10297,14 +10310,15 @@
           "id": "300308-2025-01",
           "metric": "1.6T/800G/400G高端光模块交付与海外收入",
           "target": "继续加大1.6T、800G和400G等高端产品交付能力和出货量，巩固提升海外市场优势、营收和份额",
-          "actual": "2025年报第23、25页披露光通信模块整体销量2,109万只（+44.55%）、境外收入346.37亿元（+67.20%）且高速光模块占比持续提高，但未分项披露1.6T、800G及400G各自的量产交付、出货量或海外份额数据，暂无法逐项核验1.6T交付兑现情况。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "id": "300308-2025-02",
@@ -11750,14 +11764,15 @@
           "id": "300866-2025-03",
           "metric": "全球物流与供应链交付",
           "target": "2025年深化全球物流体系部署，增强抗风险能力，提升交付协同效率并降低物流成本",
-          "actual": "2025年年报切片仅泛称“优化全球渠道与供应链布局”，未披露全球物流体系部署节点、交付效率或物流成本变动的可核对依据。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "id": "300866-2025-04",
@@ -15110,14 +15125,15 @@
           "id": "600150-2025-07",
           "metric": "第二艘大型邮轮降本提效",
           "target": "深化第二艘大型邮轮供应链建设，大幅压降成本，大幅提升效率",
-          "actual": "2025年报披露“爱达·花城号”总进度超90%、整体建造效率较首制船提升20%、国产化率提升至35%及供应链协同能力进一步提升，但未披露成本压降量化结果，暂标待核实",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         }
       ],
       "target_shift": {
@@ -15142,14 +15158,15 @@
           "id": "600158-2025-01",
           "metric": "深化项目布局与竞技体育“633”战略",
           "target": "紧跟总局部署要求，持续深化国家竞技体育“633”战略，做大优势，打造细分领域头部企业",
-          "actual": "2025年报仅在2026年经营计划中沿用“持续深化国家竞技体育‘633’战略”的表述，未披露2025年该项目战略的具体落地成效或细分领域头部企业验收结果，暂无法判定",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "id": "600158-2025-02",
@@ -15869,14 +15886,15 @@
           "id": "600258-2025-03",
           "metric": "宾客体验与标准化服务",
           "target": "持续深化统一特色服务并建立集团标准化服务质量",
-          "actual": "2025年年报披露持续推出“暖心服务”“如家这碗面”“智能洗衣”等集团统一特色服务并升级“智能洗衣”服务，各OTA平台用户评分稳步提升；但原计划中“724快服务”为服务品牌名称而非量化验收阈值，且未设可复算数字目标，故待核实。",
-          "status": "待核实",
-          "target_type": "数值",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
-          "result_page": 12,
-          "result_quote": "公司持续夯实基础服务，基于“放心、快速、友爱”的服务品质理念，持续推出“暖心服务”“健康牛\n奶”“迎宾咖啡糖”“如家这碗面”“智能洗衣”等一系列集团统一的特色服务内容"
+          "result_page": null,
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "id": "600258-2025-04",
@@ -20890,14 +20908,15 @@
           "id": "600905-2025-03",
           "metric": "百万千瓦级大基地电力营销与电价机制",
           "target": "重点做好百万千瓦级大基地项目电力营销，争取大基地输电工程长期合作协议及有利电价机制",
-          "actual": "该条因含“百万千瓦级”进入硬目标核验（非可复算数值指标）；2025年年报实绩切片未披露大基地输电工程长期合作协议签署及有利电价机制争取结果。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "id": "600905-2025-04",
@@ -21870,14 +21889,15 @@
           "id": "601058-2025-01",
           "metric": "数字化研发闭环与集成平台",
           "target": "依托PLM、CATIA、LIMS集成平台打通“需求-设计-验证-生产”闭环，实现APQP框架下的精准研发与敏捷交付",
-          "actual": "2025年报披露PLM系统助力新工厂落地及矿山场景数据闭环，但未明确披露PLM、CATIA、LIMS集成平台已打通“需求-设计-验证-生产”研发闭环或APQP交付落地情况。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "id": "601058-2025-02",
@@ -23181,14 +23201,15 @@
           "id": "601233-2025-03",
           "metric": "2025年恒盛退二优二项目前期报批推进",
           "target": "要精准发力推进好恒盛退二优二项目前期报批工作。项目组要做好项目前期的合理规划，稳步推进项目的审批流程，争取早日获批。",
-          "actual": "2025年报实绩切片未提及“恒盛退二优二”项目前期规划或审批报批进展，暂记待核实。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "id": "601233-2025-04",
@@ -25512,14 +25533,15 @@
           "id": "601877-2025-01",
           "metric": "深化1+5全球市场营销管理模式试点",
           "target": "深化开展1+5全球市场营销管理模式的试点，构建全球区域本土化资源配置和精准投放能力。",
-          "actual": "“1+5”属管理模式名称而非量化指标；2025年年报仅提及“全链融合拓展‘1+5’区域业务”，未披露该模式试点验收及投资并购等本土化资源配置能力的核验结论，暂列待核实。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
-          "result_page": 16,
-          "result_quote": "智慧电器产业全面践行全球区域本土化战略，深化“区域、行业、产品”三位一体营销体系，全链融合拓展“1+5”区域业务，经营质效持续向新向优。"
+          "result_page": null,
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "id": "601877-2025-02",
@@ -25575,14 +25597,15 @@
           "id": "601877-2025-05",
           "metric": "数字正泰经纬工程3.0推进",
           "target": "大力推进数字正泰经纬工程3.0，持续夯实研产供销服融通共享。",
-          "actual": "“3.0”属工程版本名称而非量化指标；2025年年报实绩切片未披露数字正泰经纬工程3.0的具体完成或验收结果，暂无法核验。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         }
       ],
       "target_shift": {
@@ -26271,14 +26294,15 @@
           "id": "601928-2025-04",
           "metric": "“七个服务生态”转型",
           "target": "以“七个服务生态”为抓手，加速向知识文化综合服务商转型。",
-          "actual": "原计划中“七个”为战略生态框架数量代号而非可计分量化指标，按规范设可验事项且evaluation为null；2025年年报切片未逐项披露七个服务生态的建成或验收情况，暂无法核验。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "id": "601928-2025-05",
@@ -26388,14 +26412,15 @@
           "id": "601933-2025-02",
           "metric": "核心供应商与供应链变革",
           "target": "聚焦具有研发、品质保障、价格优势和反腐败4种能力的核心供应商，打造品质永辉供应链体系",
-          "actual": "2025年报第12页仅提及升级供应商合规准入与现场审核标准、发布阳光供应链承诺，未按上述“4种能力”标准披露核心供应商遴选及供应链体系建成验收结果，暂判待核实。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "id": "601933-2025-03",
@@ -27001,14 +27026,15 @@
           "id": "603098-2025-05",
           "metric": "低成本快交付技术产品创新突破",
           "target": "实现建筑与光伏结合在不同应用场景开发与突破，实现普适性低成本快交付技术与产品的创新与突破",
-          "actual": "2025年年报仅概括称“持续强化‘快交付’运营体系的效率管理”，未披露“普适性低成本快交付技术与产品”的具体研发创新突破成果，证据不足暂标待核实",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         }
       ],
       "target_shift": {
@@ -27957,14 +27983,15 @@
           "id": "603501-2025-05",
           "metric": "车规体系经验复用与模拟解决方案拓展",
           "target": "将近20年的成熟车规体系经验复用于模拟解决方案的新产品市场拓展，适用汽车与工业更高品质管控要求",
-          "actual": "该条“近20年”系历史经验背景而非量化目标，且无明确品质管控验收标准；2025年年报披露模拟解决方案收入16.13亿元同比增长13.43%，并推出2Gbps车载SerDes芯片OTX9211/OTX9342。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "id": "603501-2025-06",
@@ -29431,14 +29458,15 @@
           "id": "688008-2025-05",
           "metric": "MRCD/MDB与PCIe/CXL Retimer研发推进",
           "target": "2025年推进第二子代MRCD/MDB量产版研发并启动第三子代工程研发，推进PCIe 6.x/CXL 3.x Retimer送样优化并开展PCIe 7.0 Retimer工程研发",
-          "actual": "2025年报披露推出DDR5第二子代MRCD/MDB及PCIe 6.x/CXL 3.x Retimer并送样、推进PCIe 7.0 Retimer研发，但未披露第三子代MRCD/MDB工程研发启动情况，暂标待核实",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "plan_page": 77,

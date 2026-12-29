@@ -1139,14 +1139,15 @@
           "id": "000425-2024-02",
           "metric": "流程数据驱动与IT固化",
           "target": "坚持流程数据驱动，快速推进L4-L5 级流程显化，结合IT 系统建设做好流程固化。",
-          "actual": "2024年报实绩切片提及“规范分层分级管理流程设计”及“通过重组机构、优化职能、梳理流程”等推进举措，未披露L4-L5级流程显化及IT固化的具体完成标准或节点结果。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "plan_page": 39,
@@ -1154,14 +1155,15 @@
           "id": "000425-2024-03",
           "metric": "国际化业绩与能力指标落地",
           "target": "坚定不移落地营业收入、毛利率、两项资金压降等各项业绩指标，坚定不移落地销售计划准确率、商务政策执行率、服务及时性等各项能力指标。",
-          "actual": "年报披露了营收同比下降1.28%、毛利率提升及两项资金压降取得阶段性效果，但未披露销售计划准确率、商务政策执行率、服务及时性等能力指标的落地结果，证据不足以全面判定。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "plan_page": 39,
@@ -1169,14 +1171,15 @@
           "id": "000425-2024-04",
           "metric": "新能源技术规划落地",
           "target": "系统规划好6 大研究分院的突破方向，形成全公司科技创新的总牵引：聚焦纯电、混动、氢能新能源技术规划的落地。",
-          "actual": "2024年报实绩切片披露全面深化“1+6+N”全球创新体系、推进九大技术规划及多项纯电/混动产品研发，但未披露6大研究分院突破方向规划及氢能技术规划落地情况。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "id": "000425-2024-05",
@@ -2430,14 +2433,15 @@
           "id": "000725-2024-06",
           "metric": "数字化变革与效率效益双提升",
           "target": "以打造“一个、数字化、可视的京东方”为目标，精准、深入推进数字化变革系列工作，推动运营效率和经营效益的双提升",
-          "actual": "2024年报仅泛述持续推进数字化变革、助推企业运营效率不断提升，未披露“运营效率和经营效益的双提升”可核验量化指标或验收结果（原句中“一个”非量化目标值），暂无法判定。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "id": "000725-2024-07",
@@ -3436,14 +3440,15 @@
           "id": "000999-2024-07",
           "metric": "999感冒灵品牌与呼吸品类布局",
           "target": "CHC 健康消费品业务方面，将稳扎稳打推进999 感冒灵第一品牌建设，布局呼吸品类升级产品，拓展细分场景品种",
-          "actual": "2024年年报披露999感冒灵领导品牌地位稳固及多款新品陆续上市，但计划无定量验收门槛（“999”为品牌名而非数值目标），暂标待核实。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
-          "result_page": 17,
-          "result_quote": "999 感冒灵在消费者与渠道端进行大渗透，抢占消费者心智，增长快速且领导品牌地位稳固"
+          "result_page": null,
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "id": "000999-2024-08",
@@ -4328,14 +4333,15 @@
           "id": "002044-2024-06",
           "metric": "团检政企大客升级与客单价提升",
           "target": "推动大客专属团队、履约标准化、三方渠道统一管控、6大系统客户打法，推动整体营收与客单价提升",
-          "actual": "原计划“6大”“四个”系工作项数量非达标数值阈值。2024年体检客单价672元较2023年620.8元提升（第18页），但整体营业收入107.02亿元同比下降1.76%（第7页），且切片未披露大客专属团队、三方渠道统一管控及6大系统打法落地验收情况，暂判待核实。",
-          "status": "待核实",
-          "target_type": "数值",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "id": "002044-2024-07",
@@ -5307,14 +5313,15 @@
           "id": "002236-2024-03",
           "metric": "五全能力基座与全域6D感知技术升级",
           "target": "构建“五全”能力基座，实现全域6D感知技术“三提升”，全面拓展全频域感知能力。",
-          "actual": "原计划中“6D”为技术架构代号而非量化指标，按规范设可验事项且evaluation为null；2024年年报第18页披露持续加大“五全”能力基座投入并基于全域6D感知架构推进能力强化，但未明确披露“三提升”的具体验收指标与结果，暂标待核实。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
-          "result_page": 18,
-          "result_quote": "2024 年，公司持续加大对“全感知、全智能、全连接、全计算、全生态”的“五全”能力基座投入与建设，建立起行业领先的“视频与非视频多模态感知、感知到认知智能全覆盖、多元化连接、端边云融合计算”的以视频为核心的物联基础设施研发与解决方案闭环服务，持续保持技术与产品的行业领先性。"
+          "result_page": null,
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "id": "002236-2024-04",
@@ -5354,14 +5361,15 @@
           "id": "002236-2024-06",
           "metric": "柔性供应与降本增效",
           "target": "供应链通过柔性供应缩短交付时间，进一步降本。",
-          "actual": "2024年年报切片未披露柔性供应缩短交付时间及相应降本成果的具体数据或说明，暂无法核验。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         }
       ],
       "target_shift": {
@@ -7755,14 +7763,15 @@
           "id": "002557-2024-04",
           "metric": "渠道精耕与新渠道拓展",
           "target": "全面开展渠道精耕战略，最终实现掌控百万终端；拓展零食量贩、会员店、TO-B、餐饮、社区团购等新渠道",
-          "actual": "该计划捆绑多渠道拓展与远期“最终实现掌控百万终端”愿景，无单一年度量化达标线。2024年报披露服务终端网点超49万家、零食量贩店及会员店增速较快（第16页），但未披露三四线/县域开拓及社区团购创新突破结果，暂判待核实。",
-          "status": "待核实",
-          "target_type": "数值",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "id": "002557-2024-05",
@@ -8966,14 +8975,15 @@
           "id": "002747-2024-18",
           "metric": "区域营销体系",
           "target": "2024年在行业大客户战略基础上构建区域营销体系，拓展新的细分市场领域和客户群体，支持战略客户及行业大客户深耕，并渗透到行业中小客户。",
-          "actual": "报告期内，公司通过推行大客户战略已全面进入汽车、新能源电池等国际品牌垄断的工业机器人主要细分及高壁垒应用领域。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
-          "result_page": 16,
-          "result_quote": "报告期内，公司通过推行大客户战略已全面进入汽车、新能源电池等国际品牌垄断的工业机器人主要细分及高壁垒应用领域，同时，公司积极应对市场竞争，平均销售价格有所降低，加之产能提升使得折旧摊销等固定成本增加，造成毛利率下滑。"
+          "result_page": null,
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "id": "002747-2024-19",
@@ -9509,14 +9519,15 @@
           "id": "300012-2024-03",
           "metric": "亏损实验室扭亏与法人主体梳理",
           "target": "重点关注亏损实验室，制定扭亏计划，梳理法人主体存在必要性，提升集团管理效率。",
-          "actual": "2024年报实绩切片未披露亏损实验室扭亏计划执行结果及法人主体梳理完成情况。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "id": "300012-2024-04",
@@ -12125,14 +12136,15 @@
           "id": "300866-2024-01",
           "metric": "全球物流与交付降本",
           "target": "2024年重点提升全球渠道供应交付和协同效率，深化部署全球物流体系并降低物流成本",
-          "actual": "2024年年报切片仅在第31页提及业务量增加导致未结算物流及海关费用增加，未披露全球物流体系具体部署进展、交付效率或成本降幅。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "id": "300866-2024-02",
@@ -19469,14 +19481,15 @@
           "id": "600673-2024-06",
           "metric": "新能源客户占比提升",
           "target": "加强销售队伍建设，加快新客户开发进度，完善激励和业务费结算政策，充分发挥销售队伍积极性，不断加强市场推广力度，提升新能源客户占比，以扩大客户基数及技术推广，增加销售，提升利润",
-          "actual": "未披露新能源客户占比及销售队伍建设、激励政策等同口径实绩",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "id": "600673-2024-07",
@@ -21611,14 +21624,15 @@
           "id": "600905-2024-02",
           "metric": "千万千瓦级项目建设管理经验与资源保障体系",
           "target": "总结提升千万千瓦级项目建设管理经验，强化跨区域高效调度与内外部协同的建设资源保障体系",
-          "actual": "该条因含“千万千瓦级”规模描述进入硬目标核验（非可复算数值指标）；2024年年报实绩切片未披露千万千瓦级项目建设管理经验总结及跨区域建设资源保障体系的量化验收成果。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "plan_page": 40,
@@ -23469,14 +23483,15 @@
           "id": "601111-2024-04",
           "metric": "服务品质提升",
           "target": "围绕创建“四个一流”，推动服务品质全面提升",
-          "actual": "2024年年报披露了多项服务提升举措（如首创“初乘机”定制化产品、优化升级国航快线至8条航线、新开12个海外站点全流程追踪服务等），但“四个一流”系定性创建主题而非可比数值目标，年报未披露“四个一流”对应的量化验收标准或明确完成结论，无法判定达标与否。",
-          "status": "待核实",
-          "target_type": "数值",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         }
       ],
       "target_shift": {
@@ -24508,14 +24523,15 @@
           "id": "601328-2024-02",
           "metric": "上海主场“五篇大文章”样板间与“一件事”专班迭代",
           "target": "把上海主场打造成为“五篇大文章”创新策源样板间，优化迭代“一件事”专班机制并向全行复制推广成果",
-          "actual": "2024年报披露揭牌成立交行科技金融中心（张江），“交政通”服务及线上抵押登记已在多家分行复制推广，但未专门披露“一件事”专班机制优化迭代及全行复制推广结果，证据不足暂无法判定（注：“五篇大文章”“一件事”属定性表述非量化数值，调整为可验事项）",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "id": "601328-2024-03",
@@ -25282,14 +25298,15 @@
           "id": "601658-2024-03",
           "metric": "公司金融1+N经营与服务新体系深化",
           "target": "持续深化公司金融业务“1+N”经营与服务新体系1，加强一体化协同，根据客群特点提供差异化综合金融服务。",
-          "actual": "原计划中“1+N”为体系名称、“1”为脚注编号而非数值目标，已按可验事项核对。2024年报披露推进“1+N”经营与服务新体系建设走深向实，期末公司客户达180.41万户（增长13.21%）、FPA达5.56万亿元（增长18.86%），但原计划未设定具体验收线或协同量化指标。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
-          "result_page": 53,
-          "result_quote": "坚持精细策略管理，优化资源配置，提升管理质效，推进“1+N”经营与服务新体系建设走深向实，保持良好发展态势。"
+          "result_page": null,
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "id": "601658-2024-04",
@@ -25910,14 +25927,15 @@
           "id": "601766-2024-01",
           "metric": "2024年经营思路与九项重点任务",
           "target": "聚焦价值创造、创新引领、改革赋能三大主题，加快打造具有“六化”特征的现代化产业体系，全力推进“七个新突破”，着重抓好“九项重点任务”。",
-          "actual": "2024年报自评“经营业绩符合预期”，全年营业收入2,464.57亿元（增幅5.21%）、归母净利润123.88亿元（增幅5.77%）；但原计划仅列纲领性任务框架（“六化”“七个新突破”“九项重点任务”非可比数值），未拆解逐项可客观核验的标准，暂标待核实。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
-          "result_page": 30,
-          "result_quote": "经营业绩符合预期，发展动力更加强劲。"
+          "result_page": null,
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         }
       ],
       "target_shift": {
@@ -26537,14 +26555,15 @@
           "id": "601877-2024-05",
           "metric": "数字正泰经纬工程2.0推进",
           "target": "以数字正泰经纬工程2.0为抓手，加快综合运营体系建设，打造数字化经营平台分析能力。",
-          "actual": "“2.0”属工程版本名称而非量化指标；2024年年报实绩切片未披露数字正泰经纬工程2.0的完成或验收情况，暂无法核验。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         }
       ],
       "target_shift": {
@@ -26669,14 +26688,15 @@
           "id": "601898-2024-04",
           "metric": "两个联营重点项目推进",
           "target": "有序推进重点项目建设，加快推进“两个联营”项目落地见效，推进战新产业布局",
-          "actual": "2024年报定性表述积极推进“两个联营”发展模式，但未披露战新产业布局进展及具体“落地见效”项目清单与验收口径。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         }
       ],
       "target_shift": {
@@ -27839,14 +27859,15 @@
           "id": "603098-2024-03",
           "metric": "跨部门“One-Team”协同机制",
           "target": "打破部门隔篱，建立销售支持One-Team和运营交付One-Team，打造高效协作的跨部门团队",
-          "actual": "2024年年报实绩切片未披露销售支持One-Team及运营交付One-Team团队建立与运行情况，证据不足暂标待核实",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "plan_page": 46,
@@ -28878,14 +28899,15 @@
           "id": "603501-2024-05",
           "metric": "车规体系经验复用与模拟解决方案拓展",
           "target": "将近20年的成熟车规体系经验复用于模拟解决方案的新产品市场拓展，适用汽车与工业更高品质管控要求",
-          "actual": "该条“近20年”系历史经验背景而非量化目标，且“更好适用更高品质管控要求”缺乏可核验验收标准，故标待核实。",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "id": "603501-2024-06",
@@ -29474,14 +29496,15 @@
           "id": "603986-2024-02",
           "metric": "NAND Flash提升24nm工艺产品占比",
           "target": "在NAND Flash产品上进一步提升24nm工艺制程产品占比",
-          "actual": "2024年报仅披露“38nm和24nm两种制程全面量产，并正在以24nm为主要工艺制程”，未披露具体占比数值及同比变化，证据不足暂无法判定（注：24nm为工艺节点名称且无目标百分比，调整为可验事项）",
-          "status": "待核实",
-          "target_type": "可验事项",
+          "actual": "方向性计划，未作逐条实绩核对",
+          "status": "方向性",
+          "target_type": "方向表述",
           "counts_in_summary": true,
           "parent_id": null,
           "evaluation": null,
           "result_page": null,
-          "result_quote": null
+          "result_quote": "",
+          "result_summary": "方向性计划，未作逐条实绩核对"
         },
         {
           "plan_page": 25,
