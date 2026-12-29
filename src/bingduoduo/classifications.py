@@ -2,14 +2,12 @@
 
 from __future__ import annotations
 
-import hashlib
-import json
 from datetime import date, datetime, timezone
 from typing import Any
 
 from jsonschema import validate
 
-from .config import ROOT, load_json
+from .config import ROOT, json_digest, load_json
 
 DIRECTORY = ROOT / "config/classifications"
 TIERS = ["沪深300", "中证500", "中证1000", "其他"]
@@ -25,8 +23,7 @@ INDUSTRY = {"type": "string", "pattern": "^[0-9]{2}$"}
 
 
 def digest(value: Any) -> str:
-    raw = json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
-    return hashlib.sha256(raw.encode()).hexdigest()
+    return json_digest(value, compact=True)
 
 
 def fields(**properties: Any) -> dict[str, Any]:

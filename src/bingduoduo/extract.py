@@ -2,7 +2,6 @@
 
 from __future__ import annotations
 
-import hashlib
 import json
 import os
 import random
@@ -29,6 +28,7 @@ from .config import (
     CompanyConfig,
     compute_sha256,
     deepseek_settings,
+    json_digest as _digest,
     load_json,
     load_manifest,
     normalize_text,
@@ -120,10 +120,6 @@ REPAIR_BYTES = 32768
 
 class BudgetExceeded(RuntimeError):
     """下一批最坏费用超过本次同步剩余额度。"""
-
-
-def _digest(value: Any) -> str:
-    return hashlib.sha256(json.dumps(value, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
 
 
 def _empty_reason(response: Row, field: str) -> str:
@@ -810,6 +806,11 @@ def _context_for(context: str, pages: set[int]) -> str:
     return "".join(b for b in blocks if pages.intersection(_slices(b)))
 
 
+def _needs_income(plans: list[Row]) -> bool:
+    """按公司全年计划决定是否附带合并利润表，包括营业收入的简称。"""
+    return any(re.search(r"营业总?收入|营收|净利润|利息净收入|保险服务收入", p["source_quote"]) for p in plans)
+
+
 def extract_ledger_for_company_year(
     engine: Engine, plan_report: Row, result_report: Row, plans: list[Row]
 ) -> None:
@@ -857,9 +858,7 @@ def extract_ledger_for_company_year(
             selected = prior
     wanted = [p["id"] for p in selected]
     pure = bool(prior and not selected)
-    include_income = any(
-        re.search(r"营业收入|营业总收入|总营业收入|总营收|净利润|利息净收入|保险服务收入", p["source_quote"]) for p in prior
-    )
+    include_income = _needs_income(prior)
     try:
         original = build_plan_context(plan_report)
         upcoming = build_plan_context(result_report)

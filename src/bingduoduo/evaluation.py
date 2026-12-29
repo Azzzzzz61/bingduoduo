@@ -21,8 +21,51 @@ def compact(text: str) -> str:
     return re.sub(r"\s+", "", text.replace("％", "%").replace("%-", "%～")).replace(",", "")
 
 
-# 先剔除序号、年代与技术名称，不能吞掉相邻的数量、范围或单位。
-_NON_TARGET = re.compile(
+# 路由只看数值相邻的指标或比较词。数量词不能独立触发，避免枚举、年号和产品型号。
+_AMOUNT = r"(?:\d+(?:\.\d+)?|[零〇一二两三四五六七八九十百千万亿]+)"
+_INTERVAL = rf"[+-]?{_AMOUNT}(?:[-—–~～至到]{_AMOUNT})?"
+_UNIT = (
+    r"(?:%|个百分点|倍|成|(?:十亿|百万|千|万亿|万|亿)?"
+    r"(?:元(?:/吨)?|美元|吨(?:标煤|LCE)?|公斤|斤|桶(?:油当量)?|立方米|立方英尺|平方米|公里|千瓦时?|GW[hH]?|MW|mm|TEU|t/t"
+    r"|辆|架次|人次?|艘|台|套|家|座|间|处|户|批次|头|款|件|支|股|场|部|条|项|个|笔|次|店))"
+)
+_METRIC = (
+    r"(?:营收|收入|营业额|销售额?|利润|成本|费用|预算|投资(?:额|计划)?|投入|支出|资金|产值|产量|销量|销售量"
+    r"|出货量|发电量|装机(?:容量)?|产能|产钢量|周转量|吞吐量|面积|数量|规模|人数|门店|用户数"
+    r"|占比|占有率|份额|比例|增幅|降幅|增速|率|强度|厚度|目标|完工量|开店|新开(?:酒店|门店))"
+)
+_COMPARISON = (
+    r"(?:不低于|不高于|不超过|不少于|至少|超过?|突破|大于|小于|高于|低于|达到|增至|降至|控制在"
+    r"|增长|增加|提高|提升|下降|减少|削减|降低|上浮|下调|新增|再增|新开|新建|投产|完成|实现|[≥≤<>])"
+)
+_QUANTIFIED = re.compile(
+    rf"(?:{_METRIC}(?:（[^（）。，；]{{1,12}}）)?(?:同比|环比)?(?:为|达|约为?|预计|计划|暂定为|在|：)?"
+    rf"|{_COMPARISON}(?:约|近|人民币)?|(?:计划生产|计划加工)[\u4e00-\u9fff]{{1,8}}?约?){_INTERVAL}{_UNIT}"
+    r"(?=[，。；、）”或和及并至与]|（含）|以补充|以上|以下|以内|左右|上下|(?:的)?增长|目标|门店|直营店|客户|网点|专利|订单|人民币|$)"
+    rf"|{_INTERVAL}{_UNIT}(?:以上|以下|以内|左右|上下)(?=[，。；、）”]|$)"
+    rf"|{_INTERVAL}吨/人[·•]年"
+    rf"|(?:营收|营业目标|收入|销售额|利润)(?:超|超过|突破|达到)?{_INTERVAL}亿(?=[，。；的]|$)"
+    rf"|(?:超|超过|突破){_INTERVAL}亿的?营业目标"
+    rf"|(?:确保|保持|做到){_INTERVAL}%(?:以上|以下)?(?:员工|订单|覆盖|完成|达标)"
+)
+# 名次和中文比例自身带比较语义，仍需对应排名、增减或指标语境。
+_QUANTIFIED_WORDS = re.compile(
+    rf"(?:行业|世界|全国|全球|排名|位列|跻身|进入)[“「]?(?:前{_AMOUNT}|{_AMOUNT}强|第{_AMOUNT}名)"
+    rf"|(?:双|两|[高中低]个?十?)位数(?:的)?(?:稳健)?(?:增长|增幅|下降|降幅)"
+    rf"|{_METRIC}(?:同比)?(?:翻番|翻倍|{_AMOUNT}分之{_AMOUNT})"
+    rf"|{_COMPARISON}{_AMOUNT}分之{_AMOUNT}"
+)
+
+
+def has_quantity(text: str) -> bool:
+    """只给明确量化的目标升档。项目名中的产能规格和枚举口号均不足以认定目标。"""
+    clause = compact(text)
+    return bool(_QUANTIFIED.search(clause) or _QUANTIFIED_WORDS.search(clause))
+
+
+# 冻结已入账数值项的原有词法门禁（含表格、续页和无复算的待核实项）。
+# 它只校验原文是否含数量线索，不参与计划升档，不能用路由结果替代证据或复算。
+_LEDGER_NOISE = re.compile(
     r"^(?:[（(]\d+[）)]|\d+[、．]|\d+\.(?!\d))|(?<![\d.])\d+[）)](?=[\u4e00-\u9fff])|(?<=：)\d+、"
     r"|(?<!\d)(?:19|20)\d{2}年|二[〇零][〇零一二三四五六七八九]{2}年|十[四五]五"
     r"|\d+周年|\d+大技术路线|[一二两三四五六七八九十]+个(?:方面|重点工作|方向|环节|关键维度|维度|原则|业务方向|市场)"
@@ -40,15 +83,10 @@ _NON_TARGET = re.compile(
     r"|\d+代(?=高压|技术|产品)|[“「]\d+(?=[^\d，。]{0,6}(?:科技战略|技改项目|双一))",
     re.IGNORECASE,
 )
-_QUANTITY = re.compile(
+_LEDGER_NUMBER = re.compile(
     r"\d|前[一二三四五六七八九十百]+(?!年|月|季度|期)|双位数|两位数|[高中低]个?十?位数|翻番|翻倍|过亿|破万亿|[零〇一二两三四五六七八九十百千万亿半]+"
     r"(?:分之|成(?!为|长)|倍|强|名|万|亿|个|座|台|家|条|吨|套|项|千瓦|公里|平方米|元|艘|辆|人|处|间|批次|款|笔|次|桶|店|种|件|%|个百分点)"
 )
-
-
-def has_quantity(text: str) -> bool:
-    """识别原文中的数量线索，具体指标、数值和单位仍由复算逐项校验。"""
-    return bool(_QUANTITY.search(_NON_TARGET.sub(" ", compact(text))))
 
 
 def _double_digit_growth(item: Row) -> bool:
@@ -481,7 +519,7 @@ def validate_items(items: list[Row]) -> None:
         if x["evaluation"] and x["evaluation"]["kind"] != "group":
             clause = compact(_plan_evidence(x))
         clause = re.sub(r"\d+(?:\.\d+)?万吨[^，。、；]{0,8}(?:中心|车间|项目)", "", clause)
-        if target == "数值" and not has_quantity(clause):
+        if target == "数值" and not _LEDGER_NUMBER.search(_LEDGER_NOISE.sub(" ", clause)):
             raise ValueError("数值计划必须有原文依据")
         if x["evaluation"] is None:
             if target == "数值" and status not in ("待核实", "未到期"):

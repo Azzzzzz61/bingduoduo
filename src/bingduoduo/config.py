@@ -78,6 +78,13 @@ def save_json(path: Path, data: Any) -> None:
     save_text(path, json.dumps(data, ensure_ascii=False, indent=2) + "\n")
 
 
+def json_digest(value: Any, *, compact: bool = False) -> str:
+    """抽取断点保留默认空格，分类快照使用紧凑分隔符。两者均按键排序。"""
+    separators = (",", ":") if compact else None
+    raw = json.dumps(value, sort_keys=True, ensure_ascii=False, separators=separators)
+    return hashlib.sha256(raw.encode()).hexdigest()
+
+
 def compute_sha256(path: Path) -> str:
     """分块计算文件 SHA-256 哈希。"""
     hasher = hashlib.sha256()
