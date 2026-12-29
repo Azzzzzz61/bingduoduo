@@ -25,7 +25,7 @@ from .config import (
 )
 
 # 章节切片格式版本（与本地缓存兼容）
-SECTION_CACHE_VERSION = "9.4"
+SECTION_CACHE_VERSION = "9.5"
 
 _CN_NUM = "一二三四五六七八九十百"
 _HEADING_LEVELS = [
@@ -64,7 +64,7 @@ _MAJOR_MDNA_RE = re.compile(
 )
 _NEXT_MAJOR_RE = re.compile(
     rf"(?:{_CHAPTER}|[{_CN_NUM}]+、|\d+[.．、]?)?(?:内含价值(?:报告)?|"
-    r"公司治理(?:报告|[及暨]企业管治报告|、环境(?:表现)?和社会(?:责任)?)?|(?:其他)?重要事项|"
+    r"公司治理(?:报告|[及暨]企业管治报告|、环境(?:表现)?[与和]社会(?:责任)?)?|(?:其他)?重要事项|"
     r"环境[与和]社会责任|环境、社会和(?:公司)?治理信息|"
     r"环境、社会与治理(?:[（(]ESG[）)])?|可持续发展报告|企业管治报告|监事会报告|财务报告|审计报告|可持续发展信息)"
 )
@@ -117,12 +117,21 @@ def iter_management_lines(
     numeric_chapter = None
 
     seen_major: set[str] = set()
+    toc_chapters: dict[str, int] = {}
+    mdna_toc_page: int | None = None
+    next_toc_page: int | None = None
+    toc_offset: int | None = None
+    toc_end_page: int | None = None
     for page_idx in range(first_page - 1, len(doc)):
+        if active and toc_end_page is not None and page_idx + 1 >= toc_end_page:
+            return
         page = doc[page_idx]
         rows = list(iter_page_lines(page))
         # 横排常驻导航同时印有多个大章名，不能据其「财务报告」或「公司治理」截断正文。
         nav = {normalize_text(row[1]) for row in rows if row[2][1] < page.rect.height * 0.06}
-        if "财务报告" in nav and ({"可持续发展报告", "公司治理"} & nav):
+        if ({"财务报告", "审计报告及财务报告"} & nav) and (
+            {"可持续发展报告", "公司治理", "公司治理、环境与社会", "公司治理、环境和社会"} & nav
+        ):
             rows = [row for row in rows if row[2][1] >= page.rect.height * 0.06]
         # 目录指向独立「展望」页时，若页顶栏目标题在 PDF 文字流中落到页尾，需归位到页首。
         if page_idx + 1 in toc_outlook and any(
@@ -131,24 +140,79 @@ def iter_management_lines(
             top_rows = [row for row in rows if row[2][1] < page.rect.height * 0.16]
             body_rows = [row for row in rows if row[2][1] >= page.rect.height * 0.16]
             rows = top_rows + body_rows
-        keys = [normalize_text(row[1]) for row in rows]
-        if (page_idx + 1 in contents or "目录" in keys
-                or ("经营层讨论与分析" in keys and "公司业务概要" in keys
-                    and not any(len(k) > 30 for k in keys))):
+        keys = [normalize_text(row[1]).replace("\u200c", "") for row in rows]
+        no_prose = not any(re.search("[。，；]", k) for k in keys if len(k) > 30)
+        dotted_toc = sum(1 for k in keys if re.search(r"[.…·]{4,}\d{1,4}$|[.…·]{6,}", k)) >= 3
+        chapter_count = sum(1 for k in keys if re.match(rf"^{_CHAPTER}", k))
+        has_mdna_and_next = (
+            any(_MAJOR_MDNA_RE.fullmatch(k) for k in keys)
+            and any(_NEXT_MAJOR_RE.fullmatch(k) for k in keys)
+        )
+        is_toc = (
+            page_idx + 1 in contents
+            or "目录" in keys
+            or "目录CONTENTS" in keys
+            or ("CONTENTS" in keys and "目录" in "".join(keys))
+            or ("经营层讨论与分析" in keys and "公司业务概要" in keys and not any(len(k) > 30 for k in keys))
+            or (not active and no_prose and (
+                dotted_toc or (has_mdna_and_next and ("页次" in keys or chapter_count >= 3))
+            ))
+        )
+        if is_toc:
+            if not bookmarks and not active:
+                for k in keys:
+                    m = re.fullmatch(rf"({_CHAPTER}[^\d.…·]{{2,20}}?)[.…·]{{3,}}(\d{{1,4}})", k)
+                    if m:
+                        title_text, pno = m.group(1), int(m.group(2))
+                        toc_chapters[title_text] = pno
+                        if _MAJOR_MDNA_RE.fullmatch(title_text) and mdna_toc_page is None:
+                            mdna_toc_page = pno
+                        elif mdna_toc_page is not None and next_toc_page is None and pno > mdna_toc_page and _NEXT_MAJOR_RE.fullmatch(title_text):
+                            next_toc_page = pno
+                if mdna_toc_page is not None and toc_offset is None:
+                    # 若整本年报所有章节均采用纯图片扉页，校验目录标注页码在对应偏移处均为零正文扉页。
+                    raw_nums = [int(s) for s in page.get_text().splitlines()[:3] if s.strip().isdigit()]
+                    candidates = [page_idx + 1 - n for n in raw_nums if abs((page_idx + 1) - n) <= 10]
+                    if 0 not in candidates:
+                        candidates.append(0)
+                    for cand in candidates:
+                        check_pages = [p for p in toc_chapters.values() if 1 <= p + cand <= len(doc)]
+                        if (len(check_pages) >= 3
+                                and 1 <= mdna_toc_page + cand <= len(doc)
+                                and sum(1 for p in check_pages if not any(iter_page_lines(doc[p + cand - 1]))) >= 3
+                                and not any(iter_page_lines(doc[mdna_toc_page + cand - 1]))):
+                            toc_offset = cand
+                            break
             continue
         # 无书签的导览页集中罗列章名、计划和风险标题，缺少连续正文。
         if (any(_MAJOR_MDNA_RE.fullmatch(k) for k in keys)
                 and any(classify_heading(k) for k in keys)
                 and ("可能面对的风险" in keys or any(_NEXT_MAJOR_RE.fullmatch(k) for k in keys))
-                and not any(re.search("[。，；]", k) for k in keys if len(k) > 30)):
+                and no_prose):
             continue
         # 备查文件和签署页也会单列「董事会报告」，无效书签同样不能开启正文。
         if not active and page_idx >= len(doc) * 0.9:
             return
-        # 先合并独占行的章号再判断整页，避免把下一章的章号或页脚送入实绩上下文。
+        # 先合并独占行的章号及跨行章标题再判断整页，避免把下一章的章号或页脚送入实绩上下文。
         for i in range(1, len(keys)):
             if re.fullmatch(_CHAPTER, keys[i - 1]):
                 keys[i] = keys[i - 1] + keys[i]
+            elif keys[i - 1] in ("管理层讨论", "管理层") and keys[i] in ("与分析", "讨论与分析"):
+                keys[i] = keys[i - 1] + keys[i]
+            elif re.fullmatch(rf"{_CHAPTER}管理层(?:讨论)?", keys[i - 1]) and keys[i] in ("与分析", "讨论与分析"):
+                keys[i] = keys[i - 1] + keys[i]
+        # 无书签且章扉页为纯图片时，依据文字目录与前置章节物理页校准激活管理层正文。
+        if not active and mdna_toc_page is not None:
+            for k in keys:
+                if k in toc_chapters and toc_chapters[k] < mdna_toc_page:
+                    toc_offset = (page_idx + 1) - toc_chapters[k]
+            if toc_offset is not None and page_idx + 1 == mdna_toc_page + toc_offset and len(keys) <= 2:
+                active = True
+                numbered = True
+                if next_toc_page is not None and not any(
+                    iter_page_lines(doc[next_toc_page + toc_offset - 1])
+                ) if 1 <= next_toc_page + toc_offset <= len(doc) else False:
+                    toc_end_page = next_toc_page + toc_offset
         if active:
             for i, (key, row) in enumerate(zip(keys, rows)):
                 if not _NEXT_MAJOR_RE.fullmatch(key):
@@ -303,6 +367,8 @@ def resolve_section_ranges(
         # 外层 (三) 下另起全角（一）至（四），不能把产品技术等子项误当成同级标题。
         nested_plan = (kind == "plan" and keys[anchor_idx].startswith("(")
                        and any(k.startswith("（一）") for k in keys[anchor_idx + 1:anchor_idx + 5]))
+        cn_order = {"一": 1, "二": 2, "三": 3, "四": 4, "五": 5, "六": 6, "七": 7, "八": 8, "九": 9, "十": 10}
+        nested_cn = 0
         decimal = _DECIMAL.match(keys[anchor_idx])
         if decimal:
             prefix, _, suffix = decimal[1].replace("．", ".").rpartition(".")
@@ -349,6 +415,13 @@ def resolve_section_ranges(
                 r"[一二]、(?:公司发展战略|未来一年经营计划)", key
             ):
                 continue
+            # 「（三）经营计划」内部从「一、」起顺次编号的重点工作子项，不能误当成外层一级标题截断。
+            if kind == "plan" and level == 2 and anchor_idx in tracks and heading_depth(key) == 1:
+                cn_match = re.match(r"^([一二三四五六七八九十]+)[、.．]", key)
+                if (cn_match and cn_order.get(cn_match.group(1)) == nested_cn + 1
+                        and not re.search(r"不适用准则|接待调研|公司治理|重大事项|质量回报|市值管理", key)):
+                    nested_cn += 1
+                    continue
             if len(key) <= 55 and heading_depth(key) <= level and not re.search(r"[。；;]", key):
                 end_idx = cursor
                 break
@@ -364,10 +437,14 @@ def resolve_section_ranges(
             start = end_idx - 1
             while start and lines[start - 1][0] == page:
                 start -= 1
+            page_keys = keys[start:end_idx]
+            if all(re.fullmatch(r"[-\d/]+", k) for k in page_keys):
+                end_idx = start
+                continue
             if any(75 < r[2][1] < 740 or len(r[1]) > 35 for r in lines[start:end_idx]):
                 break
-            if not all(re.fullmatch(r".*有限公司|经营业绩|[-\d/]+|.*年度报告", k)
-                       for k in keys[start:end_idx]):
+            if not all(re.fullmatch(r".*有限公司|经营业绩|[-\d/]+|.*(?:年度报告|年年报)", k)
+                       for k in page_keys):
                 break
             end_idx = start
         for cursor in range(anchor_idx, end_idx):
@@ -564,7 +641,7 @@ def build_plan_context(report_row: dict[str, Any], budget: int = 16000) -> str:
     return _pack_pages(pages, budget)
 
 
-_CONSOLIDATED = r"合\s*并\s*(?:及\s*(?:母\s*)?公\s*司\s*)?"
+_CONSOLIDATED = r"合\s*[并幵]\s*(?:及\s*(?:(?:母\s*)?公\s*司|银\s*行)\s*)?"
 _INCOME = re.compile(
     _CONSOLIDATED + r"利\s*润\s*表(?:[ \t]*和\s*(?:母\s*公\s*司\s*)?利\s*润\s*表)?"
     r"(?=[ \t]*(?:\n|$|[（(]|[-－]\s*续|20\d\d年|单位))"
@@ -607,9 +684,18 @@ def table_pages(doc: fitz.Document, numbers: range, *, income: bool) -> dict[int
                 continue
             unit = _UNIT.search(text, max(0, match.start() - 35), match.start())
             text = text[unit.start() if unit else match.start():]
-        # 「合并及公司利润表（续）」包含「公司利润表」，不能据此截断。
-        title = _INCOME.search(text) if income else None
-        cut = end.search(text, title.end() if title else 0)
+        # 「合并及公司利润表（续）」或同页重复标题含「公司利润表」，不能据此截断。
+        if income:
+            spans = [m.span() for m in _INCOME.finditer(text)]
+            title = _INCOME.search(text)
+            cut = next(
+                (m for m in end.finditer(text, title.end() if title else 0)
+                 if not any(s <= m.start() < e for s, e in spans)),
+                None,
+            )
+        else:
+            title = None
+            cut = end.search(text)
         part = text[:cut.start()] if cut else text
         header_only = cut and header.fullmatch(normalize_text(part))
         # 双语年报下一张表的页眉常只含中英文品牌与页码，或目录侧栏。

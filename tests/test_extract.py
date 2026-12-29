@@ -99,7 +99,7 @@ class ExtractTests(unittest.TestCase):
         dest = self.root / "companies.json"
         merge_companies(companies * 2, dest)
         merged = load_config(dest)
-        self.assertEqual(len(merged.companies), 120)
+        self.assertEqual(len(merged.companies), 160)
         self.assertEqual(
             set(merged.by_code()), set(load_config().by_code()) | {c.code for c in companies}
         )

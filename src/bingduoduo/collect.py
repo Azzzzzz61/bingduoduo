@@ -40,7 +40,7 @@ from .config import (
 HEADERS = {"User-Agent": "Mozilla/5.0", "Referer": "https://www.cninfo.com.cn/"}
 CNINFO_QUERY_URL = "https://www.cninfo.com.cn/new/hisAnnouncement/query"
 SHANGHAI_TZ = timezone(timedelta(hours=8))
-COLLECT_VERSION = "6"  # 目录检索和 PDF 身份校验共同使用的断点版本
+COLLECT_VERSION = "7"  # 目录检索和 PDF 身份校验共同使用的断点版本
 
 T = TypeVar("T")
 
@@ -276,6 +276,17 @@ def _check_identity(doc: fitz.Document, row: dict[str, Any], *, file_sha: str = 
     if (annual and re.match(r"[（(]?(?:摘要|英文)", text[annual.end():])
             or "本年度报告摘要来自年度报告全文" in text):
         valid_year = False
+    # 纯图片封面可能导致前 6 页缺报告年份，补检主要会计数据/非经常性损益表首列年份。
+    if not valid_year and not annual and not inferred and front and not front[0]:
+        prev_year = str(row["year"] - 1)
+        table_year = re.compile(rf"(?:主要会计数据|非经常性损益).{{0,120}}{year}年(?:金额)?{prev_year}年")
+        for i in range(6, min(15, len(doc))):
+            page = unicodedata.normalize("NFKC", re.sub(r"\s+", "", doc[i].get_text()))
+            if "本年度报告摘要来自年度报告全文" in page:
+                break
+            if table_year.search(page):
+                valid_year = True
+                break
     code = unicodedata.normalize("NFKC", row["code"])
     name = unicodedata.normalize("NFKC", row["company"])
     identity = not inferred and (code in text or name in text)
