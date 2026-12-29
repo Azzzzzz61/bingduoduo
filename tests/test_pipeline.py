@@ -51,7 +51,7 @@ class SchemaAndDataTests(unittest.TestCase):
     def test_companies_config_is_valid(self) -> None:
         raw = load_json(CONFIG_PATH)
         validate_companies_config(raw)
-        self.assertEqual(len(raw["companies"]), 200)
+        self.assertEqual(len(raw["companies"]), 240)
         self.assertTrue(BASELINE <= {c["code"] for c in raw["companies"]})
 
     def test_market(self) -> None:
@@ -75,10 +75,10 @@ class SchemaAndDataTests(unittest.TestCase):
         data = assemble_site_data()
         self.assertTrue({"2022", "2023", "2024", "2025"} <= data["annual_summary"].keys())
         for year, expected in {
-            "2022": (1402, 78, 152, 194),
-            "2023": (1412, 99, 165, 201),
-            "2024": (1445, 72, 141, 178),
-            "2025": (1399, 70, 117, 157),
+            "2022": (1636, 83, 158, 202),
+            "2023": (1643, 103, 173, 211),
+            "2024": (1666, 75, 147, 187),
+            "2025": (1619, 72, 121, 166),
         }.items():
             row = data["annual_summary"][year]
             self.assertEqual((row["total_plan_count"], row["H"], row["D"], row["Q"]), expected)
@@ -168,8 +168,8 @@ class SchemaAndDataTests(unittest.TestCase):
                    for c in data["companies"]}
         entries = {code: entry for code, entry in entries.items() if entry is not None}
         self.assertNotIn("600941", entries)
-        self.assertEqual(len(entries), 197)
-        self.assertEqual(sum(len(l["items"]) for l in entries.values()), 1399)
+        self.assertEqual(len(entries), 236)
+        self.assertEqual(sum(len(l["items"]) for l in entries.values()), 1619)
         vanke = entries["000002"]
         self.assertEqual(vanke["stats"]["numeric_plan_rate"], 2/15)
         self.assertEqual([f"{x['progress']['ratio']:.1%}" for x in vanke["items"][:2]],
@@ -185,8 +185,8 @@ class SchemaAndDataTests(unittest.TestCase):
         self.assertEqual(entries["601012"]["stats"]["coverage_rate"], 0.5)
         self.assertFalse(entries["002273"]["stats"]["ranking_eligible"])
         self.assertTrue(vanke["stats"]["ranking_eligible"])
-        self.assertAlmostEqual(data["annual_summary"]["2025"]["equal_weight_rate"], 43/80)
-        self.assertAlmostEqual(data["annual_summary"]["2025"]["hit_rate"], 70/117)
+        self.assertAlmostEqual(data["annual_summary"]["2025"]["equal_weight_rate"], 67/125)
+        self.assertAlmostEqual(data["annual_summary"]["2025"]["hit_rate"], 72/121)
 
     def test_v2_rejects_false_status_values_and_evidence(self) -> None:
         raw = load_json(CURATED_LEDGERS_DIR / "2025.json")
@@ -277,7 +277,7 @@ class SchemaAndDataTests(unittest.TestCase):
 
     def test_all_plan_files_are_valid(self) -> None:
         plan_files = sorted(CURATED_PLANS_DIR.glob("*.json"))
-        self.assertEqual(len(plan_files), 200)
+        self.assertEqual(len(plan_files), 240)
         self.assertEqual({p.stem for p in plan_files}, set(load_config().by_code()))
         total = 0
         for path in plan_files:
@@ -294,13 +294,21 @@ class SchemaAndDataTests(unittest.TestCase):
         self.assertEqual([p.stem for p in ledger_files[:4]], ["2022", "2023", "2024", "2025"])
         all_codes = set(load_config().by_code())
         expected = {
-            2022: all_codes - {"600941", "601899", "601688", "600938", "688041", "688271", "300888"},
+            2022: all_codes - {"600941", "601899", "601688", "600938", "688041", "688271", "300888", "688281"},
             2023: all_codes - {"601899", "601688"},
-            2024: all_codes - {"601688"},
-            2025: all_codes - {"600941", "601688", "000998"},
+            2024: all_codes - {"601688", "002920"},
+            2025: all_codes - {"600941", "601688", "000998", "002920"},
         }
         coverage = {(r["code"], r["year"]): r for r in load_manifest()["coverage"]}
-        self.assertEqual(len(coverage), 1000)
+        self.assertEqual(len(coverage), 1200)
+        self.assertEqual(coverage[("688281", 2021)]["status"], "尚未上市")
+        self.assertEqual(coverage[("688281", 2022)]["status"], "无可核对计划")
+        self.assertEqual(coverage[("688281", 2022)]["reason"], "无上一年度报告可供跨年对照")
+        for year in (2023, 2024, 2025):
+            self.assertTrue(coverage[("002920", year)]["plan_reason"].strip())
+        for year in (2024, 2025):
+            self.assertEqual(coverage[("002920", year)]["status"], "无可核对计划")
+            self.assertEqual(coverage[("002920", year)]["reason"], "上年无可核对计划")
         self.assertTrue(coverage[("300888", 2021)]["plan_reason"].strip())
         self.assertEqual(coverage[("300888", 2022)]["reason"], "上年无可核对计划")
         self.assertTrue(coverage[("000657", 2025)]["plan_reason"].strip())
@@ -370,10 +378,10 @@ class SchemaAndDataTests(unittest.TestCase):
         cfg = load_config()
         self.assertEqual(payload["summary"]["company_count"], len(cfg.companies))
         self.assertEqual(payload["summary"]["report_count"], len(load_manifest()["reports"]))
-        self.assertEqual(payload["summary"]["company_count"], 200)
-        self.assertEqual(payload["summary"]["report_count"], 1018)
-        self.assertEqual(payload["summary"]["plan_count"], 7003)
-        self.assertEqual(payload["summary"]["ledger_item_count"], 5658)
+        self.assertEqual(payload["summary"]["company_count"], 240)
+        self.assertEqual(payload["summary"]["report_count"], 1223)
+        self.assertEqual(payload["summary"]["plan_count"], 8144)
+        self.assertEqual(payload["summary"]["ledger_item_count"], 6564)
         self.assertEqual(payload["summary"]["plan_count"], sum(
             len(load_json(p)["plans"]) for p in CURATED_PLANS_DIR.glob("*.json")))
         self.assertEqual(payload["summary"]["ledger_item_count"], sum(
@@ -397,9 +405,12 @@ class SchemaAndDataTests(unittest.TestCase):
             elif comp["code"] == "601688":
                 self.assertEqual(comp["ledgers"], [])
                 self.assertEqual([p["report_year"] for p in comp["plans_by_year"]], [2025])
-            elif comp["code"] in {"600938", "688041", "688271", "300888"}:
+            elif comp["code"] in {"600938", "688041", "688271", "300888", "688281"}:
                 self.assertEqual([e["execution_year"] for e in comp["ledgers"]], [2025, 2024, 2023])
                 self.assertEqual(sorted(p["report_year"] for p in comp["plans_by_year"]), [2022, 2023, 2024, 2025])
+            elif comp["code"] == "002920":
+                self.assertEqual([e["execution_year"] for e in comp["ledgers"]], [2023, 2022])
+                self.assertEqual(sorted(p["report_year"] for p in comp["plans_by_year"]), [2021, 2022])
             elif comp["code"] == "000998":
                 self.assertEqual([e["execution_year"] for e in comp["ledgers"]], [2024, 2023, 2022])
                 self.assertEqual(sorted(p["report_year"] for p in comp["plans_by_year"]), [2021, 2022, 2023, 2024])

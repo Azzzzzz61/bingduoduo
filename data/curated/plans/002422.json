@@ -1,0 +1,539 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "002422",
+    "name": "科伦药业"
+  },
+  "plans": [
+    {
+      "target_type": "数值",
+      "topic": "2022年仿制药预计获批数量",
+      "plan_summary": "2022年公司仿制药预计获批20-25项。",
+      "source_page": 50,
+      "source_quote": "2022年仿制药预计获批20-25项，申报32-35项",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212856903"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2022年仿制药预计申报数量",
+      "plan_summary": "2022年公司仿制药预计申报32-35项。",
+      "source_page": 50,
+      "source_quote": "2022年仿制药预计获批20-25项，申报32-35项",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212856903"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2022年推进创新临床项目数量",
+      "plan_summary": "预计2022年主要推动14项临床研究阶段的创新临床项目。",
+      "source_page": 51,
+      "source_quote": "预计2022年，主要推动14项临床研究阶段的创新临床项目。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212856903"
+    },
+    {
+      "target_type": "数值",
+      "topic": "A167鼻咽癌III期年底入组比例",
+      "plan_summary": "A167 PD-L1单抗鼻咽癌II期完成临床及注册现场核查，III期确证性临床计划2022年底完成50%入组。",
+      "source_page": 51,
+      "source_quote": "A167 PD-L1单抗：鼻咽癌II期完成临床及注册现场核查；鼻咽癌III期确证性临床计划年底完成50%入组。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212856903"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "A166乳腺癌关键II期入组及pre-NDA沟通",
+      "plan_summary": "完成A166 HER2+乳腺癌关键II期研究入组及pre-NDA沟通，准备递交NDA申请。",
+      "source_page": 51,
+      "source_quote": "①完成A166 HER2+乳腺癌关键II期（注册临床）研究的入组，完成pre-NDA沟通，准备递交NDA申请；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212856903"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "SKB264三阴性乳腺癌注册研究启动",
+      "plan_summary": "SKB264的TNBC注册研究于2022年7月-9月启动并全力推进入组。",
+      "source_page": 51,
+      "source_quote": "① TNBC注册研究：2022年7月-9月启动，全力推进入组；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212856903"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "A140头对头III期入组完成",
+      "plan_summary": "A140 EGFR单抗对比西妥昔单抗原研的III期头对头研究计划完成入组，预计2023年7月-9月递交NDA申请。",
+      "source_page": 51,
+      "source_quote": "A140 EGFR单抗：对比西妥昔单抗原研的III期头对头研究计划完成入组，预计2023年7月-9月递交NDA申请。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212856903"
+    },
+    {
+      "target_type": "数值",
+      "topic": "A223类风关及拓展适应症入组比例",
+      "plan_summary": "A223计划完成首发适应症II期100%入组，拓展适应症研究完成25%入组。",
+      "source_page": 51,
+      "source_quote": "A223 JAK（类风关）：计划完成首发适应症的II期100%入组，拓展适应症研究完成25%入组",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212856903"
+    },
+    {
+      "target_type": "数值",
+      "topic": "SKB315全年计划入组受试者人数",
+      "plan_summary": "SKB315计划2022年4月首例入组，全年计划入组11-12例受试者。",
+      "source_page": 51,
+      "source_quote": "SKB315 CLDN18.2-ADC:2022年4月首例入组，全年计划入组11-12例受试者。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212856903"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "A400完成剂量爬坡并递交关键研究申请",
+      "plan_summary": "A400计划2022年底完成剂量爬坡并确定RP2D，并递交RET融合NSCLC的关键研究申请。",
+      "source_page": 52,
+      "source_quote": "A400：计划2022年底完成剂量爬坡并确定RP2D；2022年底递交RET融合NSCLC的关键研究申请;",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212856903"
+    },
+    {
+      "target_type": "数值",
+      "topic": "SKB336完成100%入组及CSR撰写",
+      "plan_summary": "SKB336注射液计划2022年7月完成100%入组，并于2022年完成数据清理、审核及CSR整理撰写。",
+      "source_page": 52,
+      "source_quote": "SKB336注射液：2022年7月完成100%入组，2022年将完成数据清理、数据审核和CSR的整理撰写工作。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212856903"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "营销模式升级与渠道准入开发",
+      "plan_summary": "强化多业务渠道准入开发，启动更多沉睡品种销售，将营销模式从1.0版本升级为2.0版本。",
+      "source_page": 52,
+      "source_quote": "通过加强过程管理、建立考评机制，提升经营质量，将科伦的营销模式从1.0版本升级为2.0版本。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212856903"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "重点生产基地国际化认证",
+      "plan_summary": "开展重点生产基地国际化认证工作，提升质量管理水平。",
+      "source_page": 52,
+      "source_quote": "开展重点基地的国际化认证工作，进一步提升质量管理水平。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212856903"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "国际规范市场出口与海外注册",
+      "plan_summary": "发挥日本GMP认证优势推动向规范市场出口，并推动新的仿制药在国外注册。",
+      "source_page": 52,
+      "source_quote": "一是发挥日本GMP认证优势，继续推动向日本为代表的规范市场出口；二是积极推动公司新的仿制药在国外注册，为今后的出口做准备；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212856903"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2023年仿制药预计获批数量",
+      "plan_summary": "2023年全年仿制药（含一致性评价）预计获批20-25项。",
+      "source_page": 51,
+      "source_quote": "2023 年全年仿制药（含一致性评价）预计获批20-25 项，计划申报35-40 项",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216403979"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2023年仿制药计划申报数量",
+      "plan_summary": "2023年全年仿制药（含一致性评价）计划申报35-40项。",
+      "source_page": 51,
+      "source_quote": "2023 年全年仿制药（含一致性评价）预计获批20-25 项，计划申报35-40 项",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216403979"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2023年推进创新临床项目数量",
+      "plan_summary": "预计2023年主要推动14项临床研究阶段的创新临床项目。",
+      "source_page": 51,
+      "source_quote": "预计2023 年，主要推动14 项临床研究阶段的创新临床项目，计划推动3 个项目申报生产，5-6 个项目开展注册临床研究，1-2 个项目完成（pre）IND 申报",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216403979"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2023年创新药申报生产项目数量",
+      "plan_summary": "2023年计划推动3个创新药项目申报生产。",
+      "source_page": 51,
+      "source_quote": "预计2023 年，主要推动14 项临床研究阶段的创新临床项目，计划推动3 个项目申报生产，5-6 个项目开展注册临床研究，1-2 个项目完成（pre）IND 申报",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216403979"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2023年创新药注册临床研究项目数量",
+      "plan_summary": "2023年计划推动5-6个创新药项目开展注册临床研究。",
+      "source_page": 51,
+      "source_quote": "预计2023 年，主要推动14 项临床研究阶段的创新临床项目，计划推动3 个项目申报生产，5-6 个项目开展注册临床研究，1-2 个项目完成（pre）IND 申报",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216403979"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2023年创新药(pre)IND申报项目数量",
+      "plan_summary": "2023年计划推动1-2个项目完成（pre）IND申报。",
+      "source_page": 51,
+      "source_quote": "预计2023 年，主要推动14 项临床研究阶段的创新临床项目，计划推动3 个项目申报生产，5-6 个项目开展注册临床研究，1-2 个项目完成（pre）IND 申报",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216403979"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "A166递交NDA申请及启动Ⅲ期临床",
+      "plan_summary": "完成A166 HER2+乳腺癌关键Ⅱ期递交NDA申请，启动验证性注册Ⅲ期临床研究。",
+      "source_page": 51,
+      "source_quote": "完成A166 HER2+乳腺癌关键Ⅱ期（注册临床）递交NDA 申请，启动验证性注册Ⅲ期临床研究。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216403979"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "A167鼻咽癌Ⅱ期报产及Ⅲ期入组完成",
+      "plan_summary": "A167鼻咽癌Ⅱ期完成报产后续工作，Ⅲ期确证性临床计划完成入组。",
+      "source_page": 51,
+      "source_quote": "A167（PD-L1 单抗）：鼻咽癌Ⅱ期完成报产的后续工作；鼻咽癌Ⅲ期确证性临床计划完成入组。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216403979"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "A140预计2023年下半年递交NDA",
+      "plan_summary": "A140对比西妥昔单抗原研的Ⅲ期头对头研究预计2023年下半年递交NDA申请。",
+      "source_page": 51,
+      "source_quote": "A140（EGFR 单抗）：对比西妥昔单抗原研的Ⅲ期头对头研究，预计2023 年下半年递交NDA 申请。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216403979"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "A400启动注册研究并推进入组",
+      "plan_summary": "A400计划启动注册研究并全力推进入组。",
+      "source_page": 51,
+      "source_quote": "A400/ EP0031（小分子选择性RET 抑制剂）：计划启动注册研究，全力推进入组。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216403979"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "A223启动类风关注册Ⅲ期临床",
+      "plan_summary": "A223完成首发适应症类风关注册Ⅲ期研究启动并全力推进入组。",
+      "source_page": 51,
+      "source_quote": "A223（JAK1/2）：完成首发适应症的类风关注册Ⅲ期研究启动并全力推进入组；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216403979"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "输液产品结构优化与双室袋推广",
+      "plan_summary": "持续优化输液产品结构，提升安全密闭式输液产品占比，大力推广粉液双室袋系列产品。",
+      "source_page": 52,
+      "source_quote": "持续优化输液产品结构，提升安全密闭式输液产品占比，大力推广科伦创新型输液包装-粉液双室袋系列产品；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216403979"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "产线升级与新产线建设",
+      "plan_summary": "推进产线升级以及新产线建设，实现快速放量和生产能力全面升级。",
+      "source_page": 52,
+      "source_quote": "推进产线升级以及新产线建设，实现快速放量，促成生产能力的全面升级。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216403979"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "创新药国际化及规范市场出口",
+      "plan_summary": "积极推进创新药国际化、原料药和制剂向规范市场出口及新仿制药国外注册。",
+      "source_page": 52,
+      "source_quote": "一是积极推进创新药的国际化工作；二是推动原料药和制剂向规范市场出口的工作；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216403979"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年仿制药预计获批数量",
+      "plan_summary": "2024年全年仿制药（含一致性评价）预计将获批30余项。",
+      "source_page": 63,
+      "source_quote": "2024 年全年仿制药（含一致性评价）预计将获批30 余项，计划申报50-55 余项",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219802169"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年仿制药计划申报数量",
+      "plan_summary": "2024年全年仿制药（含一致性评价）计划申报50-55余项。",
+      "source_page": 63,
+      "source_quote": "2024 年全年仿制药（含一致性评价）预计将获批30 余项，计划申报50-55 余项",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219802169"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年推进创新临床项目数量",
+      "plan_summary": "预计2024年度主要推动10余项临床研究阶段的创新临床项目。",
+      "source_page": 64,
+      "source_quote": "预计2024 年度主要推动10 余项临床研究阶段的创新临床项目，计划推动2-3 个项目申报生产，6-8 个临床前阶段项目申报临床",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219802169"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年创新药申报生产项目数量",
+      "plan_summary": "2024年计划推动2-3个创新药项目申报生产。",
+      "source_page": 64,
+      "source_quote": "预计2024 年度主要推动10 余项临床研究阶段的创新临床项目，计划推动2-3 个项目申报生产，6-8 个临床前阶段项目申报临床",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219802169"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年临床前项目申报临床数量",
+      "plan_summary": "2024年计划推动6-8个临床前阶段项目申报临床。",
+      "source_page": 64,
+      "source_quote": "预计2024 年度主要推动10 余项临床研究阶段的创新临床项目，计划推动2-3 个项目申报生产，6-8 个临床前阶段项目申报临床",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219802169"
+    },
+    {
+      "target_type": "数值",
+      "topic": "SKB264新推进报产准备研究数量",
+      "plan_summary": "SKB264继续推进TNBC报产后续工作，计划2024年新推进1-2个研究报产准备工作。",
+      "source_page": 64,
+      "source_quote": "SKB264/MK2870（TROP2-ADC）：继续推进TNBC 报产的后续工作，计划2024 年新推进1-2 个研究报产准备工作；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219802169"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "A167鼻咽癌Ⅲ期注册研究申报生产",
+      "plan_summary": "A167一线治疗鼻咽癌Ⅲ期注册研究计划申报生产。",
+      "source_page": 64,
+      "source_quote": "A167/ Tagitanlimab（PD-L1 单抗）：一线治疗鼻咽癌Ⅲ期注册研究计划申报生产。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219802169"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "合规多渠道销售网络重构",
+      "plan_summary": "通过直销、分销和招商体系的重构，全面推进合规多渠道销售网络建设。",
+      "source_page": 64,
+      "source_quote": "通过直销、分销和招商体系的重构，全面推进合规多渠道销售网络建设，强化专科用药学术推广活动",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219802169"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "粉液双室袋项目达产及产线升级",
+      "plan_summary": "2024年重点推进粉液双室袋项目实现达产目标，并推动腹透项目和输液产线技术升级。",
+      "source_page": 65,
+      "source_quote": "2024年，重点推进粉液双室袋项目实现达产目标，推动腹透项目、输液产线技术升级、集约化产线建设",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219802169"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "国际化业务与规范市场出口",
+      "plan_summary": "推进创新药国际化、中间体及原料药制剂向规范市场出口以及海外基地产品拓展。",
+      "source_page": 65,
+      "source_quote": "一是积极推进创新药的国际化工作；二是推动中间体、原料药和制剂向规范市场出口的工作；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219802169"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2025年仿制药预计获批数量",
+      "plan_summary": "2025年公司预计仿制药（含一致性评价）将获批30余项。",
+      "source_page": 64,
+      "source_quote": "2025 年，公司预计仿制药（含一致性评价）将获批30 余项，计划申报40 余项",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223239994"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2025年仿制药计划申报数量",
+      "plan_summary": "2025年公司预计仿制药（含一致性评价）计划申报40余项。",
+      "source_page": 64,
+      "source_quote": "2025 年，公司预计仿制药（含一致性评价）将获批30 余项，计划申报40 余项",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223239994"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2025年推进临床阶段候选药物数量",
+      "plan_summary": "2025年主要目标是推进超过10种临床阶段候选药物的管线研发工作。",
+      "source_page": 64,
+      "source_quote": "年度主要目标是推进超过10 种临床阶段候选药物的管线研发工作，并加快临床阶段候选药物的临床开发过程。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223239994"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "博度曲妥珠单抗中国上市",
+      "plan_summary": "预计博度曲妥珠单抗2025年在中国上市。",
+      "source_page": 64,
+      "source_quote": "预计博度曲妥珠单抗2025年在中国上市，A400 完成NDA 递交。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223239994"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "A400完成NDA递交",
+      "plan_summary": "预计2025年A400完成NDA递交。",
+      "source_page": 64,
+      "source_quote": "预计博度曲妥珠单抗2025年在中国上市，A400 完成NDA 递交。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223239994"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "甲醇转化蛋白高效菌种研发",
+      "plan_summary": "2025年完成甲醇转化蛋白高效菌种的研发并规划菌种专利布局。",
+      "source_page": 65,
+      "source_quote": "②完成甲醇转化蛋白高效菌种的研发，规划好菌种专利布局，为市场准入提前做准备。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223239994"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "已上市创新药商业化销售推进",
+      "plan_summary": "快速推进芦康沙妥珠单抗（佳泰莱®）、塔戈利单抗（科泰莱®）及西妥昔单抗N01（达泰莱®）的商业化销售。",
+      "source_page": 66,
+      "source_quote": "快速推进芦康沙妥珠单抗（佳泰莱®）、塔戈利单抗（科泰莱®）及西妥昔单抗N01（达泰莱®）的商业化销售。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223239994"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "合成生物学基地一期生产线满产",
+      "plan_summary": "推进合成生物学基地产能爬坡，力争在2025年完成一期生产线满产。",
+      "source_page": 66,
+      "source_quote": "推进合成生物学基地产能爬坡，力争在2025 年完成一期生产线满产。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223239994"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2026年仿制药预计获批数量",
+      "plan_summary": "2026年全年仿制药（含一致性评价）预计将获批30余项。",
+      "source_page": 59,
+      "source_quote": "2026 年全年仿制药（含一致性评价）预计将获批30 余项，将进一步加厚公司在抗感染、肠外营养、生殖健康、中枢神经等迭代产品管线",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225077697"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "甲醇和乙酸转化蛋白高效菌种研发",
+      "plan_summary": "完成甲醇和乙酸转化蛋白高效菌种的研发并规划好菌种专利布局。",
+      "source_page": 60,
+      "source_quote": "②完成甲醇和乙酸转化蛋白高效菌种的研发，规划好菌种专利布局，为市场准入提前做准备；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225077697"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "1-8批集采续约执行与放量",
+      "plan_summary": "2026年积极落实1-8批集采续约执行工作，通过国谈或集采加速粉液双室袋和肠外营养三腔袋放量。",
+      "source_page": 60,
+      "source_quote": "2026 年公司将积极落实1-8 批集采续约执行的相关工作，并做好后续集采的准备。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225077697"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "四款已纳入医保创新药商业化推进",
+      "plan_summary": "加快已获得医保身份的sac-TMT、塔戈利单抗、西妥昔单抗N01及博度曲妥珠单抗的商业化进程。",
+      "source_page": 60,
+      "source_quote": "创新药方面，sac-TMT（佳泰莱®）、塔戈利单抗（科泰莱®）、西妥昔单抗N01（达泰莱®）及博度曲妥珠单抗（舒泰莱®）已获得医保身份，公司将加快其商业化进程。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225077697"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "合成生物学新产品渠道拓展",
+      "plan_summary": "生物制造板块重点扩展合成生物学新产品销售渠道，开发下游直接客户。",
+      "source_page": 61,
+      "source_quote": "生物制造板块，重点扩展合成生物学新产品销售渠道，开发下游直接客户。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225077697"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "大健康板块新品推出",
+      "plan_summary": "大健康板块计划向市场稳步推出多款新产品。",
+      "source_page": 61,
+      "source_quote": "大健康板块，公司计划向市场稳步推出多款新产品。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225077697"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "出口产品储备与规范市场拓展",
+      "plan_summary": "扩大出口产品储备，增加改良创新药和高技术壁垒仿制药国际注册，加速推进在规范市场的出口。",
+      "source_page": 61,
+      "source_quote": "扩大出口产品储备，增加改良创新药和高技术壁垒仿制药国际注册，加速推进中间体、原料药和制剂在规范市场的出口。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225077697"
+    }
+  ]
+}

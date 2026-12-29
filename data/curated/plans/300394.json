@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "300394",
+    "name": "天孚通信"
+  },
+  "plans": [
+    {
+      "target_type": "可验事项",
+      "topic": "北极玻璃冷加工与WDM无源器件量产",
+      "plan_summary": "落实北极战略定位，深圳北极夯实研发中心地位，同时推动北极玻璃冷加工项目、WDM无源器件在江西工厂批量生产。",
+      "source_page": 48,
+      "source_quote": "同时，北极玻璃冷加工项目、WDM无源器件在江西工厂批量生产。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212962359"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "江西天孚科技科技园一期投入运营",
+      "plan_summary": "实现江西天孚科技科技园一期全面投入运营，继续推进各产品线扩产提效工作。",
+      "source_page": 48,
+      "source_quote": "4、江西天孚科技科技园一期全面投入运营，继续推进各产品线扩产提效工作。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212962359"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "在东南亚建立生产基地",
+      "plan_summary": "深化业务全球布局，在东南亚建立生产基地，以响应海外客户个性化需求。",
+      "source_page": 49,
+      "source_quote": "生产产能方面进一步谋求国外地区的优势互补，在东南亚建立生产基地，响应海外客户个性化需求。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212962359"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "募投项目江西生产基地扩产",
+      "plan_summary": "夯实募投项目建设，在高速光引擎ODM批量生产基础上，加快落实募集项目在江西生产基地的扩产计划。",
+      "source_page": 48,
+      "source_quote": "2、夯实募投项目建设，在2021年高速光引擎ODM实现批量生产的良好基础上，加快落实募集项目在江西生产基地的扩产计划。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212962359"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "高速光引擎与激光雷达光器件研发",
+      "plan_summary": "加大研发投入，重点推进高速光引擎和激光雷达配套光器件的研发。",
+      "source_page": 48,
+      "source_quote": "5、继续加大研发投入尤其是高速光引擎和激光雷达配套光器件的研发，形成持续推动公司长期发展的产品力量",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212962359"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "敏捷供应链建设与降本增效",
+      "plan_summary": "在打造敏捷供应链、生产成本控制方面出台更多措施，持续寻求降本增效。",
+      "source_page": 49,
+      "source_quote": "公司将在打造敏捷供应链、生产成本控制方面出台更多有力举措，持续寻求降本增效",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212962359"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "高速光引擎、激光雷达与800G模块光器件研发",
+      "plan_summary": "2023年持续保持高强度研发投入，在高速光引擎、激光雷达用光器件、800G模块用光器件等核心产品方面持续深耕。",
+      "source_page": 38,
+      "source_quote": "2023 年公司将一如既往坚持“创新进取”的企业精神，在高速光引擎、激光雷达用光器件、800G 模块用光器件等核心产品方面持续深耕，抢占新技术、新产品先发优势",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216495256"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "泰国工厂建设与全球供应链整合",
+      "plan_summary": "2023年加快泰国工厂建设以提供全球多基地产能选择，并整合美国、日本和国内供应链资源。",
+      "source_page": 39,
+      "source_quote": "另一方面加快泰国工厂的建设，为客户提供全球多基地的产能选择；同时整合美国、日本和国内的供应链资源，逐步形成立体化分工协作的全球供应链网络。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216495256"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "海外销售与大客户本地化服务",
+      "plan_summary": "2023年加强海外销售，特别是大客户本地化服务能力建设。",
+      "source_page": 39,
+      "source_quote": "基于全球贸易背景，2023 年公司一方面将加强海外销售，尤其是大客户本地化服务能力",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216495256"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "信息系统迭代升级与精益生产降本",
+      "plan_summary": "2023年推动信息系统迭代升级，落实精益生产现场管理，减少等待浪费，降低管理成本。",
+      "source_page": 39,
+      "source_quote": "首先推动信息系统迭代升级，为公司未来十年规范发展、精细化管理奠定基础；同时专项落实精益生产在现场管理方面的实施，强化生产秩序，减少等待浪费，降低管理成本",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216495256"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "泰国生产基地投产与江西基地工程大楼建设",
+      "plan_summary": "2024年推进泰国生产基地投产和江西生产基地工程大楼建设，形成全球多基地产能布局。",
+      "source_page": 40,
+      "source_quote": "2024 年随着泰国生产基地即将投产和江西生产基地工程大楼建设，公司将着力加强海内外业务布局的高质量发展，为国内外客户提供全球多基地的产能选择",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219698777"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "ERP、PLM、MES信息系统迭代上线",
+      "plan_summary": "推动三大IT系统升级，实施ERP、PLM、MES等多系统迭代上线与自动化建设升级，打造精益智慧工厂。",
+      "source_page": 40,
+      "source_quote": "3、进一步推动三大IT 系统升级，实施信息系统迭代升级和自动化建设升级，ERP、PLM、MES 等多系统迭代上线将助力业务稳健发展，打造精益智慧工厂",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219698777"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "高层次人才引进与梯队优化",
+      "plan_summary": "2024年有序开展人才升级计划，持续引进国内外高层次人才，优化团队人员梯队结构。",
+      "source_page": 40,
+      "source_quote": "4、2024 年公司将紧密围绕战略目标有序开展人才升级计划，持续引进国内外高层次人才，优化团队人员梯队结构",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219698777"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "内部控制与法人治理完善",
+      "plan_summary": "结合最新规则完善公司规章制度及内控管理流程，优化法人治理结构与风险防范机制。",
+      "source_page": 40,
+      "source_quote": "结合证监会和深交所修订的最新规则，完善公司规章制度及内控管理流程、持续优化法人治理结构",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219698777"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "泰国生产基地规模交付与新产品线NPI落地",
+      "plan_summary": "提升泰国生产基地的规模交付能力，扩充更多新产品线NPI落地，确保客户供应链安全。",
+      "source_page": 39,
+      "source_quote": "（2）持续精进提升泰国生产基地的规模交付能力，同时扩充更多新产品线NPI 落地，确保客户供应链安全；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223152632"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "800G与1.6T高速率配套产品研发",
+      "plan_summary": "以客户需求为导向，持续研发800G、1.6T等高速率配套产品的整体解决方案。",
+      "source_page": 39,
+      "source_quote": "（1）以客户需求导向，持续研发800G、1.6T 等高速率配套产品的整体解决方案，助力客户新品早日投放市场；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223152632"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "硅光与CPO等新技术方向研发",
+      "plan_summary": "积极研发布局包括硅光、CPO等新技术方向的配套产品，优化新品设计和工艺。",
+      "source_page": 40,
+      "source_quote": "（2）积极研发布局客户需求新技术方向的配套产品，包括硅光、CPO 等，帮助客户持续优化新品设计和工艺；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223152632"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "制程工艺优化与自动化降本",
+      "plan_summary": "持续优化产品制程工艺，加大自动化导入，降低量产成本。",
+      "source_page": 40,
+      "source_quote": "（3）持续优化产品制程工艺，加大自动化导入，为客户持续降低量产成本；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223152632"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "统筹H股上市扩产与柔性制造",
+      "plan_summary": "深化全球战略布局，利用统筹H股上市契机持续扩大产能，同步推进生产精益化、智能化与柔性制造。",
+      "source_page": 35,
+      "source_quote": "公司将深化全球战略布局，利用统筹H 股上市契机持续扩大产能，助力客户提产交付，同步推进生产精益化、智能化与柔性制造",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225082705"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "下一代高速率产品与CPO技术研发",
+      "plan_summary": "2026年锚定AI算力需求，聚焦下一代高速率产品、CPO等关键方向，完善技术与产品布局。",
+      "source_page": 35,
+      "source_quote": "2026 年公司将继续锚定AI 算力带来的确定性市场需求，聚焦下一代高速率产品、CPO 等关键方向，完善技术与产品布局",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225082705"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "精益管理降本与质量零缺陷",
+      "plan_summary": "持续推行精益管理，降低运营成本并追求质量零缺陷，建立覆盖全流程的关键绩效指标体系与持续改善机制。",
+      "source_page": 35,
+      "source_quote": "公司将持续推行精益管理，追求运营成本降低与质量零缺陷，建立覆盖全流程的关键绩效指标体系与持续改善机制",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225082705"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "端到端数字化体系与数据中台建设",
+      "plan_summary": "构建端到端数字化体系，推进PLM、ERP、MES、WMS等系统协同与全流程可追溯，建设数据中台支撑业务决策。",
+      "source_page": 36,
+      "source_quote": "公司将构建端到端数字化体系，推进PLM、ERP、MES、WMS 等系统协同与全流程可追溯，建设数据中台支撑业务决策与运营优化",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225082705"
+    }
+  ]
+}

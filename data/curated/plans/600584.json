@@ -1,0 +1,279 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "600584",
+    "name": "长电科技"
+  },
+  "plans": [
+    {
+      "target_type": "可验事项",
+      "topic": "2022年营业收入增速相对目标",
+      "plan_summary": "力争2022年营业收入增长率高于全球行业平均增长率（无明确独立量化基准线）。",
+      "source_page": 24,
+      "source_quote": "力争营业收入增长率高于全球行业平均增长率",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212740906"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "2022年利润增长目标",
+      "plan_summary": "2022年保持利润稳定增长，为公司中期发展打好战略基础。",
+      "source_page": 24,
+      "source_quote": "并保持利润稳定增长，为公司中期发展打好战略基础。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212740906"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2022年固定资产投资计划",
+      "plan_summary": "2022年计划固定资产投资人民币60亿元，资金来源为自有资金、募集资金及银行借贷资金，分批有序实施。",
+      "source_page": 25,
+      "source_quote": "基于公司发展战略和核心竞争力提升做出的布局，2022 年，计划固定资产投资人民币60 亿元",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212740906"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "建立S&OP管理平台",
+      "plan_summary": "2022年分阶段建立S&OP管理平台，提升产能与需求的精准化管理，并在国内和韩国有序扩充厂房和产能。",
+      "source_page": 25,
+      "source_quote": "公司将积极观察并掌握市场与产能变化，分阶段建立S&OP 管理平台，提升产能与需求的精准化管理。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212740906"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "先进技术前瞻性研发与量产",
+      "plan_summary": "2022年推动实施技术开发5年规划，面向5G/6G射频高密度封装、超大规模高密度QFN、2.5D/3D chiplet等八大类逾三十项先进技术开展前瞻性研发并尽快验证量产。",
+      "source_page": 25,
+      "source_quote": "2022 年公司将推动实施技术开发5 年规划，面向5G/6G 射频高密度系统的封装及系统级测试，超大规模高密度QFN 封装，2.5D/3D chiplet,高密度多叠加存储技术等八大类逾三十项先进技术开展前瞻性研发，尽快完成产品验证并实现量产",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212740906"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "建立报价监控机制与价格管理体系",
+      "plan_summary": "建立报价监控机制，完善价格管理体系，搭建统一报价系统以有效控制采购成本。",
+      "source_page": 25,
+      "source_quote": "同时，公司将建立报价监控机制,完善价格管理体系",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212740906"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2023年固定资产投资计划",
+      "plan_summary": "2023年计划固定资产投资人民币65亿元，资金来源为自有资金、募集资金及银行借贷资金，分批有序实施。",
+      "source_page": 25,
+      "source_quote": "基于公司发展战略和核心竞争力提升做出的布局，2023 年，计划固定资产投资人民币65 亿元",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216269388"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "资本开支聚焦先进封装与汽车电子",
+      "plan_summary": "2023年将主要投资重点放在汽车电子专业封测基地、2.5D Chiplet、新一代功率器件封装产能规划及高性能封装技术与自动化升级方向。",
+      "source_page": 25,
+      "source_quote": "2023 年，公司计划将主要投资的重点放在汽车电子专业封测基地，2.5D Chiplet，新一代功率器件封装产能规划等未来发展项目",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216269388"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "Chiplet、PLP与新一代功率器件研发",
+      "plan_summary": "2023年重点推进Chiplet小芯片解决方案、PLP面板级封装实用技术以及碳化硅、氮化镓等新一代功率器件模组研发。",
+      "source_page": 25,
+      "source_quote": "Chiplet 小芯片解决方案的多样化研发、PLP 面板级封装实用技术研发、碳化硅，氮化镓等新一代功率器件模组的研发将是2023 年的重点推进方向",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216269388"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "SAP系统升级与工厂数字化建设",
+      "plan_summary": "推进ESG治理、内控流程优化、SAP系统升级和工厂数字化建设等重点工作。",
+      "source_page": 25,
+      "source_quote": "以及SAP 系统的升级和工厂数字化建设等重点工作",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216269388"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "供应链多元化与集团集中采购",
+      "plan_summary": "2023年持续推进供应链多元化和属地化验证导入，扩大全球工厂集中采购范围以降低成本。",
+      "source_page": 25,
+      "source_quote": "2023 年，公司将持续推进供应链多元化，属地化的验证和导入工作。与此同时，公司将进一步夯实供应链集中采购优势，扩大全球工厂集中采购范围",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216269388"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年固定资产投资计划",
+      "plan_summary": "2024年计划固定资产投资人民币60亿元，资金来源为自筹资金等，分批有序实施。",
+      "source_page": 25,
+      "source_quote": "基于公司发展战略和核心竞争力提升做出的布局，2024 年，计划固定资产投资人民币60 亿元",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219664953"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "2024年营收与净利润双增长目标",
+      "plan_summary": "通过产品结构升级与降本增效，争取2024年实现营收收入和净利润双增长，保持正向自由现金流持续产出。",
+      "source_page": 25,
+      "source_quote": "争取实现公司营收收入和净利润双增长，并不断提升运营资金使用效率，保持正向自由现金流的持续产出。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219664953"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "新国际化布局与战略并购探索",
+      "plan_summary": "推进新国际化布局，拓展国际销售渠道，强化海外总部功能，并积极探索战略并购机会。",
+      "source_page": 25,
+      "source_quote": "公司计划进一步发挥长电科技国际化优势，推进新国际化布局，积极拓展国际销售渠道，强化海外总部功能，支持海外业务稳定发展。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219664953"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "汽车电子与第三代半导体功率模块量产",
+      "plan_summary": "汽车电子事业部推进毫米波激光雷达、车规高算力ADAS SOC/SiP推广，加速推进第三代半导体功率模块量产。",
+      "source_page": 25,
+      "source_quote": "汽车电子事业部将重点推进传统封装的升级换代，毫米波激光雷达，车规高算力ADAS SOC/SiP 的推广，加速推进第三代半导体功率模块量产",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219664953"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "2025年碳达峰与2030年碳中和目标",
+      "plan_summary": "持之以恒做好减污降碳工作，对标政策及大客户要求，实现2025年碳达峰和2030年碳中和的目标。",
+      "source_page": 25,
+      "source_quote": "实现2025 年碳达峰和2030 年碳中和的目标。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219664953"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2025年固定资产投资计划",
+      "plan_summary": "2025年计划固定资产投资人民币85亿元，资金来源为自筹资金等，分批有序实施。",
+      "source_page": 29,
+      "source_quote": "基于公司中期战略布局及持续提升核心竞争力，2025 年，计划固定资产投资人民币85 亿元",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223174786"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "上海临港汽车电子专厂通线与车规认证",
+      "plan_summary": "2025年确保上海临港专厂实现整体通线能力，并通过车规认证，重点突破国内外客户。",
+      "source_page": 29,
+      "source_quote": "在汽车电子方面，确保上海临港专厂实现整体通线能力，并通过车规认证，重点突破国际以及国内客户。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223174786"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "上海创新中心超高等级洁净实验室建设",
+      "plan_summary": "2025年加速推进上海创新中心的超高等级洁净实验室及研发区域建设，支撑下一代先进封装研发项目落地。",
+      "source_page": 28,
+      "source_quote": "加速推进上海创新中心的超高等级洁净实验室及研发区域的建设，支撑面向下一代先进封装的研发项目落地。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223174786"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "Hybrid Bond与CPO模块等先进技术量产应用",
+      "plan_summary": "重点发展存储、光通讯、可穿戴设备等创新封装技术，推动Hybrid Bond、CPO模块等先进技术的量产应用。",
+      "source_page": 29,
+      "source_quote": "推动Hybrid Bond、CPO 模块等先进技术的量产应用。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223174786"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "存储与射频前端产能扩充",
+      "plan_summary": "持续加大对先进技术和成熟产能瓶颈的投资，确保存储产品和高密度射频前端产能的扩充。",
+      "source_page": 29,
+      "source_quote": "在投资和产能布局方面，持续加大对先进技术和成熟产能瓶颈的投资，确保存储产品和高密度射频前端产能的扩充。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223174786"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "精益智造与降本增效",
+      "plan_summary": "2025年优化精益生产与自动化智能化制造体系，严格质量管理，多维度降本增效管控成本。",
+      "source_page": 29,
+      "source_quote": "2025 年，公司将紧扣“精益智造”理念，着力优化精益生产与自动化智能化制造体系，并严格把控质量管理，多维度降本增效管控成本",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223174786"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "先进封装技术演进与五大应用供给体系",
+      "plan_summary": "在先进键合、载板/中介层材料演进、热与供电协同设计、PLP规模化制造等方向强化能力，形成面向五大应用的技术供给体系。",
+      "source_page": 28,
+      "source_quote": "在先进键合技术、载板/中介层材料演进、热与供电协同设计、PLP 规模化制造等方向持续强化关键能力，形成面向高性能计算、人工智能、汽车、功率与能源、存储五大应用的技术供给体系与工程化能力",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225091498"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "汽车电子Chiplet商业化落地与标杆产线",
+      "plan_summary": "聚焦自动驾驶与功率电子方向，推动Chiplet在汽车芯片封装中的商业化落地，提升汽车电子工厂产能利用率并打造标杆产线。",
+      "source_page": 28,
+      "source_quote": "在汽车电子方面，聚焦“自动驾驶与功率电子”两大方向，推动Chiplet 等趋势在汽车芯片封装中的商业化落地，推进汽车电子工厂产能利用率提升并打造标杆产线。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225091498"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "5S标准推广与成本模型标准化",
+      "plan_summary": "通过推广5S标准及衡量体系，完成成本模型标准化，实现跨工厂跨工序对标。",
+      "source_page": 29,
+      "source_quote": "一是以精益管理驱动卓越运营，通过推广5S 标准及衡量体系，完成成本模型标准化，实现跨工厂跨工序对标",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225091498"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "数字化工厂与核心产线数字孪生建设",
+      "plan_summary": "加快智能制造和数字化工厂建设，推动工艺、物流和数据体系标准化并跨厂复制，建设核心产线数字孪生能力。",
+      "source_page": 29,
+      "source_quote": "二是加快智能制造和数字化工厂建设，推动工艺、物流和数据体系标准化并跨厂复制，建设核心产线数字孪生能力",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225091498"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "海外先进封装产能布局",
+      "plan_summary": "在海外稳妥推进先进封装产能布局，探索新模式，降低运营风险，提升海外业务可持续性和稳定性。",
+      "source_page": 29,
+      "source_quote": "在海外，将稳妥推进先进封装产能布局，探索新模式，降低运营风险，提升海外业务的可持续性和稳定性。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225091498"
+    }
+  ]
+}

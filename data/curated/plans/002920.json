@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "002920",
+    "name": "德赛西威"
+  },
+  "plans": [
+    {
+      "target_type": "方向表述",
+      "topic": "设计及供应链优化以提升保供和盈利能力",
+      "plan_summary": "加强设计优化及供应链优化，提升保供能力和盈利能力。",
+      "source_page": 34,
+      "source_quote": "加强设计优化及供应链优化，提升保供能力和盈利能力；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212921809"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "本土国际化战略与全球产业布局",
+      "plan_summary": "坚持本土国际化战略，多通道推进全球化产业布局，并聚焦资源赋能核心客户。",
+      "source_page": 34,
+      "source_quote": "坚持“本土国际化战略”，多通道推进全球化产业布局；聚焦资源赋能核心客户，与客户一同把握产业变革机遇；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212921809"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "新技术研发投入与新产品规模化落地",
+      "plan_summary": "坚定投入新技术研发，提升研发效率，加快新技术新产品落地并带来规模效益。",
+      "source_page": 34,
+      "source_quote": "坚定投入新技术研发，提升研发效率，加快推进新技术新产品落地并带来规模效益，落实可持续迭代成长的产品规划；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212921809"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "产能扩大与智能制造升级",
+      "plan_summary": "有序扩大产能建设，推进制造数字化、信息化、智能化、低碳化，提升制造效率及交付能力。",
+      "source_page": 34,
+      "source_quote": "有序扩大产能建设，推进制造数字化、信息化、智能化、低碳化，提升制造效率及交付能力；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212921809"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "L3/L4自动驾驶与智能座舱业务布局",
+      "plan_summary": "深耕智能驾驶辅助领域，进一步布局L3、L4级别的自动驾驶，提供智能驾驶解决方案。",
+      "source_page": 34,
+      "source_quote": "继续深耕智能驾驶辅助领域，进一步布局L3、L4级别的自动驾驶，为客户提供智能驾驶解决方案。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212921809"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "财务、业务及管理风险防控体系完善",
+      "plan_summary": "完善风险防控体系，从财务、业务、管理等方面提升公司抗风险能力。",
+      "source_page": 34,
+      "source_quote": "完善风险防控体系，从财务、业务、管理等方面提升抗风险能力；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212921809"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "智能驾驶与L3/L4自动驾驶布局",
+      "plan_summary": "持续聚焦感知融合算法、控制策略、V2X、5G、网络安全等领域，深耕智能驾驶辅助并进一步布局L3、L4级自动驾驶。",
+      "source_page": 33,
+      "source_quote": "继续深耕智能驾驶辅助领域，进一步布局L3、L4级别的自动驾驶，为客户提供智能驾驶解决方案。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216260792"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "加大研发投入与技术创新",
+      "plan_summary": "持续加大对技术创新的投入，保持核心竞争力，应对行业及市场竞争。",
+      "source_page": 33,
+      "source_quote": "为跟上行业和市场发展的步伐，公司持续加大对技术创新的投入，坚持所制定的发展战略，保持核心竞争力，积极应对行业及市场竞争。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216260792"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "在人才聚集地设立分部与激励机制完善",
+      "plan_summary": "在人才聚集地设立分部以吸引当地优秀人才，完善激励机制和核心技术人才发展培养制度。",
+      "source_page": 34,
+      "source_quote": "在人才聚集地设立分部，吸引当地优秀人才；完善激励机制，加强对优秀技术人才的吸引和留用；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216260792"
+    }
+  ]
+}

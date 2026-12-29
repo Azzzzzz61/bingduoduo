@@ -1,0 +1,289 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "002304",
+    "name": "洋河股份"
+  },
+  "plans": [
+    {
+      "target_type": "数值",
+      "topic": "2022年营业收入增长目标",
+      "plan_summary": "2022年公司经营目标是实现营业收入同比增长15%以上。",
+      "source_page": 25,
+      "source_quote": "2022年公司经营目标是实现营业收入同比增长15%以上。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213205691"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "高端酒贮存等重点项目投入运行",
+      "plan_summary": "加快高端酒贮存等重点建设项目投入运行，持续推动原酒品质提升。",
+      "source_page": 25,
+      "source_quote": "加快高端酒贮存等重点建设项目投入运行，持续推动原酒品质提升，不遗余力提高产品品质。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213205691"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "全国化高端化与品牌增量",
+      "plan_summary": "聚焦全国化和高端化，推进洋河产品结构上移，同时扩大双沟和贵酒增量。",
+      "source_page": 25,
+      "source_quote": "聚焦全国化和高端化，推进洋河产品结构上移，同时扩大双沟和贵酒增量；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213205691"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "省内外市场量价平衡与布局",
+      "plan_summary": "做好省内市场量价平衡，优化省外规模市场产品结构，扩大省外其他样板市场规模。",
+      "source_page": 25,
+      "source_quote": "做好省内市场的量价平衡，优化省外规模市场产品结构，扩大省外其他市场的样板市场规模；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213205691"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "经销商管理与营销服务体系",
+      "plan_summary": "强化营商环境建设，完善经销商管理体系，提高消费者运营和服务水平。",
+      "source_page": 25,
+      "source_quote": "强化营商环境建设，完善经销商管理体系，提高消费者运营和服务水平，推动营销向更高质量发展。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213205691"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2023年营业收入增长目标",
+      "plan_summary": "2023年公司力争实现营业收入同比增长15%。",
+      "source_page": 25,
+      "source_quote": "2023 年，公司将以更强信心推动公司实现更高质量、更可持续、更加健康的发展，力争实现营业收入同比增长15%。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216585677"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "主导品牌与销售渠道拓展",
+      "plan_summary": "大力拓展海天梦、珍宝坊等主导品牌，推进区域产品结构梯次布局，实现销售渠道与消费场景深度覆盖。",
+      "source_page": 26,
+      "source_quote": "大力拓展海天梦、珍宝坊等主导品牌，区域产品结构梯次布局，推动名酒品牌价值再塑造，实现销售渠道与消费场景深度覆盖。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216585677"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "厂商一体化与核心经销商赋能",
+      "plan_summary": "立足厂商一体化建设，执行“1320”战略，推进强商、富商、扶商工程，提升核心经销商市场运作水平。",
+      "source_page": 26,
+      "source_quote": "立足于厂商一体化建设，执行“1320”战略，推进强商工程、富商工程、扶商工程，提升核心经销商市场运作水平，为全力拓展市场奠定坚实基础。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216585677"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "产品结构优化与全生命周期管理",
+      "plan_summary": "健全产品动态管理体系，通过数字化技术手段实现产品全生命周期管理，优化全价位产品线。",
+      "source_page": 26,
+      "source_quote": "健全产品动态管理体系，持续优化产品结构，通过数字化技术手段，实现产品全生命周期管理，进一步塑造出高中低层次鲜明、全价位覆盖的产品线。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216585677"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年营业收入增长目标",
+      "plan_summary": "2024年公司力争实现营业收入同比增长5%-10%。",
+      "source_page": 25,
+      "source_quote": "2024 年，公司将坚持“稳中求进、以进促稳”的发展基调，坚定“双名酒、多品牌、多品类”的发展方向，推动企业实现可持续成长和高质量发展，力争营业收入同比增长5%-10%。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219873234"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "渠道下沉与重点区域市场开拓",
+      "plan_summary": "聚焦大本营市场、省外高地市场和重点区域，推动渠道下沉和精细化运作。",
+      "source_page": 25,
+      "source_quote": "聚焦大本营市场、省外高地市场和重点区域，推动渠道下沉和精细化运作，挤压抢占更多市场份额。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219873234"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "科研攻关与高端原酒储备",
+      "plan_summary": "强化重点技术科研课题攻关和关键工艺参数优化，坚持“产用平衡”原则增加高端资源储备。",
+      "source_page": 25,
+      "source_quote": "深化全面质量管理新模式，坚持“产用平衡”的原则，增加高端资源储备，打造洋河绵柔更具个性、差异的品质特征",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219873234"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "智慧能源管理平台建设与降耗",
+      "plan_summary": "加快智慧能源管理平台建设及推广，实现能源数据精准采集和能耗持续降低。",
+      "source_page": 25,
+      "source_quote": "加快智慧能源管理平台建设及推广，实现能源数据精准采集、能耗持续降低",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219873234"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "风险管控与安全标准化创建",
+      "plan_summary": "加快风险管控向事前预防转型，争创一级安全标准化企业。",
+      "source_page": 25,
+      "source_quote": "并加快风险管控向事前预防转型，争创一级安全标准化企业。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219873234"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "主导产品控量稳价与渠道良性发展",
+      "plan_summary": "通过配额合理管控维护主导产品控量稳价，明确开瓶政策导向推动渠道良性发展。",
+      "source_page": 26,
+      "source_quote": "通过配额合理管控等措施，维护主导产品控量稳价，积极优化供需关系；明确开瓶政策导向，推动渠道实现良性发展；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223370519"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "江苏及环苏重点市场精耕",
+      "plan_summary": "重点聚焦江苏和环苏市场，培育打造样板和高地市场，强化渠道精耕细作。",
+      "source_page": 26,
+      "source_quote": "重点聚焦江苏和环苏市场，培育打造样板和高地市场，强化渠道精耕细作，筑牢基本盘；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223370519"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "酒店团购及乡镇渠道拓展",
+      "plan_summary": "做好酒店渠道拓展和团购渠道突破，推动乡镇深耕下沉，夯实渠道基础。",
+      "source_page": 26,
+      "source_quote": "做好酒店渠道拓展和团购渠道突破，推动乡镇深耕下沉，持续夯实渠道基础。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223370519"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "技术创新与产学研课题攻关",
+      "plan_summary": "健全技术创新体系，推进自主创新和产学研深度融合，加大关键课题攻关和成果转化应用。",
+      "source_page": 26,
+      "source_quote": "健全技术创新体系，推进自主创新和产学研深度融合，加大关键课题攻关和成果转化应用；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223370519"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "产能优化与高品质原酒酿造",
+      "plan_summary": "健全绵柔酿造体系，优化产能并提升品质，锻造高品质原酒。",
+      "source_page": 26,
+      "source_quote": "健全绵柔酿造体系，优产能，提品质，持续锻造更绵、更丰厚、更舒适的高品质原酒；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223370519"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "数字化智能化与AI业务应用",
+      "plan_summary": "深入推进经营数字化和智能化，强化AI技术在客户服务、业务培训等管理方面的应用。",
+      "source_page": 26,
+      "source_quote": "深入推进经营数字化和智能化，强化AI 技术在客户服务、业务培训等管理方面的应用",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223370519"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "智慧能源平台推广与碳排放考核",
+      "plan_summary": "落实双碳政策，推广智慧能源平台使用，健全碳排放内部考核体系。",
+      "source_page": 26,
+      "source_quote": "持续研究落实“双碳”政策，推广智慧能源平台使用，健全碳排放内部考核体系",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223370519"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "2026年总体经营秩序与动销方针",
+      "plan_summary": "深入推进整顿秩序、稳定价盘、恢复信心、强化协同、促进动销工作，推动企业平稳发展。",
+      "source_page": 26,
+      "source_quote": "深入推进“整顿秩序、稳定价盘、恢复信心、强化协同、促进动销”工作，围绕品质革命、品牌赋能、产品驱动、市场拓展和管理升级，系统推动企业平稳发展。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225219764"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "酿酒生产保障与基酒战略储备",
+      "plan_summary": "夯实酿酒生产保障，优化智慧酿造技术，科学配称原酒资源并强化基酒战略储备。",
+      "source_page": 26,
+      "source_quote": "三是持续夯实酿酒生产保障，优化智慧酿造技术，科学配称原酒资源，强化基酒战略储备",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225219764"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "梦之蓝M6+控量稳价",
+      "plan_summary": "强化梦之蓝M6+核心优势，聚焦控量稳价与势能重塑，巩固核心消费场景竞争优势。",
+      "source_page": 27,
+      "source_quote": "强化梦之蓝M6+核心优势，聚焦“控量稳价”与“势能重塑”，强化核心消费场景竞争优势；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225219764"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "第七代海之蓝全国化上市",
+      "plan_summary": "聚焦海之蓝焕新突围，有序推进第七代海之蓝全国化上市。",
+      "source_page": 27,
+      "source_quote": "聚焦“海之蓝”焕新突围，有序推进第七代海之蓝全国化上市，持续开展消费者培育活动；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225219764"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "洋河高线光瓶酒市场拓展",
+      "plan_summary": "推动洋河高线光瓶酒突破，深化省内提质增效并加速省外增量拓展。",
+      "source_page": 27,
+      "source_quote": "推动洋河高线光瓶酒突破，深化省内提质增效，加速省外增量拓展。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225219764"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "重点区域深耕与投入产出效益",
+      "plan_summary": "加大成熟市场深耕力度，巩固传统优势区域，提高高潜市场拓展精度和投入产出效益。",
+      "source_page": 27,
+      "source_quote": "加大成熟市场深耕力度，巩固传统优势区域，提高高潜市场拓展精度，提升投入产出效益；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225219764"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "营销组织聚焦与流程降本增益",
+      "plan_summary": "营销端以协同优先、收缩聚焦为导向，推动组织由扩张型向聚焦型转型，优化业务流程实现降本增益。",
+      "source_page": 27,
+      "source_quote": "营销端以“协同优先、收缩聚焦”为导向，推动组织由扩张型向聚焦型转型",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225219764"
+    }
+  ]
+}

@@ -1,0 +1,549 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "002460",
+    "name": "赣锋锂业"
+  },
+  "plans": [
+    {
+      "target_type": "可验事项",
+      "topic": "阿根廷Cauchari-Olaroz锂盐湖项目试车生产",
+      "plan_summary": "推进阿根廷Cauchari-Olaroz锂盐湖项目开发建设，计划于2022年试车生产。",
+      "source_page": 57,
+      "source_quote": "公司将积极推进阿根廷Cauchari-Olaroz锂盐湖项目的开发建设，该项目计划于2022年试车生产。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212751615"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "墨西哥Sonora锂黏土项目建设",
+      "plan_summary": "2022年进一步加快墨西哥Sonora锂黏土项目建设工作。",
+      "source_page": 57,
+      "source_quote": "同时，公司将于2022年进一步加快墨西哥Sonora锂黏土项目的建设工作，力争将该项目打造成全球黏土提锂的领先项目。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212751615"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "海外锂辉石项目运营与产能建设",
+      "plan_summary": "与合作伙伴配合，确保澳大利亚Mount Marion、Pilgangoora及马里Goulamina锂辉石项目生产运营和产能建设顺利。",
+      "source_page": 57,
+      "source_quote": "确保澳大利亚Mount Marion、澳大利亚Pilgangoora、以及非洲马里Goulamina等锂辉石项目的生产运营、产能建设顺利。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212751615"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2025年锂产品供应能力目标",
+      "plan_summary": "计划于2025年形成总计年产30万吨LCE的锂产品供应能力（含矿石提锂、卤水提锂及黏土提锂产能）。",
+      "source_page": 57,
+      "source_quote": "公司计划加速锂化合物与锂资源项目的产能扩建，于2025年形成总计年产30万吨LCE的锂产品供应能力，其中将包括矿石提锂、卤水提锂及黏土提锂产能。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212751615"
+    },
+    {
+      "target_type": "数值",
+      "topic": "长期锂产品供应能力目标",
+      "plan_summary": "未来形成不低于60万吨LCE的锂产品供应能力及相匹配的锂资源项目储备。",
+      "source_page": 57,
+      "source_quote": "未来要形成不低于60万吨LCE的锂产品供应能力，以及与之相匹配的更具竞争力的锂资源项目储备。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212751615"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "丰城年产5万吨锂电新能源材料项目建设",
+      "plan_summary": "在江西丰城分两期建设年产5万吨碳酸锂当量锂电新能源材料项目，一期建设年产2.5万吨氢氧化锂项目。",
+      "source_page": 57,
+      "source_quote": "形成年产5万吨碳酸锂当量的锂电新能源材料产能，项目分两期建设，一期建设年产2.5万吨氢氧化锂项目",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212751615"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "宜春年产7,000吨金属锂及锂材项目建设",
+      "plan_summary": "在江西宜春分期投资建设年产7,000吨金属锂及锂材项目，新建金属锂熔盐电解、提纯、合金及固态电池负极材料等产线。",
+      "source_page": 57,
+      "source_quote": "分期投资建设年产7,000吨金属锂及锂材项目，新建金属锂熔盐电解、金属锂低温真空蒸馏提纯、锂系列合金、固态锂电池负极材料等产线",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212751615"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "惠州高端聚合物锂电池基地建设",
+      "plan_summary": "在广东惠州建设高端聚合物锂电池研发及生产基地。",
+      "source_page": 58,
+      "source_quote": "建设高端聚合物锂电池研发及生产基地，开展高端聚合物锂电池研发和生产",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212751615"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "新余年产5GWh新型锂电池项目建设",
+      "plan_summary": "在江西新余建设5GWh锂电池生产制造基地及相关研发检测配套设施。",
+      "source_page": 58,
+      "source_quote": "建设5GWh锂电池生产制造基地，建设新型动力相关的电池生产、电池研发、产品分析检测、员工生活配套等设施",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212751615"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "重庆年产10GWh新型锂电池产业园建设",
+      "plan_summary": "在重庆两江新区建设10GWh锂电池生产制造基地，并在达成合作后设立先进电池研究院。",
+      "source_page": 58,
+      "source_quote": "建设10GWh锂电池生产制造基地，在赣锋锂电或其控股公司与重庆市内新能源汽车企业达成合作后，赣锋锂电在重庆设立先进电池研究院",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212751615"
+    },
+    {
+      "target_type": "数值",
+      "topic": "退役锂电池回收设施产能规划",
+      "plan_summary": "未来规划建立每年可回收10万吨退役锂电池的大型综合设施。",
+      "source_page": 58,
+      "source_quote": "未来规划中，公司将建立每年可回收10万吨退役锂电池的大型综合设施。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212751615"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "提锂与高纯锂加工及固态电池研发",
+      "plan_summary": "进一步改进锂提取方法及高纯度锂加工技术，开发固态锂电池材料与产品、电池回收及自动化工艺。",
+      "source_page": 58,
+      "source_quote": "公司将进一步改进锂的提取方法以及高纯度锂加工技术，保持在全球锂行业的技术领先地位。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212751615"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "整体解决方案与客户关系深化",
+      "plan_summary": "发挥垂直整合协同效应，深化与蓝筹客户合作，将产品及服务整合至客户主要业务以提高收益贡献。",
+      "source_page": 58,
+      "source_quote": "深化与蓝筹客户的关系，将产品及服务整合至客户的主要业务，提高对客户贡献的收益。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212751615"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "阿根廷Cauchari-Olaroz二期建设",
+      "plan_summary": "在阿根廷Cauchari-Olaroz锂盐湖项目一期建设投产后继续推进二期建设。",
+      "source_page": 62,
+      "source_quote": "公司将继续积极推进阿根廷Cauchari-Olaroz 锂盐湖项目的开发建设，该项目目前投产在即，在一期建设投产后公司将继续推进二期建设，增加产能满足未来公司原材料需求。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216261817"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "阿根廷Mariana锂盐湖项目建设与投产",
+      "plan_summary": "推进阿根廷Mariana锂盐湖项目建设，预计于2024年投产。",
+      "source_page": 62,
+      "source_quote": "阿根廷Mariana 锂盐湖项目目前进展顺利，该项目已启动首个蒸发池注水工作，目前预计该项目将于2024 年投产。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216261817"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "非洲马里Goulamina锂辉石项目投产",
+      "plan_summary": "推进马里Goulamina锂辉石项目开发建设，力争在2024年投产。",
+      "source_page": 62,
+      "source_quote": "其中Goulamina 项目是公司目前推进的核心项目之一，该项目将发挥其资源量以及高品质锂辉石矿的优势，成为非洲区域最大的锂辉石矿项目之一，并力争在2024 年投产。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216261817"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2030年及之前锂产品供应能力目标",
+      "plan_summary": "计划于2030年或之前形成总计年产不低于60万吨LCE的锂产品供应能力（含矿石、卤水、黏土及回收提锂产能）。",
+      "source_page": 62,
+      "source_quote": "公司计划于2030 年或之前形成总计年产不低于60 万吨LCE 的锂产品供应能力，其中将包括矿石提锂、卤水提锂、黏土提锂及回收提锂等产能。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216261817"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "固液混合锂动力电池开发与产业化",
+      "plan_summary": "开展联合技术攻关，实现高比能固液混合锂动力电池的开发、装车应用及产业化目标。",
+      "source_page": 62,
+      "source_quote": "实现高比能固液混合锂动力电池的开发、装车应用及产业化目标。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216261817"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "惠州高端聚合物锂电池项目建设",
+      "plan_summary": "在广东惠州建设高端聚合物锂电池研发及生产基地，形成年产1.8亿只高性能聚合物产线。",
+      "source_page": 63,
+      "source_quote": "形成年产1.8 亿只高性能聚合物产线。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216261817"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "新余年产6GWh新型锂电池三期项目",
+      "plan_summary": "在江西新余建设新型锂电池生产项目（三期），达成后形成年产6GWh新型电池生产能力。",
+      "source_page": 63,
+      "source_quote": "项目达成后将形成年产6GWh 新型电池生产能力。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216261817"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "新余年产20亿只小型聚合物锂电池项目一期",
+      "plan_summary": "在江西新余分期建设小型聚合物锂电池项目，一期规划建设年产2.5亿只TWS锂离子电池项目。",
+      "source_page": 63,
+      "source_quote": "项目将分期建设，一期规划建设年产2.5 亿只TWS 锂离子电池项目。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216261817"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "重庆年产20GWh新型锂电池基地项目",
+      "plan_summary": "在重庆两江新区将新型锂电池研发及生产基地项目规模提高到年产20GWh。",
+      "source_page": 63,
+      "source_quote": "项目将原年产10GWh 新型锂电池科技产业园及先进电池研究院项目建设规模提高到年产20GWh",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216261817"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "东莞年产10GWh新型电池及储能总部项目",
+      "plan_summary": "在广东东莞麻涌镇建设磷酸铁锂、半固态电芯、储能系统等研发基地及生产线（年产10GWh）。",
+      "source_page": 63,
+      "source_quote": "磷酸铁锂、半固态电芯、轻型动力电池、户外便携储能电源、户用储能、工商业储能系统等研发基地及生产线。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216261817"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "锂电池回收产能扩充与下游拓展",
+      "plan_summary": "通过扩充锂电池回收业务产能及再利用专长继续向下游拓展业务。",
+      "source_page": 63,
+      "source_quote": "公司通过扩充锂电池回收业务产能及在回收及再利用退役电池方面的专长继续向下游拓展业务。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216261817"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "提锂及高纯锂加工技术创新",
+      "plan_summary": "进一步改进锂提取方法以及高纯度锂加工技术，保持全球锂行业技术领先地位。",
+      "source_page": 63,
+      "source_quote": "公司将进一步改进锂的提取方法以及高纯度锂加工技术，保持在全球锂行业的技术领先地位。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216261817"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "上游锂盐湖与锂辉石资源开发及爬坡",
+      "plan_summary": "积极推进Mariana锂盐湖项目开发建设和阿根廷Cauchari-Olaroz锂盐湖项目产能爬坡，侧重卤水等低成本资源开发以提高资源自给率。",
+      "source_page": 56,
+      "source_quote": "公司将积极推进Mariana 锂盐湖项目的开发建设和阿根廷Cauchari-Olaroz 锂盐湖项目产能爬坡进展",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219453182"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "海外锂辉石项目运营与产能建设",
+      "plan_summary": "确保澳大利亚Mt Marion、Pilgangoora及非洲马里Goulamina锂辉石项目生产运营和产能建设顺利。",
+      "source_page": 57,
+      "source_quote": "确保澳大利亚Mt Marion、澳大利亚Pilgangoora、以及非洲马里Goulamina 等锂辉石项目的生产运营、产能建设顺利。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219453182"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2030年及之前锂产品供应能力目标",
+      "plan_summary": "计划于2030年或之前形成总计年产不低于60万吨LCE的锂产品供应能力（含矿石、卤水、黏土及回收提锂产能）。",
+      "source_page": 57,
+      "source_quote": "公司计划于2030 年或之前形成总计年产不低于60 万吨LCE 的锂产品供应能力，其中将包括矿石提锂、卤水提锂、黏土提锂及回收提锂等产能。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219453182"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "达州年产5万吨电池级基础锂盐项目建设",
+      "plan_summary": "在四川达州分期投资建设锂辉石提锂年产5万吨电池级基础锂盐项目。",
+      "source_page": 57,
+      "source_quote": "分期投资建设锂辉石提锂年产5 万吨电池级基础锂盐项目",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219453182"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "固液混合锂动力电池开发与产业化",
+      "plan_summary": "联合产业链上下游及高校开展技术攻关，实现高比能固液混合锂动力电池的开发、装车应用及产业化目标。",
+      "source_page": 57,
+      "source_quote": "实现高比能固液混合锂动力电池的开发、装车应用及产业化目标。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219453182"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "新余年产6GWh新型锂电池三期项目",
+      "plan_summary": "在江西新余建设新型锂电池生产项目（三期），达成后形成年产6GWh新型电池生产能力。",
+      "source_page": 57,
+      "source_quote": "项目达成后将形成年产6GWh新型电池生产能力。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219453182"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "重庆年产20GWh新型锂电池基地项目",
+      "plan_summary": "在重庆两江新区将新型锂电池研发及生产基地建设规模提高到年产20GWh。",
+      "source_page": 57,
+      "source_quote": "项目将原年产10GWh 新型锂电池科技产业园及先进电池研究院项目建设规模提高到年产20GWh",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219453182"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "敕勒川年产10GWh电池项目一期建设",
+      "plan_summary": "在敕勒川乳业开发区一期建设年产10GWh电池生产项目及检测研发配套设施。",
+      "source_page": 57,
+      "source_quote": "一期建设年产10GWh 电池生产项目，包括建设生产车间、pack 车间、系统集成车间、锂电池分析检测中心",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219453182"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "襄阳年产5GWh新能源锂电池项目一期",
+      "plan_summary": "在襄阳东津新区高端装备产业园一期建设年产5GWh新能源锂电池电芯+Pack封装生产基地。",
+      "source_page": 57,
+      "source_quote": "一期建设年产5GWh 新能源锂电池电芯+Pack 封装生产基地",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219453182"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "电池回收碳酸锂及磷酸铁项目投产",
+      "plan_summary": "推进规划年产2万吨碳酸锂及年产8万吨磷酸铁电池回收项目建设，预计2024年下半年建成并逐步投产。",
+      "source_page": 58,
+      "source_quote": "目前规划年产2 万吨碳酸锂及年产8 万吨磷酸铁项目正在建设中，预计2024 年下半年建成并逐步投产。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219453182"
+    },
+    {
+      "target_type": "数值",
+      "topic": "长期锂电池回收提锂产能占比目标",
+      "plan_summary": "在更长期的产能规划中，未来锂电池回收提锂产能占公司总提锂产能比例将达到30%。",
+      "source_page": 58,
+      "source_quote": "在公司更长期的产能规划中，未来公司的锂电池回收提锂产能占公司的总提锂产能比例将达到30%。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219453182"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "提锂与高纯锂加工技术研发",
+      "plan_summary": "进一步改进锂提取方法及高纯度锂加工技术，保持全球锂行业技术领先地位。",
+      "source_page": 58,
+      "source_quote": "公司将进一步改进锂的提取方法以及高纯度锂加工技术，保持在全球锂行业的技术领先地位。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219453182"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "Mariana锂盐湖项目产能爬坡",
+      "plan_summary": "积极推进Mariana锂盐湖项目产能爬坡进展，优先开发低成本锂资源优化成本结构。",
+      "source_page": 71,
+      "source_quote": "在卤水资源方面，公司将积极推进Mariana 锂盐湖项目产能爬坡进展",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222949700"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "非洲马里Goulamina锂辉石项目爬坡",
+      "plan_summary": "确保澳洲锂辉石项目稳定供应，同时加快非洲马里Goulamina锂辉石项目产能爬坡进度，提高锂辉石自给比例。",
+      "source_page": 71,
+      "source_quote": "加快非洲马里Goulamina 等锂辉石项目的产能爬坡进度，提高公司锂辉石自给比例。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222949700"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2030年及之前锂产品供应能力目标",
+      "plan_summary": "计划于2030年或之前形成总计年产不低于60万吨LCE的锂产品供应能力（含矿石、卤水、黏土及回收提锂产能）。",
+      "source_page": 71,
+      "source_quote": "公司计划于2030 年或之前形成总计年产不低于60 万吨LCE 的锂产品供应能力，其中将包括矿石提锂、卤水提锂、黏土提锂及回收提锂等产能。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222949700"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "丰城氢氧化锂二期规划建设",
+      "plan_summary": "在江西丰城推进年产5万吨氢氧化锂项目二期规划（年产能2.5万吨氢氧化锂）。",
+      "source_page": 71,
+      "source_quote": "一期年产能2.5 万吨氢氧化锂，已建成；二期规划年产能2.5 万吨氢氧化锂",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222949700"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "新余年产5万吨磷酸二氢锂项目建设",
+      "plan_summary": "在江西新余投资建设年产能5万吨磷酸二氢锂项目。",
+      "source_page": 71,
+      "source_quote": "投资建设年产能5 万吨磷酸二氢锂项目",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222949700"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "固液混合锂动力电池开发与产业化",
+      "plan_summary": "开展联合技术攻关，实现高比能固液混合锂动力电池的开发、装车应用及产业化目标。",
+      "source_page": 72,
+      "source_quote": "实现高比能固液混合锂动力电池的开发、装车应用及产业化目标。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222949700"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "锂电池回收规模与技术提升",
+      "plan_summary": "扩大电池回收规模并改善提升电池回收业务技术，向全球锂电池回收领先企业目标迈进。",
+      "source_page": 72,
+      "source_quote": "为促进可持续发展及创造其他收益来源，公司旨在利用不断增长的退役锂电池数量，成为全球锂电池回收领域的领先企业之一。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222949700"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "提锂与高纯锂加工及磷酸二氢锂研发",
+      "plan_summary": "进一步改进锂提取方法及高纯度锂加工技术，并推进磷酸二氢锂的研发和市场化应用。",
+      "source_page": 72,
+      "source_quote": "公司将进一步改进锂的提取方法以及高纯度锂加工技术，保持在全球锂行业的技术领先地位。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222949700"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "客户关系深化与收益提升",
+      "plan_summary": "深化与蓝筹客户的关系，将产品及服务整合至客户的主要业务，提高对客户贡献的收益。",
+      "source_page": 72,
+      "source_quote": "深化与蓝筹客户的关系，将产品及服务整合至客户的主要业务，提高对客户贡献的收益。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222949700"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "PPGS及Cauchari-Olaroz二期盐湖建设",
+      "plan_summary": "在卤水资源方面，积极推进开发PPGS盐湖项目和Cauchari-Olaroz锂盐湖二期项目的建设。",
+      "source_page": 64,
+      "source_quote": "在卤水资源方面，公司将积极推进开发PPGS 盐湖项目和Cauchari-Olaroz 锂盐湖二期项目的建设。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225059953"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "海外锂辉石项目产能供应保障",
+      "plan_summary": "确保澳大利亚Mt Marion、Pilgangoora及非洲马里Goulamina锂辉石项目产能供应，提高锂辉石自给比例。",
+      "source_page": 64,
+      "source_quote": "确保澳大利亚Mt Marion、澳大利亚Pilgangoora、非洲马里Goulamina 锂辉石项目的产能供应，提高公司锂辉石自给比例。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225059953"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "国内锂盐项目建设与阿根廷盐湖爬坡",
+      "plan_summary": "加速推进四川、青海、江西、内蒙古等重点锂盐与金属锂项目建设与产能释放，同步推进阿根廷盐湖项目产能爬坡与技术优化。",
+      "source_page": 64,
+      "source_quote": "公司加速推进四川、青海、江西、内蒙古等重点锂盐与金属锂项目建设与产能释放，同步推进阿根廷盐湖项目产能爬坡与技术优化",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225059953"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2030年及之前锂产品设计产能目标",
+      "plan_summary": "计划于2030年或之前形成总计年产不低于60万吨的锂产品设计产能。",
+      "source_page": 64,
+      "source_quote": "公司计划于2030 年或之前形成总计年产不低于60 万吨的锂产品设计产能。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225059953"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "固液混合锂动力电池开发与产业化",
+      "plan_summary": "联合产业链上下游及高校开展技术攻关，实现高比能固液混合锂动力电池的开发、装车应用及产业化目标。",
+      "source_page": 64,
+      "source_quote": "实现高比能固液混合锂动力电池的开发、装车应用及产业化目标。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225059953"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "锂电池回收规模扩大与技术提升",
+      "plan_summary": "利用不断增长的退役锂电池数量，扩大回收规模并提升技术，向全球锂电池回收领先企业目标迈进。",
+      "source_page": 64,
+      "source_quote": "为促进可持续发展及创造其他收益来源，公司旨在利用不断增长的退役锂电池数量，成为全球锂电池回收领域的领先企业之一。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225059953"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "提锂与高纯锂加工技术研发",
+      "plan_summary": "进一步改进锂提取方法及高纯度锂加工技术，保持全球锂行业技术领先地位。",
+      "source_page": 64,
+      "source_quote": "公司将进一步改进锂的提取方法以及高纯度锂加工技术，保持在全球锂行业的技术领先地位。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225059953"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "蓝筹客户关系深化与收益提升",
+      "plan_summary": "深化与蓝筹客户的关系，将产品及服务整合至客户的主要业务，提高对客户贡献的收益。",
+      "source_page": 65,
+      "source_quote": "深化与蓝筹客户的关系，将产品及服务整合至客户的主要业务，提高对客户贡献的收益。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225059953"
+    }
+  ]
+}

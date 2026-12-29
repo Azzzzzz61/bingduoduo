@@ -1,0 +1,529 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "600377",
+    "name": "宁沪高速"
+  },
+  "plans": [
+    {
+      "target_type": "数值",
+      "topic": "2022年投资计划总额",
+      "plan_summary": "本集团预计2022年投资计划总计约2,157,550千元（21.58亿元），较2021年实际支出减少4,991,082千元。",
+      "source_page": 33,
+      "source_quote": "本集团预计2022 年投资计划总计约2,157,550 千元，较2021 年实际支出7,148,632 千元减少4,991,082 千元。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212698750"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2022年龙潭大桥工程建设投资计划",
+      "plan_summary": "2022年计划投入龙潭大桥工程建设投资13亿元。",
+      "source_page": 33,
+      "source_quote": "龙潭大桥工程建设投资 1,300,000,000.00",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212698750"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2022年宜长高速公路建设投资计划",
+      "plan_summary": "2022年计划投入宜长高速公路建设投资2亿元。",
+      "source_page": 33,
+      "source_quote": "宜长高速公路建设投资 200,000,000.00",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212698750"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2022年常宜高速公路建设投资计划",
+      "plan_summary": "2022年计划投入常宜高速公路建设投资0.8亿元。",
+      "source_page": 33,
+      "source_quote": "常宜高速公路建设投资 80,000,000.00",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212698750"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2022年投资国创开元二期基金计划",
+      "plan_summary": "2022年计划投资国创开元二期基金104,220,000元。",
+      "source_page": 33,
+      "source_quote": "投资国创开元二期基金 104,220,000.00",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212698750"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2022年保理公司增资计划",
+      "plan_summary": "2022年计划对保理公司增资1亿元。",
+      "source_page": 33,
+      "source_quote": "保理公司增资 100,000,000.00",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212698750"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "沪宁路试验段改扩建可行性研究",
+      "plan_summary": "适时开展沪宁路试验段改扩建可行性研究，推动大流量保畅实现新跨越。",
+      "source_page": 33,
+      "source_quote": "适时开展沪宁路试验段改扩建可行性研究，推动大流量保畅实现新跨越。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212698750"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "服务区改造升级与辅业利润拓展",
+      "plan_summary": "推动服务区改造升级，寻求“交通+服务区”发展新突破，提升交通流变现能力。",
+      "source_page": 33,
+      "source_quote": "推动服务区改造升级，寻求“交通+服务区”发展新突破。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212698750"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2023年投资计划总额",
+      "plan_summary": "本集团预计2023年投资计划总计约4,264,193千元（42.64亿元），较2022年实际支出减少3,377,787千元。",
+      "source_page": 38,
+      "source_quote": "本集团预计2023 年投资计划总计约4,264,193 千元，较2022 年实际支出7,641,980 千元减少3,377,787 千元。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216226105"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2023年龙潭大桥北接线建设投入",
+      "plan_summary": "2023年计划投入龙潭大桥北接线建设16.5亿元。",
+      "source_page": 38,
+      "source_quote": "龙潭大桥北接线建设投入 1,650,000,000",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216226105"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2023年锡宜高速南段改扩建投入",
+      "plan_summary": "2023年计划投入锡宜高速公路南段改扩建项目14亿元。",
+      "source_page": 38,
+      "source_quote": "锡宜高速公路南段改扩建项目建设投入 1,400,000,000",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216226105"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2023年龙潭大桥建设投入",
+      "plan_summary": "2023年计划投入龙潭大桥建设8亿元。",
+      "source_page": 38,
+      "source_quote": "龙潭大桥建设投入 800,000,000",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216226105"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2023年云杉清能光伏电站投资",
+      "plan_summary": "2023年计划投入云杉清能光伏电站项目218,856,000元。",
+      "source_page": 38,
+      "source_quote": "云杉清能光伏电站项目投资 218,856,000",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216226105"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2023年日常资本性开支",
+      "plan_summary": "2023年计划日常资本性开支195,336,962元。",
+      "source_page": 38,
+      "source_quote": "日常资本性开支 195,336,962",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216226105"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "协同路桥并购与新能源项目拓展",
+      "plan_summary": "把握与沪宁高速协同的路桥项目并购机会，多渠道扩展平价光伏等“交通+能源”项目应用。",
+      "source_page": 38,
+      "source_quote": "做大做强路桥主业，重点把握能够与沪宁高速形成协同效应的路桥项目并购机会，持续巩固公司苏南路网主运营商地位；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216226105"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "智慧高速示范工程与自由流云收费",
+      "plan_summary": "围绕全息感知、事件检测、车路协同等打造智慧高速应用示范工程，统筹规划自由流云收费模式全覆盖。",
+      "source_page": 38,
+      "source_quote": "打造智慧高速新亮点，围绕全息感知、事件检测、车路协同等打造智慧高速应用示范工程，统筹规划“自由流云收费”模式全覆盖；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216226105"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "压降财务费用与优化融资结构",
+      "plan_summary": "进一步压降财务费用、降低资金使用成本，防控资金流动性风险并优化融资结构。",
+      "source_page": 38,
+      "source_quote": "进一步压降财务费用，实现降本增效；降低资金使用成本，防控资金流动性风险；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216226105"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年投资计划总额",
+      "plan_summary": "本集团预计2024年投资计划总计约13,860,233千元（138.60亿元），较2023年实际支出增加11,119,400千元。",
+      "source_page": 36,
+      "source_quote": "本集团预计2024 年投资计划总计约13,860,233 千元，较2023 年实际支出2,740,833 千元增加11,119,400 千元。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219453389"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年锡太高速公路建设投资",
+      "plan_summary": "2024年计划投入锡太高速公路建设投资项目78亿元。",
+      "source_page": 36,
+      "source_quote": "锡太高速公路建设投资项目 7,800,000,000",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219453389"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年龙潭大桥及北接线项目投资",
+      "plan_summary": "2024年计划投入龙潭大桥及北接线项目25亿元。",
+      "source_page": 36,
+      "source_quote": "龙潭大桥及北接线项目 2,500,000,000",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219453389"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年苏锡常南部高速收购首期款",
+      "plan_summary": "2024年计划支付苏锡常南部高速公司收购首期款2,080,260,000元。",
+      "source_page": 36,
+      "source_quote": "苏锡常南部高速公司收购首期款 2,080,260,000",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219453389"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年锡宜高速南段扩建投资",
+      "plan_summary": "2024年计划投入锡宜高速南段扩建项目11.5亿元。",
+      "source_page": 36,
+      "source_quote": "锡宜高速南段扩建项目 1,150,000,000",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219453389"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年三大系统及信息化建设投资",
+      "plan_summary": "2024年计划投入三大系统及信息化建设项目114,226,000元。",
+      "source_page": 36,
+      "source_quote": "三大系统及信息化建设项目 114,226,000",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219453389"
+    },
+    {
+      "target_type": "数值",
+      "topic": "道路智能化事件检测覆盖率目标",
+      "plan_summary": "推广应用智慧车道精准管控等技术手段，力争道路智能化事件检测覆盖率达100%。",
+      "source_page": 36,
+      "source_quote": "推广应用“AI 平方”、智慧车道精准管控等技术手段，力争道路智能化事件检测覆盖率100%；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219453389"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "投资项目投后监测二期平台建设",
+      "plan_summary": "持续迭代升级大风控体系，建设投资项目投后监测二期平台。",
+      "source_page": 36,
+      "source_quote": "持续迭代升级大风控体系，建设投资项目投后监测二期平台，全面提升风险防控水平和管控能力；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219453389"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年计划申请注册公司债额度",
+      "plan_summary": "2024年计划申请注册人民币50亿元公司债额度。",
+      "source_page": 36,
+      "source_quote": "并计划申请注册人民币50 亿元公司债额度",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219453389"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年计划注册超短期融资券额度",
+      "plan_summary": "2024年计划注册两批发行规模合计不超过人民币80亿元的超短期融资券（单批不超过40亿元）。",
+      "source_page": 36,
+      "source_quote": "以及将在2024 年注册（1）两批发行规模不超过人民币40 亿元的超短期融资券，合计不超过人民币80 亿元；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219453389"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年计划注册中期票据额度",
+      "plan_summary": "2024年计划注册规模不超过人民币40亿元的中期票据。",
+      "source_page": 36,
+      "source_quote": "及（2）规模不超过人民币40 亿元的中期票据。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219453389"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2025年投资计划总额",
+      "plan_summary": "本集团预计2025年投资计划总计约9,373,452千元（93.73亿元），较2024年实际支出减少1,788,867千元。",
+      "source_page": 36,
+      "source_quote": "本集团预计2025 年投资计划总计约9,373,452 千元，较2024 年实际支出11,162,319 千元减少1,788,867 千元。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222912237"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2025年锡宜高速南段扩建投资",
+      "plan_summary": "2025年计划投入锡宜高速南段扩建项目24.35亿元。",
+      "source_page": 36,
+      "source_quote": "锡宜高速南段扩建项目 2,435,000,000",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222912237"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2025年锡太高速建设项目投资",
+      "plan_summary": "2025年计划投入锡太高速建设项目18亿元。",
+      "source_page": 36,
+      "source_quote": "锡太高速建设项目 1,800,000,000",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222912237"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2025年广靖北段扩建投资",
+      "plan_summary": "2025年计划投入广靖北段扩建项目12.55亿元。",
+      "source_page": 36,
+      "source_quote": "广靖北段扩建项目 1,255,000,000",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222912237"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2025年丹金高速建设项目投资",
+      "plan_summary": "2025年计划投入丹金高速建设项目12.5亿元。",
+      "source_page": 36,
+      "source_quote": "丹金高速建设项目 1,250,000,000",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222912237"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2025年宁扬长江大桥及北接线投资",
+      "plan_summary": "2025年计划投入宁扬长江大桥及北接线项目5亿元。",
+      "source_page": 36,
+      "source_quote": "宁扬长江大桥及北接线项目 500,000,000",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222912237"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2025年云杉清能清洁能源股权投资",
+      "plan_summary": "2025年计划通过云杉清能投资市场化清洁能源股权项目502,950,000元。",
+      "source_page": 36,
+      "source_quote": "云杉清能公司投资市场化清洁能源股权项目 502,950,000",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222912237"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2025年三大系统及信息化建设投资",
+      "plan_summary": "2025年计划投入三大系统及信息化建设项目466,077,500元。",
+      "source_page": 36,
+      "source_quote": "三大系统及信息化建设项目 466,077,500",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222912237"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2025年云杉清能交能融合项目投资",
+      "plan_summary": "2025年计划通过云杉清能投资交能融合项目346,060,000元。",
+      "source_page": 36,
+      "source_quote": "云杉清能公司投资交能融合项目 346,060,000",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222912237"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "零碳服务区和近零碳高速建设",
+      "plan_summary": "深耕交能融合发展，加快建成零碳服务区和近零碳高速。",
+      "source_page": 36,
+      "source_quote": "深耕交能融合发展，推动交通能源多场景、多形式应用，加快建成零碳服务区和近零碳高速，树立综合交通清洁能源应用标杆。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222912237"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2025年计划注册超短期融资券额度",
+      "plan_summary": "计划在2025年注册发行规模不超过人民币40亿元的超短期融资券。",
+      "source_page": 37,
+      "source_quote": "并计划在2025 年注册一批发行规模不超过人民币40 亿元的超短期融资券以及规模不超过人民币40 亿元的中期票据。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222912237"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2025年计划注册中期票据额度",
+      "plan_summary": "计划在2025年注册发行规模不超过人民币40亿元的中期票据。",
+      "source_page": 37,
+      "source_quote": "并计划在2025 年注册一批发行规模不超过人民币40 亿元的超短期融资券以及规模不超过人民币40 亿元的中期票据。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222912237"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2026年投资计划总额",
+      "plan_summary": "本集团预计2026年投资计划总计约11,747,719千元（117.48亿元），较2025年实际支出增加2,782,937千元。",
+      "source_page": 37,
+      "source_quote": "本集团预计2026 年投资计划总计约11,747,719 千元，较2025 年实际支出8,964,782 千元增加2,782,937 千元。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225049417"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2026年锡太高速建设项目投资",
+      "plan_summary": "2026年计划投入锡太高速建设项目51亿元。",
+      "source_page": 37,
+      "source_quote": "锡太高速建设项目 5,100,000,000.00",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225049417"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2026年丹金高速建设项目投资",
+      "plan_summary": "2026年计划投入丹金高速建设项目40亿元。",
+      "source_page": 37,
+      "source_quote": "丹金高速建设项目 4,000,000,000.00",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225049417"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2026年广靖北段扩建投资",
+      "plan_summary": "2026年计划投入广靖北段扩建项目7.3亿元。",
+      "source_page": 37,
+      "source_quote": "广靖北段扩建项目 730,000,000.00",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225049417"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2026年宁扬长江大桥南接线投资",
+      "plan_summary": "2026年计划投入宁扬长江大桥南接线项目5亿元。",
+      "source_page": 38,
+      "source_quote": "宁扬长江大桥南接线项目 500,000,000.00",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225049417"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2026年参与紫金信托增资扩股",
+      "plan_summary": "2026年计划参与紫金信托公司增资扩股5亿元。",
+      "source_page": 38,
+      "source_quote": "参与紫金信托公司增资扩股 500,000,000.00",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225049417"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2026年云杉清能交能融合项目投资",
+      "plan_summary": "2026年计划通过云杉清能投资交能融合项目151,400,000元。",
+      "source_page": 38,
+      "source_quote": "云杉清能公司投资交能融合项目 151,400,000.00",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225049417"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2026年如东H5#海上风电项目投资",
+      "plan_summary": "2026年计划通过云杉清能投资如东H5#海上风电项目125,480,000元。",
+      "source_page": 38,
+      "source_quote": "云杉清能公司投资如东H5#海上风电项目 125,480,000.00",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225049417"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2026年计划注册超短期融资券额度",
+      "plan_summary": "计划在2026年注册发行规模不超过人民币40亿元的超短期融资券。",
+      "source_page": 38,
+      "source_quote": "并计划在2026 年注册一批发行规模不超过人民币40 亿元的超短期融资券、规模不超过人民币40 亿元的中期票据以及规模不超过人民币80 亿元的公司债。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225049417"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2026年计划注册中期票据额度",
+      "plan_summary": "计划在2026年注册发行规模不超过人民币40亿元的中期票据。",
+      "source_page": 38,
+      "source_quote": "并计划在2026 年注册一批发行规模不超过人民币40 亿元的超短期融资券、规模不超过人民币40 亿元的中期票据以及规模不超过人民币80 亿元的公司债。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225049417"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2026年计划注册公司债额度",
+      "plan_summary": "计划在2026年注册发行规模不超过人民币80亿元的公司债。",
+      "source_page": 38,
+      "source_quote": "并计划在2026 年注册一批发行规模不超过人民币40 亿元的超短期融资券、规模不超过人民币40 亿元的中期票据以及规模不超过人民币80 亿元的公司债。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225049417"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "沿线光伏储能布局与电力市场化交易",
+      "plan_summary": "加速推进路产沿线分布式光伏与储能布局，积极探索电力市场化交易等前瞻性业务。",
+      "source_page": 37,
+      "source_quote": "以清洁能源业务为依托，加速推进路产沿线分布式光伏与储能布局。积极探索电力市场化交易等前瞻性业务",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225049417"
+    }
+  ]
+}

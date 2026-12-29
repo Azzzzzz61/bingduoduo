@@ -28,14 +28,14 @@ from bingduoduo.schemas import validate_companies_config
 class ClassificationTests(unittest.TestCase):
     def test_identity_and_coverage(self) -> None:
         codes = set(load_config().by_code())
-        self.assertEqual(len(codes), 200)
+        self.assertEqual(len(codes), 240)
         capco, csi = snapshots()
         self.assertEqual(codes, set(capco["mappings"]))
         self.assertEqual(codes, set(csi["mappings"]))
         self.assertEqual(len({row["sector_code"] for row in capco["mappings"].values()}), 19)
-        self.assertEqual(len({row["industry_code"] for row in capco["mappings"].values()}), 82)
+        self.assertEqual(len({row["industry_code"] for row in capco["mappings"].values()}), 83)
         self.assertEqual(Counter(csi["mappings"].values()),
-                         {"沪深300": 131, "中证500": 37, "中证1000": 16, "其他": 16})
+                         {"沪深300": 161, "中证500": 47, "中证1000": 16, "其他": 16})
         for key in ("industry", "cap_tier"):
             raw = load_json(CONFIG_PATH)
             raw["companies"][0][key] = "无效"
@@ -85,13 +85,13 @@ class ShardTests(unittest.TestCase):
         manifest = self.files["manifest.json"]
         directory = self.files["directory.json"]
         self.assertNotIn("companies", manifest)
-        self.assertEqual(manifest["summary"]["company_count"], 200)
-        self.assertEqual(manifest["summary"]["report_count"], 1018)
-        self.assertEqual(manifest["summary"]["plan_count"], 7003)
-        self.assertEqual(manifest["summary"]["ledger_item_count"], 5658)
-        self.assertEqual(len(directory), 200)
+        self.assertEqual(manifest["summary"]["company_count"], 240)
+        self.assertEqual(manifest["summary"]["report_count"], 1223)
+        self.assertEqual(manifest["summary"]["plan_count"], 8144)
+        self.assertEqual(manifest["summary"]["ledger_item_count"], 6564)
+        self.assertEqual(len(directory), 240)
         self.assertEqual(len(directory), manifest["summary"]["company_count"])
-        self.assertEqual(len(self.files), 206)
+        self.assertEqual(len(self.files), 246)
         self.assertEqual(len(self.files), 2 + len(directory) + len(manifest["execution_years"]))
         for company in directory:
             self.assertFalse({"ledgers", "plans_by_year", "reports"} & company.keys())

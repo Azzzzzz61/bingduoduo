@@ -1467,6 +1467,287 @@
       "org_id": "gssz0002001",
       "exchange": "szse",
       "market": "A股"
+    },
+    {
+      "code": "688281",
+      "name": "华秦科技",
+      "org_id": "9900051575",
+      "exchange": "sse",
+      "market": "A股",
+      "listed_date": "2022-03-07"
+    },
+    {
+      "code": "688169",
+      "name": "石头科技",
+      "org_id": "9900039123",
+      "exchange": "sse",
+      "market": "A股"
+    },
+    {
+      "code": "603605",
+      "name": "珀莱雅",
+      "org_id": "9900032985",
+      "exchange": "sse",
+      "market": "A股"
+    },
+    {
+      "code": "603486",
+      "name": "科沃斯",
+      "org_id": "GD134549",
+      "exchange": "sse",
+      "market": "A股"
+    },
+    {
+      "code": "000999",
+      "name": "华润三九",
+      "org_id": "gssz0000999",
+      "exchange": "szse",
+      "market": "A股"
+    },
+    {
+      "code": "000729",
+      "name": "燕京啤酒",
+      "org_id": "gssz0000729",
+      "exchange": "szse",
+      "market": "A股"
+    },
+    {
+      "code": "600905",
+      "name": "三峡能源",
+      "org_id": "9900016549",
+      "exchange": "sse",
+      "market": "A股"
+    },
+    {
+      "code": "603939",
+      "name": "益丰药房",
+      "org_id": "9900023775",
+      "exchange": "sse",
+      "market": "A股"
+    },
+    {
+      "code": "600377",
+      "name": "宁沪高速",
+      "org_id": "gssh0600377",
+      "exchange": "sse",
+      "market": "A股"
+    },
+    {
+      "code": "601928",
+      "name": "凤凰传媒",
+      "org_id": "9900021782",
+      "exchange": "sse",
+      "market": "A股"
+    },
+    {
+      "code": "002304",
+      "name": "洋河股份",
+      "org_id": "9900008689",
+      "exchange": "szse",
+      "market": "A股"
+    },
+    {
+      "code": "002422",
+      "name": "科伦药业",
+      "org_id": "9900012788",
+      "exchange": "szse",
+      "market": "A股"
+    },
+    {
+      "code": "300866",
+      "name": "安克创新",
+      "org_id": "gfbj0839473",
+      "exchange": "szse",
+      "market": "A股"
+    },
+    {
+      "code": "002241",
+      "name": "歌尔股份",
+      "org_id": "9900004688",
+      "exchange": "szse",
+      "market": "A股"
+    },
+    {
+      "code": "300433",
+      "name": "蓝思科技",
+      "org_id": "9900023791",
+      "exchange": "szse",
+      "market": "A股"
+    },
+    {
+      "code": "000938",
+      "name": "紫光股份",
+      "org_id": "gssz0000938",
+      "exchange": "szse",
+      "market": "A股"
+    },
+    {
+      "code": "002049",
+      "name": "紫光国微",
+      "org_id": "gssz0002049",
+      "exchange": "szse",
+      "market": "A股"
+    },
+    {
+      "code": "603019",
+      "name": "中科曙光",
+      "org_id": "9900023134",
+      "exchange": "sse",
+      "market": "A股"
+    },
+    {
+      "code": "603501",
+      "name": "豪威集团",
+      "org_id": "9900030772",
+      "exchange": "sse",
+      "market": "A股"
+    },
+    {
+      "code": "600584",
+      "name": "长电科技",
+      "org_id": "gssh0600584",
+      "exchange": "sse",
+      "market": "A股"
+    },
+    {
+      "code": "002463",
+      "name": "沪电股份",
+      "org_id": "9900013929",
+      "exchange": "szse",
+      "market": "A股"
+    },
+    {
+      "code": "300394",
+      "name": "天孚通信",
+      "org_id": "9900023911",
+      "exchange": "szse",
+      "market": "A股"
+    },
+    {
+      "code": "002236",
+      "name": "大华股份",
+      "org_id": "9900004625",
+      "exchange": "szse",
+      "market": "A股"
+    },
+    {
+      "code": "002602",
+      "name": "世纪华通",
+      "org_id": "9900021007",
+      "exchange": "szse",
+      "market": "A股"
+    },
+    {
+      "code": "000661",
+      "name": "长春高新",
+      "org_id": "gssz0000661",
+      "exchange": "szse",
+      "market": "A股"
+    },
+    {
+      "code": "601689",
+      "name": "拓普集团",
+      "org_id": "9900023677",
+      "exchange": "sse",
+      "market": "A股"
+    },
+    {
+      "code": "002920",
+      "name": "德赛西威",
+      "org_id": "9900032987",
+      "exchange": "szse",
+      "market": "A股"
+    },
+    {
+      "code": "600893",
+      "name": "航发动力",
+      "org_id": "gssh0600893",
+      "exchange": "sse",
+      "market": "A股"
+    },
+    {
+      "code": "601727",
+      "name": "上海电气",
+      "org_id": "9900005766",
+      "exchange": "sse",
+      "market": "A股"
+    },
+    {
+      "code": "002008",
+      "name": "大族激光",
+      "org_id": "gssz0002008",
+      "exchange": "szse",
+      "market": "A股"
+    },
+    {
+      "code": "601877",
+      "name": "正泰电器",
+      "org_id": "9900010254",
+      "exchange": "sse",
+      "market": "A股"
+    },
+    {
+      "code": "002074",
+      "name": "国轩高科",
+      "org_id": "9900001001",
+      "exchange": "szse",
+      "market": "A股"
+    },
+    {
+      "code": "600188",
+      "name": "兖矿能源",
+      "org_id": "gssh0600188",
+      "exchange": "sse",
+      "market": "A股"
+    },
+    {
+      "code": "002460",
+      "name": "赣锋锂业",
+      "org_id": "9900013787",
+      "exchange": "szse",
+      "market": "A股"
+    },
+    {
+      "code": "002466",
+      "name": "天齐锂业",
+      "org_id": "9900014189",
+      "exchange": "szse",
+      "market": "A股"
+    },
+    {
+      "code": "600989",
+      "name": "宝丰能源",
+      "org_id": "9900019573",
+      "exchange": "sse",
+      "market": "A股"
+    },
+    {
+      "code": "600176",
+      "name": "中国巨石",
+      "org_id": "gssh0600176",
+      "exchange": "sse",
+      "market": "A股"
+    },
+    {
+      "code": "601658",
+      "name": "邮储银行",
+      "org_id": "9900005091",
+      "exchange": "sse",
+      "market": "A股"
+    },
+    {
+      "code": "601995",
+      "name": "中金公司",
+      "org_id": "qsgn0000421",
+      "exchange": "sse",
+      "market": "A股"
+    },
+    {
+      "code": "601186",
+      "name": "中国铁建",
+      "org_id": "9900004347",
+      "exchange": "sse",
+      "market": "A股"
     }
   ]
 }
