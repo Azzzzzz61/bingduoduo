@@ -973,10 +973,6 @@ class CoverageStateVerifyTests(unittest.TestCase):
                 ):
                     _empty_reason(bad, field)
 
-        engine = Engine(
-            cache=self.root / "cache", plans=self.root / "plans",
-            ledgers=self.root / "ledgers",
-        )
         settings = {
             "DEEPSEEK_API_KEY": "test-key",
             "DEEPSEEK_BASE_URL": "https://api.deepseek.com",
@@ -993,6 +989,10 @@ class CoverageStateVerifyTests(unittest.TestCase):
         with patch.object(extract, "deepseek_settings", return_value=settings), \
                 patch.object(extract, "build_plan_context", return_value="=== PDF物理第 1 页 ===\n计划原文\n"), \
                 patch.object(extract.requests, "post") as post:
+            engine = Engine(
+                cache=self.root / "cache", plans=self.root / "plans",
+                ledgers=self.root / "ledgers",
+            )
             # 空计划缺少 reason：三次校验失败后隔离。
             post.return_value = api_response({"plans": []})
             self.assertEqual(extract.extract_plans_for_company(engine, company, [report]), [])
