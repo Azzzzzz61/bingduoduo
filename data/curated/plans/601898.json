@@ -1,0 +1,239 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "601898",
+    "name": "中煤能源"
+  },
+  "plans": [
+    {
+      "target_type": "数值",
+      "topic": "2022年自产商品煤产销量",
+      "plan_summary": "2022年全年计划自产商品煤产销量11,600万吨以上。",
+      "source_page": 38,
+      "source_quote": "全年计划自产商品煤产销量11,600 万吨以上，聚烯烃产品产销量148 万吨以上，尿素产销量180万吨以上",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212669708"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2022年聚烯烃产销量",
+      "plan_summary": "2022年全年计划聚烯烃产品产销量148万吨以上。",
+      "source_page": 38,
+      "source_quote": "全年计划自产商品煤产销量11,600 万吨以上，聚烯烃产品产销量148 万吨以上，尿素产销量180万吨以上",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212669708"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2022年尿素产销量",
+      "plan_summary": "2022年全年计划尿素产销量180万吨以上。",
+      "source_page": 38,
+      "source_quote": "全年计划自产商品煤产销量11,600 万吨以上，聚烯烃产品产销量148 万吨以上，尿素产销量180万吨以上",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212669708"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "降本增效与盈利目标",
+      "plan_summary": "持续推进降本增效和提质增效，合理控制主要产品销售成本，在市场不发生较大变化的情况下努力实现良好收入和盈利水平。",
+      "source_page": 38,
+      "source_quote": "持续推进降本增效和提质增效，合理控制主要产品销售成本，在市场不发生较大变化的情况下，努力实现良好的收入和盈利水平。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212669708"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "煤炭销售规模与市场份额",
+      "plan_summary": "全面落实“两个全覆盖”合同新政，努力稳定煤炭销售规模和市场份额。",
+      "source_page": 39,
+      "source_quote": "积极顺应市场变化，全面落实“两个全覆盖”合同新政，努力稳定煤炭销售规模和市场份额。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212669708"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2023年自产商品煤产销量",
+      "plan_summary": "2023年全年计划自产商品煤产销量12,500万吨以上。",
+      "source_page": 37,
+      "source_quote": "全年计划自产商品煤产销量12,500 万吨以上，聚烯烃产品产销量140 万吨以上，尿素产销量190 万吨以上",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216204000"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2023年聚烯烃产销量",
+      "plan_summary": "2023年全年计划聚烯烃产品产销量140万吨以上。",
+      "source_page": 37,
+      "source_quote": "全年计划自产商品煤产销量12,500 万吨以上，聚烯烃产品产销量140 万吨以上，尿素产销量190 万吨以上",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216204000"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2023年尿素产销量",
+      "plan_summary": "2023年全年计划尿素产销量190万吨以上。",
+      "source_page": 37,
+      "source_quote": "全年计划自产商品煤产销量12,500 万吨以上，聚烯烃产品产销量140 万吨以上，尿素产销量190 万吨以上",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216204000"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "成本费用管控与经营成果",
+      "plan_summary": "科学管控成本费用，在市场不发生较大变化的情况下努力实现良好的经营成果。",
+      "source_page": 37,
+      "source_quote": "同时积极采取措施科学管控成本费用，在市场不发生较大变化的情况下，努力实现良好的经营成果。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216204000"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年自产商品煤产销量",
+      "plan_summary": "2024年全年计划自产商品煤产销量12,900万吨以上。",
+      "source_page": 37,
+      "source_quote": "全年计划自产商品煤产销量12,900 万吨以上，聚烯烃产品产销量145 万吨以上，尿素产销量185万吨以上",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219358376"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年聚烯烃产销量",
+      "plan_summary": "2024年全年计划聚烯烃产品产销量145万吨以上。",
+      "source_page": 37,
+      "source_quote": "全年计划自产商品煤产销量12,900 万吨以上，聚烯烃产品产销量145 万吨以上，尿素产销量185万吨以上",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219358376"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年尿素产销量",
+      "plan_summary": "2024年全年计划尿素产销量185万吨以上。",
+      "source_page": 37,
+      "source_quote": "全年计划自产商品煤产销量12,900 万吨以上，聚烯烃产品产销量145 万吨以上，尿素产销量185万吨以上",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219358376"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "两个联营重点项目推进",
+      "plan_summary": "有序推进重点项目建设，加快推进“两个联营”项目落地见效，推进战新产业布局。",
+      "source_page": 38,
+      "source_quote": "科学配置要素，有序推进重点项目建设，加快推进“两个联营”项目落地见效，扎实推动产业链协同发展",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219358376"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2025年自产商品煤产销量",
+      "plan_summary": "2025年全年计划自产商品煤产销量13,300万吨以上。",
+      "source_page": 36,
+      "source_quote": "全年计划自产商品煤产销量13,300 万吨以上，聚烯烃产品产销量134 万吨以上，尿素产销量205 万吨以上",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222868868"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2025年聚烯烃产销量",
+      "plan_summary": "2025年全年计划聚烯烃产品产销量134万吨以上。",
+      "source_page": 36,
+      "source_quote": "全年计划自产商品煤产销量13,300 万吨以上，聚烯烃产品产销量134 万吨以上，尿素产销量205 万吨以上",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222868868"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2025年尿素产销量",
+      "plan_summary": "2025年全年计划尿素产销量205万吨以上。",
+      "source_page": 36,
+      "source_quote": "全年计划自产商品煤产销量13,300 万吨以上，聚烯烃产品产销量134 万吨以上，尿素产销量205 万吨以上",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222868868"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "成本控制与收入利润稳定",
+      "plan_summary": "开展提质增效专项行动，成本继续有效控制，在市场不发生较大变化的情况下努力保持收入、利润总体稳定。",
+      "source_page": 36,
+      "source_quote": "加强精细化管理，成本继续有效控制，在市场不发生较大变化的情况下，努力保持收入、利润总体稳定。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222868868"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "生产运营智能管控平台建设",
+      "plan_summary": "深入推进精益管理，推进生产运营智能管控平台项目建设，提升管控效率和管理水平。",
+      "source_page": 37,
+      "source_quote": "推进生产运营智能管控平台项目建设，有效提升公司管控效率和管理水平。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222868868"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2026年自产商品煤产销量",
+      "plan_summary": "2026年全年计划自产商品煤产销量13,100万吨以上。",
+      "source_page": 40,
+      "source_quote": "全年计划自产商品煤产销量13,100 万吨以上，聚烯烃产品产销量145 万吨以上，尿素产销量203 万吨以上",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225047161"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2026年聚烯烃产销量",
+      "plan_summary": "2026年全年计划聚烯烃产品产销量145万吨以上。",
+      "source_page": 40,
+      "source_quote": "全年计划自产商品煤产销量13,100 万吨以上，聚烯烃产品产销量145 万吨以上，尿素产销量203 万吨以上",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225047161"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2026年尿素产销量",
+      "plan_summary": "2026年全年计划尿素产销量203万吨以上。",
+      "source_page": 40,
+      "source_quote": "全年计划自产商品煤产销量13,100 万吨以上，聚烯烃产品产销量145 万吨以上，尿素产销量203 万吨以上",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225047161"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "提质增效与收入利润稳定",
+      "plan_summary": "坚持提质增效工作主线，在市场不发生较大变化的情况下努力保持收入、利润总体稳定。",
+      "source_page": 40,
+      "source_quote": "坚持提质增效工作主线，持续增强价值创造，在市场不发生较大变化的情况下，努力保持收入、利润总体稳定。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225047161"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "两个联营重点项目推进",
+      "plan_summary": "有序推进重点项目建设，加快推进“两个联营”项目落地见效，着力推进战新产业布局。",
+      "source_page": 40,
+      "source_quote": "加快推进“两个联营”项目落地见效，扎实推动产业链协同发展，深入挖掘致密产业链价值，着力推进战新产业布局",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225047161"
+    }
+  ]
+}

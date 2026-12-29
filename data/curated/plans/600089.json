@@ -1,0 +1,299 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "600089",
+    "name": "特变电工"
+  },
+  "plans": [
+    {
+      "target_type": "数值",
+      "topic": "2022年营业收入目标",
+      "plan_summary": "2022年公司计划实现营业收入750亿元。",
+      "source_page": 49,
+      "source_quote": "2022 年公司计划实现营业收入750 亿元，营业成本控制在550 亿元之内。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1219211557"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2022年营业成本控制目标",
+      "plan_summary": "2022年公司计划将营业成本控制在550亿元之内。",
+      "source_page": 49,
+      "source_quote": "2022 年公司计划实现营业收入750 亿元，营业成本控制在550 亿元之内。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1219211557"
+    },
+    {
+      "target_type": "数值",
+      "topic": "多晶硅技改及扩产项目建设投达产",
+      "plan_summary": "加快新疆多晶硅产线技改及内蒙古10万吨高纯多晶硅项目、准东20万吨多晶硅项目的建设、投达产。",
+      "source_page": 50,
+      "source_quote": "加快新疆多晶硅产线技改及内蒙古10 万吨高纯多晶硅项目、准东20 万吨多晶硅项目的建设、投达产，增强与重点客户的战略合作，巩固多晶硅市场的优势地位；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1219211557"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "修订风险防控手册",
+      "plan_summary": "基于业务变化修订《风险防控手册》，覆盖新业务、新模式和重点投资项目。",
+      "source_page": 50,
+      "source_quote": "公司将基于业务变化修订《风险防控手册》，确保覆盖新业务、新模式和重点投资项目；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1219211557"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "智能制造与数字化工厂建设",
+      "plan_summary": "持续建设智能制造研究院，高质量改造建设智慧园区数字化工厂等重点项目。",
+      "source_page": 50,
+      "source_quote": "持续建设公司智能制造研究院，高质量改造、建设智慧园区数字化工厂等重点项目。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1219211557"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2023年营业收入目标",
+      "plan_summary": "2023年公司计划实现营业收入1,100亿元。",
+      "source_page": 53,
+      "source_quote": "2023 年公司计划实现营业收入1,100 亿元，营业成本控制在800 亿元以内。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1219211560"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2023年营业成本控制目标",
+      "plan_summary": "2023年公司计划将营业成本控制在800亿元以内。",
+      "source_page": 53,
+      "source_quote": "2023 年公司计划实现营业收入1,100 亿元，营业成本控制在800 亿元以内。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1219211560"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "风光电站开发建设推进",
+      "plan_summary": "围绕新能源大基地加大资源开发力度，加快现有风能、光伏电站开发建设进度。",
+      "source_page": 53,
+      "source_quote": "围绕新能源大基地加大资源开发力度；加快现有风能、光伏电站开发、建设进度。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1219211560"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "疆煤外运与机组灵活性改造",
+      "plan_summary": "能源产业开拓疆内外市场、争取出疆运力并实施疆煤外运，加快机组灵活性改造并参与深度调峰。",
+      "source_page": 53,
+      "source_quote": "能源产业：公司将积极开拓疆内、外两个市场，全力争取出疆运力，大力实施疆煤外运；将加快推动机组灵活性改造，积极参与深度调峰。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1219211560"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "质量管理云平台建设及上线",
+      "plan_summary": "加快质量管理云平台建设及上线，建立数智化全生命周期质量管理体系。",
+      "source_page": 54,
+      "source_quote": "加快质量管理云平台建设及上线，建立数智化全生命周期质量管理体系；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1219211560"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "数字化车间与工业互联网建设",
+      "plan_summary": "加快推动数字化车间建设及标识解析、质量管理、能源管理平台建设，逐步构建工业互联网平台。",
+      "source_page": 54,
+      "source_quote": "公司将加快推动一批数字化车间高质量建设；加快标识解析、质量管理、能源管理平台建设，逐步构建公司工业互联网平台；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1219211560"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年营业收入目标",
+      "plan_summary": "2024年公司计划实现营业收入1,000亿元。",
+      "source_page": 53,
+      "source_quote": "2024 年公司计划实现营业收入1,000 亿元，营业成本控制在800 亿元以内。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219538541"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年营业成本控制目标",
+      "plan_summary": "2024年公司计划将营业成本控制在800亿元以内。",
+      "source_page": 53,
+      "source_quote": "2024 年公司计划实现营业收入1,000 亿元，营业成本控制在800 亿元以内。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219538541"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "国际市场拓展与重点项目融资",
+      "plan_summary": "拓展国际金融机构渠道，加快项目融资进度，争取一批重点项目融资落地，推动大客户框架集采。",
+      "source_page": 54,
+      "source_quote": "进一步拓展国际金融机构渠道，加快推动项目融资进度，争取一批重点项目融资落地。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219538541"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "全面上线质量管理云平台",
+      "plan_summary": "贯通PLM、MES、SCADA等系统，推动智能检测并全面上线质量管理云平台。",
+      "source_page": 54,
+      "source_quote": "贯通PLM、MES、SCADA 等系统，推动智能检测，全面上线质量管理云平台，全面构建精益智造体系",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219538541"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "科技攻关投入与IPD信息化",
+      "plan_summary": "加强科技攻关投入，持续推动IPD信息化建设，统筹推进前瞻性与储备技术研发。",
+      "source_page": 54,
+      "source_quote": "公司将整合内外部优势创新资源，深化科技体制改革，不断拓展科技创新的广度和深度，加强科技攻关投入，持续推动IPD 信息化建设，支撑公司高质量发展。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219538541"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "构建风控合规在线监测预警系统",
+      "plan_summary": "深化合规体系建设，构建风控合规在线监测预警系统，防范业务合规风险。",
+      "source_page": 55,
+      "source_quote": "公司将全面深化合规体系建设，构建风控合规在线监测预警系统，着力确保公司各项业务不发生合规风险。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219538541"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2025年营业收入目标",
+      "plan_summary": "2025年公司计划实现营业收入1,050亿元。",
+      "source_page": 57,
+      "source_quote": "2025 年公司计划实现营业收入1,050 亿元，营业成本控制在840 亿元以内。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223189910"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2025年营业成本控制目标",
+      "plan_summary": "2025年公司计划将营业成本控制在840亿元以内。",
+      "source_page": 57,
+      "source_quote": "2025 年公司计划实现营业收入1,050 亿元，营业成本控制在840 亿元以内。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223189910"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "智慧营销平台与客户份额提升",
+      "plan_summary": "发挥四大产业链集成优势建设智慧营销平台，提升核心客户市场份额和入围率。",
+      "source_page": 57,
+      "source_quote": "发挥四大产业链集成优势，建设智慧营销平台。发挥市场需求侧牵引作用，加强客户协同研发，打造公司高端产品和爆款产品，提升核心客户市场份额和入围率",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223189910"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "数字化转型与产线少人化无人化",
+      "plan_summary": "推动机器视觉、智能检测等新技术应用，实现产线少人化、无人化并贯通主业务流。",
+      "source_page": 57,
+      "source_quote": "推动机器视觉、智能检测等新技术应用，实现产线少人化、无人化。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223189910"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "研发投入与IPD赋能创新",
+      "plan_summary": "持续加大研发投入及绩效牵引，提升研发投入产出比，促进IPD研发体系赋能创新创效。",
+      "source_page": 58,
+      "source_quote": "持续加大研发投入及绩效牵引，提升研发投入产出比；以客户需求为导向开展联合研制；大力推动数字化建设工作，促进IPD 研发体系赋能创新创效；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223189910"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "核心物料云监造与一码溯源",
+      "plan_summary": "采购过程推动质量管控前延，实现核心物料云监造、关键信息一码溯源。",
+      "source_page": 58,
+      "source_quote": "采购过程推动质量管控前延，实现核心物料云监造、关键信息一码溯源；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223189910"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2026年营业收入目标",
+      "plan_summary": "2026年公司计划实现营业收入1,100亿元。",
+      "source_page": 57,
+      "source_quote": "2026 年公司计划实现营业收入1,100 亿元，营业成本控制在880 亿元以内。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225105816"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2026年营业成本控制目标",
+      "plan_summary": "2026年公司计划将营业成本控制在880亿元以内。",
+      "source_page": 57,
+      "source_quote": "2026 年公司计划实现营业收入1,100 亿元，营业成本控制在880 亿元以内。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225105816"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "核心领域技术创新与规模化应用",
+      "plan_summary": "加大研发投入，加速推进电力电子、储能、固态变压器、特高压柔输、多晶硅提质降本、铝基新材料、煤基化工等技术创新与规模化应用。",
+      "source_page": 57,
+      "source_quote": "加速推进电力电子、储能、固态变压器、特高压柔输、多晶硅提质降本、铝基新材料、煤基化工等细分领域的技术创新应用，集中力量突破核心技术瓶颈，推进研发创新成果落地与规模化应用。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225105816"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "国际市场产品认证与资质准入",
+      "plan_summary": "加快推进全系列产品认证及全产业链资质准入，提升国际市场产品集成能力与综合服务水平。",
+      "source_page": 58,
+      "source_quote": "在国际市场方面，公司将积极把握全球能源革命机遇，同时加快推进全系列产品认证及全产业链资质准入，全面提升产品集成能力与综合服务水平。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225105816"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "数智赋能与存量产能效益提升",
+      "plan_summary": "加快智能装备研发与规模化应用，推动AI在研发、制造、质量、安全业务域融合创新，深挖存量价值。",
+      "source_page": 58,
+      "source_quote": "加快推进智能装备研发与规模化应用，推动人工智能在研发、制造、质量和安全核心业务域的融合创新应用，深挖存量价值，全力实现产能与效益的原地倍增。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225105816"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "法治合规内控一体化建设",
+      "plan_summary": "构建法治、合规、内控一体化制度体系，严格执行高风险与新业态风险评估前置机制。",
+      "source_page": 59,
+      "source_quote": "公司将构建法治、合规、内控一体化制度体系，以重大风险预防为导向，针对高风险与新业态，严格执行风险评估前置机制，规范“三重一大”决策程序；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225105816"
+    }
+  ]
+}

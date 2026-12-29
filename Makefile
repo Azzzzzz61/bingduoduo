@@ -6,7 +6,7 @@ AGENT_DIR ?= data/cache/agent_batch
 
 help:
 	@echo "饼多多 常用一键命令："
-	@echo "  make verify           全量 QA 校验（120 家公司、612 份原件哈希、4,740 条计划与 3,839 条四年对账原句）"
+	@echo "  make verify           全量 QA 校验（160 家公司、812 份原件哈希、5,861 条计划与 4,742 条四年对账原句）"
 	@echo "  make build-data       校验并生成前端数据包 web/public/data"
 	@echo "  make dev              更新数据并启动本地前端预览（自动打开浏览器访问 http://localhost:5173）"
 	@echo "  make build            校验数据与前端类型，生成 web/dist/ 和离线版饼多多.html"

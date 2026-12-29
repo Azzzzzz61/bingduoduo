@@ -1,0 +1,529 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "600415",
+    "name": "小商品城"
+  },
+  "plans": [
+    {
+      "target_type": "数值",
+      "topic": "2022年营业收入增长率目标",
+      "plan_summary": "以2019年业绩为基数，2022年营业收入增长率不低于120%，且不低于对标企业75分位值水平或同行业平均水平。",
+      "source_page": 33,
+      "source_quote": "2022 年经营计划目标：以2019 年业绩为基数，营业收入增长率不低于120%；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212632144"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2022年每股收益目标",
+      "plan_summary": "2022年每股收益不低于0.22元，且不低于对标企业75分位值水平或同行业平均水平。",
+      "source_page": 33,
+      "source_quote": "每股收益不低于0.22 元，且上述两个指标均不低于对标企业75 分位值水平或同行业平均水平；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212632144"
+    },
+    {
+      "target_type": "数值",
+      "topic": "主营业务收入占比目标",
+      "plan_summary": "2022年主营业务收入占营业收入比重不低于90%。",
+      "source_page": 33,
+      "source_quote": "主营业务收入占营业收入比重不低于90%；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212632144"
+    },
+    {
+      "target_type": "数值",
+      "topic": "chinagoods平台GMV目标",
+      "plan_summary": "2022年公司创新业务chinagoods平台GMV不低于240亿元。",
+      "source_page": 33,
+      "source_quote": "公司创新业务chinagoods 平台GMV 不低于240 亿元。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212632144"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "二区东市场试运营",
+      "plan_summary": "加速二区东市场建设，计划于2022年10月试运营。",
+      "source_page": 33,
+      "source_quote": "二区东市场计划于2022年10 月试运营。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212632144"
+    },
+    {
+      "target_type": "数值",
+      "topic": "chinagoods标杆与核心商家",
+      "plan_summary": "完善商家分层，打造2000个标杆商家，孵化10000个核心商家。",
+      "source_page": 34,
+      "source_quote": "完善商家分层，打造2000 个标杆商家，孵化10000 个核心商家。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212632144"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "国际数字物流市场一期开工",
+      "plan_summary": "谋划建设国际数字物流市场，一期工程开工建设。",
+      "source_page": 34,
+      "source_quote": "谋划建设国际数字物流市场，一期工程开工建设。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212632144"
+    },
+    {
+      "target_type": "数值",
+      "topic": "海外仓新增与累计目标",
+      "plan_summary": "2022年力争新增海外仓40个以上，累计超过160个。",
+      "source_page": 34,
+      "source_quote": "年度力争新增海外仓40 个以上，累计超过160 个。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212632144"
+    },
+    {
+      "target_type": "数值",
+      "topic": "RCEP海外仓枢纽覆盖",
+      "plan_summary": "2022年力争实现15个RCEP成员国海外仓数字贸易枢纽全覆盖。",
+      "source_page": 34,
+      "source_quote": "2022 年力争实现15 个RCEP 成员国海外仓数字贸易枢纽全覆盖，织密RCEP 区域贸易枢纽网，推动双向贸易优化发展。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212632144"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2023年营业收入增长率目标",
+      "plan_summary": "以2019年业绩为基数，2023年营业收入增长率不低于180%，且不低于对标企业75分位值水平或同行业平均水平。",
+      "source_page": 31,
+      "source_quote": "2023 年经营计划目标：以2019 年业绩为基数，营业收入增长率不低于180%；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216380651"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2023年每股收益目标",
+      "plan_summary": "2023年每股收益不低于0.25元，且不低于对标企业75分位值水平或同行业平均水平。",
+      "source_page": 31,
+      "source_quote": "每股收益不低于0.25 元，且上述两个指标均不低于对标企业75 分位值水平或同行业平均水平；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216380651"
+    },
+    {
+      "target_type": "数值",
+      "topic": "主营业务收入占比目标",
+      "plan_summary": "2023年主营业务收入占营业收入比重不低于90%。",
+      "source_page": 31,
+      "source_quote": "主营业务收入占营业收入比重不低于90%；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216380651"
+    },
+    {
+      "target_type": "数值",
+      "topic": "chinagoods平台GMV目标",
+      "plan_summary": "2023年公司创新业务chinagoods平台GMV不低于500亿元。",
+      "source_page": 31,
+      "source_quote": "公司创新业务chinagoods 平台GMV 不低于500 亿元。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216380651"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "二区东数字市场样板",
+      "plan_summary": "一体推进“人、货、场”全要素数字化提升，建成国际商贸城二区东数字市场样板。",
+      "source_page": 31,
+      "source_quote": "构建线上线下复合、云网端联动的市场贸易新场景，建成国际商贸城二区东数字市场样板。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216380651"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "义支付跨境支付与资质申请",
+      "plan_summary": "持续扩大国内支付、跨境人民币支付业务规模，积极申请跨境外汇资质。",
+      "source_page": 32,
+      "source_quote": "持续扩大国内支付、跨境人民币支付业务规模，积极申请跨境外汇资质，形成小商品大众贸易资金流与信息流闭环。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216380651"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年数据要素投入",
+      "plan_summary": "2024年持续扩大数据要素相关投入，全年预计投入或将超5000万元（一季度末可确认数据资源无形资产超800万元）。",
+      "source_page": 37,
+      "source_quote": "2024 年公司将持续扩大与数据要素相关的投入，第一季度末，公司可确认的无形资产-数据资源的金额将超过800 万元。全年预计投入或将超5000 万元。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219636094"
+    },
+    {
+      "target_type": "数值",
+      "topic": "全球数贸中心招商蓄客",
+      "plan_summary": "2024年全球数贸中心明确市场行业布局方案，完成市场板块招商蓄客4000家以上。",
+      "source_page": 41,
+      "source_quote": "2024 年，全球数贸中心明确市场行业布局方案，完成市场板块招商蓄客4000 家以上；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219636094"
+    },
+    {
+      "target_type": "数值",
+      "topic": "国内展会举办场次",
+      "plan_summary": "2024年举办国内展会50场以上，并加快谋划新会展中心概念性规划方案。",
+      "source_page": 41,
+      "source_quote": "2024 年，举办国内展会50 场以上；加快谋划新会展中心，形成概念性规划方案。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219636094"
+    },
+    {
+      "target_type": "数值",
+      "topic": "Chinagoods新增在线交易额",
+      "plan_summary": "2024年Chinagoods平台新增服务在线交易额800亿元以上。",
+      "source_page": 41,
+      "source_quote": "2024 年，新增服务在线交易额800 亿元以上，累计上线200 个数字化服务应用。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219636094"
+    },
+    {
+      "target_type": "数值",
+      "topic": "Chinagoods数字化服务应用",
+      "plan_summary": "2024年Chinagoods平台累计上线200个数字化服务应用。",
+      "source_page": 41,
+      "source_quote": "2024 年，新增服务在线交易额800 亿元以上，累计上线200 个数字化服务应用。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219636094"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "义乌指数数据系统重构",
+      "plan_summary": "2024年完成“义乌·中国小商品指数”数据系统重构并对外发布新版本。",
+      "source_page": 42,
+      "source_quote": "2024 年，完成“义乌·中国小商品指数”数据系统重构，探索衍生更多数据产品和服务，对外发布新版本，全球拓展指数发布渠道。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219636094"
+    },
+    {
+      "target_type": "数值",
+      "topic": "海外市场项目布局",
+      "plan_summary": "2024年重点拓展中东、东南亚、南美、非洲等新兴市场，布局海外分市场、FBC海外仓、海外展厅、海外展会、海外站等项目合计20个以上。",
+      "source_page": 42,
+      "source_quote": "2024 年，重点拓展中东、东南亚、南美、非洲等新兴市场，布局海外分市场、FBC 海外仓、海外展厅、海外展会、海外站等项目合计20 个以上。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219636094"
+    },
+    {
+      "target_type": "数值",
+      "topic": "义乌综保区进口额",
+      "plan_summary": "2024年义乌综保区完成进口额480亿元以上。",
+      "source_page": 42,
+      "source_quote": "2024 年，义乌综保区完成进口额480 亿元以上；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219636094"
+    },
+    {
+      "target_type": "数值",
+      "topic": "数字化跨境物流出运量",
+      "plan_summary": "2024年数字化跨境物流第三方交付平台服务货物出运量超8万TEU。",
+      "source_page": 42,
+      "source_quote": "数字化跨境物流第三方交付平台服务货物出运量超8 万TEU。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219636094"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "全球数贸中心市场板块开业",
+      "plan_summary": "2025年全球数贸中心计划于10月实现市场板块开业，同步完成国际商贸城五区连通及配套工程。",
+      "source_page": 40,
+      "source_quote": "2025 年，公司将重点推进全球数贸中心建设，计划于10 月实现市场板块开业，同步完成国际商贸城五区连通及配套工程",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222910290"
+    },
+    {
+      "target_type": "数值",
+      "topic": "采购商招引目标",
+      "plan_summary": "2025年全年计划招引采购商超100万人次。",
+      "source_page": 40,
+      "source_quote": "全年计划招引采购商超100 万人次，举办行业垂直展及“市场万里行”等促贸活动30 场",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222910290"
+    },
+    {
+      "target_type": "数值",
+      "topic": "促贸活动举办场次",
+      "plan_summary": "2025年举办行业垂直展及“市场万里行”等促贸活动30场。",
+      "source_page": 40,
+      "source_quote": "全年计划招引采购商超100 万人次，举办行业垂直展及“市场万里行”等促贸活动30 场",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222910290"
+    },
+    {
+      "target_type": "数值",
+      "topic": "经营户培训场次与覆盖",
+      "plan_summary": "2025年开展经营户培训200场、覆盖3.5万人次，新增10个大学生实训基地。",
+      "source_page": 40,
+      "source_quote": "开展经营户培训200 场、覆盖3.5 万人次，并新增10 个大学生实训基地；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222910290"
+    },
+    {
+      "target_type": "数值",
+      "topic": "团体标准与亮标商品",
+      "plan_summary": "2025年新增团体标准5项、亮标商品2万款以上，完成国家级服务业标准化试点终期验收。",
+      "source_page": 40,
+      "source_quote": "完成国家级服务业标准化试点终期验收，新增团体标准5 项、亮标商品2 万款以上，",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222910290"
+    },
+    {
+      "target_type": "数值",
+      "topic": "爱喜猫集合店拓展",
+      "plan_summary": "2025年拓展“爱喜猫”全球好物集合店至40家。",
+      "source_page": 40,
+      "source_quote": "拓展“爱喜猫”全球好物集合店至40 家，",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222910290"
+    },
+    {
+      "target_type": "数值",
+      "topic": "出海项目布局数量",
+      "plan_summary": "2025年全年计划布局出海项目25个以上。",
+      "source_page": 40,
+      "source_quote": "全年计划布局出海项目25 个以上，加速“义乌中国小商品城”品牌国际化进程。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222910290"
+    },
+    {
+      "target_type": "数值",
+      "topic": "Chinagoods AI应用覆盖商家",
+      "plan_summary": "2025年加速Chinagoods平台智能化升级，AI应用覆盖商家超3万户。",
+      "source_page": 40,
+      "source_quote": "公司将加速Chinagoods 平台智能化升级，AI 应用覆盖商家超3 万户，",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222910290"
+    },
+    {
+      "target_type": "数值",
+      "topic": "义支付跨境支付规模",
+      "plan_summary": "2025年通过“义支付”平台实现跨境支付60亿美元。",
+      "source_page": 40,
+      "source_quote": "并通过“义支付”平台实现跨境支付60 亿美元；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222910290"
+    },
+    {
+      "target_type": "数值",
+      "topic": "国际物流服务量",
+      "plan_summary": "2025年全年提供国际物流服务超12万TEU。",
+      "source_page": 40,
+      "source_quote": "全年提供国际物流服务超12 万TEU，并推动综保区扩容",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222910290"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "商贸人工智能创新中心建设",
+      "plan_summary": "2025年底前完成商贸人工智能创新中心主体建设。",
+      "source_page": 34,
+      "source_quote": "2025 年底前完成商贸人工智能创新中心主体建设；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222910290"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "博同出海产业基金募集",
+      "plan_summary": "2025年6月前完成博同出海产业基金募集。",
+      "source_page": 34,
+      "source_quote": "完成博同出海产业基金募集（2025 年6 月前）；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222910290"
+    },
+    {
+      "target_type": "数值",
+      "topic": "义支付单笔交易限额",
+      "plan_summary": "2025年实现市场采购结汇覆盖，单笔交易限额突破5万美元。",
+      "source_page": 34,
+      "source_quote": "2025 年实现市场采购结汇覆盖，单笔交易限额突破5 万美元。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222910290"
+    },
+    {
+      "target_type": "数值",
+      "topic": "全球数贸中心商户培育",
+      "plan_summary": "2026年全年培训商户3万人次以上，培育数字化标杆商户160家。",
+      "source_page": 34,
+      "source_quote": "全年培训商户3 万人次以上，培育数字化标杆商户160 家；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225085392"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "数贸港与商业街整体投用",
+      "plan_summary": "2026年6月底前数贸港、商业街等板块整体投用。",
+      "source_page": 34,
+      "source_quote": "6 月底前数贸港、商业街等板块整体投用。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225085392"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新增采购商数量",
+      "plan_summary": "2026年全年新增采购商120万人，举办促贸活动40场以上。",
+      "source_page": 34,
+      "source_quote": "全年新增采购商120 万人，举办促贸活动40 场以上；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225085392"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "五区南项目全面开工",
+      "plan_summary": "五区南项目在2026年内全面开工，并系统谋划国际商贸城一至五区整体改造提升方案。",
+      "source_page": 34,
+      "source_quote": "五区南项目年内全面开工，打造全场景全链路国际贸易智能生态圈",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225085392"
+    },
+    {
+      "target_type": "数值",
+      "topic": "商贸大模型AI应用与APP用户",
+      "plan_summary": "2026年升级“世界义乌”商贸大模型，AI应用增至32项，APP累计用户超8万人、日均使用量超2,000人次。",
+      "source_page": 34,
+      "source_quote": "持续升级“世界义乌”商贸大模型，AI 应用增至32 项，APP 累计用户超8 万人、日均使用量超2,000 人次。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225085392"
+    },
+    {
+      "target_type": "数值",
+      "topic": "全年货物出运量",
+      "plan_summary": "2026年全年货物出运量20万TEU以上。",
+      "source_page": 34,
+      "source_quote": "做实“两仓一线”交付体系，打造集拼贸易服务平台，全年货物出运量20 万TEU 以上；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225085392"
+    },
+    {
+      "target_type": "数值",
+      "topic": "物流仓储出租率与新增面积",
+      "plan_summary": "2026年综合出租率维持90%以上，新增物流仓储10万平方米以上。",
+      "source_page": 34,
+      "source_quote": "优化仓储布局，综合出租率维持90%以上，新增物流仓储10 万平方米以上。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225085392"
+    },
+    {
+      "target_type": "数值",
+      "topic": "跨境支付新增交易额",
+      "plan_summary": "2026年跨境支付交易额新增100亿美元以上。",
+      "source_page": 34,
+      "source_quote": "加速全球金融牌照布局，跨境支付交易额新增100 亿美元以上；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225085392"
+    },
+    {
+      "target_type": "数值",
+      "topic": "保理业务年度放款",
+      "plan_summary": "2026年保理业务年度放款4亿元。",
+      "source_page": 34,
+      "source_quote": "保理业务年度放款4 亿元。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225085392"
+    },
+    {
+      "target_type": "数值",
+      "topic": "品牌出海新增项目",
+      "plan_summary": "2026年“品牌出海”新增项目30个以上，其中海外分市场4个。",
+      "source_page": 35,
+      "source_quote": "“品牌出海”新增项目30 个以上，其中海外分市场4 个；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225085392"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新增试点进口额",
+      "plan_summary": "2026年新增试点进口额超2亿元。",
+      "source_page": 35,
+      "source_quote": "新增试点进口额超2 亿元；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225085392"
+    },
+    {
+      "target_type": "数值",
+      "topic": "进出转融合业务规模",
+      "plan_summary": "2026年探索国际中转集拼业务，“进出转”融合业务突破5亿元。",
+      "source_page": 35,
+      "source_quote": "探索国际中转集拼业务，“进出转”融合业务突破5 亿元。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225085392"
+    },
+    {
+      "target_type": "数值",
+      "topic": "会展场次与展览面积",
+      "plan_summary": "2026年会展板块举办展会64场，展览面积超125万平方米。",
+      "source_page": 35,
+      "source_quote": "会展板块举办展会64 场，展览面积超125 万平方米；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225085392"
+    },
+    {
+      "target_type": "数值",
+      "topic": "酒店GOP总额增速",
+      "plan_summary": "2026年酒店GOP总额增长20%。",
+      "source_page": 35,
+      "source_quote": "酒店GOP 总额增长20%，指尖食堂满意率不低于97%；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225085392"
+    },
+    {
+      "target_type": "数值",
+      "topic": "资产运营平均出租率",
+      "plan_summary": "2026年资产运营平均出租率达95%。",
+      "source_page": 35,
+      "source_quote": "资产运营平均出租率达95%；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225085392"
+    }
+  ]
+}

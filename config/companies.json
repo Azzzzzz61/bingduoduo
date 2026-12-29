@@ -1,7 +1,7 @@
 {
   "first_year": 2021,
   "last_year": 2025,
-  "disclosures_until": "2026-12-19",
+  "disclosures_until": "2026-12-29",
   "companies": [
     {
       "code": "000002",
@@ -905,6 +905,286 @@
       "code": "002557",
       "name": "洽洽食品",
       "org_id": "9900018281",
+      "exchange": "szse",
+      "market": "A股"
+    },
+    {
+      "code": "600803",
+      "name": "新奥股份",
+      "org_id": "gssh0600803",
+      "exchange": "sse",
+      "market": "A股"
+    },
+    {
+      "code": "001965",
+      "name": "招商公路",
+      "org_id": "GD008065",
+      "exchange": "szse",
+      "market": "A股"
+    },
+    {
+      "code": "002558",
+      "name": "巨人网络",
+      "org_id": "9900018280",
+      "exchange": "szse",
+      "market": "A股"
+    },
+    {
+      "code": "000657",
+      "name": "中钨高新",
+      "org_id": "gssz0000657",
+      "exchange": "szse",
+      "market": "A股"
+    },
+    {
+      "code": "601898",
+      "name": "中煤能源",
+      "org_id": "9900004221",
+      "exchange": "sse",
+      "market": "A股"
+    },
+    {
+      "code": "600547",
+      "name": "山东黄金",
+      "org_id": "gssh0600547",
+      "exchange": "sse",
+      "market": "A股"
+    },
+    {
+      "code": "002311",
+      "name": "海大集团",
+      "org_id": "9900009032",
+      "exchange": "szse",
+      "market": "A股"
+    },
+    {
+      "code": "600426",
+      "name": "华鲁恒升",
+      "org_id": "gssh0600426",
+      "exchange": "sse",
+      "market": "A股"
+    },
+    {
+      "code": "000708",
+      "name": "中信特钢",
+      "org_id": "gssz0000708",
+      "exchange": "szse",
+      "market": "A股"
+    },
+    {
+      "code": "600111",
+      "name": "北方稀土",
+      "org_id": "gssh0600111",
+      "exchange": "sse",
+      "market": "A股"
+    },
+    {
+      "code": "002050",
+      "name": "三花智控",
+      "org_id": "gssz0002050",
+      "exchange": "szse",
+      "market": "A股"
+    },
+    {
+      "code": "000425",
+      "name": "徐工机械",
+      "org_id": "gssz0000425",
+      "exchange": "szse",
+      "market": "A股"
+    },
+    {
+      "code": "000338",
+      "name": "潍柴动力",
+      "org_id": "9900002961",
+      "exchange": "szse",
+      "market": "A股"
+    },
+    {
+      "code": "601766",
+      "name": "中国中车",
+      "org_id": "9900005127",
+      "exchange": "sse",
+      "market": "A股"
+    },
+    {
+      "code": "600089",
+      "name": "特变电工",
+      "org_id": "gssh0600089",
+      "exchange": "sse",
+      "market": "A股"
+    },
+    {
+      "code": "600011",
+      "name": "华能国际",
+      "org_id": "gssh0600011",
+      "exchange": "sse",
+      "market": "A股"
+    },
+    {
+      "code": "601669",
+      "name": "中国电建",
+      "org_id": "9900019726",
+      "exchange": "sse",
+      "market": "A股"
+    },
+    {
+      "code": "600009",
+      "name": "上海机场",
+      "org_id": "gssh0600009",
+      "exchange": "sse",
+      "market": "A股"
+    },
+    {
+      "code": "600233",
+      "name": "圆通速递",
+      "org_id": "gssh0600233",
+      "exchange": "sse",
+      "market": "A股"
+    },
+    {
+      "code": "601728",
+      "name": "中国电信",
+      "org_id": "gshk0000728",
+      "exchange": "sse",
+      "market": "A股"
+    },
+    {
+      "code": "601166",
+      "name": "兴业银行",
+      "org_id": "9900002081",
+      "exchange": "sse",
+      "market": "A股"
+    },
+    {
+      "code": "000776",
+      "name": "广发证券",
+      "org_id": "gssz0000776",
+      "exchange": "szse",
+      "market": "A股"
+    },
+    {
+      "code": "002142",
+      "name": "宁波银行",
+      "org_id": "9900003281",
+      "exchange": "szse",
+      "market": "A股"
+    },
+    {
+      "code": "600415",
+      "name": "小商品城",
+      "org_id": "gssh0600415",
+      "exchange": "sse",
+      "market": "A股"
+    },
+    {
+      "code": "600598",
+      "name": "北大荒",
+      "org_id": "gssh0600598",
+      "exchange": "sse",
+      "market": "A股"
+    },
+    {
+      "code": "601808",
+      "name": "中海油服",
+      "org_id": "9900003692",
+      "exchange": "sse",
+      "market": "A股"
+    },
+    {
+      "code": "300888",
+      "name": "稳健医疗",
+      "org_id": "9900032418",
+      "exchange": "szse",
+      "market": "A股"
+    },
+    {
+      "code": "600398",
+      "name": "海澜之家",
+      "org_id": "gssh0600398",
+      "exchange": "sse",
+      "market": "A股"
+    },
+    {
+      "code": "603833",
+      "name": "欧派家居",
+      "org_id": "9900029667",
+      "exchange": "sse",
+      "market": "A股"
+    },
+    {
+      "code": "002078",
+      "name": "太阳纸业",
+      "org_id": "9900001223",
+      "exchange": "szse",
+      "market": "A股"
+    },
+    {
+      "code": "603899",
+      "name": "晨光股份",
+      "org_id": "9900023662",
+      "exchange": "sse",
+      "market": "A股"
+    },
+    {
+      "code": "600688",
+      "name": "上海石化",
+      "org_id": "gssh0600688",
+      "exchange": "sse",
+      "market": "A股"
+    },
+    {
+      "code": "601233",
+      "name": "桐昆股份",
+      "org_id": "9900019547",
+      "exchange": "sse",
+      "market": "A股"
+    },
+    {
+      "code": "601058",
+      "name": "赛轮轮胎",
+      "org_id": "9900009410",
+      "exchange": "sse",
+      "market": "A股"
+    },
+    {
+      "code": "300567",
+      "name": "精测电子",
+      "org_id": "DR0000288",
+      "exchange": "szse",
+      "market": "A股"
+    },
+    {
+      "code": "002340",
+      "name": "格林美",
+      "org_id": "9900010252",
+      "exchange": "szse",
+      "market": "A股"
+    },
+    {
+      "code": "600998",
+      "name": "九州通",
+      "org_id": "9900015627",
+      "exchange": "sse",
+      "market": "A股"
+    },
+    {
+      "code": "601598",
+      "name": "中国外运",
+      "org_id": "gshk0000598",
+      "exchange": "sse",
+      "market": "A股"
+    },
+    {
+      "code": "300012",
+      "name": "华测检测",
+      "org_id": "9900008369",
+      "exchange": "szse",
+      "market": "A股"
+    },
+    {
+      "code": "003035",
+      "name": "南网能源",
+      "org_id": "nssc1000233",
       "exchange": "szse",
       "market": "A股"
     }

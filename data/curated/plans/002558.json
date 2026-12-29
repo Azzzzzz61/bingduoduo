@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "002558",
+    "name": "巨人网络"
+  },
+  "plans": [
+    {
+      "target_type": "方向表述",
+      "topic": "核心赛道与旗舰IP运营",
+      "plan_summary": "巩固国战MMORPG及多人休闲竞技赛道，通过版本更新与精细化运营提升“征途”和“球球大作战”两大IP潜力，并通过文创、影视、电竞等方式丰富IP内涵。",
+      "source_page": 32,
+      "source_quote": "不断巩固最核心且擅长的国战MMORPG及多人休闲竞技赛道，通过版本内容推陈出新和运营精细化，提升“征途”以及“球球大作战”两大IP的潜力；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213264831"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "重点新游戏推广与商业化",
+      "plan_summary": "围绕《龙与世界的尽头》《原始征途》《Super Sus》《Dead 4 Returns》等在研重点项目，适时启动大范围推广和商业化运营，带来新的业绩增长点。",
+      "source_page": 32,
+      "source_quote": "公司将适时启动大范围推广和商业化运营，为公司带来新的业绩增长点。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213264831"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "全球化与海外业务拓展",
+      "plan_summary": "持续推进全球化战略，完善海外发行团队建设，将海外业务覆盖至更多地区，不断扩大收入规模。",
+      "source_page": 32,
+      "source_quote": "未来公司将持续推进全球化战略，将海外业务覆盖至更多地区，不断扩大收入规模，并尝试在自研游戏中融入更多中国文化元素",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213264831"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "元宇宙游戏长期布局与研发",
+      "plan_summary": "将元宇宙游戏确定为长期布局方向之一，通过已组建的技术产品团队储备人才与技术，扎实推进产品研发。",
+      "source_page": 32,
+      "source_quote": "目前公司已将元宇宙游戏确定为长期布局的方向之一，并组建了单独的技术产品团队，未来将秉持审慎务实的态度，以玩家需求和体验为根本出发点，耐心探索发展路径，积极储备人才与技术，扎实推进产品研发。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213264831"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "核心赛道与旗舰IP运营",
+      "plan_summary": "巩固国战MMORPG及多人休闲竞技赛道，通过版本推陈出新和精细化运营提升“征途”和“球球大作战”两大IP潜力。",
+      "source_page": 26,
+      "source_quote": "不断巩固最核心且擅长的国战MMORPG 及多人休闲竞技赛道，通过版本内容推陈出新和运营精细化，提升“征途”以及“球球大作战”两大IP 的潜力；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216691343"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "重点新游戏暑期推广",
+      "plan_summary": "《龙与世界的尽头》及《太空行动》计划于2023年暑期启动大范围推广，为公司带来新的业绩增长点。",
+      "source_page": 26,
+      "source_quote": "《龙与世界的尽头》及《太空行动》有望于2023 年暑期启动大范围推广，为公司带来新的业绩增长点。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216691343"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "全球化与海外业务拓展",
+      "plan_summary": "持续推进全球化战略，完善海外发行团队建设，将海外业务覆盖至更多地区，不断扩大收入规模。",
+      "source_page": 26,
+      "source_quote": "未来公司将持续推进全球化战略，将海外业务覆盖至更多地区，不断扩大收入规模，并尝试在自研游戏中融入更多中国文化元素",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216691343"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "游戏+AI工具落地与提效",
+      "plan_summary": "加大对“游戏+AI”的投入，通过AI小组推动AI工具在全公司各业务场景普及落地以降低研运成本、提高研发效能，并探索AI与游戏玩法结合。",
+      "source_page": 26,
+      "source_quote": "公司已组建了AI 小组，负责推动AI 工具在全公司范围内各业务场景的普及落地，以期降低研运成本，提高研发效能。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216691343"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "核心赛道与旗舰IP运营",
+      "plan_summary": "巩固国战MMORPG及多人休闲竞技赛道，通过版本内容推陈出新和精细化运营提升“征途”及“球球大作战”两大IP潜力。",
+      "source_page": 26,
+      "source_quote": "不断巩固最核心且擅长的国战MMORPG 及多人休闲竞技赛道，通过版本内容推陈出新和运营精细化，提升“征途”以及“球球大作战”两大IP 的潜力；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219912206"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "《原始征途》新版本上线推广",
+      "plan_summary": "2024年以全新玩法“万国争霸”为核心的《原始征途》新版本有望于年中推出并开启推广。",
+      "source_page": 26,
+      "source_quote": "进入2024 年，以全新玩法“万国争霸”为核心的新版本有望于年中推出并开启推广。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219912206"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "《原始征途》小程序游戏推广",
+      "plan_summary": "发力小程序游戏，《原始征途》小程序游戏预计将在2024年中开启推广。",
+      "source_page": 26,
+      "source_quote": "《原始征途》小程序游戏已调优完毕，预计将在2024 年中开启推广；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219912206"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "《Super Sus》欧美等海外地区上线",
+      "plan_summary": "2024年继续推动《Super Sus》在欧美等更多海外地区上线，推进全球化战略。",
+      "source_page": 26,
+      "source_quote": "进入2024 年，公司将继续推动《Super Sus》在欧美等更多地区上线。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219912206"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "GiantGPT与AI玩法探索",
+      "plan_summary": "持续研究已备案大模型GiantGPT在游戏项目中的应用场景，并积极探索AI与游戏玩法结合的可能性。",
+      "source_page": 26,
+      "source_quote": "未来，公司将持续研究GiantGPT 在公司游戏项目中的应用场景。此外，公司也在积极探索更多AI 与玩法相结合的可能性，从而为用户打造全新游戏体验、提升用户乐趣。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219912206"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "核心赛道与旗舰IP运营",
+      "plan_summary": "巩固国战MMORPG及多人休闲竞技赛道，通过版本更新与精细化运营提升“征途”及“球球大作战”两大IP潜力。",
+      "source_page": 26,
+      "source_quote": "不断巩固最核心且擅长的国战MMORPG 及多人休闲竞技赛道，通过版本内容推陈出新和运营精细化，提升“征途”以及“球球大作战”两大IP 的潜力；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223272908"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "《超自然行动组》上线推广",
+      "plan_summary": "多人组队游戏《超自然行动组》计划于2025年正式上线推广。",
+      "source_page": 26,
+      "source_quote": "其中，多人组队游戏《超自然行动组》，已于2025 年初开启不删档付费测试，计划于2025 年正式上线推广。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223272908"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "全球化与海外业务拓展",
+      "plan_summary": "持续推进全球化战略，不断完善海外发行团队建设，将海外业务覆盖至更多地区并扩大收入规模。",
+      "source_page": 26,
+      "source_quote": "未来公司将持续推进全球化战略，将海外业务覆盖至更多地区，不断扩大收入规模，并尝试在自研游戏中融入更多中国文化元素",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223272908"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "AI游戏场景落地演进",
+      "plan_summary": "持续推进AI在游戏场景的落地应用，前期聚焦研发提效，中期突破体验优化，终局指向玩法创新。",
+      "source_page": 26,
+      "source_quote": "公司在AI 技术的游戏场景落地上呈现出清晰的演进逻辑——前期聚焦研发提效，中期突破体验优化，终局指向玩法创新。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223272908"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "“征途”IP内容迭代与AI融合",
+      "plan_summary": "“征途”IP赛道提速内容迭代节奏，深化AI技术在智能NPC与游戏体验中的融合应用，实现用户、营收与品牌影响力稳步增长。",
+      "source_page": 30,
+      "source_quote": "“征途”IP 赛道将继续提速内容迭代节奏，深化AI 技术在智能NPC 与游戏体验中的融合应用，不断夯实长青IP 价值，实现用户、营收与品牌影响力的稳步增长。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225190389"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "《超自然行动组》长线化运营",
+      "plan_summary": "推动《超自然行动组》实现精品化、长线化运营，打造长青游戏，并深化IP跨界联动与周边衍生品开发。",
+      "source_page": 30,
+      "source_quote": "公司将坚定不移地推动《超自然行动组》实现精品化、长线化运营，通过完善产品内容、丰富趣味玩法等手段，致力于将其打造为长青游戏，为公司贡献稳定业绩。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225190389"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "《超自然行动组》全球版本上线",
+      "plan_summary": "2026年推动《超自然行动组》全球版本正式上线，实现国际化业务布局突破。",
+      "source_page": 30,
+      "source_quote": "随着2026 年全球版本正式上线，公司国际化业务布局有望实现关键性突破。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225190389"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "AI技术研发投入与规模化落地",
+      "plan_summary": "持续加大AI技术研发投入，推动多模态大模型、智能体等技术突破，深化AI在游戏研发、运营、玩法创新中的应用并推动规模化落地。",
+      "source_page": 30,
+      "source_quote": "未来，公司将持续加大AI 技术研发投入，推动多模态大模型、智能体等技术的持续突破，深化AI 在两大核心赛道游戏研发、运营、玩法创新中的应用",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225190389"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "AI技术开源与海外产品拓展",
+      "plan_summary": "持续推进AI技术开源与成果转化，结合海外市场探索适时拓展Vibe Me AI等AI产品的海外布局。",
+      "source_page": 30,
+      "source_quote": "此外，公司将持续推进AI 技术开源与成果转化，结合海外市场探索情况，适时拓展AI 产品的海外布局，如Vibe Me AI 等产品，探索新的增长可能。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225190389"
+    }
+  ]
+}

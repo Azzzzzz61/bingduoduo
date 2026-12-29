@@ -1,0 +1,359 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "000425",
+    "name": "徐工机械"
+  },
+  "plans": [
+    {
+      "target_type": "数值",
+      "topic": "2022年预算收入",
+      "plan_summary": "综合考虑行业、国内和国际形势，2022年公司预算收入845亿元。",
+      "source_page": 38,
+      "source_quote": "综合考虑行业、国内和国际形势，2022年公司预算收入845亿元。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212958957"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "降本增效与盈利能力提升",
+      "plan_summary": "推进通用件、关键件统型降本和采购降本，力争产品毛利率进一步提升、销售净利率达到预算目标。",
+      "source_page": 38,
+      "source_quote": "多措并举确保采购降本继续大幅压降，力争产品毛利率进一步提升和销售净利率达到预算目标。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212958957"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "强控风险与降本增效一号工程",
+      "plan_summary": "压实责任落地强控风险一号工程和降本增效一号工程。",
+      "source_page": 38,
+      "source_quote": "一方面，压实责任，高质量落地强控风险一号工程；另一方面，刀刃向内，高质量落地降本增效一号工程。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212958957"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "巴西制造与国际化运营标杆",
+      "plan_summary": "做实做优巴西制造，提升公开市场和后市场贡献能力，打造国际化运营标杆。",
+      "source_page": 39,
+      "source_quote": "继续做实做优巴西制造，高质量提升公开市场和后市场贡献能力，打造国际化运营的标杆；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212958957"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "海外基地建设",
+      "plan_summary": "做好印度、美国等海外基地建设，打造新的国际化管控模式，支撑国际化战略。",
+      "source_page": 39,
+      "source_quote": "做好印度、美国等基地建设，打造新的国际化管控模式，支撑公司国际化战略。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212958957"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "核心技术和核心零部件攻坚",
+      "plan_summary": "紧扣数字化、绿色化、国际化战略，推动核心技术和核心零部件协同产出。",
+      "source_page": 39,
+      "source_quote": "抓住绿色低碳的有利时机，精准切入到核心技术和核心零部件同时产出的道路。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212958957"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2023年预计收入增速",
+      "plan_summary": "综合考虑行业、国内和国际形势，2023年公司预计收入增长10%左右。",
+      "source_page": 36,
+      "source_quote": "综合考虑行业、国内和国际形势，2023 年公司预计收入增长10%左右。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216698987"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "应收账款压降",
+      "plan_summary": "压实强控风险和降本增效，通过优政策、联金融、压终端三大举措实现应收压降。",
+      "source_page": 36,
+      "source_quote": "二是压实强控风险和降本增效，通过优政策、联金融、压终端三大举措，实现应收压降；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216698987"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "库存压降",
+      "plan_summary": "通过精准研判市场、精准产销衔接、调整库存结构强力压降库存。",
+      "source_page": 36,
+      "source_quote": "通过精准研判市场、精准产销衔接、调整库存结构，强力压降库存；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216698987"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "毛利率提升",
+      "plan_summary": "从设计、制造、采购、管理销售等全价值链环节提质提效，确保毛利率不断提升。",
+      "source_page": 36,
+      "source_quote": "从全价值链环节提质提效，确保毛利率不断提升。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216698987"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "出口收入增长与海外管控架构",
+      "plan_summary": "坚定出口收入快速增长目标不动摇，强化海外体系化建设。",
+      "source_page": 37,
+      "source_quote": "坚定出口收入快速增长目标不动摇。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216698987"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "研发创新体系变革",
+      "plan_summary": "加快落地“1+6+N”创新体系变革，推进研究总院和6大分院体系、组织和流程建设。",
+      "source_page": 37,
+      "source_quote": "加快落地实施“1+6+N”创新体系变革，推进研究总院和6 大分院体系建设、组织建设和流程建设。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216698987"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "核心零部件配套率提升",
+      "plan_summary": "聚焦液压件、传动件、泵、阀和精密铸件等核心零部件研发制造，提升核心零部件配套率。",
+      "source_page": 37,
+      "source_quote": "聚焦液压件、传动件、泵、阀和精密铸件等核心零部件研发制造，不断提升核心零部件配套率。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216698987"
+    },
+    {
+      "target_type": "数值",
+      "topic": "限制性股票激励覆盖范围",
+      "plan_summary": "推进职业经理人制度，落地实施覆盖近2000名核心骨干的限制性股票激励。",
+      "source_page": 37,
+      "source_quote": "全面推进职业经理人制度，落地实施覆盖近2000名核心骨干的限制性股票激励",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216698987"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年预计收入增速",
+      "plan_summary": "综合考虑行业、国内和国际形势，2024年公司预计收入增长5%以上。",
+      "source_page": 38,
+      "source_quote": "综合考虑行业、国内和国际形势，2024 年公司预计收入增长5%以上。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219914131"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "流程数据驱动与IT固化",
+      "plan_summary": "坚持流程数据驱动，快速推进L4-L5级流程显化，结合IT系统建设做好流程固化。",
+      "source_page": 38,
+      "source_quote": "另一方面，坚持流程数据驱动，快速推进L4-L5 级流程显化，结合IT 系统建设做好流程固化",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219914131"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "国际化业绩与能力指标落地",
+      "plan_summary": "围绕国际化运营，落地营业收入、毛利率、两项资金压降及销售计划准确率等各项业绩与能力指标。",
+      "source_page": 39,
+      "source_quote": "坚定不移落地营业收入、毛利率、两项资金压降等各项业绩指标，坚定不移落地销售计划准确率、商务政策执行率、服务及时性等各项能力指标。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219914131"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "新能源技术规划落地",
+      "plan_summary": "系统规划6大研究分院突破方向，聚焦纯电、混动、氢能新能源技术规划落地。",
+      "source_page": 39,
+      "source_quote": "系统规划好6 大研究分院的突破方向，形成全公司科技创新的总牵引：聚焦纯电、混动、氢能新能源技术规划的落地。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219914131"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "关键核心零部件锻长补短",
+      "plan_summary": "全面提升液压油缸、液压阀、泵马达等液压核心零部件的产业能力、盈利能力和再制造能力。",
+      "source_page": 39,
+      "source_quote": "全面提升液压核心零部件产业能力、盈利能力、再制造能力，把液压油缸做的更优，液压阀做的更强，泵马达做的更快。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219914131"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "合规组织架构搭建",
+      "plan_summary": "加强合规体系建设，完成合规组织架构搭建，形成“业法融合”的合规管理团队。",
+      "source_page": 40,
+      "source_quote": "进一步加强合规体系建设，完成合规组织架构搭建，形成“业法融合”的合规管理团队。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219914131"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2025年营业收入增速目标",
+      "plan_summary": "2025年预计营业收入同比增长超10%，主要经营指标继续保持国内行业第一。",
+      "source_page": 34,
+      "source_quote": "2025 年预计营业收入同比增长超10%，持续抓好“三大增量”，重点突破“三个专项”",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223367769"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "净利润和现金流增幅目标",
+      "plan_summary": "2025年净利润、现金流增幅超过收入增幅，坚决守牢安全生产和环保底线。",
+      "source_page": 34,
+      "source_quote": "净利润、现金流增幅超收入增幅，坚决守牢安全生产和环保底线。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223367769"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "“十五五”规划编制启动",
+      "plan_summary": "深化战略管理工具应用，启动“十五五”规划编制工作。",
+      "source_page": 34,
+      "source_quote": "另一方面深化新战略管理工具应用，启动“十五五”规划编制工作，增强变革的前瞻性、系统性",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223367769"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "应收账款回款管理",
+      "plan_summary": "通过规范商务政策执行提升新业务回款率，专项治理提升存量到期回款率。",
+      "source_page": 34,
+      "source_quote": "一要以商务政策规范执行提升新业务回款率。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223367769"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "存货优化与压降",
+      "plan_summary": "正向提升销产供能力，逆向压降存量存货并进行超期治理和专项处置跟踪。",
+      "source_page": 34,
+      "source_quote": "二是存货优化方面，要正向提能力，逆向压存量。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223367769"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "后市场备件仓储网络建设",
+      "plan_summary": "打造“装机件+认证件+循环件”备件体系，构建国内“1+N”仓储网络和国际四级备件网络。",
+      "source_page": 35,
+      "source_quote": "要打造“装机件+认证件+循环件”备件体系，国内市场打造“1+N”仓储网络，国际市场推进“徐州总库+海外区域中心库+国家网点+项目库”四级备件网络。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223367769"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "新能源三条技术路线与核心部件",
+      "plan_summary": "聚焦纯电、混动、氢能3条技术路线，布局增程器、电池包、电机控制器等核心零部件并加速产业化。",
+      "source_page": 35,
+      "source_quote": "重点聚焦纯电、混动、氢能3 条技术路线，形成主机产品差异化竞争力。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223367769"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2026年营业收入增速目标",
+      "plan_summary": "2026年预计营业收入增长超10%，围绕“三个增量”“四个结构调整”“三座大山”“五个百分百”推进经营。",
+      "source_page": 32,
+      "source_quote": "2026 年预计营业收入增长超10%，向“三个增量”要规模，向“四个结构调整”要利润，向“三座大山”要现金流，向“五个百分百”要安全。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225240627"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "销产供及ERP重构二期推广",
+      "plan_summary": "加快销产供及ERP重构二期推广，实现全价值链纵向贯通。",
+      "source_page": 34,
+      "source_quote": "加快销产供＆ERP 重构二期推广，实现全价值链纵向贯通；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225240627"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "营销与供应链控制塔建设",
+      "plan_summary": "完成营销与供应链控制塔建设，实现关键业务全流程可视可控。",
+      "source_page": 34,
+      "source_quote": "完成营销与供应链控制塔建设，实现关键业务全流程可视可控；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225240627"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "海外应收与贸易链路风控",
+      "plan_summary": "重点海外大区落实“双买断制”并实施“一国一策”金融方案，强化国际业务规模与质量。",
+      "source_page": 34,
+      "source_quote": "海外推动营销模式与贸易链路优化，重点大区落实“双买断制”，实施“一国一策”金融方案，实现国际业务规模与质量双提升。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225240627"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "存货压降与超期治理",
+      "plan_summary": "深化存货超期治理与分级预警，压降长库龄库存，专人专线处置特殊产成品。",
+      "source_page": 34,
+      "source_quote": "“以存定销”深化超期治理与分级预警，压降长库龄库存，专人专线处置特殊产成品。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225240627"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "高端品质工程与质量提升",
+      "plan_summary": "实施矿山机械可靠性、全球化产品适应性、新能源产品品质三大高端品质工程，争创中国质量奖。",
+      "source_page": 34,
+      "source_quote": "实施矿山机械可靠性、全球化产品适应性、新能源产品品质三大高端品质工程，争创中国质量奖。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225240627"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "安全生产与EHS数字化",
+      "plan_summary": "构建“六化”安全治理体系，力争实现EHS数字化全覆盖。",
+      "source_page": 34,
+      "source_quote": "构建“六化”安全治理体系（网格化、专业化、数字化等），力争EHS 数字化全覆盖；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225240627"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "第二次股权激励落地",
+      "plan_summary": "扎实推进公司第二次股权激励落地，完善价值导向的激励约束机制。",
+      "source_page": 34,
+      "source_quote": "二是扎实推进公司第二次股权激励落地，构建以价值、能力、贡献为导向的激励约束机制。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225240627"
+    }
+  ]
+}

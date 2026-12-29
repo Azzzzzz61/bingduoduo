@@ -1,0 +1,279 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "603899",
+    "name": "晨光股份"
+  },
+  "plans": [
+    {
+      "target_type": "数值",
+      "topic": "2022年营业收入目标",
+      "plan_summary": "2022年公司计划实现营业收入2,090,000万元（即209亿元），同比增长19%。",
+      "source_page": 29,
+      "source_quote": "2022 年公司计划实现营业收入2,090,000 万元，同比增长19%",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212708801"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "全渠道布局与终端升级",
+      "plan_summary": "聚焦重点终端推进单店质量提升、加盟店升级和配送中心优化，推进办公直供及精品直供，提升联盟APP订单满足率和活跃终端数。",
+      "source_page": 30,
+      "source_quote": "聚焦重点终端，推进单店质量提升、加盟店升级和配送中心的优化升级，实现渠道升级；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212708801"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "数字化建设与数据中台",
+      "plan_summary": "建立统一数据标准，加强数据中台建设与数据治理，升级经销商信息系统，以数据驱动经营改善。",
+      "source_page": 30,
+      "source_quote": "建立统一的数据标准，提高晨光数据分析能力，进一步加强数据中台建设，加强数据治理，更好的以数据驱动经营改善。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212708801"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "物流和生产基地布局规划",
+      "plan_summary": "合理规划全国物流和产能布局，考虑在华南及其他地区布局新的物流和生产基地。",
+      "source_page": 30,
+      "source_quote": "考虑在华南及其他地区布局新的物流和生产基地，支持现有业务发展，提高供应链和物流的效能，实现可持续发展。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212708801"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "零售大店九木杂物社与生活馆发展",
+      "plan_summary": "九木杂物社提升高端化产品销售比例，晨光生活馆提升存量店铺单店质量与人效。",
+      "source_page": 30,
+      "source_quote": "九木杂物社作为晨光产品和品牌升级的桥头堡，将和公司一起来提升高端化产品在该渠道的销售比例。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212708801"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "晨光科力普项目执行与品类拓展",
+      "plan_summary": "重点关注已中标项目执行和新中标大型项目推进拓展，着力拓展营销礼品及MRO供应链开发，强化“四个在线”数字化建设。",
+      "source_page": 30,
+      "source_quote": "晨光科力普重点关注已中标项目的执行和新中标的大型项目的推进和拓展；着力拓展营销礼品及MRO 供应链的开发；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212708801"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2023年营业收入目标",
+      "plan_summary": "2023年公司计划实现营业收入246亿元，同比增长23%。",
+      "source_page": 31,
+      "source_quote": "2023 年公司计划实现营业收入246 亿元，同比增长23%",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216270686"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "传统核心业务产品优化",
+      "plan_summary": "产品开发减量提质，提高单款上柜率和销售贡献，提升新品存活率，通过IPD模式开发推广品类一盘货。",
+      "source_page": 31,
+      "source_quote": "产品开发减量提质，提高单款的上柜率和销售贡献，提升新品存活率；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216270686"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "全渠道布局与终端升级",
+      "plan_summary": "聚焦重点终端开展单店质量提升，提升必备品和次新品上柜率，推进总部直供、合作伙伴直供及线上多店铺精细化运营。",
+      "source_page": 31,
+      "source_quote": "聚焦重点终端开展单店质量提升，实现渠道升级，提升重点店铺与晨光的粘性；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216270686"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "晨光科力普业务场景拓展",
+      "plan_summary": "以办公一站式采购为基础，继续拓展MRO、营销礼品、员工福利业务场景，并推进全国仓储布局和效率改进。",
+      "source_page": 32,
+      "source_quote": "一站式采购为基础，继续拓展MRO、营销礼品、员工福利业务场景。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216270686"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "零售大店业务发展",
+      "plan_summary": "保持零售大店线下渠道快速增长和线上多渠道增长，实现复购率和客单价提升，九木杂物社提升高端化产品占比。",
+      "source_page": 32,
+      "source_quote": "保持线下渠道的快速增长和线上业务的多渠道增长，实现复购率和客单价的提升。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216270686"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年营业收入目标",
+      "plan_summary": "2024年公司计划实现营业收入275亿元，同比增长18%。",
+      "source_page": 28,
+      "source_quote": "2024 年公司计划实现营业收入275 亿元，同比增长18%",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219462488"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "传统核心业务产品优化",
+      "plan_summary": "产品开发减量提质，提高单款上柜率和销售贡献，聚焦经典畅销一盘货推广，结合自主孵化与外部IP合作拓展产品线。",
+      "source_page": 28,
+      "source_quote": "产品开发减量提质，提高单款上柜率和销售贡献，聚焦经典畅销一盘货推广。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219462488"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "全渠道布局与线上新分销模式",
+      "plan_summary": "聚焦重点终端单店质量提升与直供增量，探索新的线上分销管理模式以挖掘线上增长潜力。",
+      "source_page": 28,
+      "source_quote": "探索新的线上分销管理模式以充分挖掘线上增长潜力。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219462488"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "零售大店九木杂物社与生活馆升级",
+      "plan_summary": "保持零售大店线下及线上多渠道增长，九木杂物社提升高端化产品销售比例，晨光生活馆提升存量店铺单店质量。",
+      "source_page": 29,
+      "source_quote": "作为晨光产品和品牌升级的桥头堡，九木杂物社将和公司一起来提升高端化产品在该渠道的销售比例。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219462488"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "晨光科力普场景拓展与数字化",
+      "plan_summary": "以办公一站式采购为基础继续拓展MRO工业品、营销礼品、员工福利场景，并推动数字化平台创新与全国仓储效率改进。",
+      "source_page": 29,
+      "source_quote": "以办公一站式采购为基础，继续拓展MRO 工业品、营销礼品、员工福利业务场景。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219462488"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2025年营业收入目标",
+      "plan_summary": "2025年公司计划实现营业收入275亿元，同比增长13.50%。",
+      "source_page": 31,
+      "source_quote": "2025 年公司计划实现营业收入275 亿元，同比增长13.50%",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222895351"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "产品力提升与研发IP赋能",
+      "plan_summary": "提速技术与产品创新步伐，加大研发和创新投入，以爆款思路开发产品并加强IP赋能，提高单款上柜率和销售贡献。",
+      "source_page": 31,
+      "source_quote": "以消费者为中心，提速技术与产品创新步伐，加大研发和创新投入，以爆款思路开发产品。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222895351"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "全渠道布局与国际化加速",
+      "plan_summary": "深耕国内重点终端与线上新分销模式，并抓住海外市场机会加速国际化布局，创新渠道多元化。",
+      "source_page": 31,
+      "source_quote": "抓住海外市场机会，加速国际化布局，创新渠道多元化。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222895351"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "九木杂物社扩张与自有品牌提升",
+      "plan_summary": "九木杂物社聚焦精细化运营、规模化扩张和人才梯队建设，加强IP类产品资源投入并提升自有品牌占比。",
+      "source_page": 31,
+      "source_quote": "九木杂物社聚焦精细化运营、规模化扩张和人才梯队建设。加强IP 类产品资源投入和自有品牌占比，丰富产品结构。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222895351"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "晨光科力普AI赋能与自有产品占比",
+      "plan_summary": "利用AI技术为招投标注入新动力提升后平台效率，推进核心产品和自有产品开发并提高自营和自有产品销售比例。",
+      "source_page": 32,
+      "source_quote": "拥抱数字化发展趋势，利用AI 技术为招投标注入新动力，助力后平台效率的提升；推进核心产品和自有产品的开发，提高自营和自有产品的销售比例；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222895351"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2026年营业收入目标",
+      "plan_summary": "2026年公司计划实现营业收入278亿元，同比增长11%。",
+      "source_page": 35,
+      "source_quote": "2026 年公司计划实现营业收入278 亿元，同比增长11%",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225069140"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "传统核心业务产品力提升",
+      "plan_summary": "产品开发减量提质，提高单款上柜率和销售贡献，加大研发创新投入并强化IP赋能。",
+      "source_page": 35,
+      "source_quote": "产品开发减量提质，提高单款上柜率和销售贡献；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225069140"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "全渠道布局与国际化推进",
+      "plan_summary": "聚焦重点城市与头部大店提升单店质量，探索线上差异化分销模式，并抓住海外市场机会加速国际化布局。",
+      "source_page": 36,
+      "source_quote": "抓住海外市场机会，加速国际化布局，创新渠道多元化。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225069140"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "九木杂物社渠道拓展",
+      "plan_summary": "持续拓展渠道数量扩大渠道优势，保持线下渠道快速增长和线上多渠道增长，加大IP投入与自有品牌占比。",
+      "source_page": 36,
+      "source_quote": "持续拓展渠道数量，进一步扩大渠道优势，保持线下渠道的快速增长和线上业务的多渠道增长。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225069140"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "科力普集团自营占比与盈利改善",
+      "plan_summary": "聚焦核心品类与自有产品体系建设，提升自营与自有产品销售占比，推动毛利率与净利率稳步改善。",
+      "source_page": 36,
+      "source_quote": "聚焦核心品类与自有产品体系建设，提升自营与自有产品销售占比，推动毛利率与净利率稳步改善；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225069140"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "科力普集团启动分拆上市项目",
+      "plan_summary": "启动科力普集团分拆上市项目，发挥资本市场优化资源配置作用，进一步提升其核心竞争力。",
+      "source_page": 36,
+      "source_quote": "启动分拆上市项目，发挥资本市场优化资源配置的作用，进一步提升科力普集团的核心竞争力，实现高质量、可持续发展。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225069140"
+    }
+  ]
+}

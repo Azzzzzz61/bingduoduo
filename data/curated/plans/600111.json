@@ -1,0 +1,559 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "600111",
+    "name": "北方稀土"
+  },
+  "plans": [
+    {
+      "target_type": "方向表述",
+      "topic": "稳产保供与“四降两提”",
+      "plan_summary": "2022年严格执行国家稀土总量控制指标，拓展外部稀土矿来源，深化“四降两提”优化收率、成本、质量、能耗等指标。",
+      "source_page": 46,
+      "source_quote": "深化“四降两提”，对标找差深挖内潜，持续优化收率、成本、质量、能耗等指标。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212920574"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "设立原料与磁性材料事业部",
+      "plan_summary": "2022年实施内部专业化整合，以稀土原料和磁性材料板块为试点，打造原料事业部和磁性材料事业部。",
+      "source_page": 47,
+      "source_quote": "实施内部专业化整合，以事业部制为桥梁，推动形成基地化管理新模式。以稀土原料板块为试点，打造原料事业部；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212920574"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "完成低温焙烧与甘肃稀土萃取改造项目",
+      "plan_summary": "2022年完成低温焙烧和甘肃稀土萃取升级改造项目建设。",
+      "source_page": 48,
+      "source_quote": "完成低温焙烧和甘肃稀土萃取升级改造项目建设；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212920574"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "绿色冶炼与新材料基地项目推进",
+      "plan_summary": "2022年推进绿色冶炼升级改造、钕铁硼废料回收、新建废渣库及稀土新材料创新基地和创新中试基地项目建设。",
+      "source_page": 48,
+      "source_quote": "推进绿色冶炼升级改造、钕铁硼废料回收及新建废渣库项目，提升产业绿色循环发展水平；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212920574"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "制定碳达峰碳中和路线图",
+      "plan_summary": "2022年制定碳达峰碳中和路线图，推动生产方式向节能降碳转型，降低碳排总量。",
+      "source_page": 49,
+      "source_quote": "制定碳达峰碳中和路线图，推动生产方式向节能降碳转型，降低碳排总量。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212920574"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "国企改革三年行动全面收官",
+      "plan_summary": "2022年对标宝武集团深化体制机制改革，确保国企改革三年行动全面收官。",
+      "source_page": 50,
+      "source_quote": "确保国企改革三年行动全面收官。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212920574"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "全面推行“双合同制”管理",
+      "plan_summary": "2022年全面推行“双合同制”管理，以劳动合同解决身份问题、岗位合同解决进出问题。",
+      "source_page": 50,
+      "source_quote": "全面推行“双合同制”管理，以劳动合同解决身份问题、岗位合同解决进出问题。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212920574"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2023年营业收入目标",
+      "plan_summary": "2023年全年计划实现营业收入426.6亿元（不构成实质业绩承诺）。",
+      "source_page": 46,
+      "source_quote": "生产经营目标：全年实现营业收入426.6 亿元，利润总额64 亿元。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216520852"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2023年利润总额目标",
+      "plan_summary": "2023年全年计划实现利润总额64亿元（不构成实质业绩承诺）。",
+      "source_page": 46,
+      "source_quote": "生产经营目标：全年实现营业收入426.6 亿元，利润总额64 亿元。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216520852"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2023年千人负伤率上限",
+      "plan_summary": "2023年安全目标为不发生一般及以上安全事故、工亡事故为零、千人负伤率≤1.00‰。",
+      "source_page": 47,
+      "source_quote": "方企业）为零，千人负伤率≤1.00‰。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216520852"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2023年工业固废及危废安全处置率",
+      "plan_summary": "2023年各单位工业固废、危废安全处置率达到100%，辐射安全事故发生率为零。",
+      "source_page": 47,
+      "source_quote": "各单位工业固废、危废安全处置率达到100%，辐射安全事故发生率为零。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216520852"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2023年研发投入强度",
+      "plan_summary": "2023年研发投入强度不低于4%。",
+      "source_page": 47,
+      "source_quote": "科技创新目标：研发投入强度不低于4%。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216520852"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2023年申报承担科研项目数量",
+      "plan_summary": "2023年申报承担国家级科研项目不少于1项，自治区级不少于2项，盟市级不少于3项。",
+      "source_page": 47,
+      "source_quote": "申报承担国家级项目不少于1 项，自治区级不少于2 项，盟市级项目不少于3 项。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216520852"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2023年成果转化项目数量",
+      "plan_summary": "2023年成果转化项目不少于2项。",
+      "source_page": 47,
+      "source_quote": "申报承担国家级项目不少于1 项，自治区级不少于2 项，盟市级项目不少于3 项。成果转化项目不少于2 项。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216520852"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2023年全年项目开工率",
+      "plan_summary": "2023年全年项目开工率不低于80%。",
+      "source_page": 47,
+      "source_quote": "其他管理指标：全年项目开工率不低于80%，投资完成率不低于60%。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216520852"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2023年投资完成率",
+      "plan_summary": "2023年投资完成率不低于60%。",
+      "source_page": 47,
+      "source_quote": "其他管理指标：全年项目开工率不低于80%，投资完成率不低于60%。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216520852"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "永磁电机产线竣工达产",
+      "plan_summary": "2023年推动永磁电机产线竣工达产，培育细分领域龙头产品。",
+      "source_page": 47,
+      "source_quote": "推动永磁电机产线竣工达产，努力培育一批细分领域龙头产品。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216520852"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "甘肃稀土及飞达稀土新建项目投产",
+      "plan_summary": "2023年推动甘肃稀土及飞达稀土新建项目按期投产。",
+      "source_page": 48,
+      "source_quote": "推动甘肃稀土及飞达稀土新建项目按期投产。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216520852"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "全产业链碳核算系统开发",
+      "plan_summary": "2023年完成公司全产业链碳核算系统开发和全生命周期评价。",
+      "source_page": 49,
+      "source_quote": "完成公司全产业链碳核算系统开发和全生命周期评价，力争牵头稀土领域“双碳”标准制定。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216520852"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "消灭经营性亏损企业",
+      "plan_summary": "2023年巩固“两非两资”企业处置成果，消灭经营性亏损企业。",
+      "source_page": 50,
+      "source_quote": "巩固“两非两资”企业处置成果，消灭经营性亏损企业，提升公司运营质量。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216520852"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "储氢股权整合与营销中心成立",
+      "plan_summary": "2023年启动冶炼分离板块事业部构建，完成储氢板块股权整合，并成立营销中心。",
+      "source_page": 51,
+      "source_quote": "启动冶炼分离板块事业部构建，完成储氢板块股权整合",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216520852"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年营业收入目标",
+      "plan_summary": "2024年计划实现营业收入430亿元以上（不构成业绩承诺）。",
+      "source_page": 47,
+      "source_quote": "实现营业收入430 亿元以上，利润总额43 亿元以上。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219666409"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年利润总额目标",
+      "plan_summary": "2024年计划实现利润总额43亿元以上（不构成业绩承诺）。",
+      "source_page": 47,
+      "source_quote": "实现营业收入430 亿元以上，利润总额43 亿元以上。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219666409"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年冶炼分离产品产量",
+      "plan_summary": "2024年计划生产冶炼分离产品192050吨。",
+      "source_page": 47,
+      "source_quote": "生产冶炼分离产品192050 吨，二次资源利用3600 吨，稀土金属26200吨，功能材料100070 吨。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219666409"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年二次资源利用产量",
+      "plan_summary": "2024年计划二次资源利用3600吨。",
+      "source_page": 47,
+      "source_quote": "生产冶炼分离产品192050 吨，二次资源利用3600 吨，稀土金属26200吨，功能材料100070 吨。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219666409"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年稀土金属产量",
+      "plan_summary": "2024年计划生产稀土金属26200吨。",
+      "source_page": 47,
+      "source_quote": "生产冶炼分离产品192050 吨，二次资源利用3600 吨，稀土金属26200吨，功能材料100070 吨。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219666409"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年功能材料产量",
+      "plan_summary": "2024年计划生产功能材料100070吨。",
+      "source_page": 47,
+      "source_quote": "生产冶炼分离产品192050 吨，二次资源利用3600 吨，稀土金属26200吨，功能材料100070 吨。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219666409"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年安全生产与负伤率上限",
+      "plan_summary": "2024年不发生一般及以上安全事故，工亡事故（含相关方企业）为零，千人负伤率≤1.00‰。",
+      "source_page": 47,
+      "source_quote": "不发生一般及以上安全事故，工亡事故（含相关方企业）为零，千人负伤率≤1.00‰。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219666409"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年基建技改和合资合作项目投资",
+      "plan_summary": "2024年计划基建技改和合资合作项目投资43.7亿元。",
+      "source_page": 47,
+      "source_quote": "基建技改和合资合作项目投资43.7 亿元，全年项目开工率不低于80%，投资完成率不低于85%。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219666409"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年全年项目开工率",
+      "plan_summary": "2024年全年项目开工率不低于80%。",
+      "source_page": 47,
+      "source_quote": "基建技改和合资合作项目投资43.7 亿元，全年项目开工率不低于80%，投资完成率不低于85%。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219666409"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年投资完成率",
+      "plan_summary": "2024年投资完成率不低于85%。",
+      "source_page": 47,
+      "source_quote": "基建技改和合资合作项目投资43.7 亿元，全年项目开工率不低于80%，投资完成率不低于85%。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219666409"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年研发投入强度",
+      "plan_summary": "2024年研发投入强度达到4.5%以上。",
+      "source_page": 47,
+      "source_quote": "“一利五率”等重点攻关指标较上年取得明显进步，研发投入强度达到4.5%以上。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219666409"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "绿色冶炼升级改造项目一期完工",
+      "plan_summary": "2024年全力保障并加快推进绿色冶炼升级改造项目建设，年内完成一期工程建设。",
+      "source_page": 49,
+      "source_quote": "全力保障并加快推进绿色冶炼升级改造项目建设，年内完成一期工程建设。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219666409"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "抛光粉及北方嘉轩电机项目达产见效",
+      "plan_summary": "2024年推动抛光粉项目及子公司北方嘉轩电机项目达产见效。",
+      "source_page": 50,
+      "source_quote": "推动子公司北方嘉轩电机项目达产见效；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219666409"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "启动湿法冶金中试等基地建设",
+      "plan_summary": "2024年启动湿法冶金中试基地、稀土金属及合金孵化基地建设。",
+      "source_page": 51,
+      "source_quote": "启动湿法冶金中试基地、稀土金属及合金孵化基地建设",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219666409"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2025年营业收入目标",
+      "plan_summary": "2025年计划实现营业收入372.17亿元以上（不构成实质业绩承诺）。",
+      "source_page": 48,
+      "source_quote": "实现营业收入372.17 亿元以上，利润总额28.20 亿元以上；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223149085"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2025年利润总额目标",
+      "plan_summary": "2025年计划实现利润总额28.20亿元以上（不构成实质业绩承诺）。",
+      "source_page": 48,
+      "source_quote": "实现营业收入372.17 亿元以上，利润总额28.20 亿元以上；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223149085"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "绿色冶炼升级改造一期全面达产",
+      "plan_summary": "2025年推动绿色冶炼升级改造项目一期工程全面达产。",
+      "source_page": 48,
+      "source_quote": "推动绿色冶炼升级改造项目一期工程全面达产，推动公司产量提升。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223149085"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "启动绿色冶炼升级改造二期建设",
+      "plan_summary": "2025年底前启动绿色冶炼升级改造二期工程建设。",
+      "source_page": 49,
+      "source_quote": "年底前启动绿色冶炼升级改造二期工程建设；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223149085"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "甘肃稀土与华星稀土在建项目竣工达产",
+      "plan_summary": "2025年推动甘肃稀土、华星稀土在建项目竣工达产。",
+      "source_page": 49,
+      "source_quote": "推动甘肃稀土、华星稀土在建项目竣工达产，北方中鑫安泰稀土金属项目开工建设。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223149085"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "北方中鑫安泰稀土金属项目开工",
+      "plan_summary": "2025年推动北方中鑫安泰稀土金属项目开工建设。",
+      "source_page": 49,
+      "source_quote": "推动甘肃稀土、华星稀土在建项目竣工达产，北方中鑫安泰稀土金属项目开工建设。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223149085"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "磁材增产提质项目投产",
+      "plan_summary": "2025年加快磁性材料产业链增产提质项目投产，进军高端磁体产业。",
+      "source_page": 49,
+      "source_quote": "加快磁性材料产业链增产提质项目投产，优化产能布局，进军高端磁体产业。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223149085"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "稀土铝合金产业化",
+      "plan_summary": "2025年高纯金属与合金产业链实现稀土铝合金产业化，做大增量。",
+      "source_page": 49,
+      "source_quote": "高纯金属与合金产业链要实现稀土铝合金产业化，做大增量。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223149085"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "完成国家重点研发及科技突围项目",
+      "plan_summary": "2025年完成国家重点研发计划项目及自治区科技“突围”项目。",
+      "source_page": 50,
+      "source_quote": "完成国家重点研发计划项目及自治区科技“突围”项目。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223149085"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "建成稀土湿法冶金中试基地",
+      "plan_summary": "2025年建成稀土湿法冶金中试基地，提升产品供给能力。",
+      "source_page": 50,
+      "source_quote": "建成稀土湿法冶金中试基地，提升产品供给能力；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223149085"
+    },
+    {
+      "target_type": "数值",
+      "topic": "建成稀土功能助剂等四条中试线",
+      "plan_summary": "2025年完成稀土功能助剂等四条中试线建设，形成产能规模。",
+      "source_page": 50,
+      "source_quote": "完成稀土功能助剂等四条中试线建设，形成产能规模。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223149085"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2026年营业收入目标",
+      "plan_summary": "2026年计划实现营业收入440亿元以上（不构成实质业绩承诺）。",
+      "source_page": 41,
+      "source_quote": "实现营业收入440 亿元以上，利润总额35 亿元以上。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225118607"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2026年利润总额目标",
+      "plan_summary": "2026年计划实现利润总额35亿元以上（不构成实质业绩承诺）。",
+      "source_page": 41,
+      "source_quote": "实现营业收入440 亿元以上，利润总额35 亿元以上。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225118607"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "北方金龙分离产线试生产",
+      "plan_summary": "2026年推动北方金龙分离产线年内实现试生产。",
+      "source_page": 42,
+      "source_quote": "推动北方金龙分离产线年内实现试生产。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225118607"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "北方磁材数字绿色技术赋能项目稳产达产",
+      "plan_summary": "2026年推动北方磁材数字绿色技术赋能项目稳产达产，拓展稀土永磁材料细分应用领域。",
+      "source_page": 42,
+      "source_quote": "推动北方磁材数字绿色技术赋能项目稳产达产，拓展稀土永磁材料细分应用领域。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225118607"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "构建采销协同管理平台",
+      "plan_summary": "2026年构建采销协同管理平台，形成覆盖“采、产、存、销、财”业务流程闭环，实现业财一体化。",
+      "source_page": 42,
+      "source_quote": "构建采销协同管理平台，形成覆盖“采、产、存、销、财”业务流程闭环，实现业财一体化。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225118607"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "绿色冶炼改造一期稳产高产",
+      "plan_summary": "2026年全力保障绿色冶炼升级改造项目一期稳产高产。",
+      "source_page": 41,
+      "source_quote": "全力保障绿色冶炼升级改造项目一期稳产高产。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225118607"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "新增培育专精特新企业",
+      "plan_summary": "2026年落实专精特新企业“倍增”行动要求，新增培育专精特新企业。",
+      "source_page": 43,
+      "source_quote": "落实专精特新企业“倍增”行动要求，新增培育专精特新企业。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225118607"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "建成财务共享体系与法务共享系统",
+      "plan_summary": "2026年建成规范高效的财务共享体系并建立法务共享系统。",
+      "source_page": 43,
+      "source_quote": "加强财务信息化建设，建成规范、高效、适配的财务共享体系。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225118607"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "保持稀土行业市值规模第一",
+      "plan_summary": "2026年提升市值管理绩效，保持公司市值规模稀土行业第一。",
+      "source_page": 44,
+      "source_quote": "提升市值管理绩效，保持公司市值规模稀土行业第一。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225118607"
+    }
+  ]
+}

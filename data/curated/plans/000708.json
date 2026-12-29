@@ -1,0 +1,349 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "000708",
+    "name": "中信特钢"
+  },
+  "plans": [
+    {
+      "target_type": "数值",
+      "topic": "2022年销售总量",
+      "plan_summary": "2022年销售总量目标1490万吨，力争1550万吨。",
+      "source_page": 29,
+      "source_quote": "公司2022 年主要生产经营目标为：销售总量1490 万吨，力争1550 万吨，其中出口145 万吨。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212540500"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2022年出口销量",
+      "plan_summary": "2022年出口销量目标145万吨。",
+      "source_page": 29,
+      "source_quote": "公司2022 年主要生产经营目标为：销售总量1490 万吨，力争1550 万吨，其中出口145 万吨。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212540500"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "2022年“卡脖子”项目突破与研发",
+      "plan_summary": "2022年目标突破数个“卡脖子”项目，加大“三高一特”产品开发，力争拳头产品产销量再提升。",
+      "source_page": 29,
+      "source_quote": "2022 年目标突破数个“卡脖子”项目，进一步加大“三高一特”产品的品种开发，持续保持较高的研发投入，力争2022 年公司的拳头产品产销量再提升，产品结构得到深入优化。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212540500"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "天津钢管年度扭亏为盈",
+      "plan_summary": "推动天津钢管经营管理与改革，打赢2022年度扭亏为盈攻坚战。",
+      "source_page": 29,
+      "source_quote": "天津钢管将通过经营管理，积极适应形势变化，实现经营能力、技术创新、员工素质、管理改革、产业发展和党的建设的新突破，竭力提升钢管行业竞争力和品牌价值，打赢年度扭亏为盈攻坚战。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212540500"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "青岛特钢全球灯塔工厂建设",
+      "plan_summary": "2022年力争将青岛特钢5#、6#高线完善建设成为特钢首个全球灯塔工厂。",
+      "source_page": 30,
+      "source_quote": "2022 年力争将青岛特钢5#、6#高线完善建设成为特钢首个全球灯塔工厂；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212540500"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "智能制造示范线建设",
+      "plan_summary": "加快建成兴澄特钢炼铁智控中心、棒材炼轧智能产线和铜陵特材绿色焦化等示范线。",
+      "source_page": 30,
+      "source_quote": "同时加快建成兴澄特钢炼铁智控中心、棒材炼轧智能产线和铜陵特材绿色焦化等示范线；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212540500"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "完成财务共享服务中心建设",
+      "plan_summary": "重点完成财务共享服务中心建设。",
+      "source_page": 30,
+      "source_quote": "重点完成财务共享服务中心建设。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212540500"
+    },
+    {
+      "target_type": "数值",
+      "topic": "铜陵特材80MW机组与15万吨新材料项目",
+      "plan_summary": "推进铜陵特材80兆瓦亚临界机组和年产15万吨先进结构性新材料项目建设。",
+      "source_page": 30,
+      "source_quote": "铜陵特材80 兆瓦亚临界机组和年产15 万吨先进结构性新材料项目，为公司的长远发展奠定基础。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212540500"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2023年销售总量",
+      "plan_summary": "2023年销售总量目标1771万吨。",
+      "source_page": 31,
+      "source_quote": "公司2023 年主要生产经营目标为：销售总量1771 万吨，其中出口230 万吨。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216147480"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2023年出口销量",
+      "plan_summary": "2023年出口销量目标230万吨。",
+      "source_page": 31,
+      "source_quote": "公司2023 年主要生产经营目标为：销售总量1771 万吨，其中出口230 万吨。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216147480"
+    },
+    {
+      "target_type": "数值",
+      "topic": "市占率超40%的行业小巨人产品",
+      "plan_summary": "2023年全年目标打造数十个市场占有率大于40%的细分品种行业小巨人产品。",
+      "source_page": 32,
+      "source_quote": "全年目标打造数十个市场占有率大于40%的细分品种、有话语权的行业小巨人产品。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216147480"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "冶钢氢能加热炉试验改造项目",
+      "plan_summary": "推进冶钢氢能加热炉试验改造项目顺利完工达标，推动中国特钢行业PCR相关标准制定。",
+      "source_page": 32,
+      "source_quote": "推进冶钢氢能加热炉试验改造项目顺利完工达标，推动中国特钢行业PCR 相关标准的制定，做好绿色低碳特钢评价体系建设，提高公司在行业内绿色低碳发展的影响力。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216147480"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "智能制造示范产线建设",
+      "plan_summary": "力争完成兴澄特钢精品棒材示范产线、大冶特钢460数字钢管示范产线建设。",
+      "source_page": 32,
+      "source_quote": "持续推进多条智能制造示范产线建设，力争完成兴澄特钢精品棒材示范产线、大冶特钢460 数字钢管示范产线建设。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216147480"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "大数据中心与“两地三中心”建设",
+      "plan_summary": "推进公司大数据中心建设，建立数据资产目录，形成“两地三中心”数据底座。",
+      "source_page": 32,
+      "source_quote": "推进公司大数据中心建设，构建数据管理体系，建立公司数据资产目录，形成“两地三中心”数据底座，充分挖掘数据价值，支撑精准采购、财务分析以及生产对标，赋能生产经营管控。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216147480"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年销售总量",
+      "plan_summary": "2024年销售总量目标1920万吨。",
+      "source_page": 31,
+      "source_quote": "公司2024 年主要生产经营目标为：销售总量1920 万吨，其中出口280 万吨。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219298022"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年出口销量",
+      "plan_summary": "2024年出口销量目标280万吨。",
+      "source_page": 31,
+      "source_quote": "公司2024 年主要生产经营目标为：销售总量1920 万吨，其中出口280 万吨。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219298022"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "无缝钢管与“两高一特”产品拓展",
+      "plan_summary": "着力提升无缝钢管盈利能力，保持“两高一特”产品快速增长，打造新的业绩增长点。",
+      "source_page": 31,
+      "source_quote": "重点将致力构建国内无缝钢管产业新格局，着力提升无缝钢管盈利能力，保持“两高一特”产品的快速增长，将无缝钢管、“两高一特”产品打造成为新的业绩增长点。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219298022"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "研发平台与国家重点实验室建设",
+      "plan_summary": "推动重大科技基础研究项目，推进共建国家重点实验室项目，科学增加研发投入。",
+      "source_page": 31,
+      "source_quote": "推动重大科技基础研究项目，推进共建国家重点实验室项目，打造具有全球影响力的产业科技创新中心。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219298022"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "“极致成本”与“极致效率”攻关",
+      "plan_summary": "从采购、增产、工艺、节能、管理等维度落实降本增效，推进“极致效率”流程优化。",
+      "source_page": 31,
+      "source_quote": "着力推进落实“极致成本”攻关。从“采购、增产、工艺、节能、管理”等多个维度落实降本增效工作，强化指标对标，深挖降本潜能。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219298022"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "碳管理平台与靖江特钢近零碳电炉建设",
+      "plan_summary": "开展碳管理平台投建，加快推进靖江特钢近零碳电炉建设，提高绿电配给。",
+      "source_page": 31,
+      "source_quote": "二是有计划地布局极致能效、智慧冶炼、氢冶金、碳捕集回收等先进技术，加快推进靖江特钢近零碳电炉建设，全面推动高效工厂的建设，提高绿电配给，以新技术、新模式、新业态推动实现全产业链低碳融合发展。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219298022"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "海外业务与国际化布局",
+      "plan_summary": "寻找生产、技术、贸易合作伙伴，尽快实现海外布局。",
+      "source_page": 32,
+      "source_quote": "在国际化布局方面，坚持以业务为导向，按照补短板、强弱项、延伸产业链、价值链的原则，充分发挥海外资源、能力和优势，依托公司在国际市场的客户基础和品牌效应，寻找生产、技术、贸易合作伙伴，尽快实现海外布局。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219298022"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2025年销售总量",
+      "plan_summary": "2025年销售总量目标1860万吨。",
+      "source_page": 27,
+      "source_quote": "公司2025 年主要生产经营目标为：销售总量1860 万吨，其中出口265 万吨。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222847166"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2025年出口销量",
+      "plan_summary": "2025年出口销量目标265万吨。",
+      "source_page": 27,
+      "source_quote": "公司2025 年主要生产经营目标为：销售总量1860 万吨，其中出口265 万吨。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222847166"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "成立并运行专业能源工程项目公司",
+      "plan_summary": "成立并运行专业能源工程项目公司，推动能源用钢增量增效。",
+      "source_page": 27,
+      "source_quote": "成立并运行专业能源工程项目公司，紧盯重大工程项目，推动能源用钢增量增效；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222847166"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "兴澄特钢双碳标准化管理平台二期建设",
+      "plan_summary": "以兴澄特钢为试点开展双碳标准化管理平台二期建设，实现订单级碳足迹精准核算。",
+      "source_page": 27,
+      "source_quote": "加快绿色低碳转型，以兴澄特钢为试点，率先开展双碳标准化管理平台二期建设，推进全流程数据采集与平台对接，实现订单级碳足迹的精准核算；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222847166"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "“双碳最佳实践能效标杆示范企业”创建",
+      "plan_summary": "兴澄特钢、大冶特钢、青岛特钢完成“双碳最佳实践能效标杆示范企业”创建工作。",
+      "source_page": 27,
+      "source_quote": "推进重点工序能效提升，兴澄特钢、大冶特钢、青岛特钢完成“双碳最佳实践能效标杆示范企业”创建工作；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222847166"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "ESG管理与评级提升",
+      "plan_summary": "提升ESG管理水平，实现评级突破并达到行业世界先进水平。",
+      "source_page": 28,
+      "source_quote": "提升ESG 管理水平，实现评级突破并达到行业世界先进水平。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222847166"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "海外项目布局推进",
+      "plan_summary": "加速推进中东与东南亚等重点区域的项目，迈出特钢海外布局第一步。",
+      "source_page": 28,
+      "source_quote": "坚定国际化开拓步伐，秉持“积极进取、稳步推进、风险可控”原则，加速推进中东与东南亚等重点区域的项目，迈出特钢海外布局坚实的第一步。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222847166"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2026年销售总量",
+      "plan_summary": "2026年销售总量目标1910万吨。",
+      "source_page": 24,
+      "source_quote": "公司2026 年主要生产经营目标为：销售总量1910 万吨，其中出口240 万吨。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225012401"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2026年出口销量",
+      "plan_summary": "2026年出口销量目标240万吨。",
+      "source_page": 24,
+      "source_quote": "公司2026 年主要生产经营目标为：销售总量1910 万吨，其中出口240 万吨。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225012401"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "低碳电炉标志性项目建设与达产达效",
+      "plan_summary": "推动兴澄特钢绿色精品电炉特殊钢项目建设，推动靖江特钢近零碳电炉项目达产达效。",
+      "source_page": 24,
+      "source_quote": "推动兴澄特钢绿色精品电炉特殊钢项目建设，推动靖江特钢近零碳电炉项目达产达效；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225012401"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "低碳创新平台落地与碳因子库建设",
+      "plan_summary": "推动“特钢双碳创新研究院”和“特钢低碳创新工作室”顺利落地，推进钢铁行业碳因子库建设。",
+      "source_page": 24,
+      "source_quote": "承接国家特钢低碳重大平台任务，推动与国家碳计量中心合作的“特钢双碳创新研究院”和“特钢低碳创新工作室”顺利落地，推进钢铁行业碳因子库建设",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225012401"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "“管通天下”平台升级与试点运营",
+      "plan_summary": "推动“管通天下”平台功能升级与试点运营，推进特钢行业可信数据空间建设。",
+      "source_page": 24,
+      "source_quote": "推动“管通天下”平台功能升级与试点运营，优化情报网络工具建设，以数字化创新重塑产业服务生态，培育新的业务增长点。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225012401"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "高附加值产品出口占比提升",
+      "plan_summary": "2026年提高高附加值产品的出口占比，深化技术营销与服务转型，开拓东南亚与欧美市场。",
+      "source_page": 25,
+      "source_quote": "2026 年出口环境严峻复杂，公司将坚定开拓国际市场，提高高附加值产品的出口占比，深化技术营销与服务转型，推进关键区域机构职能提升和本地化运营；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225012401"
+    }
+  ]
+}

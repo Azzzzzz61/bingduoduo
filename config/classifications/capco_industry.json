@@ -13,6 +13,10 @@
       "name": "农、林、牧、渔业",
       "industries": [
         {
+          "code": "01",
+          "name": "农业"
+        },
+        {
           "code": "03",
           "name": "畜牧业"
         },
@@ -37,6 +41,10 @@
         {
           "code": "09",
           "name": "有色金属矿采选业"
+        },
+        {
+          "code": "11",
+          "name": "开采专业及辅助性活动"
         }
       ]
     },
@@ -57,12 +65,44 @@
           "name": "酒、饮料和精制茶制造业"
         },
         {
+          "code": "17",
+          "name": "纺织业"
+        },
+        {
+          "code": "18",
+          "name": "纺织服装、服饰业"
+        },
+        {
+          "code": "21",
+          "name": "家具制造业"
+        },
+        {
+          "code": "22",
+          "name": "造纸和纸制品业"
+        },
+        {
+          "code": "24",
+          "name": "文教、工美、体育和娱乐用品制造业"
+        },
+        {
+          "code": "25",
+          "name": "石油、煤炭及其他燃料加工业"
+        },
+        {
           "code": "26",
           "name": "化学原料和化学制品制造业"
         },
         {
           "code": "27",
           "name": "医药制造业"
+        },
+        {
+          "code": "28",
+          "name": "化学纤维制造业"
+        },
+        {
+          "code": "29",
+          "name": "橡胶和塑料制品业"
         },
         {
           "code": "30",
@@ -75,6 +115,10 @@
         {
           "code": "32",
           "name": "有色金属冶炼和压延加工业"
+        },
+        {
+          "code": "33",
+          "name": "金属制品业"
         },
         {
           "code": "34",
@@ -99,6 +143,14 @@
         {
           "code": "39",
           "name": "计算机、通信和其他电子设备制造业"
+        },
+        {
+          "code": "40",
+          "name": "仪器仪表制造业"
+        },
+        {
+          "code": "42",
+          "name": "废弃资源综合利用业"
         }
       ]
     },
@@ -109,6 +161,10 @@
         {
           "code": "44",
           "name": "电力、热力生产和供应业"
+        },
+        {
+          "code": "45",
+          "name": "燃气生产和供应业"
         },
         {
           "code": "46",
@@ -131,6 +187,10 @@
       "name": "批发和零售业",
       "industries": [
         {
+          "code": "51",
+          "name": "批发业"
+        },
+        {
           "code": "52",
           "name": "零售业"
         }
@@ -145,12 +205,20 @@
           "name": "铁路运输业"
         },
         {
+          "code": "54",
+          "name": "道路运输业"
+        },
+        {
           "code": "55",
           "name": "水上运输业"
         },
         {
           "code": "56",
           "name": "航空运输业"
+        },
+        {
+          "code": "58",
+          "name": "多式联运和运输代理业"
         },
         {
           "code": "60",
@@ -175,6 +243,10 @@
         {
           "code": "63",
           "name": "电信、广播电视和卫星传输服务"
+        },
+        {
+          "code": "64",
+          "name": "互联网和相关服务"
         },
         {
           "code": "65",
@@ -231,6 +303,14 @@
         {
           "code": "73",
           "name": "研究和试验发展"
+        },
+        {
+          "code": "74",
+          "name": "专业技术服务业"
+        },
+        {
+          "code": "75",
+          "name": "科技推广和应用服务业"
         }
       ]
     },
@@ -328,6 +408,20 @@
       "industry_name": "电气机械和器材制造业",
       "source_page": 2
     },
+    "000338": {
+      "sector_code": "C",
+      "sector_name": "制造业",
+      "industry_code": "36",
+      "industry_name": "汽车制造业",
+      "source_page": 2
+    },
+    "000425": {
+      "sector_code": "C",
+      "sector_name": "制造业",
+      "industry_code": "35",
+      "industry_name": "专用设备制造业",
+      "source_page": 3
+    },
     "000538": {
       "sector_code": "C",
       "sector_name": "制造业",
@@ -356,6 +450,20 @@
       "industry_name": "电气机械和器材制造业",
       "source_page": 6
     },
+    "000657": {
+      "sector_code": "C",
+      "sector_name": "制造业",
+      "industry_code": "33",
+      "industry_name": "金属制品业",
+      "source_page": 6
+    },
+    "000708": {
+      "sector_code": "C",
+      "sector_name": "制造业",
+      "industry_code": "31",
+      "industry_name": "黑色金属冶炼和压延加工业",
+      "source_page": 7
+    },
     "000719": {
       "sector_code": "R",
       "sector_name": "文化、体育和娱乐业",
@@ -369,6 +477,13 @@
       "industry_code": "39",
       "industry_name": "计算机、通信和其他电子设备制造业",
       "source_page": 7
+    },
+    "000776": {
+      "sector_code": "J",
+      "sector_name": "金融业",
+      "industry_code": "67",
+      "industry_name": "资本市场服务",
+      "source_page": 8
     },
     "000858": {
       "sector_code": "C",
@@ -405,6 +520,13 @@
       "industry_name": "农、林、牧、渔专业及辅助性活动",
       "source_page": 12
     },
+    "001965": {
+      "sector_code": "G",
+      "sector_name": "交通运输、仓储和邮政业",
+      "industry_code": "54",
+      "industry_name": "道路运输业",
+      "source_page": 15
+    },
     "001979": {
       "sector_code": "K",
       "sector_name": "房地产业",
@@ -426,6 +548,27 @@
       "industry_name": "卫生",
       "source_page": 16
     },
+    "002050": {
+      "sector_code": "C",
+      "sector_name": "制造业",
+      "industry_code": "34",
+      "industry_name": "通用设备制造业",
+      "source_page": 17
+    },
+    "002078": {
+      "sector_code": "C",
+      "sector_name": "制造业",
+      "industry_code": "22",
+      "industry_name": "造纸和纸制品业",
+      "source_page": 17
+    },
+    "002142": {
+      "sector_code": "J",
+      "sector_name": "金融业",
+      "industry_code": "66",
+      "industry_name": "货币金融服务",
+      "source_page": 19
+    },
     "002230": {
       "sector_code": "I",
       "sector_name": "信息传输、软件和信息技术服务业",
@@ -446,6 +589,20 @@
       "industry_code": "39",
       "industry_name": "计算机、通信和其他电子设备制造业",
       "source_page": 23
+    },
+    "002311": {
+      "sector_code": "C",
+      "sector_name": "制造业",
+      "industry_code": "13",
+      "industry_name": "农副食品加工业",
+      "source_page": 24
+    },
+    "002340": {
+      "sector_code": "C",
+      "sector_name": "制造业",
+      "industry_code": "42",
+      "industry_name": "废弃资源综合利用业",
+      "source_page": 24
     },
     "002352": {
       "sector_code": "G",
@@ -480,6 +637,13 @@
       "sector_name": "制造业",
       "industry_code": "13",
       "industry_name": "农副食品加工业",
+      "source_page": 30
+    },
+    "002558": {
+      "sector_code": "I",
+      "sector_name": "信息传输、软件和信息技术服务业",
+      "industry_code": "64",
+      "industry_name": "互联网和相关服务",
       "source_page": 30
     },
     "002594": {
@@ -523,6 +687,20 @@
       "industry_code": "39",
       "industry_name": "计算机、通信和其他电子设备制造业",
       "source_page": 40
+    },
+    "003035": {
+      "sector_code": "M",
+      "sector_name": "科学研究和技术服务业",
+      "industry_code": "75",
+      "industry_name": "科技推广和应用服务业",
+      "source_page": 42
+    },
+    "300012": {
+      "sector_code": "M",
+      "sector_name": "科学研究和技术服务业",
+      "industry_code": "74",
+      "industry_name": "专业技术服务业",
+      "source_page": 43
     },
     "300015": {
       "sector_code": "Q",
@@ -580,6 +758,13 @@
       "industry_name": "畜牧业",
       "source_page": 57
     },
+    "300567": {
+      "sector_code": "C",
+      "sector_name": "制造业",
+      "industry_code": "40",
+      "industry_name": "仪器仪表制造业",
+      "source_page": 59
+    },
     "300736": {
       "sector_code": "O",
       "sector_name": "居民服务、修理和其他服务业",
@@ -615,11 +800,32 @@
       "industry_name": "专用设备制造业",
       "source_page": 65
     },
+    "300888": {
+      "sector_code": "C",
+      "sector_name": "制造业",
+      "industry_code": "17",
+      "industry_name": "纺织业",
+      "source_page": 68
+    },
     "600008": {
       "sector_code": "D",
       "sector_name": "电力、热力、燃气及水生产和供应业",
       "industry_code": "46",
       "industry_name": "水的生产和供应业",
+      "source_page": 85
+    },
+    "600009": {
+      "sector_code": "G",
+      "sector_name": "交通运输、仓储和邮政业",
+      "industry_code": "56",
+      "industry_name": "航空运输业",
+      "source_page": 85
+    },
+    "600011": {
+      "sector_code": "D",
+      "sector_name": "电力、热力、燃气及水生产和供应业",
+      "industry_code": "44",
+      "industry_name": "电力、热力生产和供应业",
       "source_page": 85
     },
     "600018": {
@@ -685,11 +891,25 @@
       "industry_name": "医药制造业",
       "source_page": 86
     },
+    "600089": {
+      "sector_code": "C",
+      "sector_name": "制造业",
+      "industry_code": "38",
+      "industry_name": "电气机械和器材制造业",
+      "source_page": 87
+    },
     "600104": {
       "sector_code": "C",
       "sector_name": "制造业",
       "industry_code": "36",
       "industry_name": "汽车制造业",
+      "source_page": 87
+    },
+    "600111": {
+      "sector_code": "C",
+      "sector_name": "制造业",
+      "industry_code": "32",
+      "industry_name": "有色金属冶炼和压延加工业",
       "source_page": 87
     },
     "600196": {
@@ -705,6 +925,13 @@
       "industry_code": "15",
       "industry_name": "酒、饮料和精制茶制造业",
       "source_page": 89
+    },
+    "600233": {
+      "sector_code": "G",
+      "sector_name": "交通运输、仓储和邮政业",
+      "industry_code": "60",
+      "industry_name": "邮政业",
+      "source_page": 90
     },
     "600258": {
       "sector_code": "H",
@@ -741,11 +968,32 @@
       "industry_name": "化学原料和化学制品制造业",
       "source_page": 92
     },
+    "600398": {
+      "sector_code": "C",
+      "sector_name": "制造业",
+      "industry_code": "18",
+      "industry_name": "纺织服装、服饰业",
+      "source_page": 93
+    },
     "600406": {
       "sector_code": "I",
       "sector_name": "信息传输、软件和信息技术服务业",
       "industry_code": "65",
       "industry_name": "软件和信息技术服务业",
+      "source_page": 93
+    },
+    "600415": {
+      "sector_code": "L",
+      "sector_name": "租赁和商务服务业",
+      "industry_code": "72",
+      "industry_name": "商务服务业",
+      "source_page": 93
+    },
+    "600426": {
+      "sector_code": "C",
+      "sector_name": "制造业",
+      "industry_code": "26",
+      "industry_name": "化学原料和化学制品制造业",
       "source_page": 93
     },
     "600436": {
@@ -762,6 +1010,13 @@
       "industry_name": "酒、饮料和精制茶制造业",
       "source_page": 95
     },
+    "600547": {
+      "sector_code": "B",
+      "sector_name": "采矿业",
+      "industry_code": "09",
+      "industry_name": "有色金属矿采选业",
+      "source_page": 96
+    },
     "600570": {
       "sector_code": "I",
       "sector_name": "信息传输、软件和信息技术服务业",
@@ -774,6 +1029,13 @@
       "sector_name": "制造业",
       "industry_code": "30",
       "industry_name": "非金属矿物制品业",
+      "source_page": 97
+    },
+    "600598": {
+      "sector_code": "A",
+      "sector_name": "农、林、牧、渔业",
+      "industry_code": "01",
+      "industry_name": "农业",
       "source_page": 97
     },
     "600600": {
@@ -795,6 +1057,13 @@
       "sector_name": "综合",
       "industry_code": "91",
       "industry_name": "综合",
+      "source_page": 99
+    },
+    "600688": {
+      "sector_code": "C",
+      "sector_name": "制造业",
+      "industry_code": "25",
+      "industry_name": "石油、煤炭及其他燃料加工业",
       "source_page": 99
     },
     "600690": {
@@ -831,6 +1100,13 @@
       "industry_code": "44",
       "industry_name": "电力、热力生产和供应业",
       "source_page": 101
+    },
+    "600803": {
+      "sector_code": "D",
+      "sector_name": "电力、热力、燃气及水生产和供应业",
+      "industry_code": "45",
+      "industry_name": "燃气生产和供应业",
+      "source_page": 102
     },
     "600809": {
       "sector_code": "C",
@@ -874,6 +1150,13 @@
       "industry_name": "电信、广播电视和卫星传输服务",
       "source_page": 105
     },
+    "600998": {
+      "sector_code": "F",
+      "sector_name": "批发和零售业",
+      "industry_code": "51",
+      "industry_name": "批发业",
+      "source_page": 106
+    },
     "601006": {
       "sector_code": "G",
       "sector_name": "交通运输、仓储和邮政业",
@@ -886,6 +1169,13 @@
       "sector_name": "制造业",
       "industry_code": "38",
       "industry_name": "电气机械和器材制造业",
+      "source_page": 106
+    },
+    "601058": {
+      "sector_code": "C",
+      "sector_name": "制造业",
+      "industry_code": "29",
+      "industry_name": "橡胶和塑料制品业",
       "source_page": 106
     },
     "601088": {
@@ -915,6 +1205,20 @@
       "industry_code": "70",
       "industry_name": "房地产业",
       "source_page": 107
+    },
+    "601166": {
+      "sector_code": "J",
+      "sector_name": "金融业",
+      "industry_code": "66",
+      "industry_name": "货币金融服务",
+      "source_page": 107
+    },
+    "601233": {
+      "sector_code": "C",
+      "sector_name": "制造业",
+      "industry_code": "28",
+      "industry_name": "化学纤维制造业",
+      "source_page": 108
     },
     "601288": {
       "sector_code": "J",
@@ -950,6 +1254,13 @@
       "industry_code": "66",
       "industry_name": "货币金融服务",
       "source_page": 108
+    },
+    "601598": {
+      "sector_code": "G",
+      "sector_name": "交通运输、仓储和邮政业",
+      "industry_code": "58",
+      "industry_name": "多式联运和运输代理业",
+      "source_page": 109
     },
     "601600": {
       "sector_code": "C",
@@ -993,12 +1304,40 @@
       "industry_name": "土木工程建筑业",
       "source_page": 109
     },
+    "601669": {
+      "sector_code": "E",
+      "sector_name": "建筑业",
+      "industry_code": "48",
+      "industry_name": "土木工程建筑业",
+      "source_page": 109
+    },
     "601688": {
       "sector_code": "J",
       "sector_name": "金融业",
       "industry_code": "67",
       "industry_name": "资本市场服务",
       "source_page": 109
+    },
+    "601728": {
+      "sector_code": "I",
+      "sector_name": "信息传输、软件和信息技术服务业",
+      "industry_code": "63",
+      "industry_name": "电信、广播电视和卫星传输服务",
+      "source_page": 110
+    },
+    "601766": {
+      "sector_code": "C",
+      "sector_name": "制造业",
+      "industry_code": "37",
+      "industry_name": "铁路、船舶、航空航天和其他运输设备制造业",
+      "source_page": 110
+    },
+    "601808": {
+      "sector_code": "B",
+      "sector_name": "采矿业",
+      "industry_code": "11",
+      "industry_name": "开采专业及辅助性活动",
+      "source_page": 110
     },
     "601816": {
       "sector_code": "G",
@@ -1019,6 +1358,13 @@
       "sector_name": "租赁和商务服务业",
       "industry_code": "72",
       "industry_name": "商务服务业",
+      "source_page": 111
+    },
+    "601898": {
+      "sector_code": "B",
+      "sector_name": "采矿业",
+      "industry_code": "06",
+      "industry_name": "煤炭开采和洗选业",
       "source_page": 111
     },
     "601899": {
@@ -1091,6 +1437,20 @@
       "industry_name": "酒、饮料和精制茶制造业",
       "source_page": 120
     },
+    "603833": {
+      "sector_code": "C",
+      "sector_name": "制造业",
+      "industry_code": "21",
+      "industry_name": "家具制造业",
+      "source_page": 126
+    },
+    "603899": {
+      "sector_code": "C",
+      "sector_name": "制造业",
+      "industry_code": "24",
+      "industry_name": "文教、工美、体育和娱乐用品制造业",
+      "source_page": 127
+    },
     "603993": {
       "sector_code": "B",
       "sector_name": "采矿业",
@@ -1141,5 +1501,5 @@
       "source_page": 151
     }
   },
-  "sha256": "3e852170fa161ebb6d2b2d5b87110e08e092f57448701ade4cd07c9002142b61"
+  "sha256": "e304338feb0e67012b511b14a6b011a2c6934da639924560700412824f340750"
 }

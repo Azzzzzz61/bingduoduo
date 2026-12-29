@@ -1,0 +1,349 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "600011",
+    "name": "华能国际"
+  },
+  "plans": [
+    {
+      "target_type": "数值",
+      "topic": "2022年境内发电量目标",
+      "plan_summary": "2022年力争全年完成境内发电量4,650亿千瓦时左右。",
+      "source_page": 37,
+      "source_quote": "力争全年完成境内发电量4,650 亿千瓦时左右。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212645177"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "电力建设清洁能源转型",
+      "plan_summary": "2022年电力建设方面大力发展清洁能源，优化火电结构，加快转型升级步伐。",
+      "source_page": 36,
+      "source_quote": "大力发展清洁能源，优化火电结构，加快转型升级步伐，实现高质量发展。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212645177"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "电力生产设备精益化管理",
+      "plan_summary": "2022年开展发电机组评级工作，全面提高设备管理精益化水平。",
+      "source_page": 36,
+      "source_quote": "开展发电机组评级工作，全面提高设备管理的精益化水平。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212645177"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "售电市场开拓与碳市场交易优化",
+      "plan_summary": "2022年全力开拓售电市场，提升能销公司运营水平，并进一步推动优化碳市场交易。",
+      "source_page": 37,
+      "source_quote": "全力开拓售电市场，提升能销公司运营水平，同时进一步推动优化碳市场交易。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212645177"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "燃料中长期合同签约履约与控本",
+      "plan_summary": "2022年努力推动煤炭中长期合同签约工作，确保合同严格履约，优化供应结构降低采购成本。",
+      "source_page": 37,
+      "source_quote": "努力推动煤炭中长期合同签约工作，确保合同严格履约。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212645177"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "拓宽融资渠道与降低资金成本",
+      "plan_summary": "2022年在确保信贷融资主渠道畅通的同时加大银行间市场发行力度、探索创新融资工具，努力降低资金成本。",
+      "source_page": 37,
+      "source_quote": "在确保信贷融资主渠道畅通的同时，加大银行间市场发行力度，积极探索资本市场创新融资工具，拓宽融资渠道，在确保资金安全的同时努力降低资金成本。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212645177"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2023年境内发电量目标",
+      "plan_summary": "2023年力争完成境内发电量4,690亿千瓦时左右。",
+      "source_page": 37,
+      "source_quote": "2023 年力争完成境内发电量4,690 亿千瓦时左右。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216181427"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "电力建设清洁能源与火电优化",
+      "plan_summary": "2023年大力发展清洁能源，持续优化火电结构，加快转型升级步伐。",
+      "source_page": 37,
+      "source_quote": "大力发展清洁能源，持续优化火电结构，加快转型升级步伐，确保实现质的有效提升和量的合理增长。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216181427"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "供热产业与综合能源服务升级",
+      "plan_summary": "2023年积极发展供热产业、升级综合能源服务，深入研究生物质耦合发电应用前景。",
+      "source_page": 37,
+      "source_quote": "公司积极发展供热产业，升级综合能源服务；深入研究生物质耦合发电的应用前景，捕捉市场机遇",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216181427"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "电力交易长协与现货收益统筹",
+      "plan_summary": "2023年坚持效益为先、量价统筹，稳定长协收益并合理利用现货市场规则增加现货收益。",
+      "source_page": 37,
+      "source_quote": "着力稳定长协收益，同时合理利用现货市场规则增加现货收益。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216181427"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "煤炭中长协签约履约率提升",
+      "plan_summary": "2023年全力提高煤炭中长协签约履约率，发挥长协合同压舱石作用。",
+      "source_page": 37,
+      "source_quote": "全力提高煤炭中长协签约履约率，发挥长协合同压舱石作用。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216181427"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "进口煤精准采购与控本",
+      "plan_summary": "2023年积极优化煤炭采购结构，精准采购进口煤，全力压降采购成本。",
+      "source_page": 37,
+      "source_quote": "同时，积极优化煤炭采购结构，精准采购进口煤，全力压降采购成本。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216181427"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "拓宽融资渠道与降低资金成本",
+      "plan_summary": "2023年在确保信贷主渠道畅通的同时加大银行间市场发行力度、创新融资方式，在确保资金安全同时降低资金成本。",
+      "source_page": 38,
+      "source_quote": "在确保信贷融资主渠道畅通的同时，加大银行间市场发行力度，拓宽融资渠道，创新融资方式，在确保资金安全的同时努力降低资金成本。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216181427"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年境内发电量目标",
+      "plan_summary": "2024年公司力争完成境内发电量4,850亿千瓦时左右。",
+      "source_page": 41,
+      "source_quote": "2024 年，公司力争完成境内发电量4,850 亿千瓦时左右。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219348207"
+    },
+    {
+      "target_type": "数值",
+      "topic": "十四五末低碳清洁能源装机占比",
+      "plan_summary": "力争在十四五末期公司低碳清洁能源装机占比达到45%左右。",
+      "source_page": 40,
+      "source_quote": "力争在“十四五”末期公司低碳清洁能源装机占比达到45%左右",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219348207"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "电力建设新能源与调峰气电布局",
+      "plan_summary": "2024年突出抓好绿色低碳转型，大力发展新能源，持续优化火电发展，择优布局调峰气电。",
+      "source_page": 40,
+      "source_quote": "电力建设方面，公司将突出抓好绿色低碳转型，大力发展新能源，持续优化火电发展，择优布局调峰气电",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219348207"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "火电机组延寿改造与应急备用",
+      "plan_summary": "2024年积极开展现有火电机组延寿测评和改造，保持应急备用机组健康水平。",
+      "source_page": 40,
+      "source_quote": "积极开展延寿测评和改造，保持应急备用机组的健康水平。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219348207"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "售电市场开拓与碳市场交易优化",
+      "plan_summary": "2024年全力开拓售电市场，做好华能售电品牌建设提升售电收益，并进一步优化碳市场交易。",
+      "source_page": 41,
+      "source_quote": "全力开拓售电市场，做好华能售电品牌建设工作，提升售电收益，同时进一步优化碳市场交易。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219348207"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "煤炭中长协签约履约质量提升",
+      "plan_summary": "2024年全力提高煤炭中长协签约履约质量，发挥长协合同压舱石作用，控制燃料采购成本。",
+      "source_page": 41,
+      "source_quote": "全力提高煤炭中长协签约履约质量，发挥长协合同“压舱石”作用。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219348207"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "绿色金融融资与降低资金成本",
+      "plan_summary": "2024年拓宽融资渠道，用好用足绿色金融政策，在保障资金安全的同时努力降低资金成本。",
+      "source_page": 41,
+      "source_quote": "拓宽融资渠道，用好用足绿色金融政策，在保障资金安全的同时努力降低资金成本。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219348207"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2025年境内发电量目标",
+      "plan_summary": "2025年公司力争完成境内发电量4,850亿千瓦时左右。",
+      "source_page": 50,
+      "source_quote": "2025 年，公司力争完成境内发电量4,850 亿千瓦时左右。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222896784"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "2025年全年发电量正增长",
+      "plan_summary": "2025年充分挖掘电量空间，力争全年发电量实现正增长。",
+      "source_page": 50,
+      "source_quote": "充分挖掘电量空间，力争全年发电量实现正增长。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222896784"
+    },
+    {
+      "target_type": "数值",
+      "topic": "十四五末低碳清洁能源装机占比",
+      "plan_summary": "力争在十四五末期公司低碳清洁能源装机占比达到45%左右。",
+      "source_page": 49,
+      "source_quote": "力争在“十四五”末期公司低碳清洁能源装机占比达到45%左右",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222896784"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "电力建设新能源与调峰气电布局",
+      "plan_summary": "2025年突出抓好绿色低碳转型，大力发展新能源，持续优化火电发展，择优布局调峰气电。",
+      "source_page": 50,
+      "source_quote": "电力建设方面，公司将突出抓好绿色低碳转型，大力发展新能源，持续优化火电发展，择优布局调峰气电。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222896784"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "售电市场开拓与碳交易降本",
+      "plan_summary": "2025年全力开拓售电市场提升售电收益，并优化碳交易策略降低履约成本。",
+      "source_page": 50,
+      "source_quote": "全力开拓售电市场，做好华能售电品牌建设工作，提升售电收益。优化碳交易策略，降低履约成本。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222896784"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "煤炭中长协签约履约质量提升",
+      "plan_summary": "2025年全力提高煤炭中长协签约履约质量，发挥长协合同压舱石作用，保障燃料成本可控在控。",
+      "source_page": 50,
+      "source_quote": "全力提高煤炭中长协签约履约质量，发挥长协合同“压舱石”作用。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222896784"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "拓宽资金来源与压降资金成本",
+      "plan_summary": "2025年进一步拓展资金来源、优化资金时序，在确保资金安全的基础上努力压降资金成本。",
+      "source_page": 50,
+      "source_quote": "进一步拓展资金来源，优化资金时序，确保有稳定的现金流和合理的资本结构，持之以恒抓好金融风险防范，在确保资金安全的基础上努力压降资金成本。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222896784"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2026年境内发电量目标",
+      "plan_summary": "2026年公司力争完成境内发电量4,600亿千瓦时左右。",
+      "source_page": 33,
+      "source_quote": "2026 年，公司力争完成境内发电量4,600 亿千瓦时左右。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225029354"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "电力建设新能源与煤电优化",
+      "plan_summary": "2026年持续深化绿色低碳转型，推进新能源高质量发展，持续优化发展煤电。",
+      "source_page": 33,
+      "source_quote": "电力建设方面，公司将持续深化绿色低碳转型，推进新能源高质量发展，持续优化发展煤电。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225029354"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "煤电机组高效灵活性能提升",
+      "plan_summary": "2026年有序实施煤电机组高效灵活性能提升计划，推进宽负荷节能运行优化和智慧化火电建设。",
+      "source_page": 33,
+      "source_quote": "有序实施煤电机组高效灵活性能提升计划，积极推进宽负荷节能运行优化和智慧化火电建设。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225029354"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "售电市场大用户与小微用户开拓",
+      "plan_summary": "2026年全力开拓售电市场，加大大用户战略合作与小微用户开拓力度，提升售电收益。",
+      "source_page": 33,
+      "source_quote": "全力开拓售电市场，加大大用户战略合作与小微用户开拓力度，提升售电收益。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225029354"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "碳交易优化与优质供热市场拓展",
+      "plan_summary": "2026年及时优化碳交易策略控制履约成本，大力拓展优质供热市场并争取热价调整政策。",
+      "source_page": 33,
+      "source_quote": "密切关注碳市场政策出台情况，及时优化碳交易策略，控制履约成本。大力拓展优质供热市场，争取热价调整政策。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225029354"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "电煤长协签约履约质量提升",
+      "plan_summary": "2026年提高电煤长协签约履约质量，加大与战略供应商合作力度，科学确定长协比例。",
+      "source_page": 33,
+      "source_quote": "提高电煤长协签约履约质量，加大与战略供应商的合作力度，结合市场和区域特点科学确定长协比例，发挥长协合同“压舱石”作用。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225029354"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "存量债务压降与专项资金争取",
+      "plan_summary": "2026年持续深化存量债务压降与结构置换，积极争取稳增长扩投资专项权益资金。",
+      "source_page": 33,
+      "source_quote": "持续深化存量债务压降与结构置换工作，精准抢抓政策红利和市场机遇，积极争取稳增长扩投资专项权益资金",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225029354"
+    }
+  ]
+}

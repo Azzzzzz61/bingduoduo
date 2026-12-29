@@ -1,0 +1,379 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "600998",
+    "name": "九州通"
+  },
+  "plans": [
+    {
+      "target_type": "数值",
+      "topic": "2022年营业收入同比增长目标",
+      "plan_summary": "2022年公司力争实现营业收入较上年同比增长达到13%以上。",
+      "source_page": 55,
+      "source_quote": "2022 年公司力争实现营业收入较上年同比增长达到13%以上。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213102061"
+    },
+    {
+      "target_type": "数值",
+      "topic": "总代品牌推广引进千万级新品种",
+      "plan_summary": "2022年总代品牌推广业务计划引进20个销售过千万级新品种。",
+      "source_page": 55,
+      "source_quote": "计划引进20 个销售过千万级新品种，提高总代品牌推广业务规模和盈利能力；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213102061"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2022年“万店联盟”加盟药店数量",
+      "plan_summary": "计划2022年实现“万店联盟”加盟药店突破1万家。",
+      "source_page": 55,
+      "source_quote": "计划2022 年实现加盟药店突破1 万家，未来3 年实现加盟药店突破3 万家；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213102061"
+    },
+    {
+      "target_type": "数值",
+      "topic": "未来3年“万店联盟”加盟药店目标",
+      "plan_summary": "计划未来3年实现“万店联盟”加盟药店突破3万家。",
+      "source_page": 55,
+      "source_quote": "计划2022 年实现加盟药店突破1 万家，未来3 年实现加盟药店突破3 万家；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213102061"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "开展“双通道”与DTP专业药房建设",
+      "plan_summary": "2022年组建专业运营团队，开展“双通道”药房、DTP等专业药房建设，承接医院处方外流。",
+      "source_page": 55,
+      "source_quote": "组建专业运营团队，开展“双通道”药房、DTP 等专业药房建设，更好地承接医院处方外流。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213102061"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "升级“药九九”终端平台",
+      "plan_summary": "2022年升级与重构B2B交易平台，大力开展“药九九”终端平台模式。",
+      "source_page": 55,
+      "source_quote": "升级与重构B2B 交易平台，大力开展“药九九”终端平台模式",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213102061"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "打通“医+药+险”服务闭环",
+      "plan_summary": "2022年深化与保险机构的合作模式，打通“医+药+险”的服务闭环。",
+      "source_page": 55,
+      "source_quote": "深化与保险机构的合作模式，打通“医+药+险”的服务闭环。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213102061"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2023年公募REITs首期募集资金规模",
+      "plan_summary": "2023年启动基础设施公募REITs发行工作，预计首次募集资金规模不超过30亿元。",
+      "source_page": 80,
+      "source_quote": "2023年公司将在湖北选取部分医药物流仓储资产及配套设施作为首批入池资产，启动基础设施公募REITs的发行工作，预计首次募集资金规模不超过30亿元；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216552137"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2023年营业收入同比增长目标",
+      "plan_summary": "2023年公司力争实现营业收入较上年同比增长12%以上。",
+      "source_page": 81,
+      "source_quote": "2023 年公司力争实现营业收入较上年同比增长12%以上，扣非归母净利润增长15%以上。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216552137"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2023年扣非归母净利润同比增长目标",
+      "plan_summary": "2023年公司力争实现扣非归母净利润增长15%以上。",
+      "source_page": 81,
+      "source_quote": "2023 年公司力争实现营业收入较上年同比增长12%以上，扣非归母净利润增长15%以上。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216552137"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "诊疗事业部组建与诊所业务盈亏平衡",
+      "plan_summary": "2023年完成诊疗事业部组建运营，实现诊所业务的盈亏平衡。",
+      "source_page": 81,
+      "source_quote": "完成诊疗事业部组建运营，23年实现诊所业务的盈亏平衡。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216552137"
+    },
+    {
+      "target_type": "数值",
+      "topic": "总代业务新增品牌合作",
+      "plan_summary": "2023年强化既有品牌策划与推广，新增1-2个品牌合作。",
+      "source_page": 81,
+      "source_quote": "强化既有品牌策划与推广，新增1-2个品牌合作；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216552137"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2023年新增直营和加盟药店数量",
+      "plan_summary": "2023年力争新增直营和加盟药店6,700家。",
+      "source_page": 82,
+      "source_quote": "继续加强加盟门店拓展，力争在2023年，新增直营和加盟药店6,700家；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216552137"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "直营门店持续盈利",
+      "plan_summary": "2023年强化区域帮扶频次，实现直营门店持续盈利状态。",
+      "source_page": 82,
+      "source_quote": "稳固管控放开后直营门店的经营水平，实现直营门店持续盈利状态。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216552137"
+    },
+    {
+      "target_type": "数值",
+      "topic": "O2O运营门店数拓展",
+      "plan_summary": "2023年提升O2O门店覆盖，运营门店数从1,000家增长到2,000家。",
+      "source_page": 82,
+      "source_quote": "加速加盟门店的拓展，运营门店数从1,000家增长到2,000家。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216552137"
+    },
+    {
+      "target_type": "数值",
+      "topic": "门诊险复制至保险公司数量",
+      "plan_summary": "2023年复制门诊险到2-3家保险公司。",
+      "source_page": 82,
+      "source_quote": "并复制门诊险到2-3家保险公司，积极推进门诊险、药诊卡、保险服务权益等业务落地。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216552137"
+    },
+    {
+      "target_type": "数值",
+      "topic": "全国冷链运转中心数量",
+      "plan_summary": "2023年建立武汉、北京、上海、广州、成都、西安等6处全国冷链运转中心。",
+      "source_page": 82,
+      "source_quote": "建立武汉、北京、上海、广州、成都、西安等6处全国冷链运转中心，推动全国多仓协同运作，区域联动达80%。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216552137"
+    },
+    {
+      "target_type": "数值",
+      "topic": "全国冷链多仓区域联动比例",
+      "plan_summary": "2023年推动全国多仓协同运作，区域联动达80%。",
+      "source_page": 82,
+      "source_quote": "建立武汉、北京、上海、广州、成都、西安等6处全国冷链运转中心，推动全国多仓协同运作，区域联动达80%。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216552137"
+    },
+    {
+      "target_type": "数值",
+      "topic": "驾配一体运作模式人员覆盖率",
+      "plan_summary": "2023年全面落地推广驾配一体运作模式，驾配人员覆盖率达到60%以上。",
+      "source_page": 83,
+      "source_quote": "全面落地推广驾配一体运作模式，驾配人员覆盖率达到60%以上。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216552137"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年营业收入同比增长目标",
+      "plan_summary": "2024年公司力争实现营业收入较上年同比增长10%以上。",
+      "source_page": 100,
+      "source_quote": "2024 年公司力争实现营业收入较上年同比增长10%以上，扣非归母净利润增长12%以上。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219877597"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年扣非归母净利润同比增长目标",
+      "plan_summary": "2024年公司力争实现扣非归母净利润增长12%以上。",
+      "source_page": 100,
+      "source_quote": "2024 年公司力争实现营业收入较上年同比增长10%以上，扣非归母净利润增长12%以上。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219877597"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "成立新产品决策委员会",
+      "plan_summary": "2024年成立新产品决策委员会，健全产品引进机制。",
+      "source_page": 100,
+      "source_quote": "成立新产品决策委员会，健全产品引进机制，明确产品画像，提升产品引进能力",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219877597"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "下设全新品牌管理公司",
+      "plan_summary": "2024年下设全新品牌管理公司，强化专业品牌管理团队及责任分工机制。",
+      "source_page": 101,
+      "source_quote": "下设全新品牌管理公司，强化专业品牌管理团队及责任分工机制，建立并打造大健康领域品牌管理专业团队；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219877597"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年“万店加盟”新增门店数量",
+      "plan_summary": "2024年“万店加盟”业务力争新增7,000家门店。",
+      "source_page": 101,
+      "source_quote": "2024 年力争新增7,000 家门店；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219877597"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "新版WMS/TMS等物流系统研发上线",
+      "plan_summary": "2024年完成新版WMS、新版TMS、全新路由时效等系统的研发及目标区域公司的实施上线。",
+      "source_page": 102,
+      "source_quote": "完成新版WMS、新版TMS、全新路由时效等系统的研发及目标区域公司的实施上线",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219877597"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "数字化医药分销与供应链服务",
+      "plan_summary": "2025年继续为连锁、商业客户提供统谈分采、委托配送等服务，提高潜力品种满足率，搭建核心分销网络。",
+      "source_page": 98,
+      "source_quote": "2025 年，公司将继续为连锁、商业客户提供网络覆盖、产品推广赋能、统谈分采、统采集配、品种保供、库存共享、委托配送等服务，提高潜力品种满足率",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223384161"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "总代品牌推广全链路营销体系",
+      "plan_summary": "2025年子公司“全擎健康”聚焦医药零售领域，建立产品全链路市场营销及运营体系，优化品类布局，孵化优质产品。",
+      "source_page": 98,
+      "source_quote": "建立产品全链路市场营销及运营体系；优化品类布局，孵化优质产品；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223384161"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "医药工业自产及OEM研发与降本",
+      "plan_summary": "2025年京丰制药提升产品覆盖率并加速新品研发与OEM品种引进，推进原料药与制剂协同实现降本增效。",
+      "source_page": 98,
+      "source_quote": "加强新品种研发、代理及OEM 品种引进，推进原料药与制剂协同发展实现降本增效。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223384161"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "医药新零售与万店加盟能力提升",
+      "plan_summary": "2025年用数字化工具赋能上下游，提升门店经营能力，争做中国医药零售加盟第一品牌。",
+      "source_page": 99,
+      "source_quote": "提升门店（加盟店、直营店、三医药房及网上药店）经营能力，为顾客创造全新的价值与体验，争做中国医药零售加盟第一品牌。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223384161"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "数字物流体系落地与三方规模拓展",
+      "plan_summary": "2025年搭建并推动客户服务、内部监控、全网指挥调度、业务结算等体系落地，做大三方物流规模。",
+      "source_page": 99,
+      "source_quote": "搭建并推动客户服务、内部监控、全网指挥调度、业务结算等体系落地；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223384161"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "新医疗诊所业务与AI辅助诊断",
+      "plan_summary": "2025年开展诊所专销品种及会员店推广，优化处方核心流程，完善AI辅助诊断系统。",
+      "source_page": 99,
+      "source_quote": "开展诊所专销品种推广，加强会员店推广，优化处方核心流程，完善AI 辅助诊断系统。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223384161"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "数字化医药分销与供应链能力提升",
+      "plan_summary": "2026年争取厂家产品和KA政策，提高分销和C端推广能力，提升数智化供应链服务能力。",
+      "source_page": 97,
+      "source_quote": "包括争取厂家产品和KA 政策，提高分销和C 端推广能力，提升数智化供应链服务能力。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225212712"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "总代品牌推广全链路数字化",
+      "plan_summary": "2026年全擎健康加强新品引进与营销通路深化，推进营销数字化实现全链路可视化管理。",
+      "source_page": 97,
+      "source_quote": "探索广阔医疗推广及新兴电商模式，推进营销数字化实现全链路可视化管理。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225212712"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "医药工业产线整合与原料制剂协同",
+      "plan_summary": "2026年京丰制药突破优势品种新增与代理布局，推进产线整合投资及委托加工，实现原料药与制剂协同发展。",
+      "source_page": 97,
+      "source_quote": "推进产线整合投资及委托加工，实现原料药与制剂协同发展。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225212712"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "网格化加盟与即时零售拓展",
+      "plan_summary": "2026年好药师持续推进网格化加盟布局，提升运营效能，同步拓展即时零售与数字化赋能业务。",
+      "source_page": 97,
+      "source_quote": "持续推进网格化加盟布局，通过标杆门店建设与类直营模式提升运营效能，同步拓展即时零售与数字化赋能业务。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225212712"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "动态弹性仓池与物流数据治理平台",
+      "plan_summary": "2026年物流集团优化仓运网络打造动态弹性仓池，提升综合人效，全力推进物流系统建设与数据治理平台搭建。",
+      "source_page": 98,
+      "source_quote": "优化仓运网络资源打造动态弹性仓池，提升运营服务能力与物流综合人效，全力推进物流系统建设与数据治理平台搭建。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225212712"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "诊所管家系统优化与会员店覆盖",
+      "plan_summary": "2026年聚焦特色产品引进与黄金单品布局，优化诊所管家系统，扩大会员店覆盖并提升客户活跃度。",
+      "source_page": 98,
+      "source_quote": "同步优化诊所管家系统，扩大会员店覆盖并提升客户活跃度。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225212712"
+    }
+  ]
+}
