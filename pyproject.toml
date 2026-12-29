@@ -14,8 +14,22 @@ dependencies = [
   "jsonschema==4.25.1",
 ]
 
+[project.optional-dependencies]
+classifications = [
+  "xlrd>=2.0.2",
+]
+
 [project.scripts]
 bingduoduo = "bingduoduo.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.ruff]
+target-version = "py39"
+line-length = 120
+src = ["src", "scripts", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W"]
+ignore = ["E501", "E701", "E702"]

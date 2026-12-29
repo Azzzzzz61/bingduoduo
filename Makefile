@@ -2,16 +2,17 @@ PYTHON ?= python3
 PYTHONPATH := src
 AGENT_DIR ?= data/cache/agent_batch
 
-.PHONY: help collect collect-locked sections verify build-data web-install dev build-web build build-offline test
+.PHONY: help collect collect-locked sections verify build-data web-install dev build-web build build-offline test test-fast
 
 help:
 	@echo "饼多多 常用一键命令："
-	@echo "  make verify           全量 QA 校验（240 家公司、1,223 份原件哈希、8,144 条计划与 6,564 条四年对账原句）"
+	@echo "  make verify           全量 QA 校验（已登记公司、锁定原件哈希、历年计划与跨年对账原句）"
 	@echo "  make build-data       校验并生成前端数据包 web/public/data"
 	@echo "  make dev              更新数据并启动本地前端预览（自动打开浏览器访问 http://localhost:5173）"
 	@echo "  make build            校验数据与前端类型，生成 web/dist/ 和离线版饼多多.html"
 	@echo "  make build-offline    生成离线包，可传 ARGS='--sector 制造业 --out /tmp/制造业.html'"
-	@echo "  make test             运行 Python 自动化单元测试"
+	@echo "  make test-fast        运行不依赖重型本地 PDF 缓存的快速逻辑单测"
+	@echo "  make test             运行全部 Python 自动化单元测试（含全量 PDF 核验）"
 	@echo "  make collect-locked   按锁定清单补下或校验本地 PDF 缓存"
 	@echo "  make sections         重新提取年报展望与经营计划章节索引"
 	@echo "  make sync-pilot-dry   免费门禁：下载试点年报、切片体检与估算（零模型调用）"
@@ -54,6 +55,23 @@ build-offline: build-data
 build: build-data
 	$(MAKE) build-web
 	PYTHON="$(PYTHON)" node web/build-offline.mjs
+
+FAST_TESTS := \
+	tests/test_routing.py \
+	tests/test_routed_type_precision.py \
+	tests/test_hardening.py \
+	tests/test_core_pipeline.py \
+	tests/test_agent_batch.py \
+	tests/test_shards.py \
+	tests/test_fast_pipeline.py \
+	tests/test_m3_fault_injection.py \
+	tests/test_batch3_gate.py \
+	tests/test_batch5_gate.py \
+	tests/test_batch6_gate.py \
+	tests/test_batch7_gate.py
+
+test-fast:
+	PYTHONPATH=$(PYTHONPATH) $(PYTHON) -m unittest -v $(FAST_TESTS)
 
 test:
 	PYTHONPATH=$(PYTHONPATH) $(PYTHON) -m unittest discover -s tests -v

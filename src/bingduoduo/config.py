@@ -65,12 +65,19 @@ def load_json(path: Path) -> Any:
 
 
 def save_text(path: Path, content: str) -> None:
-    """原子写入文本文件，避免中途写坏目标文件。"""
+    """原子写入文本文件并设为 0644 权限，避免中途写坏目标文件或产生 0600 不可读分片。"""
     path.parent.mkdir(parents=True, exist_ok=True)
-    with NamedTemporaryFile(dir=path.parent, delete=False, mode="w", encoding="utf-8") as tmp:
-        tmp.write(content)
-        tmp_path = tmp.name
-    os.replace(tmp_path, path)
+    tmp_path: str | None = None
+    try:
+        with NamedTemporaryFile(dir=path.parent, delete=False, mode="w", encoding="utf-8") as tmp:
+            tmp.write(content)
+            tmp_path = tmp.name
+        os.chmod(tmp_path, 0o644)
+        os.replace(tmp_path, path)
+    except BaseException:
+        if tmp_path and os.path.exists(tmp_path):
+            os.unlink(tmp_path)
+        raise
 
 
 def save_json(path: Path, data: Any) -> None:

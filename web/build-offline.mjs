@@ -1,5 +1,7 @@
 import { execFileSync } from 'node:child_process';
-import { writeFile } from 'node:fs/promises';
+import { randomBytes } from 'node:crypto';
+import { chmod, mkdir, rename, unlink, writeFile } from 'node:fs/promises';
+import { basename, dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
 import { gzipSync } from 'node:zlib';
@@ -105,5 +107,18 @@ if (/<script\b[^>]*\bsrc\s*=|<link\b[^>]*\brel=["'](?:stylesheet|modulepreload)[
 const dest =
   out ||
   fileURLToPath(new URL(args.length ? '../饼多多精选.html' : '../饼多多.html', import.meta.url));
-await writeFile(dest, html);
+const destDir = dirname(dest);
+await mkdir(destDir, { recursive: true });
+const tmpPath = join(
+  destDir,
+  `.${basename(dest)}.${process.pid}.${randomBytes(6).toString('hex')}.tmp`,
+);
+try {
+  await writeFile(tmpPath, html, { encoding: 'utf8', mode: 0o644 });
+  await chmod(tmpPath, 0o644);
+  await rename(tmpPath, dest);
+} catch (err) {
+  await unlink(tmpPath).catch(() => {});
+  throw err;
+}
 console.log(`已生成 ${dest}（${Buffer.byteLength(html)} 字节）`);
