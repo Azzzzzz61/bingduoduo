@@ -164,12 +164,12 @@ class SchemaAndDataTests(unittest.TestCase):
 
     def test_numeric_rules_and_classification(self) -> None:
         data = assemble_site_data()
-        entries = {c["code"]: next((l for l in c["ledgers"] if l["execution_year"] == 2025), None)
+        entries = {c["code"]: next((ledger for ledger in c["ledgers"] if ledger["execution_year"] == 2025), None)
                    for c in data["companies"]}
         entries = {code: entry for code, entry in entries.items() if entry is not None}
         self.assertNotIn("600941", entries)
         self.assertEqual(len(entries), 236)
-        self.assertEqual(sum(len(l["items"]) for l in entries.values()), 1619)
+        self.assertEqual(sum(len(entry["items"]) for entry in entries.values()), 1619)
         vanke = entries["000002"]
         self.assertEqual(vanke["stats"]["numeric_plan_rate"], 2/15)
         self.assertEqual([f"{x['progress']['ratio']:.1%}" for x in vanke["items"][:2]],

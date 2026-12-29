@@ -46,7 +46,7 @@ from bingduoduo.schemas import (
     validate_ledger_file,
     validate_plan_file,
 )
-from bingduoduo.sync import _health, _process
+from bingduoduo.sync import _health
 from bingduoduo.transport import RateGate, Reply, Scheduler
 
 
@@ -570,7 +570,8 @@ class ConcurrencyAndBudgetTests(PipelineTestBase):
         def sleep(delay: float) -> None:
             now[0] += delay
 
-        clock = lambda: now[0]
+        def clock() -> float:
+            return now[0]
         rpm_gate = RateGate(2, 1000, clock, sleep, lambda: 0.0)
         rpm_gate.acquire(10)
         rpm_gate.acquire(10)

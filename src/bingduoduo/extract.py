@@ -624,8 +624,8 @@ def _difference(quote: str, pages: dict[int, str]) -> str:
             continue
         best = diff.ratio()
         changes = [
-            f"第{i+1}字处：模型「{quote[max(0, i-8):j+8]}」→PDF「{fragment[max(0, k-8):l+8]}」"
-            for tag, i, j, k, l in diff.get_opcodes() if tag != "equal"
+            f"第{i+1}字处：模型「{quote[max(0, i-8):j+8]}」→PDF「{fragment[max(0, k-8):m+8]}」"
+            for tag, i, j, k, m in diff.get_opcodes() if tag != "equal"
         ]
         hint = f"物理第{page}页，" + "；".join(changes)
     return hint
@@ -961,12 +961,12 @@ def extract_ledger_for_company_year(
                     _evidence(after, pages, item, "result", uid, errors)
                 if "maturity" in item:
                     errors.append(f"{uid} 本轮未提供到期年切片，禁止补写到期证据")
-                for field in ("baseline", "partial_evidence", "table_header", "supplement"):
-                    if field in item:
-                        extra = item[field]
+                for extra_key in ("baseline", "partial_evidence", "table_header", "supplement"):
+                    if extra_key in item:
+                        extra = item[extra_key]
                         proof = dict(ref_page=extra["page"], ref_quote=extra["quote"])
-                        doc, scope = (before, supplied_pages) if field == "baseline" else (after, pages)
-                        _evidence(doc, scope, proof, "ref", f"{uid}.{field}", errors)
+                        doc, scope = (before, supplied_pages) if extra_key == "baseline" else (after, pages)
+                        _evidence(doc, scope, proof, "ref", f"{uid}.{extra_key}", errors)
                         extra["page"] = proof["ref_page"]
                 if item["status"] == "部分兑现" and len(errors) != before_errors:
                     errors.append(f"{uid} 部分兑现双证须人工复核")
