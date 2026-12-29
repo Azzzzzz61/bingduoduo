@@ -188,3 +188,42 @@ class HardeningTests(unittest.TestCase):
             self.assertIs(get_doc("1"), get_doc("1"))
             raise ValueError("中止核验")
         opened.return_value.close.assert_called_once()
+
+    def test_verify_cached_doc_reads_each_page_once_and_preserves_checks(self) -> None:
+        from bingduoduo.verify import _CachedDoc, verify_quote_in_pdf
+
+        calls = {"page1": 0, "page2": 0}
+
+        class FakePage:
+            def __init__(self, key: str, text: str) -> None:
+                self.key = key
+                self.text = text
+
+            def get_text(self) -> str:
+                calls[self.key] += 1
+                return self.text
+
+        class FakeDoc:
+            def __init__(self) -> None:
+                self.pages = [
+                    FakePage("page1", "2024 年计划实现 营业收入 100 亿元，净利润 20 亿元。"),
+                    FakePage("page2", "第二页 实绩完成 105 亿元。"),
+                ]
+
+            def __len__(self) -> int:
+                return len(self.pages)
+
+            def __getitem__(self, idx: int) -> FakePage:
+                return self.pages[idx]
+
+        cached = _CachedDoc(FakeDoc())  # type: ignore[arg-type]
+        for quote in ("营业收入100亿元", "净利润20亿元", "2024年计划实现营业收入100亿元"):
+            verify_quote_in_pdf(cached, 1, quote, "缓存命中测试")
+        self.assertEqual(calls, {"page1": 1, "page2": 0})
+        verify_quote_in_pdf(cached, 2, "实绩完成105亿元", "第二页测试")
+        self.assertEqual(calls, {"page1": 1, "page2": 1})
+        with self.assertRaisesRegex(ValueError, "未命中原句"):
+            verify_quote_in_pdf(cached, 1, "不存在的指标999亿元", "失配测试")
+        with self.assertRaisesRegex(ValueError, "页码越界"):
+            verify_quote_in_pdf(cached, 3, "越界", "越界测试")
+        self.assertEqual(calls, {"page1": 1, "page2": 1})

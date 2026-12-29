@@ -2,7 +2,14 @@
 
 from __future__ import annotations
 
+import base64
 import copy
+import gzip
+import json
+import os
+import re
+import subprocess
+import sys
 import tempfile
 import unittest
 from collections import Counter
@@ -13,7 +20,7 @@ from jsonschema import ValidationError
 
 from bingduoduo.build import assemble_site_data, shards, write_shards
 from bingduoduo.classifications import CAPCO, CSI, classify, digest, snapshots, validate_snapshot
-from bingduoduo.config import CONFIG_PATH, compute_sha256, load_config, load_json
+from bingduoduo.config import CONFIG_PATH, ROOT, WEB_DATA_PATH, compute_sha256, load_config, load_json
 from bingduoduo.offline import bundle
 from bingduoduo.schemas import validate_companies_config
 
@@ -133,3 +140,106 @@ class ShardTests(unittest.TestCase):
         for kwargs in ({"tier": "未知"}, {"codes": "000002,123"}):
             with self.assertRaises(ValueError):
                 bundle(self.root, **kwargs)
+
+    @staticmethod
+    def _derive_search(payload: dict[str, object]) -> dict[str, list[dict[str, object]]]:
+        manifest = payload["manifest.json"]
+        directory = payload["directory.json"]
+        derived: dict[str, list[dict[str, object]]] = {
+            f"search/{year}.json": [] for year in manifest["execution_years"]  # type: ignore[index]
+        }
+        for company in directory:  # type: ignore[union-attr]
+            detail = payload[f"companies/{company['code']}.json"]
+            for entry in detail["ledgers"]:  # type: ignore[index]
+                key = f"search/{entry['execution_year']}.json"
+                derived.setdefault(key, [])
+                for item in entry["items"]:
+                    derived[key].append({
+                        "code": company["code"],
+                        "id": item["id"],
+                        "metric": item["metric"],
+                        "target": item["target"],
+                        "actual": item["actual"],
+                        "status": item["status"],
+                    })
+        return derived
+
+    def test_offline_proto_a_plus_gzip_search_equivalence_and_legacy_fallback(self) -> None:
+        slim = bundle(self.root, include_search=False)
+        self.assertFalse(any(k.startswith("search/") for k in slim))
+        self.assertEqual(slim["manifest.json"], self.files["manifest.json"])
+        self.assertEqual(slim["directory.json"], self.files["directory.json"])
+
+        derived_full = self._derive_search(slim)
+        for year in slim["manifest.json"]["execution_years"]:
+            key = f"search/{year}.json"
+            self.assertEqual(derived_full[key], self.files[key])
+            real_path = WEB_DATA_PATH / key
+            if real_path.exists():
+                self.assertEqual(derived_full[key], load_json(real_path))
+
+        out1 = self.root / "subset1.html"
+        out2 = self.root / "subset2.html"
+        env = {**os.environ, "PYTHON": sys.executable}
+        for out_path in (out1, out2):
+            subprocess.run(
+                ["node", "web/build-offline.mjs", "--codes", "000002,600048", "--out", str(out_path)],
+                cwd=ROOT,
+                env=env,
+                check=True,
+                capture_output=True,
+                text=True,
+            )
+        self.assertEqual(compute_sha256(out1), compute_sha256(out2))
+
+        html = out1.read_text(encoding="utf-8")
+        gz_match = re.search(
+            r'<script type="application/x-bingduoduo-gz" id="__bingduoduo_gz__">([A-Za-z0-9+/=]+)</script><script>(.*?)</script>',
+            html,
+            re.S,
+        )
+        self.assertIsNotNone(gz_match)
+        gz_bytes = base64.b64decode(gz_match.group(1))
+        self.assertEqual(gz_bytes[:2], b"\x1f\x8b")
+        self.assertEqual(gz_bytes[4:8], b"\x00\x00\x00\x00")
+        self.assertEqual(gz_bytes[9], 0xFF)
+
+        decoded = json.loads(gzip.decompress(gz_bytes).decode("utf-8"))
+        self.assertFalse(any(k.startswith("search/") for k in decoded))
+        expected_subset = bundle(self.root, codes="000002,600048", include_search=True)
+        derived_subset = self._derive_search(decoded)
+        for year in decoded["manifest.json"]["execution_years"]:
+            self.assertEqual(derived_subset[f"search/{year}.json"], expected_subset[f"search/{year}.json"])
+
+        bootstrap = gz_match.group(2)
+        self.assertIn('typeof DecompressionStream!=="function"', bootstrap)
+        self.assertIn("当前浏览器版本过旧", bootstrap)
+        # 在无 DecompressionStream 的模拟旧内核中运行 bootstrap，确认输出清晰中文升级提示且无异常。
+        probe = (
+            "const root = { innerHTML: '' };"
+            "let removed = false;"
+            "const gzEl = { parentNode: { removeChild() { removed = true; } } };"
+            "globalThis.window = globalThis;"
+            "globalThis.document = {"
+            "  readyState: 'complete',"
+            "  body: root,"
+            "  getElementById(id) { return id === '__bingduoduo_gz__' ? gzEl : id === 'root' ? root : null; },"
+            "  addEventListener() {},"
+            "};"
+            "delete globalThis.DecompressionStream;"
+            + bootstrap
+            + "console.log(JSON.stringify({ unsupported: !!window.__BINGDUODUO_UNSUPPORTED__, removed, html: root.innerHTML }));"
+        )
+        result = subprocess.run(
+            ["node", "-e", probe],
+            check=True,
+            capture_output=True,
+            text=True,
+        )
+        state = json.loads(result.stdout.strip())
+        self.assertTrue(state["unsupported"])
+        self.assertTrue(state["removed"])
+        self.assertIn("当前浏览器版本过旧", state["html"])
+        self.assertIn("Chrome", state["html"])
+        self.assertIn("Safari", state["html"])
+        self.assertIn("Edge", state["html"])

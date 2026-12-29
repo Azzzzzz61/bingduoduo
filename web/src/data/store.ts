@@ -3,16 +3,62 @@ import type { CompanyDetail, CompanyRecord, SiteData, SearchHit } from '../types
 
 declare global {
   interface Window {
-    __BINGDUODUO_BUNDLE__?: Record<string, unknown>;
+    __BINGDUODUO_BUNDLE__?: Record<string, unknown> | Promise<Record<string, unknown>>;
+    __BINGDUODUO_UNSUPPORTED__?: boolean;
+    __BINGDUODUO_DECOMPRESS_MS__?: number;
   }
 }
 
 const requests = new Map<string, Promise<unknown>>();
+const derivedSearches = new WeakMap<Record<string, unknown>, Map<string, SearchHit[]>>();
+
+function deriveSearchIndex(bundle: Record<string, unknown>): Map<string, SearchHit[]> {
+  const cached = derivedSearches.get(bundle);
+  if (cached) return cached;
+  const index = new Map<string, SearchHit[]>();
+  const manifest = bundle['manifest.json'] as { execution_years?: number[] } | undefined;
+  const directory = bundle['directory.json'] as CompanyRecord[] | undefined;
+  for (const year of manifest?.execution_years ?? []) {
+    index.set(`search/${year}.json`, []);
+  }
+  for (const company of directory ?? []) {
+    const detail = bundle[`companies/${company.code}.json`] as
+      | { ledgers?: CompanyDetail['ledgers'] }
+      | undefined;
+    if (!detail?.ledgers) continue;
+    for (const entry of detail.ledgers) {
+      const key = `search/${entry.execution_year}.json`;
+      let list = index.get(key);
+      if (!list) {
+        list = [];
+        index.set(key, list);
+      }
+      for (const item of entry.items) {
+        list.push({
+          code: company.code,
+          id: item.id,
+          metric: item.metric,
+          target: item.target,
+          actual: item.actual,
+          status: item.status,
+        });
+      }
+    }
+  }
+  derivedSearches.set(bundle, index);
+  return index;
+}
+
 async function read(path: string) {
-  const bundle = window.__BINGDUODUO_BUNDLE__;
-  if (bundle) {
-    if (!Object.hasOwn(bundle, path)) throw Error('离线包缺少分片');
-    return bundle[path];
+  const rawBundle = window.__BINGDUODUO_BUNDLE__;
+  if (rawBundle) {
+    const bundle = await rawBundle;
+    if (Object.hasOwn(bundle, path)) return bundle[path];
+    if (/^search\/\d+\.json$/.test(path)) {
+      const index = deriveSearchIndex(bundle);
+      if (index.has(path)) return index.get(path);
+    }
+    throw Error('离线包缺少分片');
   }
   const response = await fetch('./data/' + path);
   if (!response.ok) throw Error('读取失败');

@@ -1333,7 +1333,8 @@ class CoverageStateVerifyTests(unittest.TestCase):
         tracker = Tracker()
         exit_code, output = call_verify(tracker)
         self.assertEqual(exit_code, 0, output)
-        self.assertEqual((tracker.opened, tracker.closed, tracker.active), (3, 3, 0))
+        # 进程内按公告 ID 汇总校验：两份 PDF 各仅打开一次、立即关闭，峰值句柄为 1。
+        self.assertEqual((tracker.opened, tracker.closed, tracker.active), (2, 2, 0))
         self.assertLessEqual(tracker.peak, 2)
 
         # 引文错位导致核验失败时，文档句柄也全部及时释放。
@@ -1344,7 +1345,7 @@ class CoverageStateVerifyTests(unittest.TestCase):
         exit_code, output = call_verify(tracker2)
         self.assertEqual(exit_code, 1)
         self.assertIn("未命中原句", output)
-        self.assertEqual((tracker2.opened, tracker2.closed, tracker2.active), (3, 3, 0))
+        self.assertEqual((tracker2.opened, tracker2.closed, tracker2.active), (2, 2, 0))
         self.assertLessEqual(tracker2.peak, 2)
 
 

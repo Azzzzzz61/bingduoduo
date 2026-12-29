@@ -14,13 +14,13 @@
 
 ## 双击打开离线版
 
-在访达中双击项目根目录的 **饼多多.html**，用 Chrome 或 Safari 打开即可。重启电脑后也无需打开终端或启动服务器。这个文件可以单独复制，断网时仍能搜索、对比和查看年报引文。打开巨潮的完整 PDF 需要联网。
+在访达中双击项目根目录的 **饼多多.html**（默认全量收录 200 家公司，采用确定性 `gzip -9` 压缩内联与浏览器原生 `DecompressionStream('gzip')` 流式解压，约 2.4 MB），用新版 Chrome（80+）、Safari（16.4+）、Edge（80+）或 Firefox（113+）打开即可；旧于 2023 年不支持原生流式解压的旧内核会显示清晰的中文升级提示。重启电脑后也无需打开终端或启动服务器。这个文件可以单独复制，断网时仍能搜索、对比和查看年报引文。打开巨潮的完整 PDF 需要联网。
 
 自选和对比名单保存在当前浏览器中。如果浏览器禁止本地存储，名单只在本次打开期间有效。
 
 ## 生成离线精选包
 
-安装开发依赖和年报缓存后，在项目根目录执行以下命令。门类、大类、指数和代码列表可单用或取交集，默认输出到 `饼多多精选.html`。不传筛选条件时输出全量的 `饼多多.html`。
+安装开发依赖和年报缓存后，在项目根目录执行以下命令。门类、大类、指数和代码列表可单用或取交集，默认输出到 `饼多多精选.html`。不传筛选条件时输出全量的 `饼多多.html`。离线打包跳过纯派生的 `search/*.json` 并固定 gzip 头部字节确保构建确定性，打开后由前端按需从 `companies/*.json` 即时重建目标检索索引。
 
 ```sh
 make build-offline ARGS='--sector 制造业 --industry 电气机械和器材制造业 --tier 沪深300 --out /tmp/制造业.html'
@@ -120,7 +120,7 @@ make sections
 │   ├── processed/sections.json # 年报展望/计划章节页码索引
 │   └── cache/                  # [Git 忽略] 本地 PDF、切片、阶段断点、隔离队列、本地代理工作区、脱敏遥测与事务日志
 ├── src/bingduoduo/             # Python 数据管道包（collect / sections / extract / agent_batch / evaluation / verify / build / sync / publish）
-├── tests/                      # Python 自动化测试（make test，175 项用例）
+├── tests/                      # Python 自动化测试（make test，178 项用例）
 ├── web/                        # 「饼多多」Web 前端（Vite + React + TypeScript）
 ├── docs/architecture.md        # 详细架构说明、状态口径与扩充指南
 ├── AGENTS.md                   # Antigravity 项目协作规范与数据零幻觉红线
@@ -136,7 +136,7 @@ make sections
 | 命令 | 用途 |
 | :--- | :--- |
 | `make verify` | 全量 QA 质检：校验配置、1,018 份 PDF 哈希、7,003 条计划原句、5,658 条四年对账原句与基准复算 |
-| `make test` | 运行 `tests/` 下的 175 项 Python 自动化单元测试 |
+| `make test` | 运行 `tests/` 下的 178 项 Python 自动化单元测试 |
 | `make build-data` | 先跑全量校验，再生成前端分片 `web/public/data/` |
 | `make dev` | 刷新数据包并启动 Vite 本地开发服务器预览网页 |
 | `make build` | 校验数据和前端类型，生成离线版 `饼多多.html` 和部署版 `web/dist/`（可部署至 Vercel / Cloudflare Pages / GitHub Pages） |

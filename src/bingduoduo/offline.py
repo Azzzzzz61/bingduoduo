@@ -13,7 +13,7 @@ from .config import WEB_DATA_PATH, load_json
 
 
 def bundle(root: Path, *, sector: str = "", industry: str = "", tier: str = "",
-           codes: str = "") -> dict[str, Any]:
+           codes: str = "", include_search: bool = True) -> dict[str, Any]:
     manifest = load_json(root / "manifest.json")
     directory = load_json(root / "directory.json")
     wanted = {v.strip() for v in codes.split(",")} if codes else set()
@@ -33,6 +33,9 @@ def bundle(root: Path, *, sector: str = "", industry: str = "", tier: str = "",
         "scope" not in manifest and files["manifest.json"]["version"] != manifest["version"]
     ):
         raise ValueError("分片版本不一致，请重新执行 make build-data")
+    if not include_search:
+        for key in [k for k in files if k.startswith("search/")]:
+            del files[key]
     return files
 
 
@@ -40,8 +43,15 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     for field in ("sector", "industry", "tier", "codes"):
         parser.add_argument("--" + field, default="")
+    parser.add_argument(
+        "--omit-search",
+        action="store_true",
+        help="跳过纯派生的 search/*.json，由离线端从 companies/*.json 即时重建",
+    )
+    parsed = parser.parse_args()
+    filters = {field: getattr(parsed, field) for field in ("sector", "industry", "tier", "codes")}
     try:
-        files = bundle(WEB_DATA_PATH, **vars(parser.parse_args()))
+        files = bundle(WEB_DATA_PATH, include_search=not parsed.omit_search, **filters)
     except ValueError as exc:
         parser.error(str(exc))
     print(json.dumps(files, ensure_ascii=False, separators=(",", ":")))

@@ -366,3 +366,21 @@ class ExtractTests(unittest.TestCase):
         self.assertEqual(self.run_plan(), previous)
         self.assertEqual(load_json(self.engine.plans / "000002.json")["plans"], previous)
         self.assertEqual(self.engine.isolated, 1)
+
+    def test_plan_rules_contains_pseudo_numeric_counterexamples(self) -> None:
+        from bingduoduo.extract import PLAN_RULES
+
+        for snippet in (
+            "严禁标数值",
+            "建设/技改/投产",
+            "一期/二期",
+            "战略代号",
+            "思元220",
+            "633战略",
+            "行业前五",
+            "零事故",
+            "缺少当年明确量化基准线",
+            "跑赢行业平均",
+            "高于近三年均值",
+        ):
+            self.assertIn(snippet, PLAN_RULES)

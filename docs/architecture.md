@@ -21,7 +21,7 @@ flowchart LR
 
 - `web/public/data/manifest.json` 包含快照元信息、市场、状态定义、年度统计和首页预览。版本指纹取所有分片在填入版本号前的规范 JSON 摘要。目录只含公司身份、分类、年度紧凑统计和自选轮换所需的目标变化短摘要。
 - 在线启动仅加载清单与目录。打开公司或添加对比时读取 `companies/{code}.json`。全局搜索先查目录，输入目标关键词再查各执行年 `search/{year}.json` 中的指标、目标与实际结果。命中公司时可点击继续搜索经营目标。
-- `web/build-offline.mjs` 调用 Python 从分片按范围选取公司，复用在线汇总、排名和索引生成函数。离线包将相同路径的分片内联在 HTML 中。两种模式共用 `web/src/data/store.ts` 和同一套组件。
+- `web/build-offline.mjs` 调用 `bingduoduo.offline --omit-search` 从分片按范围选取公司，复用在线汇总与排名函数并跳过纯派生的 `search/*.json`；随后将 JSON 以 `gzip` level 9 压缩（固定 RFC 1952 头部 `MTIME` 与 `OS` 字节保证构建 SHA-256 确定性）+ Base64 注入独立 `<script type="application/x-bingduoduo-gz">` 标签。启动脚本优先检测浏览器原生 `DecompressionStream('gzip')`：支持时异步解压为 Promise 并立即移除内联标签释放临时引用，不支持的旧内核则直接展示中文升级提示。在线与离线模式共用 `web/src/data/store.ts` 和同一套组件，离线检索目标时若包内未内置 `search/{year}.json`，由 `store.ts` 按需从 `companies/*.json` 确定性即时派生。
 
 ---
 

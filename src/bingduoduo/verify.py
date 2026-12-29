@@ -32,23 +32,55 @@ from .config import (
 from .schemas import routed_type, validate_ledger_file, validate_plan_file
 
 
-def verify_quote_in_pdf(doc: fitz.Document, page: int, quote: str, context: str) -> None:
+class _CachedDoc:
+    """单份 PDF 生命周期内的只读页文本缓存，避免重复提取与归一化同一物理页。"""
+
+    def __init__(self, doc: fitz.Document) -> None:
+        self._doc = doc
+        self._len = len(doc)
+        self._raw_pages: dict[int, str] = {}
+        self._norm_pages: dict[int, str] = {}
+
+    def __len__(self) -> int:
+        return self._len
+
+    def raw_text(self, page: int) -> str:
+        text = self._raw_pages.get(page)
+        if text is None:
+            text = self._doc[page - 1].get_text()
+            self._raw_pages[page] = text
+        return text
+
+    def normalized_text(self, page: int) -> str:
+        text = self._norm_pages.get(page)
+        if text is None:
+            text = normalize_text(self.raw_text(page))
+            self._norm_pages[page] = text
+        return text
+
+
+def verify_quote_in_pdf(doc: fitz.Document | _CachedDoc, page: int, quote: str, context: str) -> None:
     """强校验：确认引用原句经空白归一化后，准确出现在指定 PDF 物理页中。"""
     if not (1 <= page <= len(doc)):
         raise ValueError(f"{context}：页码越界（第 {page} 页，总页数 {len(doc)}）")
-    page_text = normalize_text(doc[page - 1].get_text())
+    page_text = (
+        doc.normalized_text(page)
+        if isinstance(doc, _CachedDoc)
+        else normalize_text(doc[page - 1].get_text())
+    )
     expected = normalize_text(quote)
     if not expected or expected not in page_text:
         raise ValueError(f"{context}：PDF 第 {page} 页未命中原句「{quote[:40]}…」")
 
 
-def verify_category(doc: fitz.Document, item: dict[str, Any]) -> None:
+def verify_category(doc: fitz.Document | _CachedDoc, item: dict[str, Any]) -> None:
     """按项目表类别与列逐页相加，不能把商业行并入综合体。"""
     start, end = item["table_header"]["page"], item["result_page"]
     if not start <= end <= len(doc):
         raise ValueError("项目表页码范围无效")
     for page in range(start, end + 1):
-        text = doc[page - 1].get_text().split("合计")[0]
+        raw = doc.raw_text(page) if isinstance(doc, _CachedDoc) else doc[page - 1].get_text()
+        text = raw.split("合计")[0]
         rows = re.split(r"(住宅|商业|综合体)\s*(?:在建|竣工|拟建)\s*\d+\.\d+%", text)
         if len(rows) == 1 or len(rows) // 2 != len(re.findall(r"\d+\.\d+%", text)):
             raise ValueError("项目表存在未识别行")
@@ -64,7 +96,10 @@ def verify_category(doc: fitz.Document, item: dict[str, Any]) -> None:
             raise ValueError(f"{item['id']} 第 {page} 页分类合计与 PDF 的 {total} 平方米不符")
 
 
-def _verify_vanke_benchmark(reports_by_id: dict[str, dict[str, Any]]) -> list[str]:
+def _verify_vanke_benchmark(
+    reports_by_id: dict[str, dict[str, Any]],
+    prefetched: dict[tuple[str, int], str] | None = None,
+) -> list[str]:
     """保留第一阶段核心端到端复算样例：验证万科 2024 开复工与竣工完成率计算一致。"""
     vanke_2023 = next(
         r for r in reports_by_id.values() if r["code"] == "000002" and r["year"] == 2023
@@ -72,11 +107,16 @@ def _verify_vanke_benchmark(reports_by_id: dict[str, dict[str, Any]]) -> list[st
     vanke_2024 = next(
         r for r in reports_by_id.values() if r["code"] == "000002" and r["year"] == 2024
     )
-    with fitz.open(pdf_path_for(vanke_2023["announcement_id"])) as plan_doc, fitz.open(
-        pdf_path_for(vanke_2024["announcement_id"])
-    ) as result_doc:
-        plan_text = plan_doc[29].get_text()  # PDF 第 30 页
-        result_text = result_doc[19].get_text()  # PDF 第 20 页
+    plan_key = (vanke_2023["announcement_id"], 30)
+    result_key = (vanke_2024["announcement_id"], 20)
+    plan_text = prefetched.get(plan_key) if prefetched else None
+    result_text = prefetched.get(result_key) if prefetched else None
+    if plan_text is None:
+        with fitz.open(pdf_path_for(vanke_2023["announcement_id"])) as plan_doc:
+            plan_text = plan_doc[29].get_text()  # PDF 第 30 页
+    if result_text is None:
+        with fitz.open(pdf_path_for(vanke_2024["announcement_id"])) as result_doc:
+            result_text = result_doc[19].get_text()  # PDF 第 20 页
 
     plan_match = re.search(
         r"2024\s*年，本集团现有项目（不含未来新获取项目）计划新开工及复工计容面积\s*([\d,.]+)\s*万平方米；"
@@ -233,7 +273,15 @@ def run_verify(skip_pdf_check: bool = False, *, config: Path = CONFIG_PATH,
     else:
         errors.append(f"缺少章节索引文件：{SECTIONS_INDEX_PATH}")
 
-    # 4. 校验所有公司历年经营计划文件
+    # 4. 校验所有公司历年经营计划文件（所有 PDF 引文按公告 ID 汇总后单次打开并缓存页文本）
+    pdf_tasks: dict[str, list[tuple[int, Callable[[_CachedDoc], None]]]] = {}
+    task_order = 0
+
+    def queue_pdf_check(rid: str, check: Callable[[_CachedDoc], None]) -> None:
+        nonlocal task_order
+        pdf_tasks.setdefault(rid, []).append((task_order, check))
+        task_order += 1
+
     plan_files = sorted(plans.glob("*.json"))
     if not plan_files and not coverage:
         errors.append("data/curated/plans/ 中没有任何计划文件")
@@ -241,42 +289,40 @@ def run_verify(skip_pdf_check: bool = False, *, config: Path = CONFIG_PATH,
     plan_sources: dict[tuple[str, str], list[dict[str, Any]]] = {}
     total_plans = 0
     for plan_path in plan_files:
-        with company_documents() as get_doc:
-            data = load_json(plan_path)
-            validate_plan_file(data)
-            code = data["company"]["code"]
-            if code not in companies_by_code:
-                errors.append(f"计划文件包含未注册公司代码：{plan_path.name} ({code})")
-                continue
-            if plan_path.stem != code:
-                errors.append(f"计划文件名与内部公司代码不一致：{plan_path.name} vs {code}")
+        data = load_json(plan_path)
+        validate_plan_file(data)
+        code = data["company"]["code"]
+        if code not in companies_by_code:
+            errors.append(f"计划文件包含未注册公司代码：{plan_path.name} ({code})")
+            continue
+        if plan_path.stem != code:
+            errors.append(f"计划文件名与内部公司代码不一致：{plan_path.name} vs {code}")
 
-            for entry in data["plans"]:
-                total_plans += 1
-                rid = entry["report_id"]
-                plan_sources.setdefault((code, rid), []).append(entry)
-                report = reports_by_id.get(rid)
-                if not report:
-                    errors.append(f"计划引用未知 report_id：{code} {entry['topic']} ({rid})")
-                    continue
-                if report.get("text_issue"):
-                    errors.append(f"经营计划引用文字层异常原件：{rid}")
-                    continue
-                if report["code"] != code or report["year"] != entry["report_year"]:
-                    errors.append(
-                        f"计划元数据与年报清单不一致：{code} {entry['topic']} ({rid})"
-                    )
-                    continue
-                if not skip_pdf_check:
-                    try:
-                        verify_quote_in_pdf(
-                            get_doc(rid),
-                            entry["source_page"],
-                            entry["source_quote"],
-                            f"历年计划 {data['company']['name']} {entry['report_year']}「{entry['topic']}」",
-                        )
-                    except ValueError as exc:
-                        errors.append(str(exc))
+        company_name = data["company"]["name"]
+        for entry in data["plans"]:
+            total_plans += 1
+            rid = entry["report_id"]
+            plan_sources.setdefault((code, rid), []).append(entry)
+            report = reports_by_id.get(rid)
+            if not report:
+                errors.append(f"计划引用未知 report_id：{code} {entry['topic']} ({rid})")
+                continue
+            if report.get("text_issue"):
+                errors.append(f"经营计划引用文字层异常原件：{rid}")
+                continue
+            if report["code"] != code or report["year"] != entry["report_year"]:
+                errors.append(
+                    f"计划元数据与年报清单不一致：{code} {entry['topic']} ({rid})"
+                )
+                continue
+            if not skip_pdf_check:
+                page = entry["source_page"]
+                quote = entry["source_quote"]
+                ctx = f"历年计划 {company_name} {entry['report_year']}「{entry['topic']}」"
+                queue_pdf_check(
+                    rid,
+                    lambda doc, p=page, q=quote, c=ctx: verify_quote_in_pdf(doc, p, q, c),
+                )
     print(f"[PASS] 历年经营计划: {len(plan_files)} 家公司共 {total_plans} 条，Schema 与原句核验完成")
 
     # 5. 校验所有年度对账账本文件
@@ -306,114 +352,147 @@ def run_verify(skip_pdf_check: bool = False, *, config: Path = CONFIG_PATH,
             errors.append(f"账本文件名与 execution_year 不一致：{ledger_path.name}")
 
         for comp in ledger["companies"]:
-            with company_documents() as get_doc:
-                code = comp["code"]
-                if code not in companies_by_code:
-                    errors.append(f"账本 {exec_year} 包含未注册公司：{code}")
-                    continue
-                plan_report = reports_by_id.get(comp["plan_report_id"])
-                result_report = reports_by_id.get(comp["result_report_id"])
-                if not plan_report or not result_report:
-                    errors.append(f"账本 {exec_year} 公司 {code} 引用了未知公告 ID")
-                    continue
-                if plan_report.get("text_issue") or result_report.get("text_issue"):
-                    errors.append(f"账本 {exec_year} 公司 {code} 引用文字层异常原件")
-                    continue
-                if plan_report["code"] != code or result_report["code"] != code:
-                    errors.append(f"账本 {exec_year} 公司 {code} 引用了其他公司的公告")
-                    continue
-                if plan_report["year"] != ledger["plan_report_year"] or result_report["year"] != ledger["result_report_year"]:
-                    errors.append(f"账本 {exec_year} 公司 {code} 的年报年份与账本年份不匹配")
-                    continue
+            code = comp["code"]
+            if code not in companies_by_code:
+                errors.append(f"账本 {exec_year} 包含未注册公司：{code}")
+                continue
+            plan_rid = comp["plan_report_id"]
+            result_rid = comp["result_report_id"]
+            plan_report = reports_by_id.get(plan_rid)
+            result_report = reports_by_id.get(result_rid)
+            if not plan_report or not result_report:
+                errors.append(f"账本 {exec_year} 公司 {code} 引用了未知公告 ID")
+                continue
+            if plan_report.get("text_issue") or result_report.get("text_issue"):
+                errors.append(f"账本 {exec_year} 公司 {code} 引用文字层异常原件")
+                continue
+            if plan_report["code"] != code or result_report["code"] != code:
+                errors.append(f"账本 {exec_year} 公司 {code} 引用了其他公司的公告")
+                continue
+            if plan_report["year"] != ledger["plan_report_year"] or result_report["year"] != ledger["result_report_year"]:
+                errors.append(f"账本 {exec_year} 公司 {code} 的年报年份与账本年份不匹配")
+                continue
 
+            if not skip_pdf_check:
+                shift = comp["target_shift"]
+                queue_pdf_check(
+                    plan_rid,
+                    lambda doc, p=shift["before_page"], q=shift["before_quote"],
+                    c=f"跨年变化(原目标) {code} {exec_year}": verify_quote_in_pdf(doc, p, q, c),
+                )
+                queue_pdf_check(
+                    result_rid,
+                    lambda doc, p=shift["next_page"], q=shift["next_quote"],
+                    c=f"跨年变化(新目标) {code} {exec_year}": verify_quote_in_pdf(doc, p, q, c),
+                )
+
+            sources = plan_sources.get((code, plan_rid), [])
+            if (any("result_summary" in x for x in comp["items"])
+                    or any("target_type" in source for source in sources)):
+                if len(sources) != len(comp["items"]):
+                    errors.append(f"{code} {exec_year} 分型账本须保留全部计划")
+                for i, (source, item) in enumerate(zip(sources, comp["items"]), 1):
+                    if (item["id"] != f"{code}-{exec_year}-{i:02d}"
+                            or item["plan_page"] != source["source_page"]
+                            or item["plan_quote"] != source["source_quote"]
+                            or ("result_summary" in item and source.get("target_type") != "方向表述")
+                            or (source.get("target_type") and item["status"] == "方向性"
+                                and routed_type(source) != "方向表述")):
+                        errors.append(f"{code} {exec_year} 第{i}条与原计划或分型不符")
+            for item in comp["items"]:
+                total_ledger_items += 1
+                due = item.get("due_year")
+                if due in ledger_years and "maturity" not in item:
+                    errors.append(f"{item['id']} 跨年目标已到期，缺到期年记录")
+                if "maturity" in item and (code, due) not in result_ids:
+                    errors.append(f"{item['id']} 到期年度缺公司账本")
+                    continue
                 if not skip_pdf_check:
-                    plan_doc = get_doc(comp["plan_report_id"])
-                    result_doc = get_doc(comp["result_report_id"])
-                    shift = comp["target_shift"]
-                    try:
-                        verify_quote_in_pdf(
-                            plan_doc,
-                            shift["before_page"],
-                            shift["before_quote"],
-                            f"跨年变化(原目标) {code} {exec_year}",
-                        )
-                        verify_quote_in_pdf(
-                            result_doc,
-                            shift["next_page"],
-                            shift["next_quote"],
-                            f"跨年变化(新目标) {code} {exec_year}",
-                        )
-                    except ValueError as exc:
-                        errors.append(str(exc))
+                    item_id = item["id"]
+                    queue_pdf_check(
+                        plan_rid,
+                        lambda doc, p=item["plan_page"], q=item["plan_quote"],
+                        c=f"对账原计划 {item_id}「{item['metric']}」": verify_quote_in_pdf(doc, p, q, c),
+                    )
+                    if "baseline" in item:
+                        base = item["baseline"]
 
-                sources = plan_sources.get((code, comp["plan_report_id"]), [])
-                if (any("result_summary" in x for x in comp["items"])
-                        or any("target_type" in source for source in sources)):
-                    if len(sources) != len(comp["items"]):
-                        errors.append(f"{code} {exec_year} 分型账本须保留全部计划")
-                    for i, (source, item) in enumerate(zip(sources, comp["items"]), 1):
-                        if (item["id"] != f"{code}-{exec_year}-{i:02d}"
-                                or item["plan_page"] != source["source_page"]
-                                or item["plan_quote"] != source["source_quote"]
-                                or ("result_summary" in item and source.get("target_type") != "方向表述")
-                                or (source.get("target_type") and item["status"] == "方向性"
-                                    and routed_type(source) != "方向表述")):
-                            errors.append(f"{code} {exec_year} 第{i}条与原计划或分型不符")
-                for item in comp["items"]:
-                    total_ledger_items += 1
-                    due = item.get("due_year")
-                    if due in ledger_years and "maturity" not in item:
-                        errors.append(f"{item['id']} 跨年目标已到期，缺到期年记录")
-                    if "maturity" in item and (code, due) not in result_ids:
-                        errors.append(f"{item['id']} 到期年度缺公司账本")
-                        continue
-                    if not skip_pdf_check:
-                        try:
-                            verify_quote_in_pdf(
-                                plan_doc,
-                                item["plan_page"],
-                                item["plan_quote"],
-                                f"对账原计划 {item['id']}「{item['metric']}」",
+                        def _check_baseline(
+                            doc: _CachedDoc,
+                            item: dict[str, Any] = item,
+                            base: dict[str, Any] = base,
+                        ) -> None:
+                            verify_quote_in_pdf(doc, base["page"], base["quote"], item["id"])
+                            if item["metric"] == "全年整车销量" and item["plan_quote"] == item["metric"]:
+                                end = doc.normalized_text(item["plan_page"])
+                                start = doc.normalized_text(base["page"])
+                                # 续页开头只允许年报名称及页码，不能跨过其他指标摘取数值。
+                                prefix = re.split(r"年度报告\d+/\d+", start, maxsplit=1)[-1]
+                                if not end.endswith(item["metric"]) or not prefix.startswith(normalize_text(base["quote"])):
+                                    raise ValueError(f"{item['id']} 跨页销量目标不连续")
+
+                        queue_pdf_check(plan_rid, _check_baseline)
+                    if "table_category" in item:
+                        queue_pdf_check(result_rid, lambda doc, it=item: verify_category(doc, it))
+                    if "maturity" in item:
+                        for key, target_rid in (("baseline", plan_rid), ("result", result_ids[code, due])):
+                            evidence = item["maturity"][key]
+                            queue_pdf_check(
+                                target_rid,
+                                lambda doc, p=evidence["page"], q=evidence["quote"],
+                                c=f"跨年核验 {item_id}": verify_quote_in_pdf(doc, p, q, c),
                             )
-                            if "baseline" in item:
-                                base = item["baseline"]
-                                verify_quote_in_pdf(plan_doc, base["page"], base["quote"], item["id"])
-                                if item["metric"] == "全年整车销量" and item["plan_quote"] == item["metric"]:
-                                    end = normalize_text(plan_doc[item["plan_page"] - 1].get_text())
-                                    start = normalize_text(plan_doc[base["page"] - 1].get_text())
-                                    # 续页开头只允许年报名称及页码，不能跨过其他指标摘取数值。
-                                    prefix = re.split(r"年度报告\d+/\d+", start, maxsplit=1)[-1]
-                                    if not end.endswith(item["metric"]) or not prefix.startswith(normalize_text(base["quote"])):
-                                        raise ValueError(f"{item['id']} 跨页销量目标不连续")
-                            if "table_category" in item:
-                                verify_category(result_doc, item)
-                            if "maturity" in item:
-                                for key, source in (("baseline", plan_doc),
-                                                    ("result", get_doc(result_ids[code, due]))):
-                                    evidence = item["maturity"][key]
-                                    verify_quote_in_pdf(source, evidence["page"], evidence["quote"],
-                                                        f"跨年核验 {item['id']}")
-                            for key in ("table_header", "partial_evidence", "supplement"):
-                                if key in item:
-                                    extra = item[key]
-                                    verify_quote_in_pdf(result_doc, extra["page"], extra["quote"],
-                                                        f"补充证据 {item['id']}")
-                            if item["result_page"] is not None and item["result_quote"] is not None:
-                                verify_quote_in_pdf(
-                                    result_doc,
-                                    item["result_page"],
-                                    item["result_quote"],
-                                    f"对账实绩 {item['id']}「{item['metric']}」",
-                                )
-                        except ValueError as exc:
-                            errors.append(str(exc))
+                    for key in ("table_header", "partial_evidence", "supplement"):
+                        if key in item:
+                            extra = item[key]
+                            queue_pdf_check(
+                                result_rid,
+                                lambda doc, p=extra["page"], q=extra["quote"],
+                                c=f"补充证据 {item_id}": verify_quote_in_pdf(doc, p, q, c),
+                            )
+                    if item["result_page"] is not None and item["result_quote"] is not None:
+                        queue_pdf_check(
+                            result_rid,
+                            lambda doc, p=item["result_page"], q=item["result_quote"],
+                            c=f"对账实绩 {item_id}「{item['metric']}」": verify_quote_in_pdf(doc, p, q, c),
+                        )
+
+    # 统一按公告 ID 逐份打开 PDF，复用页文本缓存后立即关闭，避免重复 fitz.open 与句柄泄漏。
+    vanke_targets: dict[str, int] = {}
+    vanke_pages: dict[tuple[str, int], str] = {}
+    if (not skip_pdf_check and "000002" in companies_by_code
+            and cfg.first_year <= 2023 and cfg.last_year >= 2024):
+        for r in reports_by_id.values():
+            if r["code"] == "000002" and r["year"] == 2023:
+                vanke_targets[r["announcement_id"]] = 30
+            elif r["code"] == "000002" and r["year"] == 2024:
+                vanke_targets[r["announcement_id"]] = 20
+
+    if not skip_pdf_check and pdf_tasks:
+        pdf_errors: list[tuple[int, str]] = []
+        for rid, checks in pdf_tasks.items():
+            doc = fitz.open(pdf_path_for(rid))
+            try:
+                cached = _CachedDoc(doc)
+                for order, check in checks:
+                    try:
+                        check(cached)
+                    except ValueError as exc:
+                        pdf_errors.append((order, str(exc)))
+                target_page = vanke_targets.get(rid)
+                if target_page is not None and 1 <= target_page <= len(cached):
+                    vanke_pages[(rid, target_page)] = cached.raw_text(target_page)
+            finally:
+                doc.close()
+        for _, err in sorted(pdf_errors, key=lambda pair: pair[0]):
+            errors.append(err)
 
     print(f"[PASS] 年度对账账本: {len(ledger_files)} 个年份共 {total_ledger_items} 条，枚举与原文核验完成")
 
     # 6. 万科基准样例复算
     if (not skip_pdf_check and not errors and "000002" in companies_by_code
             and cfg.first_year <= 2023 and cfg.last_year >= 2024):
-        notes = _verify_vanke_benchmark(reports_by_id)
+        notes = _verify_vanke_benchmark(reports_by_id, prefetched=vanke_pages)
         print(f"[PASS] 基准复算样例（万科 2024）: {' | '.join(notes)}")
 
     if errors:
