@@ -2,11 +2,14 @@
 
 把上市公司每年年报里「画的饼」（经营计划）和下一年年报里「交的卷」（实际进展）拉到同一张台面上逐条对账，每一条结论都精确锚定公开年报 PDF 原文与页码。
 
-当前覆盖 **240 家公司**，按中上协 2026 年上半年分类覆盖全部 19 个门类、83 个大类（100% 全满贯）。指数分组采用 2026-12-15 中证宽基成分（沪深300 161 家、中证500 47 家、中证1000 16 家、其他 16 家），详见[分类表与来源](docs/architecture.md#分类快照)。
+在线访问：**[https://azzzzzz61.github.io/bingduoduo/](https://azzzzzz61.github.io/bingduoduo/)**（由 GitHub Pages 自动构建发布，亦可在下方双击打开离线单页版 `饼多多.html`）。
+
+当前覆盖 **240 家公司**，按中上协 2026 年上半年分类覆盖全部 **19 个门类、83 个大类（100% 全满贯）**。指数分组采用 2026-12-15 中证宽基成分（沪深300 161 家、中证500 47 家、中证1000 16 家、其他 16 家），详见[分类表与来源](docs/architecture.md#分类快照)。
 
 - **1,223 份** 2021–2025 年公开年报原件（含修订版本，巨潮来源 + SHA-256 锁定）
-- **8,144 条** 2021–2025 历年经营计划
-- **6,564 条** 2022–2025 年度对账，四个执行年统一采用 v2。总览按有核验结果的公司等权计算，榜单只纳入至少核验两项数值目标的公司。
+- **8,144 条** 2021–2025 历年经营计划（**100% 含 `target_type` 分型**）
+- **6,564 条** 2022–2025 年度对账（四个执行年统一采用 v2：达标 588、部分兑现 35、未达标 327、待核实 1,558、方向性 3,968、未到期 88）。总览按有核验结果的公司等权计算，榜单只纳入至少核验两项数值目标的公司。
+- **核心产品视图**：年度总览（大白话数据洞察、真实跨年目标变化、双视角高/低兑现排名）、**行业全景**（`#industries`，19 门类 / 83 大类与 `D ≥ 5` 样本门槛护栏）、**四年累计**与单年榜单（`#rankings`，含高兑现榜、低兑现观察、纯方向观察）、公司对比与**深链分享**（如 `#compare?codes=603993,601088,000002&year=2025`）。
 
 四年分别收录 232、238、238、236 家公司的账本。中国移动 2021 年尚未在 A 股上市，2024 年报未提取到可核对的下一年计划，因此缺少 2022 和 2025 年账本。紫金矿业 2022 年报管理层讨论与分析文字层编码异常，保留原件，跳过该年计划及 2022、2023 年对账。隆平高科 2025 年年报文字层编码异常，保留原件，跳过该年计划及对账。中国海油、海光信息、联影医疗、华秦科技在 2021 年尚未上市，缺少 2022 年账本。稳健医疗 2021 年报仅披露中短期总体发展战略，未单列 2022 年度经营计划，因此缺少 2022 年账本；中钨高新 2025 年报未单列 2026 年度经营计划，记录留空原因；德赛西威 2023–2025 年报仅作原则性展望，未披露可核对的下一年具体经营计划，记录留空原因并缺少 2024、2025 年账本。华泰证券 2021–2024 年经营计划章节指向经营层讨论与分析，所取切片没有可核对计划，四年均记录留空原因。
 
@@ -90,10 +93,14 @@ API 备用通道支持通过 `WORKERS=5`（1–10，默认 5，`WORKERS` 与 `AR
 # 1. 全量校验数据、PDF 哈希与所有原文引用
 make verify
 
-# 2. 导出最新数据并启动本地「饼多多」前端预览（浏览器打开 http://localhost:5173）
+# 2. 快速逻辑单测（无需 6.7 GiB 本地 PDF 缓存）与前端 Vitest 单测
+make test-fast
+cd web && npm test   # 或 pnpm test
+
+# 3. 导出最新数据并启动本地「饼多多」前端预览（浏览器打开 http://localhost:5173）
 make dev
 
-# 3. 同时刷新根目录的饼多多.html 和部署版 web/dist/
+# 4. 同时刷新根目录的饼多多.html 和部署版 web/dist/
 make build
 ```
 
@@ -119,9 +126,10 @@ make sections
 │   ├── curated/ledgers/        # 按执行年份组织的年度对账账本（2022–2025）
 │   ├── processed/sections.json # 年报展望/计划章节页码索引
 │   └── cache/                  # [Git 忽略] 本地 PDF、切片、阶段断点、隔离队列、本地代理工作区、脱敏遥测与事务日志
+├── .github/workflows/          # GitHub Actions CI（ci.yml）与 GitHub Pages 自动部署（pages.yml）
 ├── src/bingduoduo/             # Python 数据管道包（collect / sections / extract / agent_batch / evaluation / verify / build / sync / publish）
-├── tests/                      # Python 自动化测试（make test，181 项用例）
-├── web/                        # 「饼多多」Web 前端（Vite + React + TypeScript）
+├── tests/                      # Python 自动化测试（make test 全量 / make test-fast 快速逻辑单测）
+├── web/                        # 「饼多多」Web 前端（Vite + React + TypeScript + Vitest）
 ├── docs/architecture.md        # 详细架构说明、状态口径与扩充指南
 ├── AGENTS.md                   # Antigravity 项目协作规范与数据零幻觉红线
 └── Makefile                    # 统一一键命令入口
@@ -135,11 +143,13 @@ make sections
 
 | 命令 | 用途 |
 | :--- | :--- |
-| `make verify` | 全量 QA 质检：校验配置、1,223 份 PDF 哈希、8,144 条计划原句、6,564 条四年对账原句与基准复算 |
-| `make test` | 运行 `tests/` 下的 181 项 Python 自动化单元测试 |
-| `make build-data` | 先跑全量校验，再生成前端分片 `web/public/data/` |
+| `make verify` | 全量 QA 质检：校验配置、1,223 份 PDF 哈希、8,144 条计划原句（100% 含分型）、6,564 条四年对账原句（含 1,558 条待核实）与基准复算 |
+| `make test-fast` | 运行不依赖重型本地 PDF 缓存的快速逻辑单测（CI 默认运行） |
+| `make test` | 运行 `tests/` 下的全部 Python 自动化单元测试（含全量 PDF 核验） |
+| `cd web && npm test` | 运行前端 Vitest 单元测试（契约校验、深链路由、四年累计榜单、行业全景样本护栏与高亮边界） |
+| `make build-data` | 先跑全量校验，再生成前端分片 `web/public/data/`（权限统一 `0644`） |
 | `make dev` | 刷新数据包并启动 Vite 本地开发服务器预览网页 |
-| `make build` | 校验数据和前端类型，生成离线版 `饼多多.html` 和部署版 `web/dist/`（可部署至 Vercel / Cloudflare Pages / GitHub Pages） |
+| `make build` | 校验数据和前端类型，生成离线版 `饼多多.html` 和部署版 `web/dist/`（自动部署至 [GitHub Pages](https://azzzzzz61.github.io/bingduoduo/)） |
 | `make collect-locked` | 按 `data/manifest/reports.json` 复现或校验本地 PDF 缓存 |
 | `make sections` | 重新定位各份 PDF 中的未来发展展望与经营计划章节 |
 | `make sync-pilot-dry` | 免费门禁：下载试点年报、切片体检与估算（零模型调用） |

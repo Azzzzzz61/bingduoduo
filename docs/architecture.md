@@ -19,8 +19,8 @@ flowchart LR
     JSON -->|"make build-web"| WEB["web/dist/<br/>纯静态网页产物"]
 ```
 
-- `web/public/data/manifest.json` 包含快照元信息、市场、状态定义、年度统计和首页预览。版本指纹取所有分片在填入版本号前的规范 JSON 摘要。目录只含公司身份、分类、年度紧凑统计和自选轮换所需的目标变化短摘要。
-- 在线启动仅加载清单与目录。打开公司或添加对比时读取 `companies/{code}.json`。全局搜索先查目录，输入目标关键词再查各执行年 `search/{year}.json` 中的指标、目标与实际结果。命中公司时可点击继续搜索经营目标。
+- `web/public/data/manifest.json` 包含快照元信息、市场、状态定义、年度统计、首页预览（`previews` 含高/低兑现排名与过滤占位项后的真实目标变化）以及全站多维洞察预聚合 `insights`（19 门类、83 大类、指数分层、主题分类、待核实成因拆分及四年累计画像）。版本指纹取所有分片在填入版本号前的规范 JSON 摘要。目录 `directory.json` 含公司身份、分类、年度紧凑统计、真实目标变化摘要及 `lifetime` 四年累计画像。所有导出分片统一原子落盘并强制 `0644` 权限。
+- 在线启动仅加载清单与目录（路径采用相对 `./data/` 与 Vite `base: './'`，天然兼容 GitHub Pages 子路径 `https://azzzzzz61.github.io/bingduoduo/`）。打开公司或添加对比时按需读取 `companies/{code}.json`。全局搜索先查目录，输入目标关键词再查各执行年 `search/{year}.json` 中的指标、目标与实际结果。命中公司时可点击继续搜索经营目标。
 - `web/build-offline.mjs` 调用 `bingduoduo.offline --omit-search` 从分片按范围选取公司，复用在线汇总与排名函数并跳过纯派生的 `search/*.json`；随后将 JSON 以 `gzip` level 9 压缩（固定 RFC 1952 头部 `MTIME` 与 `OS` 字节保证构建 SHA-256 确定性）+ Base64 注入独立 `<script type="application/x-bingduoduo-gz">` 标签。启动脚本优先检测浏览器原生 `DecompressionStream('gzip')`：支持时异步解压为 Promise 并立即移除内联标签释放临时引用，不支持的旧内核则直接展示中文升级提示。在线与离线模式共用 `web/src/data/store.ts` 和同一套组件，离线检索目标时若包内未内置 `search/{year}.json`，由 `store.ts` 按需从 `companies/*.json` 确定性即时派生。
 
 ---
@@ -346,11 +346,16 @@ flowchart LR
 
 状态表按条目说明结果。部分兑现不折算分数。只有独立数值项中的达标与未达标进入 D。展示顺序与标签来自 `STATUS_DEFINITIONS`。构建只导出 key、label、group、short_desc、description。抽取用原始键和 extraction_rule 生成提示词，调整界面说明不影响抽取缓存。账本中的「方向性」键保持不变，类型「数值、可验事项、方向表述」在页面分别显示为数值目标、具体事项、方向性计划。
 
-### 3.1 页面统计和路由
+### 3.1 页面统计、洞察视图与深链路由
 
-- `companyStats` 返回本年账本统计，缺失时明确提示暂未收录。`groupStats` 始终返回集合统计，分别计算筛选命中、已收录、参与平均、可排名家数。公司平均达标率与按目标合计的 H/D 分行展示，计划完成情况按全部条目展示。趋势缺少结论的年份断线。
-- 年度总览仅展示五家排名及三条目标变化，自选优先后按行业轮换。市场与达标率排名复用筛选和目录，先对命中全集计算统计与名次，再按每页 25 家展示。行业列表按其他筛选条件计数。未参与排名的公司折叠列出原因。
-- Hash 查询参数 `year`、`industry`、`tier`、`q`、`sort`、`dir`、`page` 保留筛选与排序，`mode=shift` 切换到目标变化，`watch=1` 筛选本机自选。公司链接通过 `back` 保留来源，兼容原有路径年份。公司对比支持搜索和替换，最多四家。自选、最近访问和对比名单保存在本机。界面细节见 DESIGN.md 第 10 节。
+- `companyStats` 返回本年账本统计，缺失时明确提示暂未收录；`lifetime` 提供单家公司四年累计 `Q / D / H`、达标率、数值计划占比、纯方向占比与一贯性画像。`groupStats` 始终返回集合统计，分别计算筛选命中、已收录、参与平均、可排名家数。公司平均达标率与按目标合计的 H/D 分行展示，计划完成情况按全部条目展示。趋势缺少结论的年份断线；当单家公司无已判定数值趋势点时，公司页默认切换到计划状态视图避免空白图表。
+- **年度总览**展示大白话数据洞察、三条经实质过滤的跨年目标变化（自选优先后按行业轮换）及高/低兑现双视角排名预览。**行业全景（`#industries`）** 展示 19 门类与 83 大类的四年累计兑现分布，默认开启 `D ≥ 5` 样本门槛护栏并支持展开全部 83 大类及按门类/关键词检索。**榜单（`#rankings`）** 支持单年与「四年累计」切换，提供高兑现榜、低兑现观察与纯方向观察；未参与排名的公司折叠列出原因。
+- Hash 深链与查询参数：`#industries`（行业全景）、`#rankings`（单年/四年累计榜单）、`#market/{market}`（支持 `year`、`sector`、`industry`、`tier`、`q`、`sort`、`dir`、`page`、`mode=shift`、`watch=1`）、`#compare?codes=603993,601088,000002&year=2025`（最多 4 家公司对比深链与一键分享）、`#company/{code}/ledger/{target}`（目标条深链与 `back` 返回上下文），并随视图同步更新文档 `<title>`。自选、最近访问和对比名单保存在本机。界面细节见 DESIGN.md 第 10 节。
+
+### 3.2 持续集成与自动部署
+
+- **CI（`.github/workflows/ci.yml`）**：在 `main` 分支推送与 PR 时并行运行 Python 检查（Python 3.9、`ruff check src tests scripts`、`python3 -m bingduoduo verify --skip-pdf-check`、`make test-fast` 快速逻辑单测）与前端检查（Node 22 + pnpm、`pnpm test` Vitest 单测、`tsc --noEmit`、`pnpm build` 及 `web/public/data/` 权限与核心 JSON 完整性校验）。
+- **GitHub Pages（`.github/workflows/pages.yml`）**：在 `main` 推送或手动触发时基于已提交的 `data/curated/` 与 `config/` 重建校验分片、打包 `web/dist/` 并自动发布至 `https://azzzzzz61.github.io/bingduoduo/`，同时上传当次构建生成的离线单页 `饼多多.html` 作为可下载产物。
 
 ---
 
