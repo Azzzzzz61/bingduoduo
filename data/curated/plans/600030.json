@@ -6,6 +6,8 @@
   },
   "plans": [
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "业务布局",
       "plan_summary": "抓住资本市场深化改革、全面实行注册制的机遇，进一步加强新技术、新产业、新业态领域的业务布局",
       "source_page": 30,
@@ -15,6 +17,8 @@
       "report_id": "1212709852"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "产品与业务模式",
       "plan_summary": "围绕客户需求、资本市场交易机制变革，加强新产品新业务研发，完善产品谱系，推进业务模式升级，提高客户服务能力",
       "source_page": 30,
@@ -24,6 +28,8 @@
       "report_id": "1212709852"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "信息技术",
       "plan_summary": "持续优化各类交易系统和业务规则，推进业务策略和算法的升级迭代，增强信息技术创新引领能力",
       "source_page": 30,
@@ -33,6 +39,8 @@
       "report_id": "1212709852"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "全球业务管理",
       "plan_summary": "进一步完善全球一体化管理机制，加强全球业务管控与联动",
       "source_page": 30,
@@ -42,6 +50,8 @@
       "report_id": "1212709852"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "内控与风险管控",
       "plan_summary": "完善公司内控体系建设，整合统筹全球风险合规管理资源，持续加强各类风险管控，筑牢公司发展安全屏障",
       "source_page": 30,
@@ -51,6 +61,8 @@
       "report_id": "1212709852"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "资本市场现代化建设与高质量发展",
       "plan_summary": "立足公司发展使命和愿景，以实际行动推进资本市场现代化建设，为推动经济高质量发展持续注入新动能。",
       "source_page": 25,
@@ -60,6 +72,8 @@
       "report_id": "1216282870"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "国际化发展与全球客户布局",
       "plan_summary": "坚持国际化发展，加快完善全球客户市场布局，提升跨境跨业务跨市场的综合金融服务能力。",
       "source_page": 25,
@@ -69,6 +83,8 @@
       "report_id": "1216282870"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "业务模式优化与投资交易能力",
       "plan_summary": "优化业务模式和管理机制，提升投资交易能力，推进业务与产品创新，强化抗周期核心能力。",
       "source_page": 25,
@@ -78,6 +94,8 @@
       "report_id": "1216282870"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "全面风险合规管理",
       "plan_summary": "筑牢边界意识，将“守正”理念贯穿建设国际一流投行全过程，扎实做好全面风险合规管理工作。",
       "source_page": 25,
@@ -87,6 +105,8 @@
       "report_id": "1216282870"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人力资源布局与人才培养",
       "plan_summary": "持续优化人力资源布局，完善人才选拔任用和激励机制，加强人才培养，以适应国际一流投行业务需要。",
       "source_page": 25,
@@ -96,6 +116,8 @@
       "report_id": "1216282870"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "信息技术投入与数字化运营",
       "plan_summary": "加大信息技术投入，推进全球一体化信息系统平台建设，提升信息系统容量、性能、安全性和可靠性，提高数字化运营能力。",
       "source_page": 25,
@@ -105,6 +127,8 @@
       "report_id": "1216282870"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "综合服务与实体经济支持",
       "plan_summary": "2024年继续提供全业务链综合服务，加大对科技创新、先进制造、绿色发展和中小微企业支持力度，提升服务实体经济质效。",
       "source_page": 48,
@@ -114,6 +138,8 @@
       "report_id": "1219411922"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "投资能力建设",
       "plan_summary": "加强投资能力建设，提供更多兼具安全性和收益性的金融产品与服务，为客户创造长期稳定投资回报。",
       "source_page": 48,
@@ -123,6 +149,8 @@
       "report_id": "1219411922"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "客户市场与境内领先地位",
       "plan_summary": "继续扩大客户市场规模，巩固境内市场领先地位，提升市场影响力和竞争力。",
       "source_page": 48,
@@ -132,6 +160,8 @@
       "report_id": "1219411922"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "全球业务布局",
       "plan_summary": "持续完善全球一体化管理，优化全球业务布局，提升全球金融服务能力。",
       "source_page": 48,
@@ -141,6 +171,8 @@
       "report_id": "1219411922"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "数字化创新",
       "plan_summary": "通过数字化创新赋能业务发展，依托科技手段提升金融服务水平。",
       "source_page": 48,
@@ -150,6 +182,8 @@
       "report_id": "1219411922"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "内控与风险",
       "plan_summary": "强化公司内控体系建设，守牢不发生重大风险的底线。",
       "source_page": 48,
@@ -159,6 +193,8 @@
       "report_id": "1219411922"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人才发展",
       "plan_summary": "进一步完善人才发展体制机制，持续完善专业人才培养发展体系。",
       "source_page": 48,
@@ -168,6 +204,8 @@
       "report_id": "1219411922"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "一流投资银行和投资机构建设",
       "plan_summary": "加快建设一流投资银行和投资机构，全面落实新“国九条”要求，把功能性放在首位，扎实做好金融“五篇大文章”。",
       "source_page": 46,
@@ -177,6 +215,8 @@
       "report_id": "1222912838"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "直接融资服务",
       "plan_summary": "发挥直接融资“服务商”和资本市场“看门人”功能，为新质生产力企业提供高效投融资服务。",
       "source_page": 46,
@@ -186,6 +226,8 @@
       "report_id": "1222912838"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "财富管理与资产管理",
       "plan_summary": "加强投资能力建设，打造多层次、全方位、高水平的财富管理和资产管理服务体系，服务人民群众和实体经济投资需求。",
       "source_page": 46,
@@ -195,6 +237,8 @@
       "report_id": "1222912838"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "客户开拓与市场份额",
       "plan_summary": "加大客户市场开拓力度，针对性弥补细分领域短板，持续扩大市场规模，巩固境内市场领先地位。",
       "source_page": 46,
@@ -204,6 +248,8 @@
       "report_id": "1222912838"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "国际化战略",
       "plan_summary": "加快推进国际化战略实施，完善全球重要金融市场布局，做大做强香港地区业务，因地制宜发展全球业务。",
       "source_page": 46,
@@ -213,6 +259,8 @@
       "report_id": "1222912838"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "数字化转型",
       "plan_summary": "推动数字化转型，加强全球IT和清算能力建设，深化全球一体化数智化布局，依托科技赋能业务发展。",
       "source_page": 46,
@@ -222,6 +270,8 @@
       "report_id": "1222912838"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "资金管理与融资",
       "plan_summary": "加强境内外资金统一管理，提升资金总体配置效率，探索新的融资品种和融资模式，保证业务发展资金需求。",
       "source_page": 46,
@@ -231,6 +281,8 @@
       "report_id": "1222912838"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "风险管控",
       "plan_summary": "在稳健经营过程中，保证业务规模增长趋势下核心竞争力、经营活动和未来发展的风险可查可控。",
       "source_page": 46,
@@ -240,6 +292,8 @@
       "report_id": "1222912838"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "经营质效与精益管理",
       "plan_summary": "2026年切实提升经营质效，提升精益管理水平",
       "source_page": 45,
@@ -249,6 +303,8 @@
       "report_id": "1225036081"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "国内市场地位",
       "plan_summary": "坚持以客户为中心、与客户共成长的经营方针，进一步巩固国内市场全面领先地位",
       "source_page": 45,
@@ -258,6 +314,8 @@
       "report_id": "1225036081"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "服务实体经济",
       "plan_summary": "扎实做好金融“五篇大文章”，提升服务实体经济质效",
       "source_page": 45,
@@ -267,6 +325,8 @@
       "report_id": "1225036081"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "风险管控与合规管理",
       "plan_summary": "防范化解金融风险，全面强化风险管控与合规管理",
       "source_page": 45,
@@ -276,6 +336,8 @@
       "report_id": "1225036081"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "核心功能与竞争力",
       "plan_summary": "贯彻金融“强核”要求，增强核心功能、提升核心竞争力，有序助力“星链”“磐石”工程建设",
       "source_page": 45,
@@ -285,6 +347,8 @@
       "report_id": "1225036081"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "国际化战略",
       "plan_summary": "推进国际化战略走深走实，做大做强香港业务，拓宽全球网络建设，丰富海外市场业务多样性",
       "source_page": 45,
@@ -294,6 +358,8 @@
       "report_id": "1225036081"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "资产负债资本统筹",
       "plan_summary": "做好资产、负债、资本统筹，提升全球资金配置效率",
       "source_page": 45,
@@ -303,6 +369,8 @@
       "report_id": "1225036081"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "数智化转型与清算运营",
       "plan_summary": "以数智化转型支持高质量发展，提升全球清算运营能力",
       "source_page": 45,
@@ -312,6 +380,8 @@
       "report_id": "1225036081"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人才建设",
       "plan_summary": "强化人才建设，支持公司战略推进",
       "source_page": 45,

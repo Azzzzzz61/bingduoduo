@@ -6,6 +6,8 @@
   },
   "plans": [
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "服务实体经济与信贷投向",
       "plan_summary": "加大对制造业企业、小微企业的支持力度，提升对科技创新、绿色发展的服务质效，精准支持“十四五”重大项目落地。",
       "source_page": 99,
@@ -15,6 +17,8 @@
       "report_id": "1212753509"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "重点战略实施",
       "plan_summary": "深入推进第一个人金融银行、外汇业务首选银行、重点区域竞争力提升、城乡联动发展等重点战略实施，实现新发展规划中期突破。",
       "source_page": 99,
@@ -24,6 +28,8 @@
       "report_id": "1212753509"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "全面风险管理",
       "plan_summary": "全面梳理排查风险隐患并逐项制定应对预案和措施，做好信用风险管理，进一步稳定资产质量，完善线上业务、新兴业务风控机制，严密防范市场风险，确保不发生重大风险事件和案件。",
       "source_page": 99,
@@ -33,6 +39,8 @@
       "report_id": "1212753509"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "数字化转型与金融科技",
       "plan_summary": "发挥科技强行、数据大行优势，加快建设数字工行，打造先进可控的金融科技，保障数字化转型安全。",
       "source_page": 100,
@@ -42,6 +50,8 @@
       "report_id": "1212753509"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "稳增长与重点战略",
       "plan_summary": "坚持稳字当头、稳中求进，深化第一个人金融银行、外汇业务首选银行、重点区域竞争力提升、城乡联动发展等重点战略实施，以高质量金融服务助力稳增长、稳就业、稳物价。",
       "source_page": 102,
@@ -51,6 +61,8 @@
       "report_id": "1216282265"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "调结构",
       "plan_summary": "以建设中国特色世界一流现代金融企业为目标，构建均衡协调的客户结构、稳健合理的资产结构、多元支撑的收入结构、创新引领的产品结构、全面融合的渠道结构，推动“强优大”特征更加巩固，实现平衡协调可持续发展。",
       "source_page": 102,
@@ -60,6 +72,8 @@
       "report_id": "1216282265"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "增动能",
       "plan_summary": "坚持科技自立自强、数字赋能发展、人才引领驱动，深入推进数字工行、科技强行、人才强行、一流智库建设，提升客户体验、业务效率和价值创造能力，全面深化综合改革。",
       "source_page": 102,
@@ -69,6 +83,8 @@
       "report_id": "1216282265"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "防风险",
       "plan_summary": "以健全“五个一本账”管控体系为抓手，强化源头管控、联防联控，紧盯重点领域、薄弱环节和关键岗位，推动全面风险管理体系迭代升级，强化内控制度建设、执行和监督，有效防范化解重大风险。",
       "source_page": 102,
@@ -78,6 +94,8 @@
       "report_id": "1216282265"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "战略布局与转型",
       "plan_summary": "巩固“扬长补短固本强基”四大战略布局，深化第一个金、外汇首选、重点区域、城乡联动等重点战略实施，推进“五化转型”。",
       "source_page": 101,
@@ -87,6 +105,8 @@
       "report_id": "1219429144"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "服务实体经济与重点领域",
       "plan_summary": "做好科技、绿色、普惠、养老、数字金融“五篇大文章”，支持“三大工程”建设，加大对国家重大战略、重点领域和薄弱环节的服务力度，做专制造业等主责主业。",
       "source_page": 101,
@@ -96,6 +116,8 @@
       "report_id": "1219429144"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "高质量发展与经营目标",
       "plan_summary": "坚持内涵式高质量发展，实现质的有效提升、量的合理增长、险的精准防控，打造健康干净的资产负债表和平衡协调可持续的利润表。",
       "source_page": 101,
@@ -105,6 +127,8 @@
       "report_id": "1219429144"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "市场地位与竞争力",
       "plan_summary": "坚持做强做优，巩固第一大行地位，平衡价值创造、市场地位、风险管控、资本约束关系，提升运营效率和抗风险能力，增强全球布局能力和国际竞争力。",
       "source_page": 101,
@@ -114,6 +138,8 @@
       "report_id": "1219429144"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "经营发展总体目标",
       "plan_summary": "2025年推进质量、效率、动力变革，突出主业、做精专业，提升价值创造力、市场竞争力、国际影响力、风险防控力，加快建设中国特色世界一流现代金融机构。",
       "source_page": 104,
@@ -123,6 +149,8 @@
       "report_id": "1222948914"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "现代银行建设与“五化”转型",
       "plan_summary": "2025年扎实推进智能化风控、现代化布局、数字化动能、多元化结构、生态化基础等“五化”转型，实现质的有效提升、量的合理增长、险的精准防控、规的严格恪守。",
       "source_page": 104,
@@ -132,6 +160,8 @@
       "report_id": "1222948914"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "主责主业与金融供给",
       "plan_summary": "2026年做专做强制造业、商贸、科技等主责主业，加大“两投”力度，对接“两重”“两新”和重大工程项目建设，做大“五篇大文章”贡献。",
       "source_page": 106,
@@ -141,6 +171,8 @@
       "report_id": "1225047240"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "风险防控与合规",
       "plan_summary": "2026年把防风险作为金融工作首要任务，把强合规打造成为核心竞争力，巩固提升全面风险管理体系（ERM），深化智能化风控和前瞻性预警防控与处置，守牢资本、流动性、资产质量与合规底线。",
       "source_page": 106,
@@ -150,6 +182,8 @@
       "report_id": "1225047240"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "数智化转型",
       "plan_summary": "2026年抢抓“人工智能+”机遇，持续增强数智化动能，深化经营管理与风险治理的数字化、智能化转型。",
       "source_page": 106,

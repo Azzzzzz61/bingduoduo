@@ -6,6 +6,8 @@
   },
   "plans": [
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "研发投入",
       "plan_summary": "继续加大研发投入，保持技术、产品研发优势",
       "source_page": 94,
@@ -15,6 +17,8 @@
       "report_id": "1212941495"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "业务战略",
       "plan_summary": "坚定执行业务战略，把握更多业务机会",
       "source_page": 94,
@@ -24,6 +28,8 @@
       "report_id": "1212941495"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "经营布局",
       "plan_summary": "推进国内以城市为重心的经营布局，推进海外一国一策差异化布局，优化总部与区域分工协同",
       "source_page": 94,
@@ -33,6 +39,8 @@
       "report_id": "1212941495"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "创新业务",
       "plan_summary": "做大创新业务规模，在各自市场争取更好的市场地位，加强新业务与主业、新业务之间的协作",
       "source_page": 94,
@@ -42,6 +50,8 @@
       "report_id": "1212941495"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "供应链管理",
       "plan_summary": "加强研产销协同联动，保持良好供应链管理，保障供应链安全",
       "source_page": 94,
@@ -51,6 +61,8 @@
       "report_id": "1212941495"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "组织与运营效率",
       "plan_summary": "促进组织体系融合互促，提升运营效率，发挥规模经营优势",
       "source_page": 95,
@@ -60,6 +72,8 @@
       "report_id": "1212941495"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "资源投入与增长",
       "plan_summary": "平衡和优化资源投入，提升效能，追求有效益的增长",
       "source_page": 88,
@@ -69,6 +83,8 @@
       "report_id": "1216417187"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "研发投入与产品创新",
       "plan_summary": "保持高强度研发投入，增强产品创新能力，巩固和提升技术创新优势",
       "source_page": 88,
@@ -78,6 +94,8 @@
       "report_id": "1216417187"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "协作机制与运营效率",
       "plan_summary": "优化业务部门间、主业与新业务间的协作机制，提升公司整体运营效率",
       "source_page": 88,
@@ -87,6 +105,8 @@
       "report_id": "1216417187"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "营销布局与核心业务",
       "plan_summary": "推进国内以城市为重心、海外一国一策的营销布局，聚焦核心业务，加强区域下沉",
       "source_page": 88,
@@ -96,6 +116,8 @@
       "report_id": "1216417187"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "供应体系与供应链安全",
       "plan_summary": "持续打造多元化的供应体系，维护合理库存，保障供应链安全",
       "source_page": 88,
@@ -105,6 +127,8 @@
       "report_id": "1216417187"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "产品与技术",
       "plan_summary": "深耕产品和技术，巩固和提升创新优势",
       "source_page": 103,
@@ -114,6 +138,8 @@
       "report_id": "1219703072"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "业务拓展",
       "plan_summary": "抓住数字化转型机遇，拓展业务范围和产品品类",
       "source_page": 103,
@@ -123,6 +149,8 @@
       "report_id": "1219703072"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "营销布局",
       "plan_summary": "继续深化营销布局，推进数字化营销能力建设，保证业务持续增长",
       "source_page": 103,
@@ -132,6 +160,8 @@
       "report_id": "1219703072"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "制造与供应链",
       "plan_summary": "提升制造能力，保障供应安全，打造柔性、智慧供应链",
       "source_page": 103,
@@ -141,6 +171,8 @@
       "report_id": "1219703072"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "创新业务",
       "plan_summary": "做大创新业务规模，做强竞争力，在各自市场争取更好的市场地位",
       "source_page": 103,
@@ -150,6 +182,8 @@
       "report_id": "1219703072"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "组织与运营效率",
       "plan_summary": "促进公司组织体系的融合互促，提升运营效率",
       "source_page": 103,
@@ -159,6 +193,8 @@
       "report_id": "1219703072"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "大模型技术落地与场景数字化业务",
       "plan_summary": "抓住全社会数字化转型机遇，加快大模型技术落地，深耕产品和技术，推动场景数字化业务发展。",
       "source_page": 101,
@@ -168,6 +204,8 @@
       "report_id": "1223153152"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "组织变革与精细化管理",
       "plan_summary": "推动组织变革和精细化管理，做长期有效益的增长。",
       "source_page": 101,
@@ -177,6 +215,8 @@
       "report_id": "1223153152"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "内部数字化转型与运营效率",
       "plan_summary": "加快公司内部数字化转型，提升运营效率。",
       "source_page": 101,
@@ -186,6 +226,8 @@
       "report_id": "1223153152"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "营销布局与营销服数字化",
       "plan_summary": "继续深化营销布局，全面推进营销服数字化。",
       "source_page": 101,
@@ -195,6 +237,8 @@
       "report_id": "1223153152"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "制造能力与供应链",
       "plan_summary": "提升制造能力，保障供应安全，持续完善柔性、高效的供应链。",
       "source_page": 101,
@@ -204,6 +248,8 @@
       "report_id": "1223153152"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "创新业务规模与竞争力",
       "plan_summary": "做大创新业务规模，做强竞争力，在各自领域争取更好的市场地位。",
       "source_page": 101,
@@ -213,6 +259,8 @@
       "report_id": "1223153152"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "观澜大模型应用体系",
       "plan_summary": "做强做深观澜大模型应用体系，推进产品推广与垂类场景落地，打磨产品、解决方案与系统级能力，有序推进场景数字化业务落地。",
       "source_page": 98,
@@ -222,6 +270,8 @@
       "report_id": "1225123062"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "基本盘与增量业务",
       "plan_summary": "深耕基本盘业务并积极拓展增量业务，坚持全球化合规经营，提升海外非视频业务与非经销项目收入占比。",
       "source_page": 98,
@@ -231,6 +281,8 @@
       "report_id": "1225123062"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "创新业务",
       "plan_summary": "做大创新业务规模、做强竞争力，在各自领域争取更好的市场地位。",
       "source_page": 99,
@@ -240,6 +292,8 @@
       "report_id": "1225123062"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "AI数字化转型",
       "plan_summary": "深化AI数字化转型，全链路推进研发、供应链、营销服务数字化提效，赋能业务经营与公司管理，提高运营效率。",
       "source_page": 99,
@@ -249,6 +303,8 @@
       "report_id": "1225123062"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "供应链与质量",
       "plan_summary": "持续优化供应链体系，提升自动化水平，严控全生命周期产品质量。",
       "source_page": 99,
@@ -258,6 +314,8 @@
       "report_id": "1225123062"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "经营质量与组织机制",
       "plan_summary": "聚焦经营质量，优化运营机制和资源配置，探索垂直管理的组织机制创新，缩短决策链条，加快业务迭代。",
       "source_page": 99,

@@ -6,6 +6,8 @@
   },
   "plans": [
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "经营发展主题与总体安排",
       "plan_summary": "2022年以“文化引领二次创业，构建高质量眼科医疗服务体系”为经营发展主题，夯实基础、加快医疗网络分层建设、强化医疗和经营管理规范、提升医疗服务水平、加强临床学科建设、推进数字化转型、完善人才机制。",
       "source_page": 54,
@@ -15,6 +17,8 @@
       "report_id": "1213101423"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "医疗网络布局与经营管理质量",
       "plan_summary": "2022年推进中心城市和重点省会医院龙头医院建设，加快同城分级诊疗体系中的视光门诊或诊所布局，做强做大省会医院、做精做多地级医院，并加强省区统筹与医院、门诊部执行能力。",
       "source_page": 55,
@@ -24,6 +28,8 @@
       "report_id": "1213101423"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "医疗质量管控体系",
       "plan_summary": "2022年完善医疗质量管控体系，推进医疗同质化建设，实现日常医疗质量管理、医疗安全风险防控、省区监管帮扶常态化，并构建护理技能分级考核评定制度、加强医疗序列人员培养。",
       "source_page": 55,
@@ -33,6 +39,8 @@
       "report_id": "1213101423"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "医疗服务体系建设",
       "plan_summary": "2022年搭建全流程服务体系，完善服务组织职能与标准，全面推进医院6S管理，以培训促服务升级，规范患者满意度管理并探索全流程服务闭环。",
       "source_page": 55,
@@ -42,6 +50,8 @@
       "report_id": "1213101423"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "临床科研与学科建设",
       "plan_summary": "2022年提高临床科研能力，重点培养全技能手术医生，引入和发展新技术新项目，加大科研投入及技术攻关、加快成果转化，深化与高校合作并创建国际眼科培训中心，加强各亚专科建设。",
       "source_page": 56,
@@ -51,6 +61,8 @@
       "report_id": "1213101423"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "数字化转型与数字眼科",
       "plan_summary": "2022年深化医疗服务、经营管理数字化转型，提升医疗服务数字化水平，以电子病历全面推广应用为核心推进临床辅助系统与眼健康数据中心建设，完善医疗业务云系统并推进职能管控云系统建设，继续推进与中科院计算技术研究所合作的智能无人巡诊系统及大数据平台建设。",
       "source_page": 56,
@@ -60,6 +72,8 @@
       "report_id": "1213101423"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "高质量人才体系",
       "plan_summary": "2022年完善“使用、培养、引进”相互补充的人才机制，加强全球引才引智，建立完善分层分级人才培养体系，优化人才任用、考评、发展及教育培训机制。",
       "source_page": 56,
@@ -69,6 +83,8 @@
       "report_id": "1213101423"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "区域眼科中心与视光门诊布局",
       "plan_summary": "2023年继续推进中心城市和重点省会城市的区域眼科中心建设，加快视光门诊或诊所布局，以强省会发展带动区域医疗网点快速发展。",
       "source_page": 63,
@@ -78,6 +94,8 @@
       "report_id": "1216585639"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "经营管理效率与精细化管理",
       "plan_summary": "2023年完善运营机制、提升管理效能，以ESG体系标准植入、制度授权流程一体化、细化规范执行标准与执行差异分析推进精细化管理。",
       "source_page": 63,
@@ -87,6 +105,8 @@
       "report_id": "1216585639"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "医疗质量管理体系",
       "plan_summary": "2023年继续完善医疗质量管理体系，持续践行医疗质量追踪活动、手术质量控制管理、病历内涵质控“三个专项行动”。",
       "source_page": 63,
@@ -96,6 +116,8 @@
       "report_id": "1216585639"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "省区KPI与医疗质量安全绩效评价全覆盖",
       "plan_summary": "2023年完善省区KPI指标，实现绩效评价和省区考核机制两个全覆盖，落实医疗质量安全绩效评价全覆盖。",
       "source_page": 64,
@@ -105,6 +127,8 @@
       "report_id": "1216585639"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "日间医疗质量与MDT诊治平台",
       "plan_summary": "2023年加强日间医疗质量管理，升级医疗风险防控体系，打造MDT诊治平台，建设集团/省区MDT模式并推动省会医院开展MDT/EMDT。",
       "source_page": 64,
@@ -114,6 +138,8 @@
       "report_id": "1216585639"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "全流程服务体系与6S管理",
       "plan_summary": "2023年以患者为中心完善全流程服务体系，全面推进医院6S管理，综合运用6S、STAR工程、精益管理等工具推动服务标准落实。",
       "source_page": 64,
@@ -123,6 +149,8 @@
       "report_id": "1216585639"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "临床科研学科建设与科技创新投入",
       "plan_summary": "2023年提高临床科研能力，依托医教研平台加大科技创新投入，提高科研学术成果产出，加强科研成果转化。",
       "source_page": 64,
@@ -132,6 +160,8 @@
       "report_id": "1216585639"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "数字化提质转型与“数字眼科”战略",
       "plan_summary": "2023年持续深化数字化提质转型，加快推进“数字眼科”战略，提升医疗服务数字化水平。",
       "source_page": 65,
@@ -141,6 +171,8 @@
       "report_id": "1216585639"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "数字化系统建设与上线",
       "plan_summary": "2023年推进屈光跟诊系统、新版屈光病历管理系统上线，推进医院感染系统集团医院全覆盖，建设并推广临床路径系统、围术期系统，上线互联网医院线上商城。",
       "source_page": 65,
@@ -150,6 +182,8 @@
       "report_id": "1216585639"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "临床辅助诊断系统与眼健康数据中心",
       "plan_summary": "2023年继续推进眼科各亚专科临床辅助诊断系统建设、眼健康数据中心建设。",
       "source_page": 65,
@@ -159,6 +193,8 @@
       "report_id": "1216585639"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "基础设施与供应链数字化",
       "plan_summary": "2023年加强基础设施建设，完善医疗业务云系统，推进职能管控云系统建设，升级优化集团级药耗供应链系统，上线供应链数字工程项目。",
       "source_page": 65,
@@ -168,6 +204,8 @@
       "report_id": "1216585639"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "与中国科学院计算技术研究所合作及三大研究计划",
       "plan_summary": "2023年继续推进与中国科学院计算技术研究所的创新合作，联合攻关实施“全球规模的眼科模型服务网”“数字智能眼科医生”“开创性无人自主眼科学实验室”三大研究计划。",
       "source_page": 65,
@@ -177,6 +215,8 @@
       "report_id": "1216585639"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人力资源体系与人才培养",
       "plan_summary": "2023年完善机制和平台，加大人才培养和引进力度，优化人才队伍职称与学历结构，加强人才梯队建设，推动省区亚专科全技能培训。",
       "source_page": 65,
@@ -186,6 +226,8 @@
       "report_id": "1216585639"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人才高地建设",
       "plan_summary": "2023年精准人才引进，加大博硕导引进与托举，统筹推进“1+8+N”及眼科研究所高层人才建设，加大招收博士后数量。",
       "source_page": 65,
@@ -195,6 +237,8 @@
       "report_id": "1216585639"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "医疗网络建设",
       "plan_summary": "围绕“1+8+N”战略布局，推进中心城市和省会城市区域眼科中心建设与提质升级，加快眼科门诊或诊所建设，探索眼视光医院等新业态布局，成立长沙医学中心，并进一步拓展国际市场。",
       "source_page": 59,
@@ -204,6 +248,8 @@
       "report_id": "1219826392"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "医疗质量管理",
       "plan_summary": "继续开展全面提升医疗质量行动，完善集团化医疗高质量管理体系，围绕三甲医院创建、重点专科建设及医疗质量安全核心制度等加强制度建设，开展督查考核与培训，推进等级创评。",
       "source_page": 60,
@@ -213,6 +259,8 @@
       "report_id": "1219826392"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "临床科研学科能力",
       "plan_summary": "整合学科资源、提升学科水平，巩固屈光、白内障、视光、眼底等传统亚专科优势并规划全学科发展，加大长沙医学中心投入，加强培训带教与学科交流合作。",
       "source_page": 60,
@@ -222,6 +270,8 @@
       "report_id": "1219826392"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "数字眼科建设",
       "plan_summary": "加快医疗信息化升级迭代，提升医疗服务数字化水平，推进临床辅助诊断、数据中心、医疗质量管控等系统建设，挖掘眼科医疗大数据价值，加强数字眼科研究所建设并推进与中国科学院计算技术研究所的创新合作。",
       "source_page": 61,
@@ -231,6 +281,8 @@
       "report_id": "1219826392"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人力资源管理体系",
       "plan_summary": "完善“选用育留”人才机制，构建敏捷型、包容型、平台型人力资源管理模式，推进“全球引才引智计划”，优化人力资源配置，持续完善人才培养体系与人才机制保障。",
       "source_page": 61,
@@ -240,6 +292,8 @@
       "report_id": "1219826392"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "经营管理效率",
       "plan_summary": "2025年推动组织变革，优化组织结构、管理层级与决策流程，夯实地县、同城、区域、大区一体化管理，提升经营管理效率。",
       "source_page": 66,
@@ -249,6 +303,8 @@
       "report_id": "1223271221"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "学科建设",
       "plan_summary": "2025年以提升学科能力为核心，强化优势学科、拓展学科布局、加强人才队伍建设并加大科研投入。",
       "source_page": 67,
@@ -258,6 +314,8 @@
       "report_id": "1223271221"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "医疗质量",
       "plan_summary": "2025年围绕集团医疗三年规划目标，落实全面提升医疗质量行动计划，加强培训带教、新技术应用、多学科诊疗、手术质量与患者安全。",
       "source_page": 67,
@@ -267,6 +325,8 @@
       "report_id": "1223271221"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人力资源体系",
       "plan_summary": "2025年优化组织架构、强化人才管理，加大高层次人才引进培养，推进核心干部与人才成长项目。",
       "source_page": 68,
@@ -276,6 +336,8 @@
       "report_id": "1223271221"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "数字化水平",
       "plan_summary": "2025年深入推进数字化转型，构建“爱尔AI眼科医院”，深化与中科院计算技术研究所合作，完善远程医疗服务体系。",
       "source_page": 68,
@@ -285,6 +347,8 @@
       "report_id": "1223271221"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "三年攻坚计划",
       "plan_summary": "启动“三年攻坚”计划，发挥旗舰医院带动作用，打开成熟医院增长空间，实现次新医院扭亏增盈，推动生态布局取得更大进展。",
       "source_page": 59,
@@ -294,6 +358,8 @@
       "report_id": "1225174505"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "2026年总体经营目标",
       "plan_summary": "2026年围绕“三年攻坚”目标，以AI赋能为引擎，深化“1+8+N”战略，提升临床诊疗能力，强化医疗质量管控，构建全生命周期眼健康服务体系，加快数字眼科建设。",
       "source_page": 59,
@@ -303,6 +369,8 @@
       "report_id": "1225174505"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "深化“1+8+N”战略实施",
       "plan_summary": "2026年按医院功能定位推进差异化发展，启动“1+8”动态进阶机制，集中资源打造区域龙头医院及全国领先医学中心，强化核心医院引领作用。",
       "source_page": 59,
@@ -312,6 +380,8 @@
       "report_id": "1225174505"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "长沙医学中心建设",
       "plan_summary": "以建设世界一流眼科医学中心为目标，继续加大对爱尔眼科长沙医学中心的投入，加强基础和临床研究，开展疑难复杂眼病诊疗技术攻关及前沿医学科技创新研究和成果转化。",
       "source_page": 59,
@@ -321,6 +391,8 @@
       "report_id": "1225174505"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "区域性眼科医院建设",
       "plan_summary": "持续做强区域性眼科医院，加强资源投入，提升人才、设备、技术、科研实力，通过创等评级引领学科建设，加强人才队伍建设并引进高层次眼科人才。",
       "source_page": 59,
@@ -330,6 +402,8 @@
       "report_id": "1225174505"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "地县一体化与门诊建设",
       "plan_summary": "夯实“地县一体化”管理模式，推进临床、健教、经管一体化，提升内部经营效率，促进医疗服务同质化；加强眼科门诊建设，做好服务下沉，完善分级诊疗体系。",
       "source_page": 59,
@@ -339,6 +413,8 @@
       "report_id": "1225174505"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "医疗能力建设与医疗质量",
       "plan_summary": "2026年以医疗能力建设为核心引擎，推动学科建设迭代升级，严守医疗安全底线，全面排查安全隐患，严格落实医疗规章制度，提升服务水平与患者满意度。",
       "source_page": 59,
@@ -348,6 +424,8 @@
       "report_id": "1225174505"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "培训带教与区域诊疗同质化",
       "plan_summary": "推进省区基础培训体系建设与临床基础能力提升，实现区域优质资源共享，推动区域诊疗能力同质化。",
       "source_page": 60,
@@ -357,6 +435,8 @@
       "report_id": "1225174505"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "新技术新项目应用",
       "plan_summary": "在符合诊疗规范、确保质量安全前提下，统筹做好年度新技术、新项目开展规划，持续研发、引进新技术、新项目。",
       "source_page": 60,
@@ -366,6 +446,8 @@
       "report_id": "1225174505"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "多学科诊疗模式",
       "plan_summary": "推进多学科诊疗模式常态化运行，为患者提供更精准、更有价值的医疗服务。",
       "source_page": 60,
@@ -375,6 +457,8 @@
       "report_id": "1225174505"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "手术质量与非计划二次手术管理",
       "plan_summary": "持续提升手术质量，加强非计划二次手术管理，全面落实四级手术术前多学科讨论制度，防范手术并发症、麻醉并发症、非计划二次手术等负性事件。",
       "source_page": 60,
@@ -384,6 +468,8 @@
       "report_id": "1225174505"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "护理与药事服务",
       "plan_summary": "依托眼科护理学组及专科护士培训临床教学基地加强护理人才队伍建设，深化护理服务内涵，推进药学门诊及互联网医院药物咨询业务。",
       "source_page": 60,
@@ -393,6 +479,8 @@
       "report_id": "1225174505"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "全生命周期眼健康服务体系",
       "plan_summary": "2026年加强科普健教、优化组织架构、完善学科建设、提升诊疗能力，结合大数据与AI技术提升眼健康预防、保健、诊断、治疗、康复全流程服务能力。",
       "source_page": 60,
@@ -402,6 +490,8 @@
       "report_id": "1225174505"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "特色专病门诊建设",
       "plan_summary": "继续推动深化飞蚊症门诊、高度近视眼底病门诊/MDT、黄斑病门诊、葡萄膜炎门诊、神经眼科门诊等特色专病门诊的建设与运营。",
       "source_page": 60,
@@ -411,6 +501,8 @@
       "report_id": "1225174505"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "学科拓展与重点项目",
       "plan_summary": "巩固屈光、视光、白内障、眼底病等学科优势，着力发展神经眼科、甲状腺眼病、眼球震颤、角膜移植、高度近视控制后巩膜加固术、老视、儿童干眼等项目，提升疑难眼病医疗服务水平。",
       "source_page": 60,
@@ -420,6 +512,8 @@
       "report_id": "1225174505"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "眼科慢病管理标准路径",
       "plan_summary": "构建眼科慢病管理标准路径，针对眼底病、青光眼、高度近视等核心病种，制定并上线眼科慢病全病程标准化服务路径。",
       "source_page": 60,
@@ -429,6 +523,8 @@
       "report_id": "1225174505"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "AI眼病筛查与专科联盟",
       "plan_summary": "促进相关AI眼病筛查系统、设备的推广应用，发展眼健康专科联盟和家庭眼健康管理体系，扩大高质量专业眼科服务覆盖人群。",
       "source_page": 60,
@@ -438,6 +534,8 @@
       "report_id": "1225174505"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "深化数字眼科建设",
       "plan_summary": "2026年深入推进集团数字化转型战略，提升医疗、服务、管理数字化水平，深化与中科院计算技术研究所、华为云等合作伙伴的战略合作。",
       "source_page": 60,
@@ -447,6 +545,8 @@
       "report_id": "1225174505"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "AI智慧眼科医院与智能体研发",
       "plan_summary": "继续推进“有温度的AI智慧眼科医院”及AI眼科医生智能体的研发、建设，持续研发升级眼科智能辅助诊断、临床决策支持、智能患者服务等系统。",
       "source_page": 60,
@@ -456,6 +556,8 @@
       "report_id": "1225174505"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "数据治理与数据资产",
       "plan_summary": "强化数据治理，梳理数据资产，推进集团大数据平台应用，建立标准化、规范化的数据治理体系，开发数据资源价值。",
       "source_page": 61,
@@ -465,6 +567,8 @@
       "report_id": "1225174505"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "数字眼科研究所建设",
       "plan_summary": "继续深化与中科院计算技术研究所、华为云的合作，加强数字眼科研究所建设，开展数字眼科基础研究与应用开发。",
       "source_page": 61,
@@ -474,6 +578,8 @@
       "report_id": "1225174505"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "跨学科研究团队建设",
       "plan_summary": "持续加强人才队伍建设，培养和建立一支具有较高创新能力和学术水平的跨学科研究团队。",
       "source_page": 61,
@@ -483,6 +589,8 @@
       "report_id": "1225174505"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人力资源组织效率提升",
       "plan_summary": "2026年继续加强人才队伍建设，优化和健全组织架构，为公司发展提供组织和人才保障。",
       "source_page": 61,
@@ -492,6 +600,8 @@
       "report_id": "1225174505"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "全球引才引智计划",
       "plan_summary": "继续推进“全球引才引智计划”实施，通过医教研一体化平台引进和培养管理团队及眼科专家和医生团队。",
       "source_page": 61,
@@ -501,6 +611,8 @@
       "report_id": "1225174505"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人力资源配置优化",
       "plan_summary": "根据集团不同经营业态、不同类型岗位及学科建设需求，持续优化人力资源配置，加强管理干部选拔和专业技术人才聘任。",
       "source_page": 61,
@@ -510,6 +622,8 @@
       "report_id": "1225174505"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人才培养体系",
       "plan_summary": "持续完善人才培养体系，推进岳麓计划、E计划、湘江计划、聚光计划、鲲鹏计划、博士后培养等一系列眼科精英人才培养项目。",
       "source_page": 61,
@@ -519,6 +633,8 @@
       "report_id": "1225174505"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人才机制保障",
       "plan_summary": "持续完善人才机制保障体系和员工关爱保障体系，加强员工关爱与人才激励，完善人才队伍管理机制，提升公司组织效率。",
       "source_page": 61,

@@ -6,6 +6,8 @@
   },
   "plans": [
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "整体经营",
       "plan_summary": "2022年持续推动智能化、数字化经营转型，保持各项业务稳健增长。",
       "source_page": 112,
@@ -15,6 +17,8 @@
       "report_id": "1212609975"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "综合金融与客户经营",
       "plan_summary": "推动综合金融持续发展，实现个人客户价值稳健提升；团体业务采用“1+N”服务模式，输出价值与自身价值双提升。",
       "source_page": 113,
@@ -24,6 +28,8 @@
       "report_id": "1212609975"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "寿险及健康险",
       "plan_summary": "以高质量发展为方向，落实“渠道+产品”双轮驱动战略，推进寿险改革，推动渠道转型、提升业务质量。",
       "source_page": 113,
@@ -33,6 +39,8 @@
       "report_id": "1212609975"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "财产保险",
       "plan_summary": "深入推进数字化经营转型，持续创新保险产品，构建差异化竞争优势。",
       "source_page": 113,
@@ -42,6 +50,8 @@
       "report_id": "1212609975"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "银行业务",
       "plan_summary": "深化战略转型，零售业务打造“五位一体”新模式，对公业务打响“五张牌”，资金同业业务打造“五张金色名片”，深化全面数字化经营。",
       "source_page": 113,
@@ -51,6 +61,8 @@
       "report_id": "1212609975"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "资产管理",
       "plan_summary": "打造行业领先的投资管理平台，坚持长期价值投资理念获取稳健投资收益，加强产品创新；保险资金投资把防范风险放在首位，提升资产负债管理能力。",
       "source_page": 113,
@@ -60,6 +72,8 @@
       "report_id": "1212609975"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "科技与医疗健康生态",
       "plan_summary": "推动战略深化，鼓励金融科技、医疗科技创新并应用于核心金融业务；深化落地医疗健康生态，构建“HMO管理式医疗模式”。",
       "source_page": 113,
@@ -69,6 +83,8 @@
       "report_id": "1212609975"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "战略升级与风险管理",
       "plan_summary": "加强风险管理、提升经营水平，推动“综合金融+医疗健康”战略升级，布局“金融+养老”“金融+健康”产业生态。",
       "source_page": 113,
@@ -78,6 +94,8 @@
       "report_id": "1212609975"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "整体经营",
       "plan_summary": "2023年持续推动智能化、数字化经营转型，保持各项业务稳健增长，向国际领先的综合金融、医疗健康服务提供商迈进。",
       "source_page": 86,
@@ -87,6 +105,8 @@
       "report_id": "1216129433"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "综合金融",
       "plan_summary": "优化“一个客户、多种产品、一站式服务”综合金融经营模式，推动综合金融持续发展，实现个人客户价值稳健提升。",
       "source_page": 87,
@@ -96,6 +116,8 @@
       "report_id": "1216129433"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "团体业务",
       "plan_summary": "团体业务打造“1+N”服务模式，专注团体业务输出价值和自身价值双提升，并运用科技降低服务成本。",
       "source_page": 87,
@@ -105,6 +127,8 @@
       "report_id": "1216129433"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "寿险及健康险",
       "plan_summary": "以高质量发展为方向，贯彻“渠道+产品”战略，推进寿险改革，推动渠道转型、提升业务质量。",
       "source_page": 87,
@@ -114,6 +138,8 @@
       "report_id": "1216129433"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "财产保险",
       "plan_summary": "深入推进数字化经营转型，持续创新保险产品，构建差异化竞争优势。",
       "source_page": 87,
@@ -123,6 +149,8 @@
       "report_id": "1216129433"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "银行业务",
       "plan_summary": "深化战略转型，零售业务深化零售转型新模式，对公业务聚焦两大赛道，资金同业业务完善“五张金色名片”，强化风险防控和数字化经营。",
       "source_page": 87,
@@ -132,6 +160,8 @@
       "report_id": "1216129433"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "资产管理",
       "plan_summary": "打造行业领先的投资管理平台，提升大类资产配置、长期稳定收益获取及多资产组合管理能力；保险资金投资把防范风险放在首位，坚持审慎稳健投资。",
       "source_page": 87,
@@ -141,6 +171,8 @@
       "report_id": "1216129433"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "科技业务",
       "plan_summary": "推动战略深化，鼓励金融科技、医疗科技创新，将领先科技应用于两大主业，并深化医疗健康生态和“管理式医疗模式”。",
       "source_page": 87,
@@ -150,6 +182,8 @@
       "report_id": "1216129433"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "2024年经营方针",
       "plan_summary": "明确“聚焦主业、增收节支、优化结构、提质增效”的经营方针，继续向国际领先的综合金融、医疗养老服务提供商迈进。",
       "source_page": 87,
@@ -159,6 +193,8 @@
       "report_id": "1219376072"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "综合金融与客户价值",
       "plan_summary": "坚持以客户为中心，基于“一个客户、多种产品、一站式服务”模式，通过一站式多渠道综合金融解决方案满足客户需求，推动综合金融持续发展，实现个人客户价值稳健提升。",
       "source_page": 87,
@@ -168,6 +204,8 @@
       "report_id": "1219376072"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "寿险及健康险业务",
       "plan_summary": "坚持以高质量发展为价值引领，贯彻“渠道+产品”战略，推进渠道专业化发展，持续升级保险产品体系，提升业务质量，实现长期可持续发展。",
       "source_page": 87,
@@ -177,6 +215,8 @@
       "report_id": "1219376072"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "财产保险业务",
       "plan_summary": "服务国家发展大局，开展风险减量服务，全面深化数字化转型、优化业务结构，提供更精细优质服务，实现高质量发展。",
       "source_page": 87,
@@ -186,6 +226,8 @@
       "report_id": "1219376072"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "银行业务",
       "plan_summary": "持续深化战略转型，做好科技金融、绿色金融、普惠金融、养老金融、数字金融五篇大文章，提升服务实体经济能力，强化金融风险防控，全面深化数字化经营。",
       "source_page": 87,
@@ -195,6 +237,8 @@
       "report_id": "1219376072"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "资产管理业务",
       "plan_summary": "持续提升投资管理、风险管控和产品创新能力，保持业务经营稳健；保险资金投资把防范风险放在首位，提升资产负债管理能力，坚持长期投资理念。",
       "source_page": 87,
@@ -204,6 +248,8 @@
       "report_id": "1219376072"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "保险资金投资",
       "plan_summary": "保险资金投资将把防范风险放在首位，提升资产负债管理能力，坚持长期投资理念，推动经济转型升级。",
       "source_page": 87,
@@ -213,6 +259,8 @@
       "report_id": "1219376072"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "科技业务",
       "plan_summary": "全面提升“综合金融+医疗养老”服务体系，将科技能力深度应用于主业，持续深化落地医疗养老生态，构建“管理式医疗模式”，深化医疗养老生态战略升级。",
       "source_page": 87,
@@ -222,6 +270,8 @@
       "report_id": "1219376072"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "医疗养老业务",
       "plan_summary": "持续深化“综合金融+医疗养老”战略，以家庭医生会员制为枢纽，实现医疗养老服务与综合金融业务高度协同，整合“到线、到店、到家”的“三到”医疗养老服务资源，打造“金融+服务”、“保险+服务”独特管理式医疗商业模式。",
       "source_page": 87,
@@ -231,6 +281,8 @@
       "report_id": "1219376072"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "2025年经营方针",
       "plan_summary": "明确“聚焦主业、增收节支、改革创新、防范风险”的经营方针，继续向国际领先的综合金融、医疗养老服务集团迈进。",
       "source_page": 98,
@@ -240,6 +292,8 @@
       "report_id": "1222847447"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "综合金融与客户价值",
       "plan_summary": "坚持以客户为中心，基于“一个客户、多个账户、多种产品、一站式服务”模式，推动综合金融持续发展，实现个人客户价值稳健提升。",
       "source_page": 98,
@@ -249,6 +303,8 @@
       "report_id": "1222847447"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "寿险及健康险业务",
       "plan_summary": "以高质量发展为价值引领，落实“渠道+产品”战略，推进渠道专业化发展，升级保险产品体系，提升业务质量。",
       "source_page": 98,
@@ -258,6 +314,8 @@
       "report_id": "1222847447"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "财产保险业务",
       "plan_summary": "服务国家发展大局，开展风险减量服务，深化数字化转型、优化业务结构，实现高质量发展。",
       "source_page": 98,
@@ -267,6 +325,8 @@
       "report_id": "1222847447"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "银行业务",
       "plan_summary": "坚持稳中求进，深化战略转型，做好科技、绿色、普惠、养老、数字金融“五篇大文章”，加大对居民消费、民营企业、制造业等领域金融支持，强化金融风险防控。",
       "source_page": 98,
@@ -276,6 +336,8 @@
       "report_id": "1222847447"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "资产管理业务",
       "plan_summary": "提升投资管理、风险管控和产品创新能力，保持业务经营稳健；保险资金投资把防范风险放在首位，提升资产负债管理能力，坚持长期投资理念。",
       "source_page": 98,
@@ -285,6 +347,8 @@
       "report_id": "1222847447"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "保险资金投资",
       "plan_summary": "保险资金投资把防范风险放在首位，提升资产负债管理能力，坚持长期投资理念，推动经济转型升级。",
       "source_page": 98,
@@ -294,6 +358,8 @@
       "report_id": "1222847447"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "金融赋能业务",
       "plan_summary": "全面提升“综合金融+医疗养老”服务体系，将科技能力深度应用于主业，深化医疗养老生态战略升级。",
       "source_page": 98,
@@ -303,6 +369,8 @@
       "report_id": "1222847447"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "医疗养老业务",
       "plan_summary": "深化“综合金融+医疗养老”战略，以家庭医生会员制为枢纽，整合“到线、到店、到家、到企”医疗养老服务资源，打造医险协同模式。",
       "source_page": 98,
@@ -312,6 +380,8 @@
       "report_id": "1222847447"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "2026年经营方针",
       "plan_summary": "明确“高值增长、服务创新、科技引领、守法合规”的经营方针，继续向国际领先的综合金融、医疗养老服务集团迈进。",
       "source_page": 115,
@@ -321,6 +391,8 @@
       "report_id": "1225038263"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "综合金融与客户价值",
       "plan_summary": "以“一个客户、多个账户、多种产品、一站式服务”模式，通过一站式多渠道综合金融解决方案满足客户需求，推动综合金融持续发展，实现个人客户价值稳健提升。",
       "source_page": 115,
@@ -330,6 +402,8 @@
       "report_id": "1225038263"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "寿险及健康险业务",
       "plan_summary": "坚持高质量发展为价值引领，落实“渠道+产品”战略，推进渠道专业化发展，升级保险产品体系，提升业务质量，实现长期可持续发展。",
       "source_page": 115,
@@ -339,6 +413,8 @@
       "report_id": "1225038263"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "财产保险业务",
       "plan_summary": "服务国家发展大局，开展风险减量服务，深化数字化转型、优化业务结构，实现高质量发展。",
       "source_page": 115,
@@ -348,6 +424,8 @@
       "report_id": "1225038263"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "银行业务",
       "plan_summary": "坚持稳中求进，深化战略转型，做好科技、绿色、普惠、养老、数字金融“五篇大文章”，加大对居民消费、民营企业、制造业等领域金融支持，强化金融风险防控。",
       "source_page": 115,
@@ -357,6 +435,8 @@
       "report_id": "1225038263"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "资产管理业务",
       "plan_summary": "提升投资管理、风险管控和产品创新能力，保持业务经营稳健；保险资金投资把防范风险放在首位，提升资产负债管理能力，坚持长期投资理念。",
       "source_page": 115,
@@ -366,6 +446,8 @@
       "report_id": "1225038263"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "金融赋能业务",
       "plan_summary": "全面提升“综合金融+医疗养老”服务体系，将科技能力深度应用于主业，深化医疗养老生态，构建医险协同模式。",
       "source_page": 115,
@@ -375,6 +457,8 @@
       "report_id": "1225038263"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "医疗养老业务",
       "plan_summary": "以北大医疗集团、平安健康为核心旗舰医疗资源，以家庭医生会员制为枢纽，升级“四到”医疗养老服务资源，打造“保险财务保障+医疗养老服务”的管理式医疗模式。",
       "source_page": 115,
@@ -384,6 +468,8 @@
       "report_id": "1225038263"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "科技运用",
       "plan_summary": "持续深化金融数字化转型，聚焦核心技术研究，运用科技助力业务优体验、控风险、降成本、促销售。",
       "source_page": 114,

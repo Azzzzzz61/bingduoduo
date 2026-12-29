@@ -6,6 +6,8 @@
   },
   "plans": [
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "生猪出栏量",
       "plan_summary": "2022年预计出栏生猪5,000万头至5,600万头",
       "source_page": 46,
@@ -15,6 +17,8 @@
       "report_id": "1213254727"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "屠宰产能建设与产能释放",
       "plan_summary": "围绕生猪养殖主产区配套建设屠宰产能，通过精细化管理逐步实现已投产优质屠宰产能释放",
       "source_page": 46,
@@ -24,6 +28,8 @@
       "report_id": "1213254727"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "屠宰产能释放与销售拓展",
       "plan_summary": "复制推广成熟屠宰厂运营经验，逐步释放已投产优质屠宰产能，并积极拓展下游销售客户",
       "source_page": 46,
@@ -33,6 +39,8 @@
       "report_id": "1213254727"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "成本控制与产能利用",
       "plan_summary": "推行标准化管理，提升智能化应用水平，合理安排生产运营，提升产能利用效率，加强疫病防控，降低养殖成本",
       "source_page": 46,
@@ -42,6 +50,8 @@
       "report_id": "1213254727"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "成本控制",
       "plan_summary": "持续优化经营管理，提升育种技术，加强营养管理、疫病控制、环境控制，实施自动化、智能化、标准化管理，提高生产成绩，降低养殖成本",
       "source_page": 47,
@@ -51,6 +61,8 @@
       "report_id": "1213254727"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "原材料成本控制",
       "plan_summary": "根据粮食市场行情调整配方，灵活调整饲料原料采购策略，降低采购价格和运输成本",
       "source_page": 47,
@@ -60,6 +72,8 @@
       "report_id": "1213254727"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "渠道开拓",
       "plan_summary": "严格把控供应商和客户准入，拓展合作渠道，降低单一供应商或客户依赖",
       "source_page": 47,
@@ -69,6 +83,8 @@
       "report_id": "1213254727"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "生猪出栏量",
       "plan_summary": "2023年预计出栏生猪6,500万头至7,100万头",
       "source_page": 40,
@@ -78,6 +94,8 @@
       "report_id": "1216647248"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人才与内部管理",
       "plan_summary": "通过内部人才培养、竞聘选拔及引进外部优秀人员，并以晋升、股权等激励措施激发人才活力",
       "source_page": 40,
@@ -87,6 +105,8 @@
       "report_id": "1216647248"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "标准化管理与降本增效",
       "plan_summary": "推行标准化管理，提升智能化应用水平、优化人员培训、加强管理干部培养，合理安排生产运营，提升产能利用效率，加强疫病防控，降低养殖成本",
       "source_page": 40,
@@ -96,6 +116,8 @@
       "report_id": "1216647248"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "屠宰产能与销售拓展",
       "plan_summary": "围绕生猪养殖主产区配套建设屠宰产能，复制推广成熟屠宰场运营经验，释放已投产优质屠宰产能，并积极拓展下游销售客户",
       "source_page": 40,
@@ -105,6 +127,8 @@
       "report_id": "1216647248"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "屠宰产能释放与客户拓展",
       "plan_summary": "通过精细化管理逐步实现已投产优质屠宰产能释放，并积极拓展下游销售客户，提高产品供应链管理能力",
       "source_page": 40,
@@ -114,6 +138,8 @@
       "report_id": "1216647248"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "成本控制",
       "plan_summary": "持续优化经营管理，提升育种技术，加强营养管理、疫病控制、环境控制，实施自动化、智能化、标准化管理，提高生产成绩，降低养殖成本",
       "source_page": 41,
@@ -123,6 +149,8 @@
       "report_id": "1216647248"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "原材料成本控制",
       "plan_summary": "根据粮食市场行情调整配方，推行低玉米豆粕配方，灵活调整饲料原料采购策略，并降低原材料运输成本",
       "source_page": 41,
@@ -132,6 +160,8 @@
       "report_id": "1216647248"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "渠道开拓",
       "plan_summary": "继续严格把控供应商和客户准入，拓展合作渠道，降低单一供应商或客户依赖",
       "source_page": 41,
@@ -141,6 +171,8 @@
       "report_id": "1216647248"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "生猪出栏量",
       "plan_summary": "2024年预计出栏生猪6,600万头至7,200万头",
       "source_page": 42,
@@ -150,6 +182,8 @@
       "report_id": "1219861302"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人才与标准化管理",
       "plan_summary": "通过内部人才培养、竞聘选拔及引进外部优秀人员，并通过晋升、管理机制创新等激励措施激发人才活力，提升发展质量",
       "source_page": 42,
@@ -159,6 +193,8 @@
       "report_id": "1219861302"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "生产运营与成本控制",
       "plan_summary": "推行标准化管理，提升智能化应用水平、优化人员培训、加强管理干部培养，合理安排生产运营，提升产能利用效率，加强疫病防控，降低养殖成本，提升经营业绩",
       "source_page": 42,
@@ -168,6 +204,8 @@
       "report_id": "1219861302"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "屠宰业务",
       "plan_summary": "持续开拓市场，优化产品结构和客户结构，加强内部生产运营管理，持续提升产能利用率",
       "source_page": 42,
@@ -177,6 +215,8 @@
       "report_id": "1219861302"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "屠宰业务研发与智能化",
       "plan_summary": "加大创新研发力度，投入研发资源，提升智能化生产水平，提高产品质量和运营效率",
       "source_page": 42,
@@ -186,6 +226,8 @@
       "report_id": "1219861302"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "生猪出栏量",
       "plan_summary": "2025年预计出栏商品猪7,200万头-7,800万头，仔猪800万头-1,200万头。",
       "source_page": 46,
@@ -195,6 +237,8 @@
       "report_id": "1222845025"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人才与标准化管理",
       "plan_summary": "通过内部人才培养、竞聘选拔及引进外部优秀人员，并通过晋升、薪酬方案优化、管理机制创新等措施激发人才活力、提升发展质量。",
       "source_page": 46,
@@ -204,6 +248,8 @@
       "report_id": "1222845025"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "生产运营与成本控制",
       "plan_summary": "继续推行标准化管理，提升智能化应用水平、优化人员培训、加强管理干部培养，合理安排生产运营，提升产能利用效率，加强疫病防控，降低养殖成本，提升经营业绩。",
       "source_page": 46,
@@ -213,6 +259,8 @@
       "report_id": "1222845025"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "屠宰业务",
       "plan_summary": "持续开拓市场，优化产品结构和客户结构，加强内部生产运营管理，持续提升产能利用率。",
       "source_page": 46,
@@ -222,6 +270,8 @@
       "report_id": "1222845025"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "屠宰业务研发与智能化",
       "plan_summary": "加大创新研发力度，投入研发资源，提升智能化生产水平，提高产品质量和运营效率，更好满足市场需求。",
       "source_page": 46,
@@ -231,6 +281,8 @@
       "report_id": "1222845025"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "商品猪销售",
       "plan_summary": "2026年预计销售商品猪7,500万头-8,100万头",
       "source_page": 42,

@@ -6,6 +6,8 @@
   },
   "plans": [
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "贷款和垫款新增",
       "plan_summary": "2022年本公司贷款和垫款计划新增11%左右",
       "source_page": 71,
@@ -15,6 +17,8 @@
       "report_id": "1212626208"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "客户存款新增",
       "plan_summary": "2022年本公司客户存款计划新增12%左右",
       "source_page": 71,
@@ -24,6 +28,8 @@
       "report_id": "1212626208"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "财富管理服务体系升级",
       "plan_summary": "以客户为中心的资产配置能力为主攻方向，推进“初心计划”、落实“TREE资产配置体系”，加快“人+数字化”经营体系建设",
       "source_page": 71,
@@ -33,6 +39,8 @@
       "report_id": "1212626208"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "“投商私科”一体化服务",
       "plan_summary": "整合投行、商行、私行、科技及研究服务，形成“投商私科”一体化服务特色",
       "source_page": 71,
@@ -42,6 +50,8 @@
       "report_id": "1212626208"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "“六全”风险管理体系",
       "plan_summary": "从关注资产端向关注投资人、产品、合作机构、底层资产全链条转型，深化客户视角的风险扎口管理体系",
       "source_page": 71,
@@ -51,6 +61,8 @@
       "report_id": "1212626208"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "数字化运营模式建设",
       "plan_summary": "加大对投研、数字化风控、智能财富管理、开放平台等领域投入，推进云平台建设，加强技术中台、数据中台能力",
       "source_page": 71,
@@ -60,6 +72,8 @@
       "report_id": "1212626208"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "3.0模式战略执行",
       "plan_summary": "打造“价值观高于KPI”的干部员工队伍，优化干部评价标准，把是否践行价值观作为评价和使用干部的首要标准",
       "source_page": 71,
@@ -69,6 +83,8 @@
       "report_id": "1212626208"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "贷款和垫款新增",
       "plan_summary": "2023年本公司贷款和垫款计划新增10%左右",
       "source_page": 75,
@@ -78,6 +94,8 @@
       "report_id": "1216221326"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "客户存款新增",
       "plan_summary": "2023年本公司客户存款计划新增11%左右",
       "source_page": 75,
@@ -87,6 +105,8 @@
       "report_id": "1216221326"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "战略转型",
       "plan_summary": "以打造价值银行为战略目标，巩固扩大零售金融优势并延伸至公司金融、投行与金融市场、财富管理与资产管理，加快轻资本业务发展",
       "source_page": 75,
@@ -96,6 +116,8 @@
       "report_id": "1216221326"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "服务实体经济",
       "plan_summary": "在坚持风险定价前提下，加强对制造业、绿色经济、科技创新、普惠金融等领域的服务支持",
       "source_page": 75,
@@ -105,6 +127,8 @@
       "report_id": "1216221326"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "细分领域与区域发展",
       "plan_summary": "在跨境金融、票证函、资管、科技金融、养老金融等细分领域做到市场领先，提升长三角、珠三角、成渝、海西等重点区域分行贡献度",
       "source_page": 75,
@@ -114,6 +138,8 @@
       "report_id": "1216221326"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "全面风险与合规管理",
       "plan_summary": "构建区域、行业、客户结构动态再平衡，加固三道防线，强化客户风险扎口管理，加强重点领域风险防范化解与内控合规管理",
       "source_page": 75,
@@ -123,6 +149,8 @@
       "report_id": "1216221326"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "科技兴行与人才强行",
       "plan_summary": "打造数字招行，加快重点业务领域数字化与分行端数字化转型，推进金融科技能力对客输出赋能，强化人才专业能力建设",
       "source_page": 75,
@@ -132,6 +160,8 @@
       "report_id": "1216221326"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "管理与服务水平提升",
       "plan_summary": "提升管理精细化水平，立足商业银行业务加快投金资管业务发展、立足国内加快提升全球服务能力、立足母行加快子公司发展，开展服务质量提升年活动",
       "source_page": 75,
@@ -141,6 +171,8 @@
       "report_id": "1216221326"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "贷款和垫款新增",
       "plan_summary": "2024年本公司贷款和垫款计划新增8%左右",
       "source_page": 71,
@@ -150,6 +182,8 @@
       "report_id": "1219403503"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "客户存款新增",
       "plan_summary": "2024年本公司客户存款计划新增10%左右",
       "source_page": 71,
@@ -159,6 +193,8 @@
       "report_id": "1219403503"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "服务实体经济",
       "plan_summary": "加大对实体经济重点领域和薄弱环节的支持力度，围绕科技金融、绿色金融、普惠金融、养老金融、数字金融加快体系化布局",
       "source_page": 71,
@@ -168,6 +204,8 @@
       "report_id": "1219403503"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "四大板块协同发展",
       "plan_summary": "推动零售金融、公司、投行与金融市场、财富管理与资产管理四大板块均衡协同发展",
       "source_page": 71,
@@ -177,6 +215,8 @@
       "report_id": "1219403503"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "风险与合规管理",
       "plan_summary": "健全机制建设，夯实“六全”风险管理体系，加强房地产、地方债务、中小金融机构等重点领域风险防范化解",
       "source_page": 71,
@@ -186,6 +226,8 @@
       "report_id": "1219403503"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "守正创新与数字化",
       "plan_summary": "持续打造数字招行，加快从线上招行迈向智慧招行，推进产品、业务、模式、管理创新",
       "source_page": 71,
@@ -195,6 +237,8 @@
       "report_id": "1219403503"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "严格管理",
       "plan_summary": "建立完善规范、精细、赋能、系统、科学的管理体系，提升对成本、资产负债、机构等的管理水平",
       "source_page": 71,
@@ -204,6 +248,8 @@
       "report_id": "1219403503"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "客户存款、贷款和垫款新增",
       "plan_summary": "2025年本公司客户存款、贷款和垫款均计划新增7%－8%。",
       "source_page": 70,
@@ -213,6 +259,8 @@
       "report_id": "1222895154"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "服务实体经济与信贷投放",
       "plan_summary": "把握扩内需等增量政策机遇，加大资源投入，保持信贷投放量的合理增长和质的有效提升。",
       "source_page": 70,
@@ -222,6 +270,8 @@
       "report_id": "1222895154"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "四大板块均衡协同发展",
       "plan_summary": "扩大零售金融体系化领先优势，打造公司金融特色化优势，推动投行与金融市场板块打造新增长极，促进财富管理与资产管理板块做大做优做强。",
       "source_page": 70,
@@ -231,6 +281,8 @@
       "report_id": "1222895154"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "全面风险管理",
       "plan_summary": "强化全面风险管理，防范化解房地产、地方债务等重点领域风险，前瞻防范零售信贷、产能供需错配行业和股债汇市场风险。",
       "source_page": 70,
@@ -240,6 +292,8 @@
       "report_id": "1222895154"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "资产负债与成本费用管理",
       "plan_summary": "加强资产负债管理，保持净利息收益率领先优势和流动性指标稳健；加强成本费用管理，构建精益规范的成本费用管理体系。",
       "source_page": 71,
@@ -249,6 +303,8 @@
       "report_id": "1222895154"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "“四化”转型",
       "plan_summary": "加快国际化、综合化、差异化、数智化转型，打造“云+AI+中台”数智化底座，建设领先的大模型能力。",
       "source_page": 71,
@@ -258,6 +314,8 @@
       "report_id": "1222895154"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "客户存款增长",
       "plan_summary": "2026年本公司客户存款计划新增6%-7%左右",
       "source_page": 68,
@@ -267,6 +325,8 @@
       "report_id": "1225047590"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "贷款和垫款增长",
       "plan_summary": "2026年本公司贷款和垫款计划新增6%-7%左右",
       "source_page": 68,
@@ -276,6 +336,8 @@
       "report_id": "1225047590"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "服务实体经济与信贷投放",
       "plan_summary": "聚焦重点领域政策与市场机会，加大贷款投放力度，保持信贷量的合理增长和质的有效提升",
       "source_page": 68,
@@ -285,6 +347,8 @@
       "report_id": "1225047590"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "四大业务板块均衡协同发展",
       "plan_summary": "巩固零售金融体系化优势，打造公司金融特色化优势，推动投行与金融市场板块做大做优，推动财富管理与资产管理板块加快发展",
       "source_page": 69,
@@ -294,6 +358,8 @@
       "report_id": "1225047590"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "“四化”转型",
       "plan_summary": "加快国际化发展、深入推进综合化经营、打造差异化竞争优势、加快数智化转型",
       "source_page": 69,
@@ -303,6 +369,8 @@
       "report_id": "1225047590"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "风险合规管理",
       "plan_summary": "强化重点领域风险防控，持续推动房地产风险防范化解，加快构建零售贷款主动防御的风险管理体系，加强市场风险防控",
       "source_page": 69,
@@ -312,6 +380,8 @@
       "report_id": "1225047590"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "精益管理与净利息收益率",
       "plan_summary": "加强资产负债管理，优化资本分配和管理，保持本公司净利息收益率优势，加强全成本管理实现降本增效",
       "source_page": 69,

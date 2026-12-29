@@ -6,6 +6,8 @@
   },
   "plans": [
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "营业总收入",
       "plan_summary": "2022年计划实现营业总收入1,296亿元",
       "source_page": 33,
@@ -15,6 +17,8 @@
       "report_id": "1213169501"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "利润总额",
       "plan_summary": "2022年计划实现利润总额122亿元",
       "source_page": 33,
@@ -24,6 +28,8 @@
       "report_id": "1213169501"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "投资计划",
       "plan_summary": "2022年在主导产业项目及其支持性项目上计划投资148.02亿元，资金通过自筹、银行贷款及其他融资方式解决",
       "source_page": 33,
@@ -33,6 +39,8 @@
       "report_id": "1213169501"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "产品创新与新业务",
       "plan_summary": "提高产品创新能力，加快功能性乳品及专业级乳品创新开发，探索拓展天然高端矿泉水、植物蛋白、功能配方乳品、牛肉等新业务，部署大健康食品领域业务",
       "source_page": 33,
@@ -42,6 +50,8 @@
       "report_id": "1213169501"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "数智化与全渠道运营",
       "plan_summary": "持续构建完善数智化业务平台，升级消费者数字化运营能力，提升全渠道运营能力",
       "source_page": 33,
@@ -51,6 +61,8 @@
       "report_id": "1213169501"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "国际化业务",
       "plan_summary": "依托全球创新平台与供应链协同优势，持续开拓海外市场，稳步推进国际化业务",
       "source_page": 33,
@@ -60,6 +72,8 @@
       "report_id": "1213169501"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "奶源与供应链保障",
       "plan_summary": "继续加快奶源发展步伐，提高供应链服务保障能力",
       "source_page": 33,
@@ -69,6 +83,8 @@
       "report_id": "1213169501"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "营业总收入",
       "plan_summary": "2023年计划实现营业总收入1,355亿元",
       "source_page": 34,
@@ -78,6 +94,8 @@
       "report_id": "1216664083"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "利润总额",
       "plan_summary": "2023年计划实现利润总额125亿元",
       "source_page": 34,
@@ -87,6 +105,8 @@
       "report_id": "1216664083"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "投资计划",
       "plan_summary": "2023年在主导产业项目及其支持性项目上计划投资87.30亿元",
       "source_page": 35,
@@ -96,6 +116,8 @@
       "report_id": "1216664083"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "产品创新与品牌",
       "plan_summary": "坚持全面创新驱动，提高产品创新能力，加快发展健康食品领域新业务，探索品牌高效沟通新方法、新场景、新媒体，提升品牌资产价值",
       "source_page": 34,
@@ -105,6 +127,8 @@
       "report_id": "1216664083"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "数智化与渠道",
       "plan_summary": "加快数智化转型，渠道拓展与精细化运营并举，提升立体化渠道运营能力",
       "source_page": 34,
@@ -114,6 +138,8 @@
       "report_id": "1216664083"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "海外市场",
       "plan_summary": "持续开拓海外市场，稳步推进国际化业务",
       "source_page": 35,
@@ -123,6 +149,8 @@
       "report_id": "1216664083"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "奶源与供应链",
       "plan_summary": "加快奶源发展步伐，提高供应链服务保障能力",
       "source_page": 35,
@@ -132,6 +160,8 @@
       "report_id": "1216664083"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "经营管理效率",
       "plan_summary": "提高经营管理效率，夯实公司基业长青的文化根基",
       "source_page": 35,
@@ -141,6 +171,8 @@
       "report_id": "1216664083"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "营业总收入",
       "plan_summary": "2024年计划实现营业总收入1,300亿元",
       "source_page": 32,
@@ -150,6 +182,8 @@
       "report_id": "1219916433"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "利润总额",
       "plan_summary": "2024年计划实现利润总额147亿元",
       "source_page": 32,
@@ -159,6 +193,8 @@
       "report_id": "1219916433"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "投资计划",
       "plan_summary": "2024年在主导产业项目及其支持性项目上计划投资44.57亿元",
       "source_page": 33,
@@ -168,6 +204,8 @@
       "report_id": "1219916433"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "食品安全与品质",
       "plan_summary": "以消费者为中心，加强食品安全管理，提升产品与服务满意度",
       "source_page": 32,
@@ -177,6 +215,8 @@
       "report_id": "1219916433"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "核心技术创新",
       "plan_summary": "加强核心技术创新引领和成果转化，坚持全面创新驱动，强化全链创新",
       "source_page": 32,
@@ -186,6 +226,8 @@
       "report_id": "1219916433"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "数智化升级",
       "plan_summary": "加快数智化升级转型，打造敏捷高效的产品交付与服务能力",
       "source_page": 32,
@@ -195,6 +237,8 @@
       "report_id": "1219916433"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "降本增效与产能奶源布局",
       "plan_summary": "推进降本增效，优化产能和奶源布局，提高资源使用效率，提升盈利能力",
       "source_page": 32,
@@ -204,6 +248,8 @@
       "report_id": "1219916433"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "海外市场拓展",
       "plan_summary": "开拓新的海外市场，提升海外业务运营能力",
       "source_page": 32,
@@ -213,6 +259,8 @@
       "report_id": "1219916433"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "全球健康生态圈",
       "plan_summary": "打造全球健康生态圈，实现与合作伙伴协同发展、合作共赢",
       "source_page": 32,
@@ -222,6 +270,8 @@
       "report_id": "1219916433"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "营业总收入",
       "plan_summary": "2025年计划实现营业总收入1,190亿元",
       "source_page": 33,
@@ -231,6 +281,8 @@
       "report_id": "1223421123"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "利润总额",
       "plan_summary": "2025年计划实现利润总额126亿元",
       "source_page": 33,
@@ -240,6 +292,8 @@
       "report_id": "1223421123"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "投资计划",
       "plan_summary": "2025年在主导产业项目及其支持性项目上计划投资47.20亿元，资金通过自筹、银行贷款及其他融资方式解决",
       "source_page": 33,
@@ -249,6 +303,8 @@
       "report_id": "1223421123"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "品质管理",
       "plan_summary": "2025年坚守“伊利即品质”信条，不断完善行业领先的品质管理体系",
       "source_page": 33,
@@ -258,6 +314,8 @@
       "report_id": "1223421123"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "消费者满意度",
       "plan_summary": "2025年坚持“以消费者为中心”，持续提升消费者产品与服务满意度",
       "source_page": 33,
@@ -267,6 +325,8 @@
       "report_id": "1223421123"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "品牌建设",
       "plan_summary": "2025年开展营销创新、加强品牌建设，持续提升品牌力",
       "source_page": 33,
@@ -276,6 +336,8 @@
       "report_id": "1223421123"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "成本与供应链效率",
       "plan_summary": "2025年持续推进精益管理，降低成本，提升供应链效率",
       "source_page": 33,
@@ -285,6 +347,8 @@
       "report_id": "1223421123"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "数智化转型",
       "plan_summary": "2025年围绕产品创新、营销、供应链等价值链环节，加快数智化转型",
       "source_page": 33,
@@ -294,6 +358,8 @@
       "report_id": "1223421123"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "国际化业务",
       "plan_summary": "2025年持续开拓海外市场，稳步推进国际化业务",
       "source_page": 33,
@@ -303,6 +369,8 @@
       "report_id": "1223421123"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "可持续发展管理",
       "plan_summary": "2025年持续提升公司可持续发展管理能力，实现社会价值与商业价值的同步提升",
       "source_page": 33,
@@ -312,6 +380,8 @@
       "report_id": "1223421123"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "营业总收入",
       "plan_summary": "2026年计划实现营业总收入1,215亿元",
       "source_page": 35,
@@ -321,6 +391,8 @@
       "report_id": "1225259562"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "利润总额",
       "plan_summary": "2026年计划实现利润总额136亿元",
       "source_page": 35,
@@ -330,6 +402,8 @@
       "report_id": "1225259562"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "投资计划",
       "plan_summary": "2026年在主导产业项目及其支持性项目上计划投资64.04亿元",
       "source_page": 36,
@@ -339,6 +413,8 @@
       "report_id": "1225259562"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "品质管理",
       "plan_summary": "2026年坚守“品质领先”战略，不断完善行业领先的品质管理体系",
       "source_page": 36,
@@ -348,6 +424,8 @@
       "report_id": "1225259562"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "消费者满意度",
       "plan_summary": "2026年坚持“以消费者为中心”，持续提升消费者产品与服务满意度",
       "source_page": 36,
@@ -357,6 +435,8 @@
       "report_id": "1225259562"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "营销与品牌",
       "plan_summary": "2026年开展营销创新、加强品牌建设，持续打造品质形象",
       "source_page": 36,
@@ -366,6 +446,8 @@
       "report_id": "1225259562"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "精益管理与供应链",
       "plan_summary": "2026年持续推进精益管理，提升供应链效率",
       "source_page": 36,
@@ -375,6 +457,8 @@
       "report_id": "1225259562"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "数智化转型",
       "plan_summary": "2026年围绕产品创新、营销、供应链等价值链环节加快数智化转型",
       "source_page": 36,
@@ -384,6 +468,8 @@
       "report_id": "1225259562"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "国际化业务",
       "plan_summary": "2026年持续开拓海外市场，稳步推进国际化业务",
       "source_page": 36,
@@ -393,6 +479,8 @@
       "report_id": "1225259562"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "可持续发展管理",
       "plan_summary": "2026年持续提升公司可持续发展管理能力，实现社会价值与商业价值的同步提升",
       "source_page": 36,

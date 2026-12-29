@@ -6,6 +6,8 @@
   },
   "plans": [
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "研发科技投入",
       "plan_summary": "进一步加强研发科技人才引进和培养，增强研发团队力量，构建和完善互联网财富管理生态圈，提升整体服务能力。",
       "source_page": 25,
@@ -15,6 +17,8 @@
       "report_id": "1212623862"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "智能化与数据能力建设",
       "plan_summary": "加强智能化投入，推动核心海量数据库升级优化，实现底层海量数据共享覆盖并提升数据处理和响应能力。",
       "source_page": 25,
@@ -24,6 +28,8 @@
       "report_id": "1212623862"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "证券业务与国际化",
       "plan_summary": "发挥互联网财富管理生态协同优势，推进数字化建设，科技赋能业务，提升证券交易及财富管理专业能力与服务水平，继续推进国际化战略。",
       "source_page": 25,
@@ -33,6 +39,8 @@
       "report_id": "1212623862"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "合规与风险管理",
       "plan_summary": "加强合规与风险管理，建立健全公司全面风险管理体系，坚守合规底线，推动证券业务规范稳健发展。",
       "source_page": 25,
@@ -42,6 +50,8 @@
       "report_id": "1212623862"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "基金销售差异化发展",
       "plan_summary": "以用户需求为中心，强化产品及服务创新，加快产品优化迭代，提升用户体验，扩大服务范围，实现互联网金融电子商务服务业务差异化发展。",
       "source_page": 25,
@@ -51,6 +61,8 @@
       "report_id": "1212623862"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "主营业务与服务链完善",
       "plan_summary": "围绕整体战略目标，增强核心业务能力，优化业务结构，加强主营业务领域研究和探索，延伸和完善服务链条，拓宽服务范围。",
       "source_page": 25,
@@ -60,6 +72,8 @@
       "report_id": "1212623862"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "资本市场工具运用",
       "plan_summary": "根据各业务发展情况，适时借助资本市场，综合运用债务与权益类融资工具，统筹募集业务发展所需资金，提升融资能力，优化融资结构，降低资金成本。",
       "source_page": 26,
@@ -69,6 +83,8 @@
       "report_id": "1212623862"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "公司治理与内控",
       "plan_summary": "专注主营业务，稳健规范运营，健全公司治理和内控机制，加强内部规范管理，强化财务管理，加强人力资源管理和人才梯队建设。",
       "source_page": 26,
@@ -78,6 +94,8 @@
       "report_id": "1212623862"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "信息化智能化建设",
       "plan_summary": "加大信息化智能化建设力度，提升内部治理效率，优化工作流程，适应新形势下公司治理需要。",
       "source_page": 26,
@@ -87,6 +105,8 @@
       "report_id": "1212623862"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "投资者关系管理",
       "plan_summary": "以提升上市公司质量为目标，以投资者需求为导向，通过电话沟通、网上业绩说明会、现场交流等方式增进投资者了解，保持良好互动关系。",
       "source_page": 26,
@@ -96,6 +116,8 @@
       "report_id": "1212623862"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "科技创新与研发投入",
       "plan_summary": "加大研发技术投入，加强AI能力建设，深入AIGC、交互式AI等领域研究，提升整体服务能力。",
       "source_page": 20,
@@ -105,6 +127,8 @@
       "report_id": "1216145341"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "数据基础设施与大数据中台",
       "plan_summary": "加大数据基础设施及能力建设投入，提供一站式大数据中台解决方案，建设自助化分析平台。",
       "source_page": 21,
@@ -114,6 +138,8 @@
       "report_id": "1216145341"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "AI能力建设",
       "plan_summary": "加强AI能力建设，强化自然语言处理、图像处理、语音识别和多模态融合技术能力，深入AIGC、交互式AI研究。",
       "source_page": 21,
@@ -123,6 +149,8 @@
       "report_id": "1216145341"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "证券业务发展",
       "plan_summary": "深入财富管理生态建设，打造全方位财富管理服务体系，推进业务全面数字化，打造机构客户综合服务模式。",
       "source_page": 21,
@@ -132,6 +160,8 @@
       "report_id": "1216145341"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "基金销售差异化发展",
       "plan_summary": "依托一站式互联网基金理财平台，细分投资理财场景，拓宽用户群体，加强数字化、智能化运营建设。",
       "source_page": 21,
@@ -141,6 +171,8 @@
       "report_id": "1216145341"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "财富管理生态圈建设",
       "plan_summary": "扩展和延伸财富管理产品和服务，优化业务结构，提高整体财富管理服务能力。",
       "source_page": 21,
@@ -150,6 +182,8 @@
       "report_id": "1216145341"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "资本市场工具与融资",
       "plan_summary": "拓宽融资渠道，优化资本结构和融资结构，合理用好资本市场工具，扩展一站式互联网财富管理业务。",
       "source_page": 21,
@@ -159,6 +193,8 @@
       "report_id": "1216145341"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "公司治理与内部运营管理",
       "plan_summary": "深化内控合规管理，加强内部运营管理，创新绩效考核和激励机制，推动公司高质量发展。",
       "source_page": 21,
@@ -168,6 +204,8 @@
       "report_id": "1216145341"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "投资者关系管理",
       "plan_summary": "通过官网投资者关系栏目及电话、邮件、业绩说明会、现场交流等渠道开展投资者关系管理。",
       "source_page": 22,
@@ -177,6 +215,8 @@
       "report_id": "1216145341"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "研发投入与人工智能技术",
       "plan_summary": "持续加大研发投入力度，探索核心技术在财富管理行业数字化转型领域的应用。",
       "source_page": 22,
@@ -186,6 +226,8 @@
       "report_id": "1219307793"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "金融大语言模型“妙想”",
       "plan_summary": "加大人工智能研发技术投入，持续完善金融领域垂类大语言模型“妙想”并不断迭代升级。",
       "source_page": 22,
@@ -195,6 +237,8 @@
       "report_id": "1219307793"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "证券业务纵深发展",
       "plan_summary": "通过智能化、数字化运营管理推进业务全面数字化，打造全方位财富管理服务体系，力争成为领先的创新互联网券商。",
       "source_page": 22,
@@ -204,6 +248,8 @@
       "report_id": "1219307793"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "机构客户服务与市场覆盖率",
       "plan_summary": "构建一体化、数字化财富管理平台，优化机构客户综合服务模式，塑造机构业务品牌，提高市场覆盖率。",
       "source_page": 22,
@@ -213,6 +259,8 @@
       "report_id": "1219307793"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "基金销售业务",
       "plan_summary": "依托一站式互联网基金理财平台优化个性化、定制化、精细化服务，加强产品服务创新及资源投入，拓宽用户群体，夯实用户规模基础。",
       "source_page": 22,
@@ -222,6 +270,8 @@
       "report_id": "1219307793"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "基金销售业务（续）",
       "plan_summary": "加强产品服务创新及资源投入，拓宽用户群体，夯实用户规模基础，着力提升服务能力。",
       "source_page": 23,
@@ -231,6 +281,8 @@
       "report_id": "1219307793"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "AI在基金理财的应用",
       "plan_summary": "探索AI在基金理财的应用，加强数字化、智能化运营建设，推动基金销售业务稳健发展。",
       "source_page": 23,
@@ -240,6 +292,8 @@
       "report_id": "1219307793"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "财富管理生态圈建设",
       "plan_summary": "聚焦财富管理专业垂直领域，加强主营业务领域研究和探索，深化内生式发展，加快提高整体财富管理服务能力。",
       "source_page": 23,
@@ -249,6 +303,8 @@
       "report_id": "1219307793"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "金融科技研发与生态圈",
       "plan_summary": "深化金融科技领域探索和实践，密切跟踪行业前沿技术发展，形成技术研发力量及核心技术储备，持续构建和完善金融生态圈。",
       "source_page": 23,
@@ -258,6 +314,8 @@
       "report_id": "1219307793"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "公司治理与长期投资价值",
       "plan_summary": "持续完善内部控制规范体系，深化内控合规管理，强化合规赋能，提升公司治理能力，切实提升公司长期投资价值。",
       "source_page": 23,
@@ -267,6 +325,8 @@
       "report_id": "1219307793"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "投资者关系管理",
       "plan_summary": "搭建多元立体和畅通便捷的沟通平台，持续加强投资者沟通，践行“以投资者为本”的发展理念。",
       "source_page": 23,
@@ -276,6 +336,8 @@
       "report_id": "1219307793"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "研发创新与金融大模型",
       "plan_summary": "继续加大人工智能研发技术投入，以自研金融大模型为核心引擎，持续提升“妙想”金融大模型的产品及服务能力。",
       "source_page": 22,
@@ -285,6 +347,8 @@
       "report_id": "1222806709"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "数字金融与证券业务",
       "plan_summary": "拓展优化财富管理生态圈，加快证券研究团队组建，形成综合服务矩阵，推动证券业务协同稳健发展。",
       "source_page": 22,
@@ -294,6 +358,8 @@
       "report_id": "1222806709"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "基金销售业务",
       "plan_summary": "依托一站式互联网基金理财平台优化升级服务，加强产品服务创新和资源投入，拓宽用户群体，推动基金销售业务发展。",
       "source_page": 22,
@@ -303,6 +369,8 @@
       "report_id": "1222806709"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "主业内生式发展与生态圈",
       "plan_summary": "深化内生式发展，围绕主业加强业务研究探索，提升整体财富管理服务能力，持续构建和完善互联网财富管理生态圈。",
       "source_page": 22,
@@ -312,6 +380,8 @@
       "report_id": "1222806709"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "公司治理与内控合规",
       "plan_summary": "持续优化内部控制体系，深化内控合规管理，构建现代化治理机制，稳步提升治理效能。",
       "source_page": 22,
@@ -321,6 +391,8 @@
       "report_id": "1222806709"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "投资者关系管理",
       "plan_summary": "借助多种渠道积极主动与投资者深入交流，加深投资者对公司经营状况和发展战略的了解，稳定并改善投资者预期。",
       "source_page": 22,
@@ -330,6 +402,8 @@
       "report_id": "1222806709"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人工智能研发投入与妙想大模型能力提升",
       "plan_summary": "继续加大人工智能研发技术投入，以自研金融大模型为核心引擎，持续提升妙想大模型的产品及服务能力。",
       "source_page": 21,
@@ -339,6 +413,8 @@
       "report_id": "1225019509"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "财富管理生态圈与东方财富证券业务",
       "plan_summary": "持续拓展和优化财富管理生态圈；东方财富证券聚焦财富管理与资管业务，推进资管业务创新及产品线建设，丰富产品体系并完善机构客户综合服务解决方案。",
       "source_page": 21,
@@ -348,6 +424,8 @@
       "report_id": "1225019509"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "天天基金财富管理服务升级",
       "plan_summary": "推动天天基金财富管理服务从“智能化”向“智慧化”升级，深化前瞻AI落地应用，升级全链路财富管理服务，加强与基金投顾机构合作。",
       "source_page": 22,
@@ -357,6 +435,8 @@
       "report_id": "1225019509"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "智能金融技术攻关与规模化应用",
       "plan_summary": "围绕核心主业强化前沿研究与业务探索，大力推进智能金融领域的技术攻关与规模化应用，构建开放协同的互联网财富管理生态圈。",
       "source_page": 22,
@@ -366,6 +446,8 @@
       "report_id": "1225019509"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "公司治理与内控合规建设",
       "plan_summary": "深化内控合规建设，打造现代化、高效化、规范化治理架构，提升治理能力与运营质效。",
       "source_page": 22,
@@ -375,6 +457,8 @@
       "report_id": "1225019509"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "投资者关系管理与沟通",
       "plan_summary": "构建多元化、便捷化、高效化的投资者沟通渠道，依托官网专栏、自媒体平台、咨询热线及邮箱、业绩说明会、股东会等载体与投资者沟通。",
       "source_page": 22,

@@ -6,6 +6,8 @@
   },
   "plans": [
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "产能建设",
       "plan_summary": "至2022年底，单晶硅片年产能达到150GW，单晶电池年产能达到60GW，单晶组件产能达到85GW。",
       "source_page": 36,
@@ -15,6 +17,8 @@
       "report_id": "1213161635"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "出货量",
       "plan_summary": "2022年度单晶硅片出货量目标90GW-100GW（含自用），组件出货量目标50GW-60GW（含自用）。",
       "source_page": 36,
@@ -24,6 +28,8 @@
       "report_id": "1213161635"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "营业收入",
       "plan_summary": "2022年计划实现营业收入超过1000亿元。",
       "source_page": 36,
@@ -33,6 +39,8 @@
       "report_id": "1213161635"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "2023年产能建设目标",
       "plan_summary": "至2023年底，单晶硅片年产能达到190GW，单晶电池年产能达到110GW，单晶组件年产能达到130GW。",
       "source_page": 38,
@@ -42,6 +50,8 @@
       "report_id": "1217282698"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "硅片出货量",
       "plan_summary": "单晶硅片出货量130GW（含自用）",
       "source_page": 38,
@@ -51,6 +61,8 @@
       "report_id": "1217282698"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "电池、组件出货量",
       "plan_summary": "电池、组件出货量85GW（含自用）",
       "source_page": 38,
@@ -60,6 +72,8 @@
       "report_id": "1217282698"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "2023年收入目标",
       "plan_summary": "2023年计划实现营业收入超过1,600亿元。",
       "source_page": 38,
@@ -69,6 +83,8 @@
       "report_id": "1217282698"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "单晶硅片产能",
       "plan_summary": "未来三年单晶硅片年产能达到200GW，其中“泰睿”硅片产能占比超80%",
       "source_page": 42,
@@ -78,6 +94,8 @@
       "report_id": "1219925312"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "BC电池产能",
       "plan_summary": "未来三年BC电池年产能达到100GW",
       "source_page": 42,
@@ -87,6 +105,8 @@
       "report_id": "1219925312"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "单晶组件产能",
       "plan_summary": "未来三年单晶组件年产能达到150GW",
       "source_page": 42,
@@ -96,6 +116,8 @@
       "report_id": "1219925312"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "2024年硅片出货量",
       "plan_summary": "2024年力争实现硅片出货量目标135GW左右",
       "source_page": 42,
@@ -105,6 +127,8 @@
       "report_id": "1219925312"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "2024年电池加组件出货量",
       "plan_summary": "2024年力争实现电池加组件出货量目标90-100GW",
       "source_page": 42,
@@ -114,6 +138,8 @@
       "report_id": "1219925312"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "BC技术研发与产能布局",
       "plan_summary": "大力投入高效技术研发和创新成果产业化，加快新一代BC技术产能布局",
       "source_page": 41,
@@ -123,6 +149,8 @@
       "report_id": "1219925312"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "数字化转型",
       "plan_summary": "以嘉兴基地“灯塔工厂”为引领，加快推进公司数字化转型",
       "source_page": 41,
@@ -132,6 +160,8 @@
       "report_id": "1219925312"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "客户及渠道拓展",
       "plan_summary": "做宽、做进、做透客户及渠道，以差异化产品和方案服务全球客户",
       "source_page": 41,
@@ -141,6 +171,8 @@
       "report_id": "1219925312"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "海外业务规划与组织建设",
       "plan_summary": "完善海外业务规划和组织建设，支撑全球化高效经营",
       "source_page": 41,
@@ -150,6 +182,8 @@
       "report_id": "1219925312"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "产能升级",
       "plan_summary": "2025年重点优化产能结构，集中资源开展HPBC 2.0先进产能替换和升级迭代，预计到2025年底HPBC 2.0电池、组件产能达到50GW。",
       "source_page": 42,
@@ -159,6 +193,8 @@
       "report_id": "1223477802"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "硅片出货量",
       "plan_summary": "硅片出货量120GW",
       "source_page": 42,
@@ -168,6 +204,8 @@
       "report_id": "1223477802"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "组件出货量",
       "plan_summary": "组件出货量80-90GW",
       "source_page": 42,
@@ -177,6 +215,8 @@
       "report_id": "1223477802"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "BC组件出货占比",
       "plan_summary": "BC组件出货占比超过四分之一",
       "source_page": 42,
@@ -186,6 +226,8 @@
       "report_id": "1223477802"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "全球化运营",
       "plan_summary": "把握全球市场机遇，持续探索轻资产运营模式，完善海外业务规划和组织建设，支撑全球化高效运营。",
       "source_page": 42,
@@ -195,6 +237,8 @@
       "report_id": "1223477802"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "数字化与高效运营",
       "plan_summary": "聚焦先进制造和高效运营，推动数字化、智能化转型，打造数字化管理体系，构建以客户为中心的流程化敏捷型组织。",
       "source_page": 42,
@@ -204,6 +248,8 @@
       "report_id": "1223477802"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "新业务增长点",
       "plan_summary": "持续拓展“光伏+光建”场景应用，BIPV和户用光伏业务进入快速成长阶段，并向离微网、光储、氢氨醇一体化解决方案延伸。",
       "source_page": 42,
@@ -213,6 +259,8 @@
       "report_id": "1223477802"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "技术迭代应对",
       "plan_summary": "密切关注并投入各技术路线研发，加快HPBC 2.0产品规模化及降本增效，加大差异化场景产品开发。",
       "source_page": 42,
@@ -222,6 +270,8 @@
       "report_id": "1223477802"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "行业政策应对",
       "plan_summary": "深入洞察全球产业政策变化，挖掘客户需求，发掘高价值市场和新兴市场机会，参与行业政策、标准制定。",
       "source_page": 42,
@@ -231,6 +281,8 @@
       "report_id": "1223477802"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "全球化运营风险应对",
       "plan_summary": "紧密跟踪研判全球经贸政策，优化海外资源配置，抢占高价值区域本土制造先机，完善海外风控体系，强化本土化运营能力，谨慎运用外汇工具管控汇率风险。",
       "source_page": 43,
@@ -240,6 +292,8 @@
       "report_id": "1223477802"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "硅片出货量",
       "plan_summary": "2026年计划全年硅片出货量约100GW",
       "source_page": 46,
@@ -249,6 +303,8 @@
       "report_id": "1225251647"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "组件出货量及结构",
       "plan_summary": "2026年组件出货量80GW左右，其中BC组件出货量占比65%以上，海外出货占比50%以上",
       "source_page": 46,
@@ -258,6 +314,8 @@
       "report_id": "1225251647"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "储能系统出货量",
       "plan_summary": "2026年储能系统出货量目标为6GWh",
       "source_page": 46,
@@ -267,6 +325,8 @@
       "report_id": "1225251647"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "海外收入占比",
       "plan_summary": "依托战略客户经营和BC价值营销，大力提升海外收入占比",
       "source_page": 46,
@@ -276,6 +336,8 @@
       "report_id": "1225251647"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "产品领先与BC技术",
       "plan_summary": "以BC技术为核心深挖护城河，实现研产供销高效协同，打造覆盖差异化市场光伏与储能的多元产品组合",
       "source_page": 46,
@@ -285,6 +347,8 @@
       "report_id": "1225251647"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "海外业务转型",
       "plan_summary": "推动海外业务从本地销售向深度本地化经营转型，以一国一策深耕战略和高价值市场并拓展新兴市场",
       "source_page": 46,
@@ -294,6 +358,8 @@
       "report_id": "1225251647"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "全球供应链布局",
       "plan_summary": "国内以领先BC技术和精益制造筑牢产能竞争力，海外利用轻资产模式精准布局高潜力区域",
       "source_page": 46,
@@ -303,6 +369,8 @@
       "report_id": "1225251647"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "业务转型升级",
       "plan_summary": "加速工商业BIPV、储能业务规模化落地，沿光储系统+X价值链延伸服务价值，优化盈利结构",
       "source_page": 46,
@@ -312,6 +380,8 @@
       "report_id": "1225251647"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "能力平台建设",
       "plan_summary": "以价值创造为核心构建敏捷高效运营生态，加快组织文化、人才、科技、资本、数字化、合规风险等系统性能力平台建设",
       "source_page": 46,
@@ -321,6 +391,8 @@
       "report_id": "1225251647"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "光储业务融合",
       "plan_summary": "加快光储业务融合，聚焦高价值市场实现储能产品规模化销售，推动标杆示范项目快速落地",
       "source_page": 46,
@@ -330,6 +402,8 @@
       "report_id": "1225251647"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "降本增效与现金流",
       "plan_summary": "在提升产品竞争力的同时继续深入降本增效，构建敏捷组织，保持健康安全的现金流和资产结构",
       "source_page": 47,
@@ -339,6 +413,8 @@
       "report_id": "1225251647"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "技术迭代与光储协同",
       "plan_summary": "在建立HPBC 2.0产品优势基础上加大差异化场景产品开发，深化光储协同创新",
       "source_page": 47,

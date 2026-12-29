@@ -682,6 +682,11 @@ def _open(row: Row) -> fitz.Document:
     return fitz.open(path)
 
 
+def _legacy_plans(plans: list[Row]) -> bool:
+    """补录分型不改变原有人工选版和已发布详账的增量复用方式。"""
+    return all("target_type" not in p or p.get("target_type_source") == "backfill" for p in plans)
+
+
 def extract_plans_for_company(engine: Engine, company: CompanyConfig, reports: list[Row]) -> list[Row]:
     """对每个报告期独立验收。保留其他年份及人工核验版本。"""
     code = company.code
@@ -701,7 +706,7 @@ def extract_plans_for_company(engine: Engine, company: CompanyConfig, reports: l
         existing = [p for p in data["plans"] if p["report_year"] == year]
         current = sorted({p["report_id"] for p in existing})
         key = f"plan-{code}-{year}"
-        if (not engine.force and current and all("target_type" not in p for p in existing)
+        if (not engine.force and current and _legacy_plans(existing)
                 and all(old in engine.published for old in current)
                 and engine.published.get(rid) == report.get("sha256") and rid in engine.published):
             # 同年多版都已发布时保留人工选版。新增修订版仍走候选和保护流程。
@@ -739,6 +744,8 @@ def extract_plans_for_company(engine: Engine, company: CompanyConfig, reports: l
             errors = _schema_errors(result, PLAN_FILE_SCHEMA)
             if any(isinstance(p, dict) and "locked" in p for p in plans):
                 errors.append("模型不得设置人工锁定标记")
+            if any(isinstance(p, dict) and "target_type_source" in p for p in plans):
+                errors.append("模型不得设置历史回填标记")
             with _open(report) as doc:
                 for i, p in enumerate(plans, 1):
                     _evidence(doc, slices, p, "source", f"计划第{i}条", errors)
@@ -837,10 +844,10 @@ def extract_ledger_for_company_year(
         print(f"{year} 年为 v1 锁定账本，待整体迁移后再增补")
         return
     relevant = [p for p in plans if p["report_id"] == ids[0] and p["planning_year"] == year]
-    if (not engine.force and current == ids and relevant and all("target_type" not in p for p in relevant)
+    if (not engine.force and current == ids and relevant and _legacy_plans(relevant)
             and all(r["announcement_id"] in engine.published and
                     engine.published[r["announcement_id"]] == r["sha256"] for r in (plan_report, result_report))):
-        # 正式无分型详账按原版本复用，发布前仍由 run_verify 逐条核验。
+        # 正式历史详账按原版本复用，发布前仍由 run_verify 核验。
         engine.skipped += 1
         return
     prior = [dict(p, id=f"{code}-{year}-{i:02d}") for i, p in enumerate(relevant, 1)]

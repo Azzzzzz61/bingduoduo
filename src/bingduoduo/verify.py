@@ -22,6 +22,7 @@ from .config import (
     MANIFEST_PATH,
     SECTIONS_INDEX_PATH,
     compute_sha256,
+    json_digest,
     load_config,
     load_json,
     load_manifest,
@@ -30,6 +31,15 @@ from .config import (
     pdf_path_for,
 )
 from .schemas import routed_type, validate_ledger_file, validate_plan_file
+
+
+def _matches_backfill(sources: list[dict[str, Any]], company: dict[str, Any],
+                      year: int, locks: dict[str, str]) -> bool:
+    """仅复用历史拆行、宽引文或方向性详账的原始配对，新增或改写后恢复逐条校验。"""
+    key = f"{company['code']}-{year}"
+    return bool(sources and key in locks
+                and all(p.get("target_type_source") == "backfill" for p in sources)
+                and json_digest([sources, company], compact=True) == locks[key])
 
 
 class _CachedDoc:
@@ -331,6 +341,8 @@ def run_verify(skip_pdf_check: bool = False, *, config: Path = CONFIG_PATH,
         errors.append("data/curated/ledgers/ 中没有任何对账账本")
 
     total_ledger_items = 0
+    # 锁定正式库中回填时已有差异的配对。暂存发布也使用同一份基线，不能由候选数据自证。
+    backfill_locks = load_json(MANIFEST_PATH.with_name("backfill_alignment.json"))
     ledger_years = {int(p.stem) for p in ledger_files}
     result_ids = {(c["code"], int(p.stem)): c["result_report_id"]
                   for p in ledger_files for c in load_json(p)["companies"]}
@@ -387,8 +399,10 @@ def run_verify(skip_pdf_check: bool = False, *, config: Path = CONFIG_PATH,
                 )
 
             sources = plan_sources.get((code, plan_rid), [])
+            # 仅区分计划和账本的对应关系。延期摘要、账本复算和两侧 PDF 核验不受标记影响。
             if (any("result_summary" in x for x in comp["items"])
-                    or any("target_type" in source for source in sources)):
+                    or (any("target_type" in source for source in sources)
+                        and not _matches_backfill(sources, comp, exec_year, backfill_locks))):
                 if len(sources) != len(comp["items"]):
                     errors.append(f"{code} {exec_year} 分型账本须保留全部计划")
                 for i, (source, item) in enumerate(zip(sources, comp["items"]), 1):

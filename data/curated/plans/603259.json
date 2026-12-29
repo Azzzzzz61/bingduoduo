@@ -6,6 +6,8 @@
   },
   "plans": [
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "平台建设",
       "plan_summary": "2022年持续加强研发服务平台能力和规模建设，在南通、武汉、常州、泰兴、无锡、美国等地建设或扩建实验室及生产基地，并视机会通过并购增强CRDMO和CTDMO服务能力。",
       "source_page": 32,
@@ -15,6 +17,8 @@
       "report_id": "1212651601"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "平台建设",
       "plan_summary": "如有合适机会，通过并购增强CRDMO和CTDMO服务能力。",
       "source_page": 32,
@@ -24,6 +28,8 @@
       "report_id": "1212651601"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "客户战略",
       "plan_summary": "发挥一体化、端到端平台优势，增强客户转化，从跟随项目发展转向跟随药物分子发展，扩大服务。",
       "source_page": 32,
@@ -33,6 +39,8 @@
       "report_id": "1212651601"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "客户战略",
       "plan_summary": "通过多元化渠道拓展国内外新客户，尤其是长尾客户。",
       "source_page": 32,
@@ -42,6 +50,8 @@
       "report_id": "1212651601"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "质量与合规",
       "plan_summary": "2022年持续完善SOP并坚持执行，防范事故发生。",
       "source_page": 32,
@@ -51,6 +61,8 @@
       "report_id": "1212651601"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "创新发展",
       "plan_summary": "持续大力投入，加强PROTAC、寡核苷酸药、多肽药、ADC、双抗、细胞和基因治疗等新分子类型的服务能力。",
       "source_page": 32,
@@ -60,6 +72,8 @@
       "report_id": "1212651601"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "创新发展",
       "plan_summary": "探索人工智能、医疗大数据、自动化实验室等前沿科技并运用于新药研发流程。",
       "source_page": 32,
@@ -69,6 +83,8 @@
       "report_id": "1212651601"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "数字化转型",
       "plan_summary": "坚定推进数字化转型，在合全药业数字化试点基础上拓展其他业务部门数字化建设，并迭代优化数据业务价值模式。",
       "source_page": 32,
@@ -78,6 +94,8 @@
       "report_id": "1212651601"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人才梯队",
       "plan_summary": "继续引进、培养并保留优秀人才，改革奖励激励和荣誉体系，提供晋升机会、技术及管理培训、有市场竞争力的薪酬待遇并完善中长期激励机制。",
       "source_page": 32,
@@ -87,6 +105,8 @@
       "report_id": "1212651601"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "平台建设与产能",
       "plan_summary": "持续建设新能力和新产能，南通实验室服务平台2023年陆续投入使用，并推进常州、无锡、美国及新加坡等设施的设计和建设。",
       "source_page": 30,
@@ -96,6 +116,8 @@
       "report_id": "1216167817"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "一体化平台与客户转化",
       "plan_summary": "发挥“一体化、端到端”研发服务平台优势，增强客户转化，从“跟随项目发展”到“跟随药物分子发展”，扩大服务。",
       "source_page": 30,
@@ -105,6 +127,8 @@
       "report_id": "1216167817"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "客户拓展",
       "plan_summary": "通过多元化渠道拓展国内外新客户，尤其是长尾客户。",
       "source_page": 30,
@@ -114,6 +138,8 @@
       "report_id": "1216167817"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "质量与合规",
       "plan_summary": "2023年持续完善SOP并坚持执行，防范事故发生。",
       "source_page": 30,
@@ -123,6 +149,8 @@
       "report_id": "1216167817"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "创新发展与新分子类型服务能力",
       "plan_summary": "持续大力投入，加强PROTAC、寡核苷酸药、多肽药、偶联药物、双抗、细胞和基因治疗等新分子类型的服务能力。",
       "source_page": 30,
@@ -132,6 +160,8 @@
       "report_id": "1216167817"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "前沿科技探索",
       "plan_summary": "探索医疗大数据、自动化实验室等前沿科技，力求早日运用于新药研发流程。",
       "source_page": 30,
@@ -141,6 +171,8 @@
       "report_id": "1216167817"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "数字化转型",
       "plan_summary": "在合全药业数字化试点基础上，拓展其他业务部门数字化建设，并迭代优化数据业务价值模式。",
       "source_page": 31,
@@ -150,6 +182,8 @@
       "report_id": "1216167817"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人才梯队",
       "plan_summary": "继续引进、培养并保留优秀人才，改革激励与荣誉体系、提供晋升机会、培训及有市场竞争力的薪酬待遇。",
       "source_page": 31,
@@ -159,6 +193,8 @@
       "report_id": "1216167817"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "平台建设与产能",
       "plan_summary": "持续建设新能力和新产能，提升资产利用效率，推进泰兴、美国及新加坡等设施的设计和建设。",
       "source_page": 29,
@@ -168,6 +204,8 @@
       "report_id": "1219331349"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "平台建设与产能",
       "plan_summary": "继续推进泰兴、美国及新加坡等多项设施的设计和建设，以满足全球合作伙伴需求。",
       "source_page": 29,
@@ -177,6 +215,8 @@
       "report_id": "1219331349"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "一体化服务平台与客户转化",
       "plan_summary": "发挥“一体化、端到端”研发服务平台优势，增强客户转化，从跟随项目发展转向跟随药物分子发展，扩大服务。",
       "source_page": 29,
@@ -186,6 +226,8 @@
       "report_id": "1219331349"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "客户战略",
       "plan_summary": "通过高品质、高效率服务及严格知识产权保护提升客户满意度。",
       "source_page": 29,
@@ -195,6 +237,8 @@
       "report_id": "1219331349"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "客户战略",
       "plan_summary": "通过多元化渠道拓展全球新客户，尤其是长尾客户。",
       "source_page": 29,
@@ -204,6 +248,8 @@
       "report_id": "1219331349"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "质量与合规",
       "plan_summary": "2024年持续完善SOP并坚持执行，防范事故发生，促进业务良性发展。",
       "source_page": 29,
@@ -213,6 +259,8 @@
       "report_id": "1219331349"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "创新发展",
       "plan_summary": "持续大力投入，加强多肽药、寡核苷酸药、PROTAC、偶联药物、双抗、精准医疗等新分子类型的服务能力。",
       "source_page": 29,
@@ -222,6 +270,8 @@
       "report_id": "1219331349"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "数字化转型",
       "plan_summary": "坚定推进数字化转型，在合全药业数字化试点基础上拓展其他业务部门数字化建设，并迭代优化数据业务价值模式。",
       "source_page": 29,
@@ -231,6 +281,8 @@
       "report_id": "1219331349"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人才梯队",
       "plan_summary": "继续引进、培养并保留业内最优秀人才，改革奖励激励和荣誉体系，建立公平透明的绩效评估体系。",
       "source_page": 29,
@@ -240,6 +292,8 @@
       "report_id": "1219331349"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人才梯队",
       "plan_summary": "加强奖励、激励和荣誉体系改革，以结果为导向建立公平、透明的绩效评估体系。",
       "source_page": 29,
@@ -249,6 +303,8 @@
       "report_id": "1219331349"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人才梯队",
       "plan_summary": "提供切实的晋升机会、技术及管理培训、具有市场竞争力的薪酬待遇，并完善中长期激励机制。",
       "source_page": 29,
@@ -258,6 +314,8 @@
       "report_id": "1219331349"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "平台建设与产能",
       "plan_summary": "持续建设新能力和新产能，提升资产利用效率，加速推进全球多地设施的设计和建设。",
       "source_page": 29,
@@ -267,6 +325,8 @@
       "report_id": "1222822835"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "一体化平台与客户转化",
       "plan_summary": "发挥“一体化、端到端”研发服务平台优势，增强客户转化，从“跟随项目发展”到“跟随药物分子发展”，扩大服务。",
       "source_page": 29,
@@ -276,6 +336,8 @@
       "report_id": "1222822835"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "客户拓展",
       "plan_summary": "通过多元化渠道拓展全球新客户，尤其是长尾客户。",
       "source_page": 29,
@@ -285,6 +347,8 @@
       "report_id": "1222822835"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "质量与合规",
       "plan_summary": "持续完善标准操作流程并坚持执行，防范事故发生。",
       "source_page": 29,
@@ -294,6 +358,8 @@
       "report_id": "1222822835"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "创新发展与新分子能力",
       "plan_summary": "持续大力投入，加强多肽药、寡核苷酸药、PROTAC、偶联药物等新分子类型的服务能力。",
       "source_page": 29,
@@ -303,6 +369,8 @@
       "report_id": "1222822835"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "自动化与经营效率",
       "plan_summary": "持续推进自动化技术应用，帮助业务提升经营效率。",
       "source_page": 29,
@@ -312,6 +380,8 @@
       "report_id": "1222822835"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人才梯队",
       "plan_summary": "继续引进、培养并保留业内最优秀的人才，完善激励与绩效评估体系。",
       "source_page": 30,
@@ -321,6 +391,8 @@
       "report_id": "1222822835"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "核心业务与整体经营",
       "plan_summary": "2026年持续聚焦一体化CRDMO业务模式，拓展新能力、建设新产能，优化生产工艺、提高经营效率，推动业务持续稳健增长。",
       "source_page": 29,
@@ -330,6 +402,8 @@
       "report_id": "1225025225"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "平台建设与产能",
       "plan_summary": "持续建设新能力和新产能，加速推进全球多地设施的设计和建设，提升生产经营效率。",
       "source_page": 29,
@@ -339,6 +413,8 @@
       "report_id": "1225025225"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "客户转化与服务扩大",
       "plan_summary": "发挥一体化、端到端研发服务平台优势，增强客户转化，从跟随项目发展到跟随药物分子发展，扩大服务。",
       "source_page": 29,
@@ -348,6 +424,8 @@
       "report_id": "1225025225"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "客户战略",
       "plan_summary": "通过高品质、高效率服务及知识产权保护提升客户满意度，并通过多元化渠道拓展全球新客户，尤其是长尾客户。",
       "source_page": 30,
@@ -357,6 +435,8 @@
       "report_id": "1225025225"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "质量与合规",
       "plan_summary": "2026年持续完善标准操作流程并坚持执行，防范事故发生，促进各项业务良性发展。",
       "source_page": 30,
@@ -366,6 +446,8 @@
       "report_id": "1225025225"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "创新发展与研发投入",
       "plan_summary": "持续大力投入，加强多肽药、寡核苷酸药、PROTAC、偶联药物等新分子类型的服务能力。",
       "source_page": 30,
@@ -375,6 +457,8 @@
       "report_id": "1225025225"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "自动化与经营效率",
       "plan_summary": "持续推进自动化技术应用，帮助业务提升经营效率。",
       "source_page": 30,
@@ -384,6 +468,8 @@
       "report_id": "1225025225"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人才梯队",
       "plan_summary": "继续引进、培养并保留业内优秀人才，改革奖励激励体系、提供晋升机会、培训及有市场竞争力的薪酬待遇，完善中长期激励机制。",
       "source_page": 30,

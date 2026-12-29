@@ -6,6 +6,8 @@
   },
   "plans": [
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "国内市场品牌升级",
       "plan_summary": "加速“高端品牌→场景品牌→生态品牌”升级转型，卡萨帝从产品引领转向场景引领，三翼鸟提升数字化场景与门店服务能力，生态品牌提供家生活服务。",
       "source_page": 41,
@@ -15,6 +17,8 @@
       "report_id": "1212752481"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "海外市场高端品牌转型",
       "plan_summary": "聚焦全球第一目标推进高端品牌转型，推出高端引领产品、加速线上线下融合触点布局以提升各区域市场份额。",
       "source_page": 41,
@@ -24,6 +28,8 @@
       "report_id": "1212752481"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "全球供应链与智能制造",
       "plan_summary": "持续优化全球供应链布局并推动智能制造升级，快速满足当地用户需求。",
       "source_page": 41,
@@ -33,6 +39,8 @@
       "report_id": "1212752481"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "全球平台协同",
       "plan_summary": "通过品牌、研发、采购、供应链、人力资源等平台全球协同提升全球竞争力。",
       "source_page": 41,
@@ -42,6 +50,8 @@
       "report_id": "1212752481"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "数字化变革",
       "plan_summary": "推进用户、经销商、员工及物流、服务、营销、供应链数字化，建设全流程互联互通体系，提升经销网络效率。",
       "source_page": 41,
@@ -51,6 +61,8 @@
       "report_id": "1212752481"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "三翼鸟与体验云平台",
       "plan_summary": "通过三翼鸟平台加速“建设一个家”战略落地，通过体验云平台打造“服务一个家”的平台体系。",
       "source_page": 41,
@@ -60,6 +72,8 @@
       "report_id": "1212752481"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "研发投入与创新",
       "plan_summary": "积极投入研发，通过持续创新的产品和服务赢得用户并树立品牌影响力。",
       "source_page": 41,
@@ -69,6 +83,8 @@
       "report_id": "1212752481"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "原材料价格波动应对",
       "plan_summary": "采取与供应商量价对赌、套期保值等方式降低原材料波动对经营带来的风险。",
       "source_page": 42,
@@ -78,6 +94,8 @@
       "report_id": "1212752481"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "海外业务运营风险应对",
       "plan_summary": "与供应商及经销商合作、提高生产效率、扩展供应资源至其他国家并确保人员与资产安全，以减轻海外运营风险影响。",
       "source_page": 42,
@@ -87,6 +105,8 @@
       "report_id": "1212752481"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "汇率波动风险应对",
       "plan_summary": "运用对冲工具降低汇率波动风险。",
       "source_page": 42,
@@ -96,6 +116,8 @@
       "report_id": "1212752481"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "政策变动风险应对",
       "plan_summary": "密切关注政策及法律法规变动，并对市场变动作出预测以保证公司进一步发展。",
       "source_page": 42,
@@ -105,6 +127,8 @@
       "report_id": "1212752481"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "疫情风险应对",
       "plan_summary": "借助中国市场抗疫经验、依托全球资源协同减缓疫情对业务的冲击。",
       "source_page": 42,
@@ -114,6 +138,8 @@
       "report_id": "1212752481"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "经销商信贷管理",
       "plan_summary": "根据经销商信贷记录及交易金额，灵活提供30日至90日的信贷期。",
       "source_page": 42,
@@ -123,6 +149,8 @@
       "report_id": "1212752481"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "存货管理",
       "plan_summary": "管理存货并根据市场情况调整，同时定期评估存货减值。",
       "source_page": 42,
@@ -132,6 +160,8 @@
       "report_id": "1212752481"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "品牌升级与用户价值",
       "plan_summary": "2023年持续推进从高端品牌到场景品牌再到生态品牌的三级品牌升级，放大用户价值。",
       "source_page": 39,
@@ -141,6 +171,8 @@
       "report_id": "1216279243"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "数字化与机制变革",
       "plan_summary": "通过全流程数字化变革提高经营效率，推进以利润为中心的机制变革提升经营质量。",
       "source_page": 39,
@@ -150,6 +182,8 @@
       "report_id": "1216279243"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "国内市场零售触点变革",
       "plan_summary": "构建五网合一的数字平台推进零售触点模式变革，实现触点线上线下一体化，打通用户数字交互、交易、交付全流程全链路。",
       "source_page": 39,
@@ -159,6 +193,8 @@
       "report_id": "1216279243"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "国内市场费用效率",
       "plan_summary": "通过目标、模式、机制、组织的重构建立资源高效运营体系，提升费用效率。",
       "source_page": 39,
@@ -168,6 +204,8 @@
       "report_id": "1216279243"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "三翼鸟场景品牌",
       "plan_summary": "依托智家大脑、场景方案、数字化设计工具、数字门店运营、数字平台五大能力，为用户打造定制设计方案，赋能产业实现门店高效率与用户高价值。",
       "source_page": 39,
@@ -177,6 +215,8 @@
       "report_id": "1216279243"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "海外市场全球第一目标",
       "plan_summary": "聚焦全球第一目标，持续推进高端转型，在行业逆境中主动创造机会。",
       "source_page": 39,
@@ -186,6 +226,8 @@
       "report_id": "1216279243"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "海外高端与本土化",
       "plan_summary": "坚持高端引领推出差异化新品，坚持本土化引领推动区域市场自循环体系升级。",
       "source_page": 39,
@@ -195,6 +237,8 @@
       "report_id": "1216279243"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "海外新品突破",
       "plan_summary": "把握行业趋势机会，加速嵌入式、热泵等新品突破，培育空间。",
       "source_page": 39,
@@ -204,6 +248,8 @@
       "report_id": "1216279243"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "海外全球协同",
       "plan_summary": "通过品牌、研发、采购、供应链、人力资源等各平台全球协同，提升全球竞争力。",
       "source_page": 39,
@@ -213,6 +259,8 @@
       "report_id": "1216279243"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "数字化变革与运营效率",
       "plan_summary": "2024年持续推进深化数字化变革，在经营模式、运营机制、组织平台等方面创新，提升用户体验和运营效率。",
       "source_page": 45,
@@ -222,6 +270,8 @@
       "report_id": "1219427279"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "优势产业（冰箱、洗衣机、热水器）市场拓展",
       "plan_summary": "国内市场通过产品迭代、场景方案创新与市场变革扩大领先优势；海外市场通过上市高端新品、深化本土布局拓展份额并提升盈利能力。",
       "source_page": 45,
@@ -231,6 +281,8 @@
       "report_id": "1219427279"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "潜力产业（空调、厨电、智慧楼宇）竞争力提升",
       "plan_summary": "通过构建引领行业的产品研发体系、增强产业链一体化能力、拓展专业渠道等举措提升竞争力。",
       "source_page": 45,
@@ -240,6 +292,8 @@
       "report_id": "1219427279"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "国内市场流量获取与供应链",
       "plan_summary": "提升用户流量获取能力，薄弱区域强化网络布局和零售能力，紧抓抖音等新媒体机遇，全面引入统仓TC模式提升供应链响应速度。",
       "source_page": 45,
@@ -249,6 +303,8 @@
       "report_id": "1219427279"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "卡萨帝品牌升级",
       "plan_summary": "通过品牌形象升级、拓展细分用户、强化产品创新与零售能力等，巩固国内高端市场领导地位，提升品牌影响力及市场份额。",
       "source_page": 45,
@@ -258,6 +314,8 @@
       "report_id": "1219427279"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "三翼鸟模式革新",
       "plan_summary": "以三翼鸟为核心优化家电家居一体化解决方案、全流程数字化服务和智慧生活体验，提升成套家电销售效率，实现更高客单价和市场转化率。",
       "source_page": 45,
@@ -267,6 +325,8 @@
       "report_id": "1219427279"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "海外市场份额与盈利能力",
       "plan_summary": "聚焦各市场份额引领与盈利能力提升，推进本土化产品迭代、区域供应链本土化布局、零售体系转型及全球平台协同降本提效。",
       "source_page": 45,
@@ -276,6 +336,8 @@
       "report_id": "1219427279"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "海外产品迭代与高端竞争力",
       "plan_summary": "推进满足本土消费者需求的引领产品迭代体系建设，打造高端市场竞争力，提升价格指数和毛利率水平。",
       "source_page": 45,
@@ -285,6 +347,8 @@
       "report_id": "1219427279"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "海外区域供应链本土化",
       "plan_summary": "加速区域供应链本土化布局，通过本土化生产、仓储和物流优化降低成本、提高响应速度。",
       "source_page": 45,
@@ -294,6 +358,8 @@
       "report_id": "1219427279"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "海外零售体系转型",
       "plan_summary": "推进市场网络零售体系转型，通过数字化变革及大数据、人工智能等技术优化业务流程、提升用户体验。",
       "source_page": 45,
@@ -303,6 +369,8 @@
       "report_id": "1219427279"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "全球平台协同降本提效",
       "plan_summary": "通过品牌、研发、采购、供应链、物流等平台全球协同，优化全球资源配置，实现全同降本提效，增强全球竞争力。",
       "source_page": 45,
@@ -312,6 +380,8 @@
       "report_id": "1219427279"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "整体经营与竞争力提升",
       "plan_summary": "2025年推进国内外市场业务模式与组织机制深度变革，提升产品引领、数字库存、用户直达、内容营销、极致成本等竞争力",
       "source_page": 54,
@@ -321,6 +391,8 @@
       "report_id": "1222926246"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "制冷、洗护产业",
       "plan_summary": "国内市场深化全网触点布局、拓展份额；海外市场聚焦高端品牌建设，提升品牌指数与盈利能力",
       "source_page": 55,
@@ -330,6 +402,8 @@
       "report_id": "1222926246"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "厨电产业",
       "plan_summary": "国内聚焦嵌入式套系化智慧厨房方案、丰富卡萨帝阵容；海外推进全球产品平台拉通与区域精准匹配",
       "source_page": 55,
@@ -339,6 +413,8 @@
       "report_id": "1222926246"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "家用空调",
       "plan_summary": "国内上市全新产品阵容、深化数字库存、推进专业与下沉渠道及电商触点；海外制定针对性突破策略，实现规模增长和份额提升",
       "source_page": 55,
@@ -348,6 +424,8 @@
       "report_id": "1222926246"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "水产业",
       "plan_summary": "国内向水暖通一体化方案转型、拓展线上线下多元渠道；海外构建本土化研发、生产、销售能力",
       "source_page": 55,
@@ -357,6 +435,8 @@
       "report_id": "1222926246"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "商用制冷",
       "plan_summary": "聚焦中长期增长与盈利提升，深化与总部技术产品协同、拓展CO2技术应用场景、提升展示柜竞争力并再造数字化流程",
       "source_page": 55,
@@ -366,6 +446,8 @@
       "report_id": "1222926246"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "中国区数字化平台建设",
       "plan_summary": "推进交互、交易、交付数字化平台竞争力体系建设，聚焦数字库存、营销数字化和智慧场景方案最佳体验",
       "source_page": 55,
@@ -375,6 +457,8 @@
       "report_id": "1222926246"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "海外区全球化创牌与盈利提升",
       "plan_summary": "依托全球研发协同打造爆款，打造以国家为单元的精细化运营体系，搭建数字化赋能体系，提升供应链韧性与效率",
       "source_page": 55,
@@ -384,6 +468,8 @@
       "report_id": "1222926246"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "CCR业务收入与利润率",
       "plan_summary": "2026年CCR业务实现收入高单位数增长，并进一步提升经营利润率",
       "source_page": 57,
@@ -393,6 +479,8 @@
       "report_id": "1225038336"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "家庭服务机器人投入",
       "plan_summary": "通过自研、合作、投资等方式持续加大在家庭服务机器人领域的投入，推出机器人产品",
       "source_page": 57,
@@ -402,6 +490,8 @@
       "report_id": "1225038336"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "区县专卖店新建与门店升级",
       "plan_summary": "2026年计划在区县市场新建超3,000家专卖店，并升级超6,000家现有门店",
       "source_page": 58,
@@ -411,6 +501,8 @@
       "report_id": "1225038336"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "大厨房数字化体验店",
       "plan_summary": "新增1,000家大厨房数字化体验店，推动展示逻辑向生活场景转型",
       "source_page": 58,
@@ -420,6 +512,8 @@
       "report_id": "1225038336"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "统仓ToC直配",
       "plan_summary": "2026年力争实现100%的统仓直配到用户",
       "source_page": 58,
@@ -429,6 +523,8 @@
       "report_id": "1225038336"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "AI智能家电产品",
       "plan_summary": "2026年发布搭载AI之眼2.0的L4智能家电",
       "source_page": 58,
@@ -438,6 +534,8 @@
       "report_id": "1225038336"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "卡萨帝高端渠道",
       "plan_summary": "2026年加密卡萨帝在一至三线市场触点，计划新增100家体验中心与300家旗舰店",
       "source_page": 58,
@@ -447,6 +545,8 @@
       "report_id": "1225038336"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "新兴市场份额与盈利",
       "plan_summary": "新兴市场深耕本土化制造与高端创牌，加速产能布局与全周期服务，实现份额与盈利双提升",
       "source_page": 58,

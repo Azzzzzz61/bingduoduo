@@ -6,6 +6,8 @@
   },
   "plans": [
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "report_year": 2021,
       "planning_year": 2022,
       "report_id": "1212964021",
@@ -15,6 +17,8 @@
       "source_quote": "全年公司计划完成房地产及相关产业直接投资3650 亿元，计划新开工面积4010 万平方米，计划\n竣工面积4231 万平方米。"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "report_year": 2022,
       "planning_year": 2023,
       "report_id": "1216282876",
@@ -24,6 +28,8 @@
       "source_quote": "全年公司计划完成房地产及相关产业直接投资3510 亿元，计划新开工面积2000 万平方米，\n计划竣工面积4450 万平方米。"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "report_year": 2023,
       "planning_year": 2024,
       "report_id": "1219740785",
@@ -33,6 +39,8 @@
       "source_quote": "全年公司计划完成房地产及相关产业直接投资3350 亿元，计划新开工面积1800 万平方米，计划\n竣工面积3400 万平方米。"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "report_year": 2024,
       "planning_year": 2025,
       "report_id": "1223382905",
@@ -42,6 +50,8 @@
       "source_quote": "全年公司计划完成房地产及相关产业直接投资2,010 亿元，计划新开工面积800 万平方米，计划竣工\n面积2,540 万平方米。"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "report_year": 2025,
       "planning_year": 2026,
       "report_id": "1225123569",

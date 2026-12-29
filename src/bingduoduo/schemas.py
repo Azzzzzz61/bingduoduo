@@ -191,7 +191,10 @@ PLAN_FILE_SCHEMA: dict[str, Any] = {
                     "source_page": _PAGE_NUM,
                     "source_quote": _NON_EMPTY_STR,
                     "target_type": {"enum": list(TARGET_TYPES)},
+                    "target_type_source": {"const": "backfill"},
                 },
+                "if": {"required": ["target_type_source"]},
+                "then": {"required": ["target_type"]},
             },
         },
     },
@@ -395,7 +398,13 @@ def validate_companies_config(data: dict[str, Any]) -> None:
 def validate_plan_file(data: dict[str, Any]) -> None:
     """校验单个公司历年计划文件（data/curated/plans/{code}.json）。"""
     validate(instance=data, schema=PLAN_FILE_SCHEMA)
+    origins: dict[str, bool] = {}
     for item in data["plans"]:
+        backfill = item.get("target_type_source") == "backfill"
+        if origins.setdefault(item["report_id"], backfill) != backfill:
+            raise ValueError("同一公告不能混用历史回填和原生分型")
+        if backfill and routed_type(item) != item["target_type"]:
+            raise ValueError(f"历史回填分型与路由不符：{item['report_id']}「{item['topic']}」")
         if item["planning_year"] != item["report_year"] + 1:
             raise ValueError(
                 f"计划年份不一致：{data['company']['name']}「{item['topic']}」"

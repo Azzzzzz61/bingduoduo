@@ -6,6 +6,8 @@
   },
   "plans": [
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "营业总收入增长",
       "plan_summary": "2022年公司营业总收入继续保持两位数的稳健增长",
       "source_page": 23,
@@ -15,6 +17,8 @@
       "report_id": "1213222211"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "营业总收入增长",
       "plan_summary": "2023年公司营业总收入继续保持两位数的稳健增长",
       "source_page": 23,
@@ -24,6 +28,8 @@
       "report_id": "1216689063"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "营业总收入",
       "plan_summary": "2024年营业总收入持续保持两位数稳健增长",
       "source_page": 22,
@@ -33,6 +39,8 @@
       "report_id": "1219873658"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "营业总收入",
       "plan_summary": "2025年营业总收入与宏观经济指标保持一致，并推动品牌价值和市场份额双提升",
       "source_page": 21,
@@ -42,6 +50,8 @@
       "report_id": "1223311527"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "市场动销与市场份额",
       "plan_summary": "以消费者为中心，顺势调整、积蓄力量，全力实现高质量的市场动销和市场份额的有效提升",
       "source_page": 21,
@@ -51,6 +61,8 @@
       "report_id": "1225273091"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "新供给、新场景、新渠道、新市场、新机制拓展",
       "plan_summary": "加快拓展新供给、新场景、新渠道、新市场、新机制，以新需求引领新供给、以新供给创造新需求，持续巩固和强化龙头企业地位",
       "source_page": 21,

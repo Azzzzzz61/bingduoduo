@@ -6,6 +6,8 @@
   },
   "plans": [
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "整体经营目标",
       "plan_summary": "2022年实现ToB和ToC业务并重发展，推动国内与海外业务双重质变，确保收入合理增长、盈利能力稳定和经营效率提升。",
       "source_page": 58,
@@ -15,6 +17,8 @@
       "report_id": "1213264815"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "研发投入与科技创新",
       "plan_summary": "坚定加大研发投入，构建研发规模优势，持续布局核心技术、前沿技术、基础技术、数字化和智能化等。",
       "source_page": 59,
@@ -24,6 +28,8 @@
       "report_id": "1213264815"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "运营效率与成本",
       "plan_summary": "优化交付周期、提高库存周转率、改善现金周期、落实一盘货，提升全价值链效率。",
       "source_page": 59,
@@ -33,6 +39,8 @@
       "report_id": "1213264815"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "投资与费用管控",
       "plan_summary": "保持投资有效性，严控非经营性费用，提高劳动生产率和人力资源配置效率。",
       "source_page": 60,
@@ -42,6 +50,8 @@
       "report_id": "1213264815"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "东芝家电经营目标",
       "plan_summary": "东芝家电在不断改善经营质量的前提下实现收入合理增长，提升市场零售能力以扩大市场份额，改善产品结构以提高产品附加价值，确保盈利能力。",
       "source_page": 60,
@@ -51,6 +61,8 @@
       "report_id": "1213264815"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "高端品牌COLMO",
       "plan_summary": "完善全屋智能产品，加大渠道网点布局，升级终端场景化、智能化体验，实现销售规模快速提升。",
       "source_page": 61,
@@ -60,6 +72,8 @@
       "report_id": "1213264815"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "家庭服务机器人",
       "plan_summary": "2022年开发完成具备全屋智联、安全守护、生活助理等功能的家庭服务机器人产品。",
       "source_page": 61,
@@ -69,6 +83,8 @@
       "report_id": "1213264815"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "新能源汽车零部件",
       "plan_summary": "2022年在客户、产品和制造能力全面提升，从项目获取转向量产经营，覆盖更多主流客户，在热管理、主驱动、辅助/智能驾驶三大产品线提升竞争力，计划在安徽安庆新基地实现产品量产，推进E-bike中置电机产品快速切入欧美市场。",
       "source_page": 62,
@@ -78,6 +94,8 @@
       "report_id": "1213264815"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "工业自动化",
       "plan_summary": "进一步完善机器人、半导体、消费电子行业运动控制解决方案。",
       "source_page": 62,
@@ -87,6 +105,8 @@
       "report_id": "1213264815"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "绿色能源",
       "plan_summary": "实现储能产品全面落地和解决方案的落地。",
       "source_page": 62,
@@ -96,6 +116,8 @@
       "report_id": "1213264815"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "消费电器",
       "plan_summary": "逐步推进阀类产品量产，并实现芯片大规模量产和销售规模突破。",
       "source_page": 62,
@@ -105,6 +127,8 @@
       "report_id": "1213264815"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "库卡中国本土化运营",
       "plan_summary": "推进库卡在中国的本土化运营，加大产品开发应用投入及核心部件、软件系统研发创新，拓展新能源、一般工业、电子、医疗及物流、服务等新业务。",
       "source_page": 62,
@@ -114,6 +138,8 @@
       "report_id": "1213264815"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "年度经营原则",
       "plan_summary": "2023年坚持“稳定盈利，驱动增长”，在盈利水平恢复基础上保持稳定，并通过开拓新市场、新品类、新机制、新增长点驱动增长。",
       "source_page": 63,
@@ -123,6 +149,8 @@
       "report_id": "1216695045"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "智能家居事业群",
       "plan_summary": "智能家居事业群实现高质量增长，确保稳定、持续的盈利能力和现金流，并突破非优势品类、新兴品类、高端品牌发展问题。",
       "source_page": 63,
@@ -132,6 +160,8 @@
       "report_id": "1216695045"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "第二引擎与核心ToB业务",
       "plan_summary": "坚定发展第二引擎，着力发展机器人与自动化、楼宇科技和新能源等核心ToB业务。",
       "source_page": 63,
@@ -141,6 +171,8 @@
       "report_id": "1216695045"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "研发投入与体系",
       "plan_summary": "聚焦研发投入强度和体系建设，对标世界级标杆企业，建立和完善“三个一代”研发体系。",
       "source_page": 63,
@@ -150,6 +182,8 @@
       "report_id": "1216695045"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "核心经营指标",
       "plan_summary": "推动精细化运营以强化效率优势，持续改善人均效能和现金周期等核心经营指标。",
       "source_page": 63,
@@ -159,6 +193,8 @@
       "report_id": "1216695045"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "研发投入与核心技术布局",
       "plan_summary": "坚定加大研发投入，构建研发规模优势，持续布局核心技术、前沿技术、基础技术、数字化和智能化等。",
       "source_page": 63,
@@ -168,6 +204,8 @@
       "report_id": "1216695045"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "海外本地化研发",
       "plan_summary": "持续推动海外本地化研发，加大本地化研发投入力度，服务当地市场。",
       "source_page": 63,
@@ -177,6 +215,8 @@
       "report_id": "1216695045"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "绿色产品与标准",
       "plan_summary": "推动全品类产品通过国家绿色产品认证，并深入主导参与绿色标准制定。",
       "source_page": 64,
@@ -186,6 +226,8 @@
       "report_id": "1216695045"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "研发网络布局",
       "plan_summary": "持续完善研发网络，基于区域技术优势完善“2+4+N”研发布局，提升海外研发中心综合实力。",
       "source_page": 64,
@@ -195,6 +237,8 @@
       "report_id": "1216695045"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "运营效率与现金周期",
       "plan_summary": "优化交付周期、提高库存周转率、改善现金周期、落实一盘货等，提升运营效率。",
       "source_page": 64,
@@ -204,6 +248,8 @@
       "report_id": "1216695045"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "渠道变革与盈利能力",
       "plan_summary": "面向前端市场坚定推动渠道变革，提高盈利能力。",
       "source_page": 64,
@@ -213,6 +259,8 @@
       "report_id": "1216695045"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "投资与费用控制",
       "plan_summary": "保持投资的有效性，严控非经营性费用，提高劳动生产率，提升人力资源配置效率。",
       "source_page": 64,
@@ -222,6 +270,8 @@
       "report_id": "1216695045"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "国内零售转型项目",
       "plan_summary": "投入专项资源确保“网格化布局与高质量建店”、“门店分类分级在线化与分层资源匹配”、“商品组货升级”和“全链路零售运营”四项核心项目落地。",
       "source_page": 64,
@@ -231,6 +281,8 @@
       "report_id": "1216695045"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "海外制造基地与产能规划",
       "plan_summary": "持续推进巴西、埃及、墨西哥制造基地建设投产，推动欧洲和东盟等重点市场区域产能规划，强化“区域供区域”布局。",
       "source_page": 65,
@@ -240,6 +292,8 @@
       "report_id": "1216695045"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "全球备件与服务体系",
       "plan_summary": "完成全球备件中心在中国和泰国的总仓建设，实现美的全球呼叫中心全覆盖。",
       "source_page": 65,
@@ -249,6 +303,8 @@
       "report_id": "1216695045"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "东芝家电经营",
       "plan_summary": "东芝家电聚焦经营本质，通过优化价格策略、改善产品结构与渠道体系等方式确保盈利能力稳定，并完成全球东芝品牌发展目标。",
       "source_page": 65,
@@ -258,6 +314,8 @@
       "report_id": "1216695045"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "双高端品牌战略",
       "plan_summary": "延续双高端品牌战略，强化COLMO和东芝品牌双引擎动力。",
       "source_page": 65,
@@ -267,6 +325,8 @@
       "report_id": "1216695045"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "东芝品牌客群与规模",
       "plan_summary": "东芝品牌持续布局冰洗、生活、厨热等多个品类，深度发力圈层营销，力争实现客群与规模的双突破。",
       "source_page": 66,
@@ -276,6 +336,8 @@
       "report_id": "1216695045"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "华凌品牌销售增长",
       "plan_summary": "华凌持续优化产品及服务体验，多品类产品布局，以品牌带动销售增长。",
       "source_page": 66,
@@ -285,6 +347,8 @@
       "report_id": "1216695045"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "制造与供应链数字化",
       "plan_summary": "推动集成供应链变革专题全面落地，持续提升计划准确率，提升海外订单交付效率，推广注塑黑灯工厂和电子标杆工厂。",
       "source_page": 66,
@@ -294,6 +358,8 @@
       "report_id": "1216695045"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "核心ToB业务增量",
       "plan_summary": "实现核心ToB业务增量创造，不断拓展业务边界并实现加速增长，新业务快速布局、切入并占领市场。",
       "source_page": 66,
@@ -303,6 +369,8 @@
       "report_id": "1216695045"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "消费电器核心部件产能与市场",
       "plan_summary": "推动印度工厂量产和泰国基地扩产建设，加快佛山杏坛园区建设，以建设工业4.0智能制造示范基地为目标，提升产品全球市场占比。",
       "source_page": 66,
@@ -312,6 +380,8 @@
       "report_id": "1216695045"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "家电芯片销售规模",
       "plan_summary": "夯实家电芯片品类竞争力，开发新能源汽车水泵电机芯片、储能应用芯片、无感FOC小功率IPM芯片等品类，提升销售规模。",
       "source_page": 67,
@@ -321,6 +391,8 @@
       "report_id": "1216695045"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "新能源汽车零部件",
       "plan_summary": "在新能源汽车零部件领域实现客户、产品和制造能力全面提升，从项目获取转向量产经营，覆盖更多主流客户，加大热管理产品市场覆盖率。",
       "source_page": 67,
@@ -330,6 +402,8 @@
       "report_id": "1216695045"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "工业自动化市场拓展",
       "plan_summary": "针对锂电、光伏、半导体、机器人、激光加工等重点细分市场提供新产品和系统化综合解决方案，拓展新渠道资源，扩大市场覆盖度。",
       "source_page": 67,
@@ -339,6 +413,8 @@
       "report_id": "1216695045"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "新能源业务",
       "plan_summary": "打造家居场景一体化的高效安全户用储能系统，布局新能源和家电双渠道，建立海外渠道网络，做好微电网内部示范项目并开拓外部市场。",
       "source_page": 67,
@@ -348,6 +424,8 @@
       "report_id": "1216695045"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "库卡全球运营与本土化",
       "plan_summary": "加速库卡中国团队与海外团队项目合作，提升库卡全球运营效率，推进库卡在中国本土化运营，并拓展新能源、一般工业、电子、医疗及物流、服务等新业务。",
       "source_page": 67,
@@ -357,6 +435,8 @@
       "report_id": "1216695045"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "整体经营原则与规模增长",
       "plan_summary": "2024年坚持“全价值链运营提效，结构性增长升级”，通过结构性增长、全球化区域扩展和ToB业务产业升级实现规模增长，优化现金流、改善成本管理。",
       "source_page": 62,
@@ -366,6 +446,8 @@
       "report_id": "1219429374"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "研发投入与科技领先",
       "plan_summary": "以科技领先为立身之本，加大研发投入，持续改善人才结构，推动研发组织变革与海外研发能力建设。",
       "source_page": 62,
@@ -375,6 +457,8 @@
       "report_id": "1219429374"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "运营效率与内生式增长",
       "plan_summary": "坚持内生式增长和持续有效增长，核心是运营效率提升，优化交付周期、提高库存周转率、改善现金周期、落实一盘货。",
       "source_page": 63,
@@ -384,6 +468,8 @@
       "report_id": "1219429374"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "成本费用与投资管控",
       "plan_summary": "保持投资有效性，严控非经营性费用，提高劳动生产率，提升人力资源配置效率，推广精益管理。",
       "source_page": 63,
@@ -393,6 +479,8 @@
       "report_id": "1219429374"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "国内渠道变革与DTC",
       "plan_summary": "面向国内市场深化DTC变革，改造价值链和商业模式，聚焦零售能力发育和用户运营提升，改善端到端全链路体验。",
       "source_page": 63,
@@ -402,6 +490,8 @@
       "report_id": "1219429374"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "海外OBM与自有品牌",
       "plan_summary": "面向海外市场坚持“OBM优先”战略，坚定投入自有品牌建设，聚焦产品、零售和渠道，推动提升自有品牌产品差异化与竞争力。",
       "source_page": 64,
@@ -411,6 +501,8 @@
       "report_id": "1219429374"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "海外服务体系",
       "plan_summary": "依托专项资金完善OBM基础设施，对标行业标杆试点打造3个国家海外服务整体解决方案。",
       "source_page": 64,
@@ -420,6 +512,8 @@
       "report_id": "1219429374"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "双高端品牌战略",
       "plan_summary": "2024年延续双高端品牌战略，强化COLMO和东芝品牌的双引擎动力。",
       "source_page": 65,
@@ -429,6 +523,8 @@
       "report_id": "1219429374"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "东芝品牌渠道与门店目标",
       "plan_summary": "东芝品牌在渠道端完成品牌运营商全国范围覆盖，依托品牌运营商建设自营星级生活馆，预计累计星级生活馆与品牌合厅合计将达1,000家。",
       "source_page": 65,
@@ -438,6 +534,8 @@
       "report_id": "1219429374"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "数智驱动与数据应用",
       "plan_summary": "围绕国内DTC变革赋能、海外数字化3.0、ToB数据应用深化三大方向建设完善数据应用能力，实现全渠道库存一盘货，提升周转效率。",
       "source_page": 65,
@@ -447,6 +545,8 @@
       "report_id": "1219429374"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "新能源及工业技术业务增长",
       "plan_summary": "实现新能源及工业技术业务增量创造，不断拓展业务边界并实现加速增长。",
       "source_page": 66,
@@ -456,6 +556,8 @@
       "report_id": "1219429374"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "储能产能布局",
       "plan_summary": "增加投入提升智能制造能力，进一步布局储能侧产能，推进宜春产线扩产，建设安庆和顺德制造基地。",
       "source_page": 66,
@@ -465,6 +567,8 @@
       "report_id": "1219429374"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "新能源汽车零部件市场拓展",
       "plan_summary": "持续拓展市场，开拓更多国内外重点客户，聚焦行业领先的新能源车客户，提升热管理产品市场覆盖率和市场份额，确保销售收入快速增长。",
       "source_page": 66,
@@ -474,6 +578,8 @@
       "report_id": "1219429374"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "EPS电机产线扩产",
       "plan_summary": "不断提升制造能力，完成电动助力转向（EPS）电机产线扩产，实现产能持续提升。",
       "source_page": 66,
@@ -483,6 +589,8 @@
       "report_id": "1219429374"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "工业自动化产品布局",
       "plan_summary": "进一步完善谐波减速机产品线布局，拓展行业头部客户，实现多款产品投产和出货量突破。",
       "source_page": 67,
@@ -492,6 +600,8 @@
       "report_id": "1219429374"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "库卡全球竞争力与产能建设",
       "plan_summary": "持续提升库卡的全球竞争力，完善国内制造布局，启动库卡华东生产基地三期工程，并建立协作机器人产能。",
       "source_page": 67,
@@ -501,6 +611,8 @@
       "report_id": "1219429374"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "库卡华东基地与协作机器人产能",
       "plan_summary": "完善国内制造布局，启动库卡华东生产基地三期工程，为集成业务提供基础保障，并建立协作机器人产能。",
       "source_page": 67,
@@ -510,6 +622,8 @@
       "report_id": "1219429374"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "生产物流数字化与绿色化",
       "plan_summary": "坚持生产物流的价值定位，持续深耕数字化与绿色化，构建生产物流数字化协同平台，完善包装循环及回收网络。",
       "source_page": 67,
@@ -519,6 +633,8 @@
       "report_id": "1219429374"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "安得智联转型",
       "plan_summary": "安得智联以智慧供应链为抓手，逐步转型为数字型/运营型物流企业，外部客户数量及规模逐年大幅提升。",
       "source_page": 67,
@@ -528,6 +644,8 @@
       "report_id": "1219429374"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "2025年核心经营思路与六项核心经营工作",
       "plan_summary": "坚持“以简化促增长，以自我颠覆直面挑战”的核心经营思路，落实六项核心经营工作：提升效率指标、优化经营管理、保持成本优势、改善现金流、提高产品力；简化业务结构、组织结构、产品类别与工作模式，聚焦核心业务；聚焦国内DTC业务模式变革、海外OBM优先战略和ToB业务突破；以全球突破为第一要务，优化海外产能布局；深入推动科技领先战略，强化“三个一代”落地执行；推进全面数字化转型升级，实现企业全面“上云”。",
       "source_page": 60,
@@ -537,6 +655,8 @@
       "report_id": "1222951181"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "科技领先与研发体系",
       "plan_summary": "持续完善“三个一代”研发体系，打造引领型产品矩阵，实现销量、口碑双突破；构建科学家人才体系，实现核心技术领域领军人才全覆盖；完善全球研发布局，实现海外研发本土化；引入AI工具助力研发创新，拓展平台化模块化研发范围。",
       "source_page": 61,
@@ -546,6 +666,8 @@
       "report_id": "1222951181"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "运营效率与内生式增长",
       "plan_summary": "坚持内生式增长和持续有效增长，核心是运营效率提升：优化交付周期、提高库存周转率、改善现金周期、落实一盘货；推动T+3业务模式变革和全价值链卓越运营；改善产品结构，做好高端产品；保持投资的有效性，严控非经营性费用，提高劳动生产率。",
       "source_page": 61,
@@ -555,6 +677,8 @@
       "report_id": "1222951181"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "国内市场经营重点",
       "plan_summary": "聚焦“宠用户、焕品牌、强变革、推全品、抓零售”；聚焦零售，实现新型电商突破，提升线上自营业务占比；通过O2O模式推动双线产品融合，提升周转效率；推进云仓3.0，推进一盘货卖全通路，进一步精简产品SKU；整合美的到家、美的服务、美的商城等线上平台。",
       "source_page": 61,
@@ -564,6 +688,8 @@
       "report_id": "1222951181"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "用户服务与履约目标",
       "plan_summary": "通过运力模型提升服务网点效率，大幅提升按约履约率；在全国布局超过600家实操培训基地，实现一次上门解决用户问题；实现120小时内完成退换。",
       "source_page": 62,
@@ -573,6 +699,8 @@
       "report_id": "1222951181"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "海外市场拓展",
       "plan_summary": "持续推进海外业务扩张与深耕，扫描空白市场和规划进入新市场，持续拓展海外国家公司数量，精细化运营重点国家市场；强化品牌建设与体育营销；通过数字化应用提升渠道效率与客户管理水平，推动渠道可视化，提高流通及销售数据覆盖率。",
       "source_page": 62,
@@ -582,6 +710,8 @@
       "report_id": "1222951181"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "双高端品牌战略",
       "plan_summary": "延续双高端品牌战略，强化COLMO和东芝品牌的双引擎动力；COLMO推进阵地零售与精准分销相结合，继续扩大品牌店建设，聚焦提升空调和冰箱的高端市场地位；东芝持续进行网点开拓，进一步抢占高端市场；华凌拓展多品类产品，夯实“社交+内容+电商”模式，带动销售增长。",
       "source_page": 63,
@@ -591,6 +721,8 @@
       "report_id": "1222951181"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "数字化3.0与DTC变革",
       "plan_summary": "重点推动数字化3.0、DTC变革、ToB业务平台、用户运营等核心数字化变革项目；国内围绕DTC变革实现经营数据在线及分层共享；2025年数据业务重点围绕AIGC、国际化、DTC变革等方向进行“Data+AI”的突破。",
       "source_page": 63,
@@ -600,6 +732,8 @@
       "report_id": "1222951181"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "新能源及工业技术业务",
       "plan_summary": "实现新能源及工业技术业务增量创造，不断拓展业务边界并实现加速增长；暖通家电部件领域加大研发资源投入，持续提升盈利能力和规模，蓄力发展涡旋及暖通阀品类，推进冰箱压缩机合肥新智能制造基地投产；绿色能源领域科陆电子构建EP Package全生命周期整站服务能力，合康新能推动安庆制造基地投产；绿色交通领域实现新能源汽车零部件产品新突破，完成海外工厂建设并投产运营。",
       "source_page": 63,
@@ -609,6 +743,8 @@
       "report_id": "1222951181"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "库卡全球竞争力",
       "plan_summary": "建立高效卓越的全价值链运营体系，持续提升库卡全球竞争力；加快核心物料本地化、区域化和自制化，提升交付效率；持续提升库卡中国的海外销售占比；大力提升新能源、一般工业、电子、医疗、物流、服务等新行业客户的业务占比；持续加大研发投入，集中资源加快新一代协作机器人产品的上市。",
       "source_page": 64,
@@ -618,6 +754,8 @@
       "report_id": "1222951181"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "核心业务增长",
       "plan_summary": "围绕核心业务、核心市场、核心能力实现增长，白色家电和暖通空调必须实现核心业务增长，深耕海外市场力争做到全球第一",
       "source_page": 60,
@@ -627,6 +765,8 @@
       "report_id": "1225065145"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "次核心业务布局",
       "plan_summary": "坚定布局机器人和新能源业务等次核心业务，推动ToC与ToB业务形成增长接力",
       "source_page": 60,
@@ -636,6 +776,8 @@
       "report_id": "1225065145"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "全面成本领先",
       "plan_summary": "聚焦全价值链全面成本领先能力，在收入端和成本端同时表现卓越，降低结构性、体制性、复杂性和协同性成本",
       "source_page": 60,
@@ -645,6 +787,8 @@
       "report_id": "1225065145"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "全球突破",
       "plan_summary": "坚持海外OBM优先战略，加大基础设施、服务体系、渠道网络投入，在东盟、非洲、中东、北美、欧洲等市场突破，持续推进日本No.1战略",
       "source_page": 60,
@@ -654,6 +798,8 @@
       "report_id": "1225065145"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "产品和技术创新",
       "plan_summary": "加大产品和技术研究创新投入，重点投入人工智能、具身智能、新能源和医疗健康等前沿领域，围绕智慧家居、智能制造、智慧办公、行业赋能四大场景打造家庭大脑和工厂大脑",
       "source_page": 60,
@@ -663,6 +809,8 @@
       "report_id": "1225065145"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "产品研发技术突破",
       "plan_summary": "聚焦产品研发，在减速机、涡旋压缩机、新材料应用等方面实现技术突破，完善研究体系考核评价体系",
       "source_page": 61,
@@ -672,6 +820,8 @@
       "report_id": "1225065145"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "组织能力与韧性",
       "plan_summary": "降低组织复杂性，实现组织扁平、决策短链、反应迅速、考核一致、业绩至上，推行24小时响应机制",
       "source_page": 61,

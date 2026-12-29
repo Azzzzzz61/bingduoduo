@@ -6,6 +6,8 @@
   },
   "plans": [
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "整体经营目标",
       "plan_summary": "2022年聚焦主业并培养成长性业务，加强研发与市场拓展，优化生产和管理效率，使营业收入和经营业绩保持稳健良好增长。",
       "source_page": 118,
@@ -15,6 +17,8 @@
       "report_id": "1212976151"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "研发投入",
       "plan_summary": "2022年持续加大对各业务领域的研发投入，融合相关学科前沿技术，提升研发实力并保持技术领先优势。",
       "source_page": 118,
@@ -24,6 +28,8 @@
       "report_id": "1212976151"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "生命信息与支持研发",
       "plan_summary": "监护方向聚焦智能化产品新形态，开展状态监护预警、智能报警、临床辅助决策、视频融合、无线传感器、床旁设备无线互联等技术，打造重症、亚重症全院生态监护系统。",
       "source_page": 118,
@@ -33,6 +39,8 @@
       "report_id": "1212976151"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "除颤产品研发",
       "plan_summary": "除颤方向聚焦小型化产品形态，开展高压治疗、附件等小型化技术，集成手持超声、转运呼吸机、输注泵等急救设备，打造院前急救生态系统。",
       "source_page": 118,
@@ -42,6 +50,8 @@
       "report_id": "1212976151"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "麻醉呼吸研发",
       "plan_summary": "麻醉方向围绕麻醉生态圈打造静吸复合麻醉系统、智能闭环麻醉等技术；呼吸方向在重症、无创呼吸机方向开发智能化辅助诊疗工具，并拓展转运、新生儿高频等细分领域。",
       "source_page": 118,
@@ -51,6 +61,8 @@
       "report_id": "1212976151"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "微创外科研发",
       "plan_summary": "微创外科领域重点开展超高清摄像、近红外荧光摄像、三维摄像技术和能量平台研究，并开展人工智能图像处理在图像优化、辅助工具的技术研究。",
       "source_page": 118,
@@ -60,6 +72,8 @@
       "report_id": "1212976151"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "体外诊断研发",
       "plan_summary": "围绕不同实验室场景提升工作流和易用性，加强检测系统平台建设，使生化、免疫、凝血、微生物等检测性能达到国际领先水平，并掌握核心原材料、投入创新试剂研发。",
       "source_page": 119,
@@ -69,6 +83,8 @@
       "report_id": "1212976151"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "凝血检测系统",
       "plan_summary": "围绕打造一流凝血检测系统目标，在高速高通量凝血检测系统、凝血溯源系统、全自动凝血检测流水线及新项目检测试剂盒等领域开展关键技术攻关和产品化。",
       "source_page": 119,
@@ -78,6 +94,8 @@
       "report_id": "1212976151"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "医学影像研发",
       "plan_summary": "超声领域加强域扫描成像技术研究，在面阵探头、手持超声、实时三维成像、弹性成像、造影成像、向量血流成像、光声成像、“瑞影云++”平台、介入超声、临床科室应用等方面持续研究和探索。",
       "source_page": 119,
@@ -87,6 +105,8 @@
       "report_id": "1212976151"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "放射影像研发",
       "plan_summary": "放射领域坚持图像后处理、系列化高性能平板探测器、系列化高集成发生器等影像链核心技术和关键部件研发，并加快“瑞影云++”融合落地。",
       "source_page": 119,
@@ -96,6 +116,8 @@
       "report_id": "1212976151"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "动物医疗研发",
       "plan_summary": "基于不同动物物种建立体外诊断、生命参数、医学影像技术研究平台，开展动物图像适配、生命体征监护与麻醉兽医工作流、动物专用检测试剂等研究。",
       "source_page": 119,
@@ -105,6 +127,8 @@
       "report_id": "1212976151"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "骨科研发",
       "plan_summary": "在完善脊柱、关节、创伤产品基础上，加大数字化手术工具、骨科基础原材料、微创手术解决方案、围手术整体解决方案等投入，形成具有迈瑞特点的解决方案。",
       "source_page": 119,
@@ -114,6 +138,8 @@
       "report_id": "1212976151"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "全球研发体系与成本",
       "plan_summary": "调配全球优质资源，融合海外研发中心技术创新能力与国内研发中心工程实现能力，建立高效全球研发体系，并通过全价值链DFX设计构建成本优势、提升运营效率。",
       "source_page": 119,
@@ -123,6 +149,8 @@
       "report_id": "1212976151"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "全球营销体系",
       "plan_summary": "2022年优化全球营销管理体系，加速拓展全球本地化网络布局，加强全球仓网布局，提高市场应变能力和客户服务水平，把握医疗新基建机遇，扩大市场份额和提升高端客户渗透率。",
       "source_page": 120,
@@ -132,6 +160,8 @@
       "report_id": "1212976151"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "国内销售体系建设",
       "plan_summary": "继续细分市场、队伍和学术，提升综合服务能力与运营效率、降低成本，优化网点维修中心并增加人员配置，升级网点培训中心，加大信息系统投入。",
       "source_page": 120,
@@ -141,6 +171,8 @@
       "report_id": "1212976151"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "境外销售与高端客户渗透",
       "plan_summary": "发挥全球化平台优势，帮助海外医疗机构完成设备供应，结合网上推广等方式加大推广力度、提升品牌渗透率，并提升产品在新拓展高端医院的渗透率。",
       "source_page": 120,
@@ -150,6 +182,8 @@
       "report_id": "1212976151"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "重点区域市场投入",
       "plan_summary": "集中资源加大对重点区域市场及高速发展子业务的投入，将国内营销体系复制到发展中国家，加强海外平台化能力建设，包括海外营销网点、物流中心、全球仓网布局等。",
       "source_page": 121,
@@ -159,6 +193,8 @@
       "report_id": "1212976151"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "细分领域营销团队",
       "plan_summary": "在生命信息与支持、体外诊断、医学影像等细分领域建立健全专业营销团队，加强生命信息与支持及医学影像产品横向纵向客户群突破，并逐步推动体外诊断业务在国际市场从小样本量实验室向中样本量实验室突破。",
       "source_page": 121,
@@ -168,6 +204,8 @@
       "report_id": "1212976151"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "种子业务投入",
       "plan_summary": "集中资源持续加大对动物医疗、微创外科、骨科、AED四个种子业务的投入，并已上调其未来三年收入体量目标。",
       "source_page": 121,
@@ -177,6 +215,8 @@
       "report_id": "1212976151"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "并购整合",
       "plan_summary": "未来几年结合全球各主要市场特点及发展机会，进一步优化强融合、可复制、高成长性的并购整合平台，整合全球全产业链前沿技术，提升现有业务在中高端市场的综合竞争力，加大成长型业务市场份额。",
       "source_page": 121,
@@ -186,6 +226,8 @@
       "report_id": "1212976151"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "信息系统升级",
       "plan_summary": "2022年继续通过SAP ERP、销售报价平台、渠道管理平台、服务管理平台、MES、集成供应链、物联网、大数据管理与分析平台、PLM研发管理类、信息安全和信息基础建设等项目，为战略实施提供信息化支持。",
       "source_page": 122,
@@ -195,6 +237,8 @@
       "report_id": "1212976151"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "管理提升",
       "plan_summary": "2022年继续推进制度建设，实施管理提升工程，结合信息系统升级计划推进项目管理、产品管理、生产管理等智能化建设，提升整体运营效率与效益，并完善目标管理和绩效考核。",
       "source_page": 122,
@@ -204,6 +248,8 @@
       "report_id": "1212976151"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人力资源",
       "plan_summary": "2022年加强高校关系建设，以有竞争力的薪酬获取优秀青年人才，打造人才梯队；在微创外科、免疫发光、超高端彩超等领域引入全球顶尖技术专家。",
       "source_page": 122,
@@ -213,6 +259,8 @@
       "report_id": "1212976151"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "整体经营目标",
       "plan_summary": "2023年聚焦主业并培养成长性业务，加强研发与市场拓展，优化生产和管理效率，使营业收入和经营业绩保持稳健良好增长。",
       "source_page": 134,
@@ -222,6 +270,8 @@
       "report_id": "1216645583"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "研发投入",
       "plan_summary": "2023年持续加大对各业务领域的研发投入，融合相关学科前沿技术，提升研发实力并保持技术领先优势。",
       "source_page": 134,
@@ -231,6 +281,8 @@
       "report_id": "1216645583"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "全球营销与本地化",
       "plan_summary": "2023年优化全球营销管理体系，加速拓展全球本地化网络布局，加强全球仓网布局，逐步提升海外本地化生产能力，提高市场应变能力和临床服务水平。",
       "source_page": 136,
@@ -240,6 +292,8 @@
       "report_id": "1216645583"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "种子业务投入",
       "plan_summary": "集中资源持续加大对动物医疗、微创外科、AED等种子业务的投入，并已上调其未来三年收入体量目标。",
       "source_page": 138,
@@ -249,6 +303,8 @@
       "report_id": "1216645583"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "信息系统升级",
       "plan_summary": "2023年继续实施信息系统建设项目，通过SAP ERP、销售报价平台、渠道管理平台、MES、集成供应链、大数据管理与分析平台、PLM等具体项目为战略实施提供信息化支持。",
       "source_page": 138,
@@ -258,6 +314,8 @@
       "report_id": "1216645583"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "管理提升",
       "plan_summary": "2023年继续推进制度建设，实施管理提升工程，结合信息系统升级推进项目管理、产品管理、生产管理等智能化建设，提升整体运营效率与效益。",
       "source_page": 139,
@@ -267,6 +325,8 @@
       "report_id": "1216645583"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人力资源",
       "plan_summary": "2023年加强青年人才识别、选拔和培养，在新业务领域引入全球顶尖技术专家，推动人才内部有序流动，完善海外员工管理体系并提升海外业务人才本土化比例。",
       "source_page": 139,
@@ -276,6 +336,8 @@
       "report_id": "1216645583"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "整体经营目标",
       "plan_summary": "2024年聚焦主业并培养成长性业务，加强研发、市场拓展与海外本地化平台建设，优化生产和管理效率，使营业收入和经营业绩保持稳健良好增长。",
       "source_page": 141,
@@ -285,6 +347,8 @@
       "report_id": "1219856065"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "研发投入",
       "plan_summary": "2024年持续加大对各业务领域的研发投入，融合相关学科前沿技术，提升研发实力并保持技术领先优势。",
       "source_page": 141,
@@ -294,6 +358,8 @@
       "report_id": "1219856065"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "生命信息与支持研发",
       "plan_summary": "围绕状态监护、移动监护、除颤、泵、麻醉呼吸等方向开展智能化、互联互通等技术研发，打造全院生态监护系统与院前急救生态系统。",
       "source_page": 141,
@@ -303,6 +369,8 @@
       "report_id": "1219856065"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "体外诊断研发",
       "plan_summary": "围绕不同实验室场景提供“设备+IT+AI”数智化解决方案，提升生化、免疫、凝血、微生物检测性能，掌握核心原材料并研发创新试剂。",
       "source_page": 141,
@@ -312,6 +380,8 @@
       "report_id": "1219856065"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "医学影像研发",
       "plan_summary": "在超声领域研究新一代探头、成像架构、波束合成、算力平台及AI应用，并加大下一代专业超声临床应用研发投入；在放射领域加强核心技术和关键部件研发。",
       "source_page": 142,
@@ -321,6 +391,8 @@
       "report_id": "1219856065"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "微创外科研发",
       "plan_summary": "重点开展超高清、近红外荧光、三维摄像技术、能量平台和智能吻合器研究，并开发微创外科高值耗材。",
       "source_page": 142,
@@ -330,6 +402,8 @@
       "report_id": "1219856065"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "动物医疗研发",
       "plan_summary": "面向不同动物物种及应用场景建立体外诊断、生命信息与支持、医学影像技术研究平台，并加快动物医院信息化软件产品开发。",
       "source_page": 142,
@@ -339,6 +413,8 @@
       "report_id": "1219856065"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "全球研发体系与成本优势",
       "plan_summary": "调配全球优质资源，融合海外研发中心技术创新能力与国内工程实现能力，建立高效全球研发体系，并通过全价值链DFX设计构建成本优势。",
       "source_page": 143,
@@ -348,6 +424,8 @@
       "report_id": "1219856065"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "全球营销体系",
       "plan_summary": "2024年优化全球营销管理体系，加速全球本地化网络和仓网布局，加强海外本地化生产能力，扩大市场占有率并提升高端客户渗透率，尤其加快国际体外诊断业务在海外高端医院和第三方连锁实验室的渗透。",
       "source_page": 143,
@@ -357,6 +435,8 @@
       "report_id": "1219856065"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "国内销售体系建设",
       "plan_summary": "延续既定销售体系建设目标，细分市场、队伍和学术，提升综合服务能力与运营效率、降低成本，优化网点维修中心和培训中心，加大信息系统投入。",
       "source_page": 144,
@@ -366,6 +446,8 @@
       "report_id": "1219856065"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "境外销售与重点区域投入",
       "plan_summary": "发挥全球化平台优势提升品牌渗透率和高性价比优势，集中资源加大对重点区域市场及高速发展子业务的投入，加强海外本地化生产能力、营销网点、物流中心和全球仓网建设。",
       "source_page": 144,
@@ -375,6 +457,8 @@
       "report_id": "1219856065"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "种子业务投入",
       "plan_summary": "集中资源持续加大对动物医疗、微创外科等种子业务的投入，完善市场和渠道布局，加大学术和品牌推广力度。",
       "source_page": 145,
@@ -384,6 +468,8 @@
       "report_id": "1219856065"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "并购整合",
       "plan_summary": "未来几年优化强融合、可复制、高成长性的并购整合平台，通过并购整合全球全产业链前沿技术，提升现有业务高端市场竞争力并加大成长型业务市场占有率。",
       "source_page": 145,
@@ -393,6 +479,8 @@
       "report_id": "1219856065"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "信息系统升级",
       "plan_summary": "2024年继续实施信息系统建设项目，通过SAP ERP、MSP、渠道管理平台、MES、PLM等具体项目覆盖关键业务链，降低管理成本并提升决策科学性。",
       "source_page": 145,
@@ -402,6 +490,8 @@
       "report_id": "1219856065"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "管理提升",
       "plan_summary": "2024年继续推进制度建设和管理提升工程，结合信息系统升级推进项目管理、产品管理、生产管理智能化建设，提升整体运营效率与效益并完善目标管理和绩效考核。",
       "source_page": 145,
@@ -411,6 +501,8 @@
       "report_id": "1219856065"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人力资源",
       "plan_summary": "2024年打造专业化队伍，在新业务领域引入全球顶尖技术专家，提升营销队伍专业化水平，优化干部队伍结构，完善海外员工管理体系和本地化队伍建设。",
       "source_page": 146,
@@ -420,6 +512,8 @@
       "report_id": "1219856065"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "整体经营目标",
       "plan_summary": "2025年聚焦主业并培养成长性业务，加强研发、市场拓展与海外本地化平台建设，优化生产及管理效率，使营业收入和经营业绩保持稳健良好增长态势。",
       "source_page": 106,
@@ -429,6 +523,8 @@
       "report_id": "1223371173"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "研发投入",
       "plan_summary": "2025年持续加大对各业务领域的研发投入，融合相关学科前沿技术，提升研发实力并保持技术领先优势。",
       "source_page": 106,
@@ -438,6 +534,8 @@
       "report_id": "1223371173"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "生命信息与支持研发",
       "plan_summary": "围绕高级参数监测、状态监护和移动监护，依托人工智能持续突破血流动力学、脑功能、心电智能化等整体方案，打造全球领先的重症、亚重症全院生态监护系统并拓展院外监护及慢病管理。",
       "source_page": 106,
@@ -447,6 +545,8 @@
       "report_id": "1223371173"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "体外诊断研发",
       "plan_summary": "围绕不同实验室场景提供“设备+IT+AI”数智化解决方案，加强生化、免疫、凝血、微生物检测系统平台建设，使检测性能达到国际领先水平，并掌握核心原材料、提升试剂性能和供应安全性。",
       "source_page": 107,
@@ -456,6 +556,8 @@
       "report_id": "1223371173"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "医学影像研发",
       "plan_summary": "在超声领域加强新一代探头、成像系统架构、波束合成、算力平台等研究，并加大对下一代专业全身、妇产、心脏、急重症、麻醉超声等临床应用领域的研发投入。",
       "source_page": 108,
@@ -465,6 +567,8 @@
       "report_id": "1223371173"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "动物医疗研发",
       "plan_summary": "面向不同动物物种及应用场景建立体外诊断、生命信息与支持、医学影像技术研究平台，提升全线产品图像质量并拓展院内市场产品线。",
       "source_page": 108,
@@ -474,6 +578,8 @@
       "report_id": "1223371173"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "全球研发体系与成本优势",
       "plan_summary": "调配全球优质资源，融合海外研发中心技术创新能力与国内工程实现能力，建立高效全球研发体系，并通过全价值链DFX设计构建全面成本优势、提升运营效率。",
       "source_page": 109,
@@ -483,6 +589,8 @@
       "report_id": "1223371173"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "营销体系与市场占有率",
       "plan_summary": "2025年优化全球营销管理体系，加速拓展全球本地化网络布局、加强全球仓网布局并全面加强海外本地化生产能力，扩大市场占有率和提升高端客户渗透率，尤其加快国际体外诊断业务在海外高端医院和第三方连锁实验室的渗透速度。",
       "source_page": 109,
@@ -492,6 +600,8 @@
       "report_id": "1223371173"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "国内销售体系建设",
       "plan_summary": "继续细分市场、细分队伍、细分学术以贴近客户，提升综合服务能力与运营效率、降低现有成本，优化网点维修中心与培训中心，加大信息系统投入提升营销人员工作效率。",
       "source_page": 110,
@@ -501,6 +611,8 @@
       "report_id": "1223371173"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "境外销售与高端客户渗透",
       "plan_summary": "发挥全球化平台优势帮助海外医疗机构完成设备供应，结合网上推广等方式加大推广力度、提升品牌渗透率，并提升产品在新拓展高端医院的渗透率。",
       "source_page": 110,
@@ -510,6 +622,8 @@
       "report_id": "1223371173"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "重点区域与海外平台化能力建设",
       "plan_summary": "加强投入海外市场平台化能力建设并全面加强海外本地化生产能力，强化海外营销网点、物流中心、全球仓网布局，健全全球统一管理标准与流程，加快推动全球产品准入与注册，完善全球渠道管理体系。",
       "source_page": 110,
@@ -519,6 +633,8 @@
       "report_id": "1223371173"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "细分领域营销团队与体外诊断突破",
       "plan_summary": "在生命信息与支持、体外诊断、医学影像等细分领域建立健全专业营销团队，加强生命信息与支持及医学影像客户群突破，加快推动体外诊断业务在国际市场从小样本量实验室向中大样本量实验室突破。",
       "source_page": 111,
@@ -528,6 +644,8 @@
       "report_id": "1223371173"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "种子业务投入",
       "plan_summary": "集中资源持续加大对微创外科、心血管、动物医疗等种子业务的投入，完善市场和渠道布局，加大这些领域的学术和品牌推广力度。",
       "source_page": 111,
@@ -537,6 +655,8 @@
       "report_id": "1223371173"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "并购整合计划",
       "plan_summary": "未来几年优化强融合、可拓展、高成长性的并购整合平台，通过并购整合全球全产业链前沿技术、提升现有业务高端市场综合竞争力、加大成长型业务全球市场占有率，并有节奏有重点地开拓国际主要市场、加强海外本地化运营平台及供应能力建设。",
       "source_page": 111,
@@ -546,6 +666,8 @@
       "report_id": "1223371173"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "信息系统升级",
       "plan_summary": "2025年继续实施信息系统建设项目，通过SAP ERP推广、迈瑞MSP平台、MES、供应链供求计划、仓储物流、物联网、数据中台、PLM研发管理、信息安全等建设，覆盖研发、制造、质量、销售渠道、售后、供应链等关键业务链。",
       "source_page": 111,
@@ -555,6 +677,8 @@
       "report_id": "1223371173"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "管理提升",
       "plan_summary": "2025年继续推进制度建设、实施管理提升工程，结合信息系统升级推进项目管理、产品管理、生产管理等智能化建设，提升整体运营效率与效益，并完善目标管理和绩效考核。",
       "source_page": 112,
@@ -564,6 +688,8 @@
       "report_id": "1223371173"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人力资源与组织能力",
       "plan_summary": "2025年围绕数智化转型战略，以组织模式革新、人才能力升级、加速全球化布局为核心路径，深化业务线组织运作、加强新业务和数智化人才储备、加速海外区域组织和人才队伍建设、完善海外供应链组织建设。",
       "source_page": 112,
@@ -573,6 +699,8 @@
       "report_id": "1223371173"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "整体经营目标",
       "plan_summary": "2026年聚焦主业并培养新兴业务，加强研发、市场拓展与海外本地化平台建设，优化生产及管理效率，使营业收入和经营业绩保持稳健良好增长。",
       "source_page": 121,
@@ -582,6 +710,8 @@
       "report_id": "1225059012"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "研发投入",
       "plan_summary": "2026年持续加大对各业务领域的研发投入，融合学科前沿技术，提升研发实力并保持技术领先。",
       "source_page": 121,
@@ -591,6 +721,8 @@
       "report_id": "1225059012"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "体外诊断研发",
       "plan_summary": "围绕不同实验室场景提供“设备+IT+AI”数智化解决方案，加强检测系统平台建设，使生化、免疫、凝血、微生物等检测性能达到国际领先水平。",
       "source_page": 121,
@@ -600,6 +732,8 @@
       "report_id": "1225059012"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "生命信息与支持研发",
       "plan_summary": "围绕高级参数监测，依托人工智能持续突破血流动力学监测、脑功能监测和心电智能化整体方案。",
       "source_page": 121,
@@ -609,6 +743,8 @@
       "report_id": "1225059012"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "医学影像研发",
       "plan_summary": "加大下一代专业全身、妇产、心脏、急重症、麻醉超声等临床应用领域的研发投入。",
       "source_page": 122,
@@ -618,6 +754,8 @@
       "report_id": "1225059012"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "微创外科研发",
       "plan_summary": "围绕微创手术质量和效率提升，持续突破核心技术，打造高端腔镜系统。",
       "source_page": 123,
@@ -627,6 +765,8 @@
       "report_id": "1225059012"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "动物医疗研发",
       "plan_summary": "面向不同动物物种及应用场景，建立体外诊断、生命信息与支持、医学影像技术研究平台。",
       "source_page": 123,
@@ -636,6 +776,8 @@
       "report_id": "1225059012"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "全球研发体系与成本",
       "plan_summary": "调配全球优质资源，融合海外与国内研发中心能力，建立高效全球研发体系，并通过全价值链DFX设计构建全面成本优势。",
       "source_page": 123,
@@ -645,6 +787,8 @@
       "report_id": "1225059012"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "营销体系与海外本地化",
       "plan_summary": "2026年优化全球营销管理体系，加速全球本地化平台布局，加强全球仓网布局，全面建立海外本地化生产能力，提高交付效率和韧性。",
       "source_page": 123,
@@ -654,6 +798,8 @@
       "report_id": "1225059012"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "重点区域市场投入",
       "plan_summary": "集中资源加大对重点区域市场及高速发展子业务的投入，将国内营销体系复制到发展中国家，助力其成为重要增长动力源。",
       "source_page": 124,
@@ -663,6 +809,8 @@
       "report_id": "1225059012"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "新兴业务投入",
       "plan_summary": "集中资源持续加大对微创外科、微创介入、动物医疗等新兴业务的投入，完善市场和渠道布局。",
       "source_page": 124,
@@ -672,6 +820,8 @@
       "report_id": "1225059012"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "并购整合",
       "plan_summary": "未来几年结合全球主要市场特点及发展机会，优化强融合、可拓展、高成长性的并购整合平台，通过并购整合全球全产业链前沿技术。",
       "source_page": 124,
@@ -681,6 +831,8 @@
       "report_id": "1225059012"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "信息系统升级",
       "plan_summary": "2026年积极拥抱AI，将AI应用嵌入业务流及各职能域，聚焦“提质、增效、降本”高价值应用场景，提升整体办公效率。",
       "source_page": 125,
@@ -690,6 +842,8 @@
       "report_id": "1225059012"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "数据治理",
       "plan_summary": "2026年逐步开展数据治理工作，基于准确性、一致性、安全性对业务链数据统一规则要求、规范治理。",
       "source_page": 125,
@@ -699,6 +853,8 @@
       "report_id": "1225059012"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "管理提升",
       "plan_summary": "2026年继续推进制度建设，实施管理提升工程，推进项目管理、产品管理、生产管理等智能化建设，提升整体运营效率与效益。",
       "source_page": 125,
@@ -708,6 +864,8 @@
       "report_id": "1225059012"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人力资源",
       "plan_summary": "2026年锚定流水化、国际化、数智化战略方向，通过运营机制、人才队伍及文化氛围增强组织韧性，支撑全球业务高质量增长。",
       "source_page": 125,

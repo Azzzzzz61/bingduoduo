@@ -6,6 +6,8 @@
   },
   "plans": [
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "经营总体目标",
       "plan_summary": "以推动上市公司市场化经营、规范公司内控治理、努力增收提效为目标，坚持稳中求进工作总基调。",
       "source_page": 19,
@@ -15,6 +17,8 @@
       "report_id": "1213042764"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "安全投入与大修技改投资",
       "plan_summary": "按照规范程序严格落实大修、技改投资计划，确保安全投入精准有效、经济合理。",
       "source_page": 19,
@@ -24,6 +28,8 @@
       "report_id": "1213042764"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "科技创新",
       "plan_summary": "持续推进科技创新，加大科研成果转化力度，加快科研成果落地应用。",
       "source_page": 19,
@@ -33,6 +39,8 @@
       "report_id": "1213042764"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "客运产品供给",
       "plan_summary": "协调优化客运产品供给，利用清明、五一、暑运、十一等客流高峰提升公司经营效益。",
       "source_page": 19,
@@ -42,6 +50,8 @@
       "report_id": "1213042764"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "市场化浮动票价机制",
       "plan_summary": "完善市场化浮动票价机制，总结分析实施效果，继续探索票价市场浮动的再深化、再创新。",
       "source_page": 19,
@@ -51,6 +61,8 @@
       "report_id": "1213042764"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "客运服务质量",
       "plan_summary": "提升客运服务质量，推进车站便捷换乘、厕所革命、常旅客积分、静音车厢等客运提质措施。",
       "source_page": 19,
@@ -60,6 +72,8 @@
       "report_id": "1213042764"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "多元经营",
       "plan_summary": "稳妥推进多元经营，发挥公司品牌优势，拓展经营业务范围，提高多元经营效益。",
       "source_page": 19,
@@ -69,6 +83,8 @@
       "report_id": "1213042764"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "上市公司治理与内控",
       "plan_summary": "规范上市公司治理，提升信息披露工作质量；加强内控制度建设，建立与市场监管要求相适应的母子公司内控制度。",
       "source_page": 19,
@@ -78,6 +94,8 @@
       "report_id": "1213042764"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "战略规划编制",
       "plan_summary": "加快规划编制和高质量发展研究，合理制定战略规划近期和中远期发展目标，明确公司战略定位及发展方向。",
       "source_page": 19,
@@ -87,6 +105,8 @@
       "report_id": "1213042764"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "客运产品供给与运力优化",
       "plan_summary": "把握市场复苏机遇，研究疫情后客流需求和运输形势，建立灵活有效的运力优化调整机制，保障全年运输目标实现。",
       "source_page": 18,
@@ -96,6 +116,8 @@
       "report_id": "1217020961"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "市场化票价产品改革",
       "plan_summary": "发挥京沪高铁浮动票价机制优势，探索票价、产品竞争力与客流特征的动态耦合规律，提高票价实施方案灵活性。",
       "source_page": 18,
@@ -105,6 +127,8 @@
       "report_id": "1217020961"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "客运服务竞争力",
       "plan_summary": "推进特色车站标识系统、优化站车设备设施、提高客运服务质量，打造差异化、高品质服务体系。",
       "source_page": 18,
@@ -114,6 +138,8 @@
       "report_id": "1217020961"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "内控建设",
       "plan_summary": "加强内控合规管控，组织内控体系建立与实施情况监督检查，优化内控合规体系。",
       "source_page": 18,
@@ -123,6 +149,8 @@
       "report_id": "1217020961"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "全面预算管理",
       "plan_summary": "强化全面预算管理统领作用，深化业财融合，增强预算指标对经营工作的指导性和约束性。",
       "source_page": 18,
@@ -132,6 +160,8 @@
       "report_id": "1217020961"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "财务风险防控与资金管理",
       "plan_summary": "持续做好资金筹集计划管理，有序管理资金流动，提升财务风险防范水平。",
       "source_page": 18,
@@ -141,6 +171,8 @@
       "report_id": "1217020961"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "法律论证与合同管理",
       "plan_summary": "统筹日常法律论证管理和重大决策事项法律论证，增强决策论证科学性、规范性。",
       "source_page": 19,
@@ -150,6 +182,8 @@
       "report_id": "1217020961"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "安全经费投入效能",
       "plan_summary": "坚持安全经费投入“充足、合理、精准、见效”原则，加强技改、大修及专项整治项目调研论证，做好安全项目立项审查。",
       "source_page": 19,
@@ -159,6 +193,8 @@
       "report_id": "1217020961"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "外部环境安全监管",
       "plan_summary": "加强与沿线地方政府沟通协调，排查整治外部环境隐患，探索遥感卫星、视频监控、无人机等综合防控手段。",
       "source_page": 19,
@@ -168,6 +204,8 @@
       "report_id": "1217020961"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "科技创新与成果转化",
       "plan_summary": "以建设智能京沪高铁为目标，持续开展智能技术研发和试点应用，提高自研成果落地转化效率。",
       "source_page": 19,
@@ -177,6 +215,8 @@
       "report_id": "1217020961"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "科研成果试应用",
       "plan_summary": "总结“微创”成果转化经验，推进无人机综合巡检、北斗+惯导轨检车等科研成果试应用。",
       "source_page": 19,
@@ -186,6 +226,8 @@
       "report_id": "1217020961"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "智能综合运维管理系统",
       "plan_summary": "推进智能综合运维管理系统试点应用，坚持全覆盖监测、自动化检测、智能化判别，推动委受双方数据共通、信息共享、管理共融。",
       "source_page": 19,
@@ -195,6 +237,8 @@
       "report_id": "1217020961"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "智能化提升",
       "plan_summary": "推进京沪高铁标准示范线智能化提升工程，提升各业务领域智能化水平",
       "source_page": 19,
@@ -204,6 +248,8 @@
       "report_id": "1219911275"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "智能运维管理系统",
       "plan_summary": "推进北京局、上海局管内智能运维管理系统建设，争取年内实现全线贯通应用",
       "source_page": 19,
@@ -213,6 +259,8 @@
       "report_id": "1219911275"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "北斗技术应用",
       "plan_summary": "推进北斗技术在京沪高铁深化应用，提高高精度监测服务水平",
       "source_page": 19,
@@ -222,6 +270,8 @@
       "report_id": "1219911275"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "安全生产责任",
       "plan_summary": "落实安全生产法律法规，以安全管理不缺位、不越位、不错位为目标履行安全责任",
       "source_page": 19,
@@ -231,6 +281,8 @@
       "report_id": "1219911275"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "安全投入",
       "plan_summary": "坚持足额、高效、精准原则安排安全项目投入，提高项目兑现率",
       "source_page": 19,
@@ -240,6 +292,8 @@
       "report_id": "1219911275"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "隐患排查整治",
       "plan_summary": "针对季节性安全隐患加大检查力度并及时组织整治",
       "source_page": 19,
@@ -249,6 +303,8 @@
       "report_id": "1219911275"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "运输产品供给",
       "plan_summary": "开展运输效能大数据分析，及时制定列车开行建议方案，研究不良天气运输组织方案",
       "source_page": 19,
@@ -258,6 +314,8 @@
       "report_id": "1219911275"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "出行服务竞争力",
       "plan_summary": "打造差异化、高品质服务体系，不断创新服务提升竞争力",
       "source_page": 19,
@@ -267,6 +325,8 @@
       "report_id": "1219911275"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "高铁+文旅",
       "plan_summary": "加强与文旅部门协作，助推“高铁+文旅”产业发展",
       "source_page": 19,
@@ -276,6 +336,8 @@
       "report_id": "1219911275"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "公司治理与信息披露",
       "plan_summary": "修订公司制度办法规范治理流程，提升信息披露和ESG评级水平",
       "source_page": 19,
@@ -285,6 +347,8 @@
       "report_id": "1219911275"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "内控治理",
       "plan_summary": "推进法治化建设，加强合同日常管理，提升知识产权保护能力",
       "source_page": 19,
@@ -294,6 +358,8 @@
       "report_id": "1219911275"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "财务管理与降本",
       "plan_summary": "完善全面预算管理制度体系，推动节支降耗、降低成本支出",
       "source_page": 19,
@@ -303,6 +369,8 @@
       "report_id": "1219911275"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "高质量发展研究",
       "plan_summary": "加大高质量发展系统性重大课题研究统筹推进力度，制定公司高质量发展纲要",
       "source_page": 19,
@@ -312,6 +380,8 @@
       "report_id": "1219911275"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "科技创新与成果转化",
       "plan_summary": "加大科研成果转化力度，实现“产、学、研、用”一体化高质量发展",
       "source_page": 19,
@@ -321,6 +391,8 @@
       "report_id": "1219911275"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "数字化建设",
       "plan_summary": "以数字技术与业务深度融合为主线，提升数字化治理能力，夯实网络安全基础",
       "source_page": 19,
@@ -330,6 +402,8 @@
       "report_id": "1219911275"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "运输经营效益",
       "plan_summary": "优化运输产品供给，加强客流变化分析，优化列车开行方案，完善市场化票价浮动策略",
       "source_page": 18,
@@ -339,6 +413,8 @@
       "report_id": "1223415927"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "客运品质提升",
       "plan_summary": "持续开展客运品质提升专项行动，补强客服设施设备，提升出行服务竞争力",
       "source_page": 18,
@@ -348,6 +424,8 @@
       "report_id": "1223415927"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "高铁与文旅融合",
       "plan_summary": "推进高铁与文旅融合发展，深化与沿线地方政府、文旅企业、旅游景区、餐饮酒店合作，研究提出“吃住行游”一体化文旅服务方案，服务发展银发经济",
       "source_page": 18,
@@ -357,6 +435,8 @@
       "report_id": "1223415927"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "运输安全责任",
       "plan_summary": "强化安全责任，完善安全管理责任体系，按新一轮委托运输管理合同约定督促受托单位落实受托安全主体责任，加强对京福安徽公司安全工作的指导",
       "source_page": 18,
@@ -366,6 +446,8 @@
       "report_id": "1223415927"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "安全项目管理",
       "plan_summary": "推进落实铁路设备更新改造行动，重点加大安全投入保障力度，优化技改大修管理办法，提高各类项目审批效率，确保安全投入精准有效",
       "source_page": 18,
@@ -375,6 +457,8 @@
       "report_id": "1223415927"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "安全风险管控",
       "plan_summary": "协调受托单位构建协同高效的安全风险隐患防控机制，防范“黑天鹅”“灰犀牛”和冷门死角风险，强化外部环境管控，运用高分遥感、无人机巡检等技术手段保障高铁运输安全",
       "source_page": 19,
@@ -384,6 +468,8 @@
       "report_id": "1223415927"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "网络与数据安全",
       "plan_summary": "严格落实网络安全管理规定，增强全员网安意识，强化重点关键时期安全保障",
       "source_page": 19,
@@ -393,6 +479,8 @@
       "report_id": "1223415927"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "市值管理与投资者关系",
       "plan_summary": "落实市值管理要求，全面提高信息披露质量，主动加强投资者关系管理，提升应对资本市场复杂情况的能力水平，保障股东投资回报，提升公司投资价值",
       "source_page": 19,
@@ -402,6 +490,8 @@
       "report_id": "1223415927"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "法人治理结构",
       "plan_summary": "落实新《公司法》和证监会监管要求，优化法人治理结构，修订完善公司章程和相关配套制度",
       "source_page": 19,
@@ -411,6 +501,8 @@
       "report_id": "1223415927"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "内控治理与战略规划",
       "plan_summary": "持续提升内控治理能力，加强战略目标管理，组织研究“十五五”战略发展规划，加强合同日常管理，持续推进公司法治化建设",
       "source_page": 19,
@@ -420,6 +512,8 @@
       "report_id": "1223415927"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "增收节支降耗",
       "plan_summary": "狠抓增收节支降耗，完善全面预算管理制度体系，加强管理费用控制，加强能源支出分析，大力控制能耗支出，提前归还银行贷款，努力降低财务费用，提升存量资金收益",
       "source_page": 19,
@@ -429,6 +523,8 @@
       "report_id": "1223415927"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "京沪高铁智能化提升工程",
       "plan_summary": "加快实施京沪高铁智能化提升工程，打造中国高铁智能运维品牌，争当铁路数智化建设的示范，服务发展铁路新质生产力",
       "source_page": 19,
@@ -438,6 +534,8 @@
       "report_id": "1223415927"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "数智化应用研究",
       "plan_summary": "提前谋划数智化应用研究，统筹推进运维管理、运输生产、投资管理、经营开发等多方面数智化研究，提升运维决策效率",
       "source_page": 19,
@@ -447,6 +545,8 @@
       "report_id": "1223415927"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "科技创新合作",
       "plan_summary": "激发科技创新活力，积极与行业骨干科研院校寻求合作，加大科研合作力度，重点围绕安全运维、运输组织、市场开发、公司治理、品牌建设等方向确立科研课题，推动科技成果有效转化为现实生产力",
       "source_page": 19,
@@ -456,6 +556,8 @@
       "report_id": "1223415927"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "运输主业与运力供给",
       "plan_summary": "优化列车运行图，提高时速350公里列车开行比例，研究增加标杆车、高峰线列车开行数量，均衡大中小车站能力供给，释放通道运输潜力。",
       "source_page": 22,
@@ -465,6 +567,8 @@
       "report_id": "1225132016"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "京福安徽线路利用与增运增收",
       "plan_summary": "深入研究京福安徽线路能力和客流情况，进一步提升线路利用率，实现更大幅度增运增收。",
       "source_page": 22,
@@ -474,6 +578,8 @@
       "report_id": "1225132016"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "票价机制改革与客票收入",
       "plan_summary": "深化票价机制改革，坚持标杆车“优质优价”，实施“一日一价”“一车一价”，推广区段票价浮动策略，引导客流削峰填谷，全力增加客票收入。",
       "source_page": 22,
@@ -483,6 +589,8 @@
       "report_id": "1225132016"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "客运服务品质提升",
       "plan_summary": "开展客运服务品质专项提升行动，补强客服设施设备，推进车站安全防护设备智能化改造，优化引导标识和广播设备，优化旅客中转换乘方式并建立重点旅客、“急客”换乘服务保障机制。",
       "source_page": 22,
@@ -492,6 +600,8 @@
       "report_id": "1225132016"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "“高铁+文旅”融合与车站商业开发",
       "plan_summary": "深化“高铁+文旅”融合发展，对接12306平台争取率先推出京沪高铁旅游套票，推出精品主题游、研学游、淡季游活动，推广南京南站模式支持车站商务候车室商业化经营开发。",
       "source_page": 22,
@@ -501,6 +611,8 @@
       "report_id": "1225132016"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "运输安全保障",
       "plan_summary": "协同受托单位健全大安全工作格局，压实全链条安全责任，强化对子公司安全管理，确保法定安全责任有效贯通。",
       "source_page": 22,
@@ -510,6 +622,8 @@
       "report_id": "1225132016"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "安全基础建设与智能运维",
       "plan_summary": "优化安全项目审批、立项、实施程序，提高项目管理效率，推动提高项目兑现率，确保安全投入有效转化为保安全能力；建设运用智能运维管理2.0系统，建立覆盖全专业的设备运维电子履历。",
       "source_page": 22,
@@ -519,6 +633,8 @@
       "report_id": "1225132016"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "安全风险管控",
       "plan_summary": "推动落实安全双重预防机制，加强安全风险库、隐患库建设，深入开展设备隐患排查整治，探索运用智能机器人等先进手段提升本质安全水平。",
       "source_page": 22,
@@ -528,6 +644,8 @@
       "report_id": "1225132016"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "“十五五”规划谋划",
       "plan_summary": "立足国家未来五年发展战略和铁路“十五五”规划要求，调研分析外部环境变化，科学研判机遇与挑战，系统谋划公司“十五五”规划。",
       "source_page": 22,
@@ -537,6 +655,8 @@
       "report_id": "1225132016"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "土地资源管理",
       "plan_summary": "加强土地资源使用管理，规范涉铁工程审批，加速土地管理数字化转型。",
       "source_page": 22,
@@ -546,6 +666,8 @@
       "report_id": "1225132016"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "光伏资源利用",
       "plan_summary": "积极用好光伏资源，做好阜阳西站停车楼光伏发电使用与评估，探索开发德州东站地块。",
       "source_page": 22,
@@ -555,6 +677,8 @@
       "report_id": "1225132016"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "槽道资源合作开发",
       "plan_summary": "做好槽道资源合作开发，加快推动国家骨干通信网络资源项目，大力推进通信机房建设，研究探索槽道租用收益、风险及实施路径。",
       "source_page": 22,
@@ -564,6 +688,8 @@
       "report_id": "1225132016"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "无形资产保护利用",
       "plan_summary": "加强商标等无形资产保护利用，加强商标在技改大修、文创开发、品牌联名等经营管理实践中的运用，探索商标授权许可等市场化运营模式。",
       "source_page": 22,
@@ -573,6 +699,8 @@
       "report_id": "1225132016"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "信息披露与内幕信息管理",
       "plan_summary": "按照证券监管要求持续做好信息披露工作，完善和落实内幕信息知情人登记制度，强化董事会专门委员会作用发挥。",
       "source_page": 22,
@@ -582,6 +710,8 @@
       "report_id": "1225132016"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "市值管理与投资者沟通",
       "plan_summary": "密切关注资本市场动态和行业政策变化，强化定期股价分析，加强回购、分红等市值管理工具运用，维护股价稳定，通过业绩说明会等形式强化与投资者常态化沟通。",
       "source_page": 22,
@@ -591,6 +721,8 @@
       "report_id": "1225132016"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "内控治理能力提升",
       "plan_summary": "持续提升内控治理能力，加强内控制度建设，推进制度立改废工作，抓好制度执行与检查，健全子公司管理机制。",
       "source_page": 22,
@@ -600,6 +732,8 @@
       "report_id": "1225132016"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "智能运维管理系统建设",
       "plan_summary": "持续推进京沪高铁智能运维管理系统建设，进一步提升运输安全、设备设施、经营开发等领域的数智化水平。",
       "source_page": 22,
@@ -609,6 +743,8 @@
       "report_id": "1225132016"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人工智能应用与人才建设",
       "plan_summary": "依托京沪高铁智能化提升工程，推进人工智能成果在高铁运维领域成体系落地应用，加快人工智能领域专业人才队伍建设。",
       "source_page": 22,
@@ -618,6 +754,8 @@
       "report_id": "1225132016"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "科研管理与成果转化",
       "plan_summary": "加强科研基础管理，提高全流程管理质效，定期开展绩效后评估，推动科研成果有效转化，强化科研领域知识产权保护。",
       "source_page": 22,

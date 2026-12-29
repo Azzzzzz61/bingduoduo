@@ -6,6 +6,8 @@
   },
   "plans": [
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "发电计划",
       "plan_summary": "在溪洛渡水库来水总量不低于1450亿立方米、三峡水库来水总量不低于4300亿立方米且年内来水分布有利于发电的条件下，公司所属梯级电站2022年度发电计划为2127亿千瓦时。",
       "source_page": 23,
@@ -15,6 +17,8 @@
       "report_id": "1213270599"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "营销计划",
       "plan_summary": "按照“深化市场观念、加强分析研究、严控市场风险、做优电能消纳”的营销思路，积极参与电力体制改革，统筹做好电能消纳、电价争取、市场交易等重点工作。",
       "source_page": 23,
@@ -24,6 +28,8 @@
       "report_id": "1213270599"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "投资计划",
       "plan_summary": "以价值创造为导向，聚焦主责主业，围绕清洁能源、配售电及智慧综合能源等业务拓展方向开展战略性投资；盘活存量资产、加强市值管理；以价值投资、长期投资、大比例参股为目标遴选投资标的。",
       "source_page": 23,
@@ -33,6 +39,8 @@
       "report_id": "1213270599"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "融资计划",
       "plan_summary": "密切跟踪市场形势政策，科学制定融资策略，创新融资方式，优选融资品种工具，拓展融资渠道，优化资本结构，合理压降融资成本。",
       "source_page": 23,
@@ -42,6 +50,8 @@
       "report_id": "1213270599"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "发电计划",
       "plan_summary": "在乌东德水库来水总量不低于1,360亿立方米、三峡水库来水总量不低于5,000亿立方米且年内来水分布有利于发电的条件下，2023年年度发电计划为3,064亿千瓦时。",
       "source_page": 26,
@@ -51,6 +61,8 @@
       "report_id": "1216664110"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "营销计划",
       "plan_summary": "2023年以大型水电为根本，巩固电力市场营销模式，提升营销业务覆盖范围，力争实现水电绿色价值，在保障大水电消纳基础上实现其内在价值，深化集群式营销模式并探索绿色价值实现路径。",
       "source_page": 26,
@@ -60,6 +72,8 @@
       "report_id": "1216664110"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "投资计划",
       "plan_summary": "以价值创造为导向，聚焦主责主业，围绕清洁能源、智慧综合能源、产业链上下游等方向开展战略性投资；盘活存量资产、推动参股股权资产轮动、加强主动市值管理；持续推进金沙江下游“水风光储”能源基地建设，大力开展抽蓄电站投资建设。",
       "source_page": 26,
@@ -69,6 +83,8 @@
       "report_id": "1216664110"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "融资计划",
       "plan_summary": "跟踪市场形势政策，发挥境内外高资信评级优势，精准把握发行窗口，优选融资工具、拓宽融资渠道、创新融资方式、丰富融资品种，结合资金需求科学制定融资策略，优化资本结构，努力压降融资成本。",
       "source_page": 27,
@@ -78,6 +94,8 @@
       "report_id": "1216664110"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "发电计划",
       "plan_summary": "2024年在乌东德水库来水总量不低于1300亿立方米、三峡水库来水总量不低于4900亿立方米且年内来水分布有利于发电的情况下，六座梯级电站力争实现年发电量3074亿千瓦时。",
       "source_page": 28,
@@ -87,6 +105,8 @@
       "report_id": "1219922588"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "营销计划",
       "plan_summary": "巩固大水电“压舱石”作用，保障大水电电能充分消纳；做好市场分析、优化营销策略、争取市场收益；多方式探索实现大水电的调节性价值、绿色环境价值；优化体制机制、提升核心能力。",
       "source_page": 28,
@@ -96,6 +116,8 @@
       "report_id": "1219922588"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "投资计划",
       "plan_summary": "以价值创造为导向，聚焦主责主业，围绕清洁能源、智慧综合能源、产业链上下游、科技创新等方向稳健开展战略性投资；盘活存量资产、推动参股股权资产轮动、加强主动市值管理；持续推进金沙江下游“水风光储”等能源基地建设，稳妥开展抽蓄电站投资建设。",
       "source_page": 28,
@@ -105,6 +127,8 @@
       "report_id": "1219922588"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "融资计划",
       "plan_summary": "密切跟踪市场，科学制定融资策略，精准把握发行窗口，优选融资工具，创新融资方式，拓展融资渠道，合理制定融资方案，压降融资成本。",
       "source_page": 28,
@@ -114,6 +138,8 @@
       "report_id": "1219922588"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "发电量",
       "plan_summary": "2025年在乌东德水库来水总量不低于1250亿立方米、三峡水库来水总量不低于4300亿立方米且年内来水分布有利于发电的情况下，六座梯级电站力争实现年发电量3000亿千瓦时。",
       "source_page": 25,
@@ -123,6 +149,8 @@
       "report_id": "1223421172"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "营销",
       "plan_summary": "做好大水电电能消纳、电价争取、市场交易等工作，深化市场研究，探索绿色价值、调节价值等多元价值兑现，推动市场营销体系优化完善。",
       "source_page": 25,
@@ -132,6 +160,8 @@
       "report_id": "1223421172"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "投资",
       "plan_summary": "以价值创造为导向聚焦主责主业，围绕清洁能源、产业链上下游稳健开展战略性投资，盘活存量资产、推动参股股权资产轮动，推进金沙江下游“水风光储”等能源基地建设，稳妥开展抽蓄电站投资建设。",
       "source_page": 25,
@@ -141,6 +171,8 @@
       "report_id": "1223421172"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "融资",
       "plan_summary": "合理制定融资策略保障资金需求，精准把握发行窗口压降融资成本，拓宽融资渠道，维持境内外顶级资信资质。",
       "source_page": 25,
@@ -150,6 +182,8 @@
       "report_id": "1223421172"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "安全生产",
       "plan_summary": "围绕重点工作任务和安全生产目标，开展安全生产治本攻坚三年行动，建设高水平双重预防机制，建立科学的安全生产管理评价体系。",
       "source_page": 26,
@@ -159,6 +193,8 @@
       "report_id": "1223421172"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "发电计划",
       "plan_summary": "在乌东德水库来水总量不低于1300亿立方米、三峡水库来水总量不低于4800亿立方米且年内来水分布有利于发电的条件下，六座梯级电站力争实现年发电量3060亿千瓦时。",
       "source_page": 27,
@@ -168,6 +204,8 @@
       "report_id": "1225262036"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "营销计划",
       "plan_summary": "以水电营销为主线提升营销核心能力，以市场形势为导向强化业务链条协同，以价值实现为动力提质增效，兑现大水电在能源保供、绿色低碳等方面的价值。",
       "source_page": 27,
@@ -177,6 +215,8 @@
       "report_id": "1225262036"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "投资计划",
       "plan_summary": "以价值创造为导向聚焦主责主业，稳健开展战略性投资；盘活存量资产、推动参股股权资产轮动、加强市值管理；持续推进金沙江下游“水风光储”等能源基地建设，稳妥开展抽蓄电站投资建设。",
       "source_page": 27,
@@ -186,6 +226,8 @@
       "report_id": "1225262036"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "融资计划",
       "plan_summary": "结合资金需求研判债券市场走势，合理制定融资策略、精准把握发行窗口，全力压降融资成本；拓宽融资渠道，稳妥开展证券存续期管理，科学制定年度利润分配方案。",
       "source_page": 27,

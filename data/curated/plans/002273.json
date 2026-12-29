@@ -6,6 +6,8 @@
   },
   "plans": [
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "营业总收入增长目标",
       "plan_summary": "力争2022年实现营业总收入20%～50%的增长",
       "source_page": 33,
@@ -15,6 +17,8 @@
       "report_id": "1212533829"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "核心产业突破与业务布局",
       "plan_summary": "围绕智能手机、智能汽车、智能家居、智能安防、智能制造等领域深挖和构建目标产业，加大新产业投入，加快实现核心产业突破",
       "source_page": 33,
@@ -24,6 +28,8 @@
       "report_id": "1212533829"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "薄膜光学面板业务延伸拓展",
       "plan_summary": "薄膜光学面板业务从中小尺寸平面产品向中大尺寸非平面产品、组件产品延伸，从手机端应用向汽车、智能穿戴、AR/VR等应用端拓展",
       "source_page": 33,
@@ -33,6 +39,8 @@
       "report_id": "1212533829"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "半导体光学业务突破口",
       "plan_summary": "半导体光学业务围绕3D传感及光电感应相关领域持续寻求业务突破口",
       "source_page": 33,
@@ -42,6 +50,8 @@
       "report_id": "1212533829"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "汽车电子及AR/VR业务突破",
       "plan_summary": "聚焦汽车电子及AR/VR业务，梳理发展路径，强化技术、市场和资源布局，加快实现从技术研发到量产及市场化的快速突破",
       "source_page": 33,
@@ -51,6 +61,8 @@
       "report_id": "1212533829"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "机制改革与事业合伙人机制",
       "plan_summary": "深化产品线阿米巴经营，完善干部团队评价、晋升管理机制，进一步推进事业合伙人机制",
       "source_page": 33,
@@ -60,6 +72,8 @@
       "report_id": "1212533829"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "光学元器件业务规模与新品拓展",
       "plan_summary": "通过技术创新和市场开拓扩大业务规模，保持龙头地位；重点实现吸收反射复合型滤光片、微型棱镜模块等新品的业务拓展",
       "source_page": 33,
@@ -69,6 +83,8 @@
       "report_id": "1212533829"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "薄膜光学面板业务份额提升与市场开拓",
       "plan_summary": "实现中小产品在大客户端的份额提升与产品类别扩大，做好中大尺寸业务的调研和产品储备，开拓非手机端应用的市场",
       "source_page": 34,
@@ -78,6 +94,8 @@
       "report_id": "1212533829"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "半导体光学DOE量产能力",
       "plan_summary": "DOE围绕半导体光学+微纳技术和制程建设，夯实水晶DOE大批量量产能力，并寻找挖掘产业发展新机会",
       "source_page": 34,
@@ -87,6 +105,8 @@
       "report_id": "1212533829"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "半导体光学产品应用端延伸",
       "plan_summary": "将半导体光学产品的业务从手机端应用向汽车电子、智能穿戴、AR/VR等应用端延伸",
       "source_page": 34,
@@ -96,6 +116,8 @@
       "report_id": "1212533829"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "汽车电子AR-HUD技术攻关",
       "plan_summary": "聚焦汽车电子AR-HUD市场，对小尺寸、低成本可变焦面AR-HUD技术及基于TFT的AR-HUD光学系统中阳光倒灌问题的解决实现重大突破",
       "source_page": 34,
@@ -105,6 +127,8 @@
       "report_id": "1212533829"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "AR-HUD算法与车外投影布局",
       "plan_summary": "投入大量资源在AR-HUD算法领域，实现AR-HUD光学、结构、硬件以及软件算法全方位布局；积极布局车外投影的智能大灯、动态迎宾灯、空气投影等相关技术",
       "source_page": 34,
@@ -114,6 +138,8 @@
       "report_id": "1212533829"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "AR/VR与激光雷达业务",
       "plan_summary": "持续推进AR/VR光学元器件和部件的关键技术难题攻关投入，加快AR技术研究及在消费行业的产业化推动，激光雷达保护罩及汽车电子其他元器件业务紧抓市场机遇点",
       "source_page": 34,
@@ -123,6 +149,8 @@
       "report_id": "1212533829"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "反光材料业务新厂区建设与IPO目标",
       "plan_summary": "完成新厂区建设和投用，加强技术研发投入，构建完整的市场体系，以IPO为目标，全力保障经营目标的达成",
       "source_page": 34,
@@ -132,6 +160,8 @@
       "report_id": "1212533829"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "战略投资与夜视丽分拆上市",
       "plan_summary": "加强战略投资能力，适时寻找优质标的，积极推进子公司夜视丽分拆上市工作",
       "source_page": 34,
@@ -141,6 +171,8 @@
       "report_id": "1212533829"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "风控管理与资金管控",
       "plan_summary": "全面梳理内控管理流程及机制，建立良好的风控管理基础，加强资金管控，确保现金流充裕",
       "source_page": 34,
@@ -150,6 +182,8 @@
       "report_id": "1212533829"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "营业总收入增长目标",
       "plan_summary": "力争2023年实现营业总收入20%～50%的增长",
       "source_page": 31,
@@ -159,6 +193,8 @@
       "report_id": "1216377741"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "三大战略项目与两项重点工作",
       "plan_summary": "全年聚焦微型光学棱镜模块、车载光电HUD、越南基地建设三大战略项目成功，做好薄膜光学面板业务持续发展和夜视丽分拆上市两项重点工作",
       "source_page": 31,
@@ -168,6 +204,8 @@
       "report_id": "1216377741"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "产业梯队构建",
       "plan_summary": "深挖光学元器件和薄膜光学面板业务潜力，把车载光电打造为第二产业梯队，储备AR/VR第三产业梯队",
       "source_page": 31,
@@ -177,6 +215,8 @@
       "report_id": "1216377741"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "消费电子业务",
       "plan_summary": "确保红外截止滤光片等基础业务稳健发展，重点推进cover、车载光学、AR/VR核心部件业务快速发展，推动微型棱镜模块业务顺利量产",
       "source_page": 31,
@@ -186,6 +226,8 @@
       "report_id": "1216377741"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "车载光电业务",
       "plan_summary": "将HUD作为拳头产品，加大技术及营销投入，加快HUD产业化步伐，探索车载智能座舱新机会",
       "source_page": 31,
@@ -195,6 +237,8 @@
       "report_id": "1216377741"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "AR/VR业务",
       "plan_summary": "消化吸收光波导技术形成小批量量产能力，推动VR业务量产，初步打造pancake模组+光波导模组+关键光学元器件的元宇宙护城河",
       "source_page": 31,
@@ -204,6 +248,8 @@
       "report_id": "1216377741"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "组织与人才建设",
       "plan_summary": "重塑组织架构完善组织支撑，加快执行《未来领导人与团队成长计划》，搭建人才储备池，建立干部考核体系",
       "source_page": 31,
@@ -213,6 +259,8 @@
       "report_id": "1216377741"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "客户结构优化",
       "plan_summary": "加强北美业务力量深耕大客户，发挥越南基地辐射作用开发韩系客户，深度挖掘日本市场、开拓欧洲市场，加大车载光电和AR/VR产品对老客户渗透",
       "source_page": 31,
@@ -222,6 +270,8 @@
       "report_id": "1216377741"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "HUD客户与激光雷达量产",
       "plan_summary": "着力开发整车厂、整车配套模组厂，扩大HUD客户数量和销售规模；针对激光雷达相关配套产品开发行业龙头客户并实现量产",
       "source_page": 31,
@@ -231,6 +281,8 @@
       "report_id": "1216377741"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "研发布局",
       "plan_summary": "围绕战略加大技术开发力度，在吸收反射复合型滤光片、成像与感光器件提前布局，开发并优化激光雷达和车载显示等相关元器件",
       "source_page": 31,
@@ -240,6 +292,8 @@
       "report_id": "1216377741"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "新品开发与技术储备",
       "plan_summary": "围绕半导体光学推进DOE新品、超透镜等新品开发，围绕车载光电和AR/VR重点开发投影大灯、AR浮雕光栅、体全息光波导等产品",
       "source_page": 32,
@@ -249,6 +303,8 @@
       "report_id": "1216377741"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "研发管控体系",
       "plan_summary": "聚焦研发资源有序推进项目立项和研发，统筹项目管理完善研发管控体系，梳理技术货架建立技术门类专业小组",
       "source_page": 32,
@@ -258,6 +314,8 @@
       "report_id": "1216377741"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "风控与现金流管理",
       "plan_summary": "加快越南基地建设分散生产风险，建立体系化内部审计模式，加强现金流管控和资金保障",
       "source_page": 32,
@@ -267,6 +325,8 @@
       "report_id": "1216377741"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "营业总收入增长目标",
       "plan_summary": "力争2024年实现营业总收入10%～30%的增长",
       "source_page": 30,
@@ -276,6 +336,8 @@
       "report_id": "1219373237"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "三大战略方向布局",
       "plan_summary": "坚定光学元器件、车载光电、AR/VR三大战略方向，制定匹配的业务落地策略",
       "source_page": 30,
@@ -285,6 +347,8 @@
       "report_id": "1219373237"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "光学元器件业务",
       "plan_summary": "关注华为引领国产手机向中高端机型转型带来的创新机会，重点抓吸收反射复合型滤光片、棱镜、芯片镀膜等业务机会，挖潜增效提升盈利能力",
       "source_page": 30,
@@ -294,6 +358,8 @@
       "report_id": "1219373237"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "车载光电业务",
       "plan_summary": "聚焦拳头HUD产品，优化客户和项目结构，加强成本管控，提升经营质量",
       "source_page": 30,
@@ -303,6 +369,8 @@
       "report_id": "1219373237"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "AR/VR业务",
       "plan_summary": "围绕行业龙头需求开发项目，重点构建反射、衍射光波导核心器件的研发和量产能力",
       "source_page": 30,
@@ -312,6 +380,8 @@
       "report_id": "1219373237"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "产品结构优化",
       "plan_summary": "稳定消费类电子业务发展，提升车载光电业务比重，争取AR/VR客户机会",
       "source_page": 30,
@@ -321,6 +391,8 @@
       "report_id": "1219373237"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "消费类电子产品",
       "plan_summary": "围绕微型光学棱镜模块项目迭代，确保业务稳定增长",
       "source_page": 30,
@@ -330,6 +402,8 @@
       "report_id": "1219373237"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "车载光电产品",
       "plan_summary": "持续提升HUD产品竞争力，重点实现激光雷达保护罩等新产品大规模量产，优化车载产品结构",
       "source_page": 30,
@@ -339,6 +413,8 @@
       "report_id": "1219373237"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "AR/VR产品",
       "plan_summary": "聚焦重点客户，完成产品开发和送样，打造AR/VR产业拳头产品",
       "source_page": 30,
@@ -348,6 +424,8 @@
       "report_id": "1219373237"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "市场结构优化",
       "plan_summary": "稳定北美市场，拓展亚太和欧洲市场，把握国内市场机会，实现市场结构优化",
       "source_page": 30,
@@ -357,6 +435,8 @@
       "report_id": "1219373237"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "北美市场",
       "plan_summary": "提升内部竞争力、加快海外交付能力建设，稳定北美市场",
       "source_page": 30,
@@ -366,6 +446,8 @@
       "report_id": "1219373237"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "亚太与欧洲市场",
       "plan_summary": "拓展亚太市场，打开欧洲市场的车载业务，实现重点客户突破",
       "source_page": 30,
@@ -375,6 +457,8 @@
       "report_id": "1219373237"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "国内市场",
       "plan_summary": "加强吸收反射复合型滤光片产品渗透，争取半导体业务市场机会",
       "source_page": 30,
@@ -384,6 +468,8 @@
       "report_id": "1219373237"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "客户结构优化",
       "plan_summary": "丰富北美客户群体，避免一家独大格局；拓展亚太客户业务品类，获得欧洲汽车OEM厂家客户认证，实现大客户突破",
       "source_page": 30,
@@ -393,6 +479,8 @@
       "report_id": "1219373237"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "资本性支出与产能",
       "plan_summary": "做好现有产能资源挖潜和合理调度，缩减新增资本性支出，聚焦战略项目投入",
       "source_page": 30,
@@ -402,6 +490,8 @@
       "report_id": "1219373237"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "成本费用与人效",
       "plan_summary": "加强成本费用管控，关注人效指标提升，通过专业能力建设提升内部竞争力",
       "source_page": 30,
@@ -411,6 +501,8 @@
       "report_id": "1219373237"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "技术开发",
       "plan_summary": "聚焦战略需求，确保战略项目推进，强化立项管理，加快战略性项目技术突破，推进知识产权评估与保护",
       "source_page": 30,
@@ -420,6 +512,8 @@
       "report_id": "1219373237"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人才优化",
       "plan_summary": "加大培养力度，优化人才结构，提升组织竞争力与人效，达成综合人效提升目标",
       "source_page": 30,
@@ -429,6 +523,8 @@
       "report_id": "1219373237"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "关键人才与干部梯队",
       "plan_summary": "关注关键人才充足率和大学生留存率，稳定关键核心人才团队，打造干部梯队",
       "source_page": 30,
@@ -438,6 +534,8 @@
       "report_id": "1219373237"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "成本费用管控",
       "plan_summary": "严控费用支出，实现采购降本，优化经营管理，提升资金收益",
       "source_page": 31,
@@ -447,6 +545,8 @@
       "report_id": "1219373237"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "采购降本",
       "plan_summary": "深化新型采购体系，推进集中招标竞价、物料与设备标准化，实现采购降本目标",
       "source_page": 31,
@@ -456,6 +556,8 @@
       "report_id": "1219373237"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "风险管理",
       "plan_summary": "加大审计力度，支撑资源聚焦、人效提升、三费管理、采购降本目标达成，强化关键环节事前事中监督与整改",
       "source_page": 31,
@@ -465,6 +567,8 @@
       "report_id": "1219373237"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "法律风险防控",
       "plan_summary": "完善法务规章制度和管理流程，推进重点部门风险排查及整改，建立闭环法律风险防控体系",
       "source_page": 31,
@@ -474,6 +578,8 @@
       "report_id": "1219373237"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "营业总收入增长",
       "plan_summary": "力争2025年实现营业总收入0%～30%的增长",
       "source_page": 32,
@@ -483,6 +589,8 @@
       "report_id": "1223043452"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "市场2.0体系与客户关系",
       "plan_summary": "建设市场2.0体系，提升市场运作效率，强化技术营销能力，深化客户关系并打造内外双循环",
       "source_page": 32,
@@ -492,6 +600,8 @@
       "report_id": "1223043452"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "海外市场与客户拓展",
       "plan_summary": "丰富海外战略客户资源，加强北美业务，发挥越南基地辐射作用，拓展韩系、日本、台湾、新加坡及欧洲市场",
       "source_page": 32,
@@ -501,6 +611,8 @@
       "report_id": "1223043452"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "光学元器件业务",
       "plan_summary": "优化市场布局，巩固北美市场，拓展亚太和欧洲市场，提升成熟业务市场份额，加强滤光片与微棱镜模块竞争力",
       "source_page": 32,
@@ -510,6 +622,8 @@
       "report_id": "1223043452"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "薄膜光学面板业务",
       "plan_summary": "深化与北美大客户合作，开拓非手机领域应用，扩大无人机、扫地机器人、运动相机等项目规模，加速越南产品线转移和认证",
       "source_page": 32,
@@ -519,6 +633,8 @@
       "report_id": "1223043452"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "半导体光学业务",
       "plan_summary": "拓展芯片镀膜、窄带、图形化等产品机会，突破关键工艺，拓展海外市场特别是晶圆级产品",
       "source_page": 32,
@@ -528,6 +644,8 @@
       "report_id": "1223043452"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "车载光学业务",
       "plan_summary": "夯实行业领先地位，力争HUD全年出货量迈上新台阶，开拓海外市场并推动高端车型配套业务拓展",
       "source_page": 32,
@@ -537,6 +655,8 @@
       "report_id": "1223043452"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "AR/VR业务布局",
       "plan_summary": "将反射光波导作为一号工程，打造具备量产能力的产品线，打通工艺节点并开展量产研究",
       "source_page": 33,
@@ -546,6 +666,8 @@
       "report_id": "1223043452"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "组织与业务格局重塑",
       "plan_summary": "完成业务发展中心2.0组织架构设计，构建北美与非北美大客户双流程体系，重塑四大生产基地业务格局，筹备设立新加坡运营中心",
       "source_page": 33,
@@ -555,6 +677,8 @@
       "report_id": "1223043452"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "阿米巴运行体系",
       "plan_summary": "持续夯实阿米巴成果，完成阿米巴运行体系建设，构建平台部门与各产品线的功能切分和制度规则",
       "source_page": 33,
@@ -564,6 +688,8 @@
       "report_id": "1223043452"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "降本增效",
       "plan_summary": "围绕减费增效、提效增效、提质增效、能源增效持续开展降本增效工作，节减成本、实现利润最大化",
       "source_page": 33,
@@ -573,6 +699,8 @@
       "report_id": "1223043452"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "现场主义",
       "plan_summary": "落地现场主义，要求管理干部、技术和市场人员深入客户及业务与生产一线，及时发现并解决问题",
       "source_page": 33,
@@ -582,6 +710,8 @@
       "report_id": "1223043452"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "资金与资本性支出管理",
       "plan_summary": "强化现金管理，对资本性支出全流程实施管理，优化账期结构与应收管理机制，提升资金使用效率",
       "source_page": 33,
@@ -591,6 +721,8 @@
       "report_id": "1223043452"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "业务集中与大客户依赖风险应对",
       "plan_summary": "推动产业向车载光学、AR/VR转型，提升车载光学业务比重，拓展亚太和欧洲市场，优化客户和业务结构",
       "source_page": 34,
@@ -600,6 +732,8 @@
       "report_id": "1223043452"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "汇率风险应对",
       "plan_summary": "关注汇率走势，选择有利计价货币，运用远期结售汇等避险产品，每月逢高结汇减少外币结存",
       "source_page": 34,
@@ -609,6 +743,8 @@
       "report_id": "1223043452"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "营业总收入增长目标",
       "plan_summary": "力争2026年实现营业总收入10%～30%的增长",
       "source_page": 32,
@@ -618,6 +754,8 @@
       "report_id": "1225122418"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "经营方针与三大成长曲线",
       "plan_summary": "以“筑稳铸好基础，聚焦战略突破，拥抱AI 新时代”为经营方针，将核心发展赛道优化升级为消费电子及车载光学、AR 光学、AI 光学三大成长新曲线",
       "source_page": 32,
@@ -627,6 +765,8 @@
       "report_id": "1225122418"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "技术体系升级",
       "plan_summary": "重构中央研究院组织架构，搭建共享技术平台，聚焦光刻、超精密加工等关键技术倾斜研发资源",
       "source_page": 32,
@@ -636,6 +776,8 @@
       "report_id": "1225122418"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "市场体系升级",
       "plan_summary": "搭建大营销平台，全面推行大客户经理团队制，深化国内国际双循环布局",
       "source_page": 32,
@@ -645,6 +787,8 @@
       "report_id": "1225122418"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "制造体系升级",
       "plan_summary": "推进智能工厂试点建设，构建全流程质量追溯体系，优化SOP完成率、净房达标率等核心运营指标",
       "source_page": 33,
@@ -654,6 +798,8 @@
       "report_id": "1225122418"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "供应链体系升级",
       "plan_summary": "实施供应商分级管理，加大全球寻源与国产替代，拉通标准成本管控，推进SRM系统上线",
       "source_page": 33,
@@ -663,6 +809,8 @@
       "report_id": "1225122418"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "组织体系升级",
       "plan_summary": "完成业务发展中心2.0组织架构设计，优化四大生产基地业务格局，深化阿米巴经营模式",
       "source_page": 33,
@@ -672,6 +820,8 @@
       "report_id": "1225122418"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "内循环市场拓展",
       "plan_summary": "深耕国内头部客户全品类合作，加快核心产品在安卓系客户规模化渗透，以江西基地为国内大循环核心基地",
       "source_page": 33,
@@ -681,6 +831,8 @@
       "report_id": "1225122418"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "外循环市场拓展",
       "plan_summary": "以越南基地为海外循环核心制造枢纽，深耕北美、欧洲、日韩等成熟市场，推进欧洲车载市场供应商认证落地",
       "source_page": 33,
@@ -690,6 +842,8 @@
       "report_id": "1225122418"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "AI赋能转型",
       "plan_summary": "制定AI应用全景行动计划，实现核心岗位AI数字助手配置与应用全覆盖，关键制造工序AI技术应用",
       "source_page": 33,
@@ -699,6 +853,8 @@
       "report_id": "1225122418"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "AI基础能力与运营指标优化",
       "plan_summary": "构建智能问答系统，实现ERP、MES、WMS等系统数据互通与智能分析，优化按期结卡率、按单发料率等核心运营指标",
       "source_page": 33,
@@ -708,6 +864,8 @@
       "report_id": "1225122418"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "资金需求与使用计划",
       "plan_summary": "强化现金流管理，严格把控资本性支出全流程，优化应收应付账款账期结构，推进库存精细化管理",
       "source_page": 33,
@@ -717,6 +875,8 @@
       "report_id": "1225122418"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "AR光学业务战略突破",
       "plan_summary": "集中优势资源攻坚反射光波导技术量产难题，完善量产产线建设与工艺标准化，深化与行业头部客户合作",
       "source_page": 30,
@@ -726,6 +886,8 @@
       "report_id": "1225122418"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "AI光学业务布局",
       "plan_summary": "围绕全链路光学生态体系，聚焦数据中心、光通讯、3D视觉感知、泛机器人、半导体等核心应用场景，推进市场调研、技术预研储备与专业团队搭建",
       "source_page": 30,
@@ -735,6 +897,8 @@
       "report_id": "1225122418"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "消费电子及车载光学基本盘",
       "plan_summary": "优化核心产品结构，提升高附加值模组化产品占比，重点拓展无人机、智能穿戴、智能家居、运动相机等非手机领域应用规模",
       "source_page": 30,
@@ -744,6 +908,8 @@
       "report_id": "1225122418"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "车载光学业务目标",
       "plan_summary": "聚焦“增量抢市占”核心目标，巩固AR-HUD行业领先地位，争取全年出货量迈上新台阶，重点拓展高端车型配套业务",
       "source_page": 30,
@@ -753,6 +919,8 @@
       "report_id": "1225122418"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "全球化布局与双循环运营体系",
       "plan_summary": "推动海外机构从业务拓展型向国际化运营型全球中心转型，持续深耕北美区域，以越南基地为核心支撑外循环",
       "source_page": 31,
@@ -762,6 +930,8 @@
       "report_id": "1225122418"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "技术创新驱动",
       "plan_summary": "持续加大研发投入，聚焦消费电子、车载光学、AR光学及AI光学等前沿领域，推动创新成果高效转化",
       "source_page": 31,

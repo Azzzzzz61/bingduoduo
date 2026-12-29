@@ -6,6 +6,8 @@
   },
   "plans": [
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "营销与主业",
       "plan_summary": "推进营销与管理双轮驱动，线上线下互补发力，馥合香与柔和大师协同并进，五大业务板块同频共振，以高质量营销驱动主业高质量发展。",
       "source_page": 26,
@@ -15,6 +17,8 @@
       "report_id": "1213706916"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "药业升级",
       "plan_summary": "深化产学研合作，优先落实新产品研发实验，推进“药品质量和疗效一致性评价”品种项目研发进程。",
       "source_page": 26,
@@ -24,6 +28,8 @@
       "report_id": "1213706916"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "药业升级",
       "plan_summary": "加快原料药生产基地项目建设，构建“原料+制剂”和“研发+生产+销售”一体化竞争框架。",
       "source_page": 26,
@@ -33,6 +39,8 @@
       "report_id": "1213706916"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "生产管理",
       "plan_summary": "优化生产技术工艺，满足公司对不同香型基酒产能的需求。",
       "source_page": 26,
@@ -42,6 +50,8 @@
       "report_id": "1213706916"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "生产管理",
       "plan_summary": "加强安全生产管理，深化双重预防机制落实安全保障措施，确保安全生产形势持续稳定。",
       "source_page": 26,
@@ -51,6 +61,8 @@
       "report_id": "1213706916"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "生产管理",
       "plan_summary": "深化全面质量管理，构建全过程、全要素、全流程、全员参与的质量管理体系，推动采购、酿造、产品、服务质量全方位提升。",
       "source_page": 26,
@@ -60,6 +72,8 @@
       "report_id": "1213706916"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "生产管理",
       "plan_summary": "推进“双碳”目标任务，深化循环经济发展模式，加强清洁能源精细化管理。",
       "source_page": 26,
@@ -69,6 +83,8 @@
       "report_id": "1213706916"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "数字化转型",
       "plan_summary": "提升智能制造综合能力，对酿造技术重点攻关，实施灌装生产线升级改造，推进上甑机器人优化与自动化码曲、翻曲系统研发，优化馥合香多跨融合、窖池微生物集群构建等技术。",
       "source_page": 26,
@@ -78,6 +94,8 @@
       "report_id": "1213706916"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "数字化转型",
       "plan_summary": "推进数字化平台建设，优化ERP、OA系统，规划建设全业务链数字化营销业务中台，打通营销全业务流程。",
       "source_page": 26,
@@ -87,6 +105,8 @@
       "report_id": "1213706916"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "组织与人才",
       "plan_summary": "深化组织变革，优化部门组织架构和职能；深化人事改革，加大人才引进力度，创新选人用人机制，优化人才结构。",
       "source_page": 26,
@@ -96,6 +116,8 @@
       "report_id": "1213706916"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "薪酬与绩效",
       "plan_summary": "完善薪酬体系，打造价值化、市场化、弹性化的薪酬分配模式，打通职工双渠道发展路径。",
       "source_page": 26,
@@ -105,6 +127,8 @@
       "report_id": "1213706916"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "预算管理",
       "plan_summary": "加强全面预算管理，构建事前预算、事中考核、事后审计、先算后干相结合的内部监督机制，提高过程管控质量和水平。",
       "source_page": 26,
@@ -114,6 +138,8 @@
       "report_id": "1213706916"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "绩效考评",
       "plan_summary": "构建全面绩效考评体系，通过绩效激励人才效益和人才发展，发挥员工积极性，提高满意度和认可度，实现企业可持续发展。",
       "source_page": 26,
@@ -123,6 +149,8 @@
       "report_id": "1213706916"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "总体经营目标",
       "plan_summary": "2023年围绕深化改革创新、强化营销能力、提升发展质量，推进重点业务落地，实现公司收入和业绩稳步增长。",
       "source_page": 26,
@@ -132,6 +160,8 @@
       "report_id": "1216661964"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "组织重塑",
       "plan_summary": "全面完成组织管理体系设计及落地，完成组织架构、岗位设置、职业发展及薪酬体系设计与实施，加强契约化管理并推进绩效考核。",
       "source_page": 26,
@@ -141,6 +171,8 @@
       "report_id": "1216661964"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "品牌重塑",
       "plan_summary": "坚持“一体两翼”品牌战略，以金种子馥合香为体，柔和种子酒和高端品牌醉三秋共同发展；优化产品结构，完成主线产品升级换装及新产品设计与上市。",
       "source_page": 26,
@@ -150,6 +182,8 @@
       "report_id": "1216661964"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "渠道改造",
       "plan_summary": "围绕省内市场完成渠道规划与布局，实现17万家底盘终端覆盖和馥合香匹配核心终端覆盖目标；环安徽四省地级市渠道有布局，其他省份重点城市有布局及KA业务。",
       "source_page": 26,
@@ -159,6 +193,8 @@
       "report_id": "1216661964"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "直分销与终端网点管理",
       "plan_summary": "各大区根据市场情况设计直分销模式，做到大商有价值、终端有控制；终端网点拓展实施网格化管理，明确覆盖标准。",
       "source_page": 26,
@@ -168,6 +204,8 @@
       "report_id": "1216661964"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "数字化改造",
       "plan_summary": "持续推进五码关联项目，优化生产管理SAP系统、营销勤策系统等，上线营销财务管理系统、生产管理系统等，完成数字化顶层设计。",
       "source_page": 26,
@@ -177,6 +215,8 @@
       "report_id": "1216661964"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "精益销售",
       "plan_summary": "强化营销队伍建设，加快优质经销商引进和不合格经销商淘汰；销售费用精益，聚焦样板市场、核心产品、核心终端、关键人、节点等，建立与终端销量挂钩的费用投入。",
       "source_page": 26,
@@ -186,6 +226,8 @@
       "report_id": "1216661964"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "精益生产",
       "plan_summary": "提升科研服务能力，加强基础研究并加大项目投入，优化生产部门架构与管控模式，加大生产线技术改造，降低消耗指标，实现降本增效。",
       "source_page": 27,
@@ -195,6 +237,8 @@
       "report_id": "1216661964"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "精优采购",
       "plan_summary": "优化采购管理制度和流程体系，强化供应商闭环管理，运用电子采购平台实现阳光采购，建立大宗物资成本分析机制控制采购成本，优化采购供应计划减少采购浪费与积压。",
       "source_page": 27,
@@ -204,6 +248,8 @@
       "report_id": "1216661964"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "市场建设与渠道布局",
       "plan_summary": "夯实渠道基础，省内以阜阳、合肥为重心打造样板市场，省外聚焦一线及省会城市，环皖布局江浙沪、推动豫鄂赣发展，优化渠道结构并提升终端覆盖。",
       "source_page": 25,
@@ -213,6 +259,8 @@
       "report_id": "1219921926"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "渠道升级与产品战役",
       "plan_summary": "以渠道升级和组织能力提升为抓手，实施馥合香“攻坚战”、光瓶酒“阵地战”和底盘盒装产品“爆破战”三场战役。",
       "source_page": 25,
@@ -222,6 +270,8 @@
       "report_id": "1219921926"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "电商平台运营",
       "plan_summary": "做好电商平台运营，提升线上营销能力，推进线上品牌运营并与实体渠道融合。",
       "source_page": 25,
@@ -231,6 +281,8 @@
       "report_id": "1219921926"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "产品结构优化与新品上市",
       "plan_summary": "开展市场调研优化产品结构，对“8+5+2”主线产品中12支已上市产品细节优化，推动3支新品上市推广。",
       "source_page": 25,
@@ -240,6 +292,8 @@
       "report_id": "1219921926"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "馥合香品类与品牌建设",
       "plan_summary": "强化馥合香型创领者定义，做大品牌声量，持续打造中国力量IP，开展馥合香品类建设。",
       "source_page": 25,
@@ -249,6 +303,8 @@
       "report_id": "1219921926"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "头号种子品牌推广",
       "plan_summary": "持续培养头号种子成为年轻人第一口白酒，以游戏IP为主线进行线上线下联动推广。",
       "source_page": 25,
@@ -258,6 +314,8 @@
       "report_id": "1219921926"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "质量管理与基酒产能",
       "plan_summary": "建立全流程质量管理体系，完善产学研技术创新体系，加快推进优质基酒技术改造及配套工程项目，提升基酒产能和质量。",
       "source_page": 25,
@@ -267,6 +325,8 @@
       "report_id": "1219921926"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人才与组织能力建设",
       "plan_summary": "以“人才引领，质量增长”为工作主线，通过人才规划与培养、绩效体系完善支持生产销售一线，培养专业化、市场化团队。",
       "source_page": 25,
@@ -276,6 +336,8 @@
       "report_id": "1219921926"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "三项制度改革与人才配置",
       "plan_summary": "推进经理层成员任期制和契约化管理，健全干部选拔制度，完善公开竞聘常态化机制，优化人才配置并建立员工职级评定标准和双通道晋升体系。",
       "source_page": 26,
@@ -285,6 +347,8 @@
       "report_id": "1219921926"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "提质增效与对标学习",
       "plan_summary": "持续开展提质增效行动，从生产发展、业务运营、改革举措、风险防控等方面对标学习头部白酒企业管理经验并实践。",
       "source_page": 26,
@@ -294,6 +358,8 @@
       "report_id": "1219921926"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "法人治理与内控管理",
       "plan_summary": "持续完善公司法人治理机制建设，健全内部管理制度，完善内控管理体系。",
       "source_page": 26,
@@ -303,6 +369,8 @@
       "report_id": "1219921926"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "数字化转型",
       "plan_summary": "持续深化数字化转型，提升各领域数字化能力，推进数据驱动决策，优化数字化营销策略、客户服务及生产采购流程。",
       "source_page": 26,
@@ -312,6 +380,8 @@
       "report_id": "1219921926"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "销售组织与考核机制",
       "plan_summary": "完善销售组织及考核评价体系，安徽省内销售组织架构从大区层面将馥合香销售组织与底盘销售组织完全剥离，实施薪酬分配机制改革，推行低保障高激励的薪酬结构。",
       "source_page": 24,
@@ -321,6 +391,8 @@
       "report_id": "1223383407"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "消费者培育与馥合香市场突破",
       "plan_summary": "阜阳市场启动馥合香培育“1225”攻坚战，聚焦核心群体培育；安徽省内聚焦战略策略市场，激发经销商队伍潜能，实现馥合香市场突破。",
       "source_page": 24,
@@ -330,6 +402,8 @@
       "report_id": "1223383407"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "底盘产品运作",
       "plan_summary": "优化产品组合，梳理经销商保量产品与培育产品，构建1主+1利的产品组合，保存量、找增量、聚资源。",
       "source_page": 24,
@@ -339,6 +413,8 @@
       "report_id": "1223383407"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "渠道建设",
       "plan_summary": "健全经销商准入、退出、匹配评价和赋能机制，加强经销商建设质量评价与运用。",
       "source_page": 25,
@@ -348,6 +424,8 @@
       "report_id": "1223383407"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "品牌建设",
       "plan_summary": "围绕“一体两翼”品牌战略，推进金种子馥合香品牌打造和传播，聚焦C端场景做深高端圈层，加大消费者培育，推动核心市场、核心产品、核心客户建设取得新突破。",
       "source_page": 25,
@@ -357,6 +435,8 @@
       "report_id": "1223383407"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "研发与核心技术攻关",
       "plan_summary": "强化创新主体地位，联合科研院校等机构，加大关键核心技术攻关。",
       "source_page": 25,
@@ -366,6 +446,8 @@
       "report_id": "1223383407"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "精细管理与降本增效",
       "plan_summary": "开展“三精”管理，组织管理精简、成本费用精益和业务操作精细，降低人工成本、管理费用、采购成本。",
       "source_page": 25,
@@ -375,6 +457,8 @@
       "report_id": "1223383407"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "组织人才管理",
       "plan_summary": "优化组织设置和职能职责、定编定岗和体系管理，加大人才引进力度，提高组织适应性、敏捷性。",
       "source_page": 25,
@@ -384,6 +468,8 @@
       "report_id": "1223383407"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "供应链与成本控制",
       "plan_summary": "推进采购和生产管理与创新，制定精准采购计划，提升采购效率和质量，提升存货管理水平，控制成本、优化资源，提升生产效率、降低成本。",
       "source_page": 25,
@@ -393,6 +479,8 @@
       "report_id": "1223383407"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "制度流程与质量体系",
       "plan_summary": "修订、废止、补充现有制度，优化业务流程、精简审批节点，完善质量体系建设，强化过程管控。",
       "source_page": 25,
@@ -402,6 +490,8 @@
       "report_id": "1223383407"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "数智化改造",
       "plan_summary": "围绕生产、销售、物流等环节加快“智改数转”，优化SAP系统，推进生产、财务等系统信息化改造升级，完善营销营运信息系统，打通数据及系统断点。",
       "source_page": 25,
@@ -411,6 +501,8 @@
       "report_id": "1223383407"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "规范治理与投资者关系",
       "plan_summary": "完成董事会、监事会换届选举及高级管理人员聘任，加强投资者关系管理，加强内部控制并定期内部审计，建立健全ESG管理体系。",
       "source_page": 25,
@@ -420,6 +512,8 @@
       "report_id": "1223383407"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "非核心业务剥离",
       "plan_summary": "推进金太阳药业股权转让工作，剥离非核心业务，优化产业结构，聚集主业。",
       "source_page": 25,
@@ -429,6 +523,8 @@
       "report_id": "1223383407"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "2026年核心经营目标",
       "plan_summary": "2026年紧扣“保增长、优结构、去库存、塑生态、防风险”五大核心目标，深化发展战略，优化产品、客户、市场、终端四大结构，推动从粗放管控向精益增长转型。",
       "source_page": 39,

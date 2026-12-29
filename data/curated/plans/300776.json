@@ -6,6 +6,8 @@
   },
   "plans": [
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "研发计划",
       "plan_summary": "以激光应用技术为方向、集成智能装备为主体，通过国际合作、自主开发、合作研发、技术引进等方式提升自主创新能力，并设立境外研发中心引进人才。",
       "source_page": 30,
@@ -15,6 +17,8 @@
       "report_id": "1213134768"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人力资源计划",
       "plan_summary": "在全球范围引进激光行业高端技术人才并储备中高级人才，同时加大对中层以上管理人员、技术研发人员和售后服务人员的需求，整体员工数量将大规模增长。",
       "source_page": 30,
@@ -24,6 +28,8 @@
       "report_id": "1213134768"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "市场开发与营销计划",
       "plan_summary": "抓住高效太阳能行业机遇，以新技术新产品拓展新市场，积极向高端消费电子、新型显示和集成电路等领域开拓，并设立海外营销网络。",
       "source_page": 30,
@@ -33,6 +39,8 @@
       "report_id": "1213134768"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "销售团队与客户合作",
       "plan_summary": "加强销售团队建设，完善销售管理和激励制度，与全球更多光伏、消费电子、半导体、显示面板企业建立长期合作伙伴关系。",
       "source_page": 30,
@@ -42,6 +50,8 @@
       "report_id": "1213134768"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "风险应对措施",
       "plan_summary": "持续技术升级创新，加大研发和产品质量投入，提升售后服务水平与市场综合竞争力，加强员工专业能力培养，降低快速增长带来的风险。",
       "source_page": 31,
@@ -51,6 +61,8 @@
       "report_id": "1213134768"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "研发计划",
       "plan_summary": "以激光应用技术为方向、集成智能装备为主体，通过国际合作提升研发水平，解决核心软硬件瓶颈和关键技术难题，推动资源高效配置与产业融合。",
       "source_page": 31,
@@ -60,6 +72,8 @@
       "report_id": "1216993848"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "研发能力建设",
       "plan_summary": "完善国内外技术合作，加强产品开发试验、系统性能测试评价及标定匹配能力建设。",
       "source_page": 31,
@@ -69,6 +83,8 @@
       "report_id": "1216993848"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人力资源计划",
       "plan_summary": "在全球范围引进激光行业高端技术人才，储备中高级人才，并加大对中层以上管理人员、技术研发人员和售后服务人员的需求，整体员工数量将大规模增长。",
       "source_page": 31,
@@ -78,6 +94,8 @@
       "report_id": "1216993848"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "市场开发与营销计划",
       "plan_summary": "抓住高效太阳能行业机遇，以新技术新产品拓展新市场，积极向高端消费电子、新型显示和集成电路等领域开拓，并设立海外营销网络。",
       "source_page": 31,
@@ -87,6 +105,8 @@
       "report_id": "1216993848"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "销售团队与客户合作",
       "plan_summary": "加强销售团队建设，提升市场营销水平，与全球更多光伏、消费电子、半导体、显示面板企业建立长期合作伙伴关系，并完善销售管理和激励制度。",
       "source_page": 31,
@@ -96,6 +116,8 @@
       "report_id": "1216993848"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "营销与研发协同",
       "plan_summary": "加强营销团队和技术部门配合，成立项目组，加强研发、市场、采购部门内部沟通合作，及时调整产品和技术研发方向。",
       "source_page": 31,
@@ -105,6 +127,8 @@
       "report_id": "1216993848"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "风险应对",
       "plan_summary": "持续技术升级创新，加大研发和产品质量投入，提升售后服务水平，加强市场综合竞争力，提升管理水平并加强员工专业能力培养。",
       "source_page": 32,
@@ -114,6 +138,8 @@
       "report_id": "1216993848"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "研发计划",
       "plan_summary": "以激光应用技术为方向、集成智能装备为主体，通过国际合作提升研发水平，解决核心软硬件瓶颈和关键技术难题，推动内部资源高效配置与科技综合集成。",
       "source_page": 31,
@@ -123,6 +149,8 @@
       "report_id": "1219825873"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "研发能力建设",
       "plan_summary": "完善与国内外相关机构的技术合作，加强产品开发试验、系统性能测试评价及标定匹配能力建设。",
       "source_page": 31,
@@ -132,6 +160,8 @@
       "report_id": "1219825873"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人力资源计划",
       "plan_summary": "在全球范围内引进激光行业优秀高端技术人才，储备各类中高级人才，并重视管理型人才引进。",
       "source_page": 32,
@@ -141,6 +171,8 @@
       "report_id": "1219825873"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "人力资源计划",
       "plan_summary": "加大对中层以上管理人员、技术研发人员和售后服务人员的需求，整体员工数量将大规模增长。",
       "source_page": 32,
@@ -150,6 +182,8 @@
       "report_id": "1219825873"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "市场开发与营销计划",
       "plan_summary": "抓住高效太阳能行业快速发展机遇，以新技术、新产品不断拓展新市场，并抓好现有产品的技术提升和应用开发。",
       "source_page": 32,
@@ -159,6 +193,8 @@
       "report_id": "1219825873"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "市场开发与营销计划",
       "plan_summary": "加强销售团队建设，提升市场营销水平，与全球更多光伏企业、消费电子制造企业、半导体、显示面板企业建立长期合作伙伴关系。",
       "source_page": 32,
@@ -168,6 +204,8 @@
       "report_id": "1219825873"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "市场开发与营销计划",
       "plan_summary": "继续完善销售管理和激励制度，建立技术精进、服务精良的专业化销售和服务队伍。",
       "source_page": 32,
@@ -177,6 +215,8 @@
       "report_id": "1219825873"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "市场开发与营销计划",
       "plan_summary": "加强营销团队和技术部门配合，成立项目组，加强研发、市场、采购部门内部沟通与合作，及时调整产品和技术研发方向。",
       "source_page": 32,
@@ -186,6 +226,8 @@
       "report_id": "1219825873"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "研发计划",
       "plan_summary": "以激光应用技术为方向、集成智能装备为主体，通过国际合作提升研发水平，着力解决核心软硬件瓶颈和关键技术难题。",
       "source_page": 34,
@@ -195,6 +237,8 @@
       "report_id": "1223307342"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "研发能力建设",
       "plan_summary": "完善与国内外机构的技术合作，加强产品开发试验、系统性能测试评价及标定匹配能力建设。",
       "source_page": 34,
@@ -204,6 +248,8 @@
       "report_id": "1223307342"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "人力资源计划",
       "plan_summary": "在全球范围内引进激光行业高端技术人才，储备各类中高级人才，并加大对中层以上管理人员、技术研发人员和售后服务人员的需求。",
       "source_page": 34,
@@ -213,6 +259,8 @@
       "report_id": "1223307342"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "市场开发与营销计划",
       "plan_summary": "以新技术、新产品拓展新市场，抓好现有产品技术提升和应用开发，并积极向消费电子、新型显示和集成电路等领域市场开拓。",
       "source_page": 34,
@@ -222,6 +270,8 @@
       "report_id": "1223307342"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "销售团队与客户合作",
       "plan_summary": "加强销售团队建设，提升市场营销水平，与全球光伏、消费电子、半导体、显示面板企业建立长期合作伙伴关系。",
       "source_page": 34,
@@ -231,6 +281,8 @@
       "report_id": "1223307342"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "销售管理与激励",
       "plan_summary": "继续完善销售管理和激励制度，建立技术精进、服务精良的专业化销售和服务队伍。",
       "source_page": 34,
@@ -240,6 +292,8 @@
       "report_id": "1223307342"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "营销与研发协同",
       "plan_summary": "加强营销团队和技术部门配合，成立项目组，加强研发、市场、采购部门内部沟通合作，及时调整产品和技术研发方向。",
       "source_page": 35,
@@ -249,6 +303,8 @@
       "report_id": "1223307342"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "风险应对",
       "plan_summary": "持续技术升级创新，加大研发、产品质量方向投入，提升售后服务水平和市场综合竞争力，提升管理水平并加强员工专业能力培养。",
       "source_page": 36,
@@ -258,6 +314,8 @@
       "report_id": "1223307342"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "核心战略",
       "plan_summary": "坚定实施“聚焦新基建、深耕头部客户、引领技术落地”的核心战略，将激光精密加工技术嵌入新基建关键硬件制造链条。",
       "source_page": 30,
@@ -267,6 +325,8 @@
       "report_id": "1225055756"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "重点开发装备",
       "plan_summary": "重点开发全场景高效光伏电池组件、先进封装、化合物半导体、新型显示/光源激光微纳加工装备。",
       "source_page": 30,
@@ -276,6 +336,8 @@
       "report_id": "1225055756"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "光伏业务核心突破点",
       "plan_summary": "将BC、TOPCon、HJT、钙钛矿电池作为光伏业务核心突破点，通过技术优化解决双面率、银浆耗量等痛点。",
       "source_page": 30,
@@ -285,6 +347,8 @@
       "report_id": "1225055756"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "光伏技术生态",
       "plan_summary": "联合上下游企业搭建技术、专利、标准三重准入门槛，构建业务“护城河”。",
       "source_page": 30,
@@ -294,6 +358,8 @@
       "report_id": "1225055756"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "第二增长曲线",
       "plan_summary": "将先进封装、化合物半导体、新型显示/光源领域作为战略重点，持续攻坚光电子核心设备。",
       "source_page": 30,
@@ -303,6 +369,8 @@
       "report_id": "1225055756"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "全球化研发与人才",
       "plan_summary": "依托以色列、新加坡等海外研发中心整合全球研发体系，面向全球引进集成光子、光电智能传感领域战略科学家及复合人才。",
       "source_page": 30,
@@ -312,6 +380,8 @@
       "report_id": "1225055756"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "全球化市场拓展",
       "plan_summary": "在巩固国内市场优势基础上，加大全球市场拓展投入，扩大海外销售团队。",
       "source_page": 31,
@@ -321,6 +391,8 @@
       "report_id": "1225055756"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "全球销售与交付能力",
       "plan_summary": "继续在全球重要市场建设和拓展销售、生产、业务等能力，提升对全球客户的本地触达和服务能力。",
       "source_page": 31,
@@ -330,6 +402,8 @@
       "report_id": "1225055756"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "ESG管理",
       "plan_summary": "将可持续发展融入企业战略核心，践行碳中和使命，强化ESG价值创造。",
       "source_page": 31,
@@ -339,6 +413,8 @@
       "report_id": "1225055756"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "风险管理与内控",
       "plan_summary": "持续健全风险管理和内部控制体系，实现风险防范、应对与监督的全链条管理。",
       "source_page": 31,
@@ -348,6 +424,8 @@
       "report_id": "1225055756"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "技术创新与新产品开发",
       "plan_summary": "计划通过技术创新和新产品开发，继续保持公司在精密激光加工应用领域的优势地位。",
       "source_page": 31,
@@ -357,6 +435,8 @@
       "report_id": "1225055756"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "风险应对措施",
       "plan_summary": "持续技术升级创新，加大研发、产品质量方向投入，提升售后服务水平，加强市场综合竞争力。",
       "source_page": 32,

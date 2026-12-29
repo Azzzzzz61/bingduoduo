@@ -6,6 +6,8 @@
   },
   "plans": [
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "技术研发",
       "plan_summary": "继续推进高能量密度、高可靠性、高安全性、长寿命电池产品和解决方案的开发，以满足不同业务场景应用需求",
       "source_page": 38,
@@ -15,6 +17,8 @@
       "report_id": "1213027750"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "产品推广",
       "plan_summary": "加快钠离子电池等新型材料创新商业化，推进新一代CTP产品等结构创新产品应用范围，持续提升产品竞争力",
       "source_page": 38,
@@ -24,6 +28,8 @@
       "report_id": "1213027750"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "客户服务",
       "plan_summary": "深化与战略客户的合作模式，深度挖掘需求，确保产品保质交付，为客户提供优质服务",
       "source_page": 38,
@@ -33,6 +39,8 @@
       "report_id": "1213027750"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "组织管理",
       "plan_summary": "持续提升管理水平、加大成本管控力度、坚持拓展全球资源、供应链布局，推广极限制造与可持续发展",
       "source_page": 38,
@@ -42,6 +50,8 @@
       "report_id": "1213027750"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "全球化布局与组织能力",
       "plan_summary": "坚持“三大发展方向”，加快全球化布局，提升组织能力",
       "source_page": 38,
@@ -51,6 +61,8 @@
       "report_id": "1213027750"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "技术研发",
       "plan_summary": "继续推进高能量密度、高可靠性、高安全性、长寿命电池产品和解决方案的开发，以满足不同业务场景应用需求。",
       "source_page": 37,
@@ -60,6 +72,8 @@
       "report_id": "1216084559"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "产品推广",
       "plan_summary": "推进钠离子电池、M3P、凝聚态等新型化学体系产品实现产业化，推广第三代CTP产品麒麟电池及CTC等结构创新产品应用，推进更高安全级别的储能产品研发及应用。",
       "source_page": 37,
@@ -69,6 +83,8 @@
       "report_id": "1216084559"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "产能建设",
       "plan_summary": "大力推进新一代拉线建设以提高生产效率和降低生产成本，推进海外产能布局以提升本地交付能力及深化客户合作关系。",
       "source_page": 37,
@@ -78,6 +94,8 @@
       "report_id": "1216084559"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "客户服务",
       "plan_summary": "深化与战略客户的合作，联合开发具有竞争力的产品，助力客户满足终端消费者多元化产品及服务需求。",
       "source_page": 37,
@@ -87,6 +105,8 @@
       "report_id": "1216084559"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "组织管理",
       "plan_summary": "打造组织能力，持续提升管理水平，加大成本管控力度，坚持拓展全球资源，巩固全产业链布局优势，推广极限制造与可持续绿色发展，追求高质量成长。",
       "source_page": 37,
@@ -96,6 +116,8 @@
       "report_id": "1216084559"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "数智化经营",
       "plan_summary": "将数字化、智能化贯彻至研发、采购、生产、销售、管理等各运营环节，推进材料研发智能平台升级，加快制造工艺设计与电芯开发设计智能化，实现从科学到技术到产品再到商品的高效转化和大规模高质量生产。",
       "source_page": 39,
@@ -105,6 +127,8 @@
       "report_id": "1219313047"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "全球化经营",
       "plan_summary": "推进全球化体系建设，包括海外产能建设运营、海外供应链布局、海外资源及回收布局，吸纳国际化人才，构建高效跨国运营体系。",
       "source_page": 39,
@@ -114,6 +138,8 @@
       "report_id": "1219313047"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "低碳化经营",
       "plan_summary": "通过领先技术和卓越运营全面推进零碳战略，降低自身核心生产运营及相关价值链碳排强度，探索区域零碳生态建设。",
       "source_page": 39,
@@ -123,6 +149,8 @@
       "report_id": "1219313047"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "绿色极限制造",
       "plan_summary": "将电芯单体安全失效率从ppm级别降到ppb级别，保障电池产品全生命周期可靠性，大幅提高生产效率，打造TWh级别超大规模高质量交付能力。",
       "source_page": 39,
@@ -132,6 +160,8 @@
       "report_id": "1219313047"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "商业模式创新",
       "plan_summary": "积极推动区域零碳生态建设及各领域绿色低碳转型。",
       "source_page": 39,
@@ -141,6 +171,8 @@
       "report_id": "1219313047"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "市场开拓",
       "plan_summary": "加大市场推广力度，积极开拓新兴市场尤其海外市场，减少单一产品、单一市场需求波动的影响。",
       "source_page": 40,
@@ -150,6 +182,8 @@
       "report_id": "1219313047"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "研发与产品竞争力",
       "plan_summary": "持续将研发创新作为发展根本驱动力，升级产品性能和质量、提升运营效率及降低生产成本，保持产品竞争力领先。",
       "source_page": 40,
@@ -159,6 +193,8 @@
       "report_id": "1219313047"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "供应链保障",
       "plan_summary": "完善供应链管理体系，追踪重要原材料市场供求和价格变动，保障原材料供应及优化采购成本。",
       "source_page": 40,
@@ -168,6 +204,8 @@
       "report_id": "1219313047"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "原材料供应安全",
       "plan_summary": "采取自制开采、投资合作、回收利用、签署长协订单等措施保障供应链安全及稳定。",
       "source_page": 41,
@@ -177,6 +215,8 @@
       "report_id": "1219313047"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "数智化经营",
       "plan_summary": "将数字化、智能化贯彻至研发、采购、生产、销售、管理等各运营环节，推进材料研发智能平台升级，加快制造工艺设计与电芯开发设计智能化，实现从科学到技术到产品再到商品的高效转化和大规模高质量生产。",
       "source_page": 38,
@@ -186,6 +226,8 @@
       "report_id": "1222806982"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "全球化经营",
       "plan_summary": "推进全球化体系建设，包括海外产能建设运营、海外供应链布局、海外资源及回收布局，广泛吸纳国际化人才，构建高效跨国运营体系。",
       "source_page": 38,
@@ -195,6 +237,8 @@
       "report_id": "1222806982"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "低碳化经营",
       "plan_summary": "全面推进零碳战略，降低自身核心生产运营和相关价值链的碳排强度，探索区域零碳生态建设。",
       "source_page": 39,
@@ -204,6 +248,8 @@
       "report_id": "1222806982"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "材料及材料体系创新",
       "plan_summary": "继续完善高通量材料集成计算平台等智能化开发平台，高效筛选有潜质材料体系，全面创新材料及材料体系，快速推进电池设计。",
       "source_page": 38,
@@ -213,6 +259,8 @@
       "report_id": "1222806982"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "系统结构创新",
       "plan_summary": "优化电池包和底盘集成的系统结构设计，迭代升级CTP、CTC等技术，提升电池系统和滑板底盘产品集成度，推出更高效、更安全、更经济的产品。",
       "source_page": 38,
@@ -222,6 +270,8 @@
       "report_id": "1222806982"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "绿色极限制造创新",
       "plan_summary": "利用大数据、云计算、数字孪生、3D打印等技术提升工业数字化能力、优化生产工艺、提升产品质量、提高生产效率，打造“TWh”级别的高质量交付能力。",
       "source_page": 38,
@@ -231,6 +281,8 @@
       "report_id": "1222806982"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "商业模式创新",
       "plan_summary": "探索拓展新应用领域，实现创新技术和产品在工程机械、船舶、航空器等更多场景中的应用，推出巧克力换电、骐骥换电等创新解决方案。",
       "source_page": 38,
@@ -240,6 +292,8 @@
       "report_id": "1222806982"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "零碳科技产品与解决方案",
       "plan_summary": "以区域性试点项目为切入点，推动零碳科技产品和解决方案落地，助力区域零碳生态建设及各领域绿色低碳转型。",
       "source_page": 38,
@@ -249,6 +303,8 @@
       "report_id": "1222806982"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "应对市场竞争加剧",
       "plan_summary": "以更优质的产品和服务应对市场竞争，持续将研发创新作为发展根本驱动力，升级产品性能和质量、提升运营效率及降低生产成本，保持产品竞争力领先。",
       "source_page": 39,
@@ -258,6 +314,8 @@
       "report_id": "1222806982"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "应对新产品和新技术开发风险",
       "plan_summary": "通过高强度研发投入、优秀研发人才团队和算力驱动的智能化开发平台，高效筛选有潜质材料体系、快速推进电池设计、提升制造运营效率，推动新产品和新技术商业化落地。",
       "source_page": 39,
@@ -267,6 +325,8 @@
       "report_id": "1222806982"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "应对原材料价格波动及供应风险",
       "plan_summary": "深化全球供应链布局，完善供应链管理体系，追踪重要原材料市场供求和价格变动，保障原材料供应及优化采购成本。",
       "source_page": 40,
@@ -276,6 +336,8 @@
       "report_id": "1222806982"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "数智化与极限制造",
       "plan_summary": "将数字与智能技术全面融入研发、采购、制造、销售及管理各环节，构建数字孪生体系，实现大规模、高质量、敏捷交付的极限制造能力。",
       "source_page": 39,
@@ -285,6 +347,8 @@
       "report_id": "1225002214"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "全球化与海外产能",
       "plan_summary": "系统性构建支撑全球业务增长的“全域增量”价值链，加速推进海外产能的规模化建设与运营，完善全球供应链网络及关键资源与回收产业布局。",
       "source_page": 39,
@@ -294,6 +358,8 @@
       "report_id": "1225002214"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "低碳化与零碳工厂",
       "plan_summary": "全面推进零碳工厂与零碳生态建设，在实现自身核心运营碳中和的基础上，协同上下游产业链系统性降低产品全生命周期碳足迹。",
       "source_page": 39,
@@ -303,6 +369,8 @@
       "report_id": "1225002214"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "材料及材料体系创新",
       "plan_summary": "继续完善高通量材料集成计算平台等智能化开发平台，推进智能电芯设计平台应用，提高电池设计效率。",
       "source_page": 38,
@@ -312,6 +380,8 @@
       "report_id": "1225002214"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "系统结构创新",
       "plan_summary": "通过数字化设计工具优化电池包和底盘集成的系统结构设计，对CTP、CTC等技术不断迭代升级，提升电池系统和滑板底盘产品的集成度。",
       "source_page": 38,
@@ -321,6 +391,8 @@
       "report_id": "1225002214"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "绿色极限制造创新",
       "plan_summary": "持续升级超级拉线并在新基地实现应用，利用大数据、云计算、数字孪生、3D打印等技术提升工业数字化能力，打造“TWh”级别的高质量交付能力。",
       "source_page": 38,
@@ -330,6 +402,8 @@
       "report_id": "1225002214"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "商业模式创新",
       "plan_summary": "探索和拓展新的应用领域，实现创新技术和产品在船舶、航空器等更多场景中的应用，推出巧克力换电、骐骥换电等创新解决方案，推动零碳科技产品与解决方案落地。",
       "source_page": 38,
@@ -339,6 +413,8 @@
       "report_id": "1225002214"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "应对市场竞争加剧",
       "plan_summary": "持续将研发创新作为发展根本驱动力，升级产品性能和质量、提升运营效率及降低生产成本，推进创新商业合作模式，加速品牌推广并设立服务品牌提供一站式服务。",
       "source_page": 39,
@@ -348,6 +424,8 @@
       "report_id": "1225002214"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "应对新产品和新技术开发风险",
       "plan_summary": "通过高强度研发投入和智能化开发平台高效筛选材料体系、快速推进电池设计，快速推动新产品和新技术的商业化落地。",
       "source_page": 40,
@@ -357,6 +435,8 @@
       "report_id": "1225002214"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "应对原材料价格波动及供应风险",
       "plan_summary": "深化全球供应链布局，完善供应链管理体系，追踪重要原材料市场供求和价格变动，采取自制开采、投资合作、签署长协订单等措施保障供应链安全及稳定，并重视回收技术发展与应用。",
       "source_page": 40,

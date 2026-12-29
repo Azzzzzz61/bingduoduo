@@ -6,6 +6,8 @@
   },
   "plans": [
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "收入与利润增长",
       "plan_summary": "努力实现收入、利润持续良好增长",
       "source_page": 21,
@@ -15,6 +17,8 @@
       "report_id": "1216200838"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "收入与利润增长",
       "plan_summary": "努力实现收入、利润良好增长",
       "source_page": 18,
@@ -24,6 +28,8 @@
       "report_id": "1219372942"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "收入与利润",
       "plan_summary": "2026年努力实现收入稳健增长、利润同口径协同增长",
       "source_page": 15,
@@ -33,6 +39,8 @@
       "report_id": "1225036280"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "三大主业发展",
       "plan_summary": "2026年持续做强做优做大通信、算力、智能服务，推动质的有效提升和量的合理增长",
       "source_page": 15,
@@ -42,6 +50,8 @@
       "report_id": "1225036280"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "提质增效",
       "plan_summary": "焕新通信服务、加速算力服务、提升智能服务，深化网络强基、数智强能、品牌强企",
       "source_page": 15,
@@ -51,6 +61,8 @@
       "report_id": "1225036280"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "科技创新与投资",
       "plan_summary": "坚持创新领先，提升投资效益，更好地投资于网；加快新兴产业布局，更快地投资于新；全面推进人才发展，更强地投资于人",
       "source_page": 15,

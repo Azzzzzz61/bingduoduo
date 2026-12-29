@@ -6,6 +6,8 @@
   },
   "plans": [
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "营业收入",
       "plan_summary": "2022年度实现营业收入136-142亿元，比上年度增长20%-25%",
       "source_page": 29,
@@ -15,6 +17,8 @@
       "report_id": "1212708494"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "中国大陆境内营业收入",
       "plan_summary": "2022年度来自中国大陆境内的营业收入预计同比增长9%-14%",
       "source_page": 29,
@@ -24,6 +28,8 @@
       "report_id": "1212708494"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "中国大陆境外营业收入",
       "plan_summary": "2022年度来自中国大陆境外的营业收入预计同比增长65%-70%",
       "source_page": 29,
@@ -33,6 +39,8 @@
       "report_id": "1212708494"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "新增开业门店",
       "plan_summary": "2022年度计划新增开业连锁有限服务型酒店1,500家",
       "source_page": 30,
@@ -42,6 +50,8 @@
       "report_id": "1212708494"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "新增签约门店",
       "plan_summary": "2022年度计划新增签约连锁有限服务型酒店2,500家",
       "source_page": 30,
@@ -51,6 +61,8 @@
       "report_id": "1212708494"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "品牌发展与运营",
       "plan_summary": "按最新品牌矩阵规划评估品牌价值，聚焦资源发展主力品牌，按五大区差异化布局开发资源，推进产品迭代升级、优化加盟政策，通过会员发展、渠道建设、收益管控等提升品牌价值和客户满意度",
       "source_page": 30,
@@ -60,6 +72,8 @@
       "report_id": "1212708494"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "组织优化与效率提升",
       "plan_summary": "推进组织优化与效率提升，实现后端职能下沉与精简、前端品牌和区域融合，强化人才梯队建设与板块间人才流通",
       "source_page": 30,
@@ -69,6 +83,8 @@
       "report_id": "1212708494"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "财务共享与降本增效",
       "plan_summary": "持续优化财务共享平台，结合财务中台上线优化业务流程，推进全球财务共享业财融合，实现降本增效、赋能酒店管理",
       "source_page": 30,
@@ -78,6 +94,8 @@
       "report_id": "1212708494"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "中国区数字化转型",
       "plan_summary": "持续推进中国区数字化转型，完善投资人价值产品线，建立从线索获取到酒店开业运营的一站式投资人服务体系，建设酒店现场管理产品线",
       "source_page": 30,
@@ -87,6 +105,8 @@
       "report_id": "1212708494"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "创新中心与产品落地",
       "plan_summary": "锦江全球创新中心围绕共享、环保、智能、健康、绿色等创新理念，通过存量品牌升级、创新可持续运营模式、创新模块化方案植入等推动产品落地，为酒店版块赋能",
       "source_page": 30,
@@ -96,6 +116,8 @@
       "report_id": "1212708494"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人才队伍建设",
       "plan_summary": "加快人才队伍建设，探索建设具有锦江特色和全球视野的多层次人才培养模式，继续推动实施国际人才交流项目",
       "source_page": 30,
@@ -105,6 +127,8 @@
       "report_id": "1212708494"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "营业收入",
       "plan_summary": "2023年度预计实现营业收入137-143亿元，比上年度增长25%-30%",
       "source_page": 29,
@@ -114,6 +138,8 @@
       "report_id": "1216380683"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "境内营业收入",
       "plan_summary": "2023年度来自中国大陆境内的营业收入预计同比增长27%-33%",
       "source_page": 29,
@@ -123,6 +149,8 @@
       "report_id": "1216380683"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "境外营业收入",
       "plan_summary": "2023年度来自中国大陆境外的营业收入预计同比增长22%-24%",
       "source_page": 29,
@@ -132,6 +160,8 @@
       "report_id": "1216380683"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "新增开业酒店",
       "plan_summary": "2023年度计划新增开业连锁有限服务型酒店1,200家",
       "source_page": 30,
@@ -141,6 +171,8 @@
       "report_id": "1216380683"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "新增签约酒店",
       "plan_summary": "2023年度计划新增签约连锁有限服务型酒店2,000家",
       "source_page": 30,
@@ -150,6 +182,8 @@
       "report_id": "1216380683"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "市场化改革",
       "plan_summary": "中国区深化变革、精简优化组织架构并完善业绩驱动绩效激励体系；海外推进欧洲地区业务整合",
       "source_page": 29,
@@ -159,6 +193,8 @@
       "report_id": "1216380683"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "数字化转型",
       "plan_summary": "完成全球数字化转型和发展规划，建立数据治理和网络信息安全管理体系，开发财务共享平台、GPP、WeHotel平台，中国区建设数字化酒店2.0",
       "source_page": 29,
@@ -168,6 +204,8 @@
       "report_id": "1216380683"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "五年规划落地",
       "plan_summary": "承接2022年未来五年规划，打造总部战略+管控+赋能能力，实现合规内控向风险管控升级，深化国际化战略",
       "source_page": 29,
@@ -177,6 +215,8 @@
       "report_id": "1216380683"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "品牌与会员",
       "plan_summary": "加快建立全球品牌管理体系、优化品牌矩阵；初步形成全球一体化会员体系及管理能力，推进会员积分货币化",
       "source_page": 29,
@@ -186,6 +226,8 @@
       "report_id": "1216380683"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "卓越运营与产品研发",
       "plan_summary": "促进提质增效、提升服务质量与精细化管理，强化产品研发与品质，打造一中心三平台海外延伸能力，加强卢浮资产运营管理",
       "source_page": 29,
@@ -195,6 +237,8 @@
       "report_id": "1216380683"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "国际化人才队伍",
       "plan_summary": "引培并举建设市场化、专业化、国际化人才队伍，重启全球范围交流互派，实施人岗匹配",
       "source_page": 30,
@@ -204,6 +248,8 @@
       "report_id": "1216380683"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "营业收入",
       "plan_summary": "2024年度预计实现营业收入154-160亿元，比上年度增长5%-9%",
       "source_page": 34,
@@ -213,6 +259,8 @@
       "report_id": "1219492848"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "酒店开业与签约",
       "plan_summary": "全年计划新增开业酒店1,200家，新增签约酒店2,500家",
       "source_page": 34,
@@ -222,6 +270,8 @@
       "report_id": "1219492848"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "市场化改革与提质增效",
       "plan_summary": "推进市场化改革，中国区推进组织变革、优化发展战略、坚持提质增效，锦江酒管推动经营效益与品牌焕新，继续推进海外欧洲地区业务整合",
       "source_page": 34,
@@ -231,6 +281,8 @@
       "report_id": "1219492848"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "数字化与三平台建设",
       "plan_summary": "推进“三平台”改革与技术升级，提升盈利能力与运营效率",
       "source_page": 34,
@@ -240,6 +292,8 @@
       "report_id": "1219492848"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "有限服务型酒店运营优化",
       "plan_summary": "优化品牌物业组合、推进七天品牌转型、完善绩效激励体系，推进LHG与RHG协同提升",
       "source_page": 35,
@@ -249,6 +303,8 @@
       "report_id": "1219492848"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "品牌与会员体系",
       "plan_summary": "建立全球品牌管理体系、全服务型酒店中国会员体系，推进中国区有限服务会员积分货币化",
       "source_page": 35,
@@ -258,6 +314,8 @@
       "report_id": "1219492848"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "境内直营效益与老旧店改造",
       "plan_summary": "依托集团产业链资源升级改造老旧店，提升直营效益",
       "source_page": 35,
@@ -267,6 +325,8 @@
       "report_id": "1219492848"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "境外业务提升",
       "plan_summary": "法国卢浮提升品牌形象、加大酒店改造力度、拓展酒店布局、优化运营模式、提升盈利能力",
       "source_page": 35,
@@ -276,6 +336,8 @@
       "report_id": "1219492848"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "市场份额与酒旅融合",
       "plan_summary": "增加市场份额和扩大知名度，推进酒旅融合，拓展旅游目的地市场，打造中端、高端休闲度假酒店品牌",
       "source_page": 35,
@@ -285,6 +347,8 @@
       "report_id": "1219492848"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "营业收入",
       "plan_summary": "2025年度预计实现营业收入143-150亿元，比上年度增长2%-7%",
       "source_page": 32,
@@ -294,6 +358,8 @@
       "report_id": "1222985191"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "中国大陆境内营业收入",
       "plan_summary": "2025年度来自中国大陆境内的营业收入预计同比增长5%-10%",
       "source_page": 32,
@@ -303,6 +369,8 @@
       "report_id": "1222985191"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "酒店开业与签约",
       "plan_summary": "2025年全年计划新增开业酒店1,300家，新增签约酒店2,000家",
       "source_page": 32,
@@ -312,6 +380,8 @@
       "report_id": "1222985191"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "总部能力建设与提质增效",
       "plan_summary": "动态完善总部功能定位和能力建设，下属业务板块抓整合、调结构、促创新、防风险，向改革要管理效益",
       "source_page": 32,
@@ -321,6 +391,8 @@
       "report_id": "1222985191"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "数字化工具与绩效预算管理",
       "plan_summary": "加快建设并运用数字化工具，实施经营绩效指标管理体系和全面预算管理",
       "source_page": 32,
@@ -330,6 +402,8 @@
       "report_id": "1222985191"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "五年战略规划",
       "plan_summary": "动态优化公司五年战略规划，适时启动新五年战略规划筹备工作",
       "source_page": 32,
@@ -339,6 +413,8 @@
       "report_id": "1222985191"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "合规体系与风险防范",
       "plan_summary": "推进境内合规细则落地，实现合规报告机制持续有效运转，并将合规向海外企业延伸",
       "source_page": 32,
@@ -348,6 +424,8 @@
       "report_id": "1222985191"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "数字化改革",
       "plan_summary": "重点推进全面预算管理系统落地、会员管理系统建设、搭建酒店数字化运营工具",
       "source_page": 32,
@@ -357,6 +435,8 @@
       "report_id": "1222985191"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "WeHotel平台CRS迭代",
       "plan_summary": "WeHotel全球酒店互联网平台以酒店为核心持续对CRS管理功能进行迭代更新",
       "source_page": 32,
@@ -366,6 +446,8 @@
       "report_id": "1222985191"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "GPP全球采购共享平台",
       "plan_summary": "聚焦“酒店行业淘宝商城”平台战略，紧密协同中国区、完善全服务型酒店采购业务能力、提升优采空间产业集群",
       "source_page": 32,
@@ -375,6 +457,8 @@
       "report_id": "1222985191"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "SSC全球共享服务平台",
       "plan_summary": "横向链接各业务系统、纵向贯通各板块业务流，通过创新实践与数字化能力升级打造智慧财务雏形",
       "source_page": 32,
@@ -384,6 +468,8 @@
       "report_id": "1222985191"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "会员体系建设",
       "plan_summary": "搭建和使用好会员营销数据工具，提升会员营销效率和产出",
       "source_page": 32,
@@ -393,6 +479,8 @@
       "report_id": "1222985191"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "会员权益与官渠价格",
       "plan_summary": "聚焦会员权益焕新，落实会员权益保障计划，保证官渠价格最优原则",
       "source_page": 32,
@@ -402,6 +490,8 @@
       "report_id": "1222985191"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "重点项目落地",
       "plan_summary": "推进品牌形象宣传推广、酒店翻新改造项目投后评估、中国区直营板块经营管理模式优化、锦江酒管及中国区品牌出海计划落地",
       "source_page": 32,
@@ -411,6 +501,8 @@
       "report_id": "1222985191"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "ESG与节能减排",
       "plan_summary": "搭建ESG管理机制和架构，深化ESG工作考核，上线能源低碳管理制度并试点推进",
       "source_page": 33,
@@ -420,6 +512,8 @@
       "report_id": "1222985191"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "能源基线与节能减排",
       "plan_summary": "完成2023-2025年能源基线设置，确保2026年启动节能减排",
       "source_page": 33,
@@ -429,6 +523,8 @@
       "report_id": "1222985191"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "人才建设",
       "plan_summary": "协调业务板块加强人员交流和培训，提升班子及市场化、年轻化人才建设",
       "source_page": 33,
@@ -438,6 +534,8 @@
       "report_id": "1222985191"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "营业收入",
       "plan_summary": "2026年度预计实现营业收入139-141亿元，比上年度增长1%-2%",
       "source_page": 33,
@@ -447,6 +545,8 @@
       "report_id": "1225048147"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "营业收入（剔除资产组合及低效业务后）",
       "plan_summary": "剔除2026年预计的资产组合、持续优化退出低效业务后，2026年度营业收入比上年度增长4%-6%",
       "source_page": 33,
@@ -456,6 +556,8 @@
       "report_id": "1225048147"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "中国大陆境内营业收入",
       "plan_summary": "2026年来自中国大陆境内的营业收入预计同比增长6%-7%",
       "source_page": 34,
@@ -465,6 +567,8 @@
       "report_id": "1225048147"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "新增开业酒店",
       "plan_summary": "2026年全年计划新增开业酒店1,200家",
       "source_page": 34,
@@ -474,6 +578,8 @@
       "report_id": "1225048147"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "新增签约酒店",
       "plan_summary": "2026年全年计划新增签约酒店1,800家",
       "source_page": 34,
@@ -483,6 +589,8 @@
       "report_id": "1225048147"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "品牌建设",
       "plan_summary": "动态优化品牌矩阵，推进“锦江荟”IP打造及品牌人格化建设，建立标准化品牌信誉体系",
       "source_page": 34,
@@ -492,6 +600,8 @@
       "report_id": "1225048147"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "直销与会员运营",
       "plan_summary": "构建线上线下融合的会员体系及“一套会员体系、两套积分规则”的企业会员运营机制，提升会员活跃度与复购率",
       "source_page": 34,
@@ -501,6 +611,8 @@
       "report_id": "1225048147"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "中台与供应链能力",
       "plan_summary": "WeHotel构建一体化数据平台，GPP完善优采平台网络化布局及海外支持体系、推动供应链出海，SSC推进核心模块国产化替代",
       "source_page": 34,
@@ -510,6 +622,8 @@
       "report_id": "1225048147"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "海外业务风险管控",
       "plan_summary": "2026年重点推进海外业务风险管控，加快海外业务整合进度，推进五年规划落地",
       "source_page": 35,
@@ -519,6 +633,8 @@
       "report_id": "1225048147"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "合规与税务风控",
       "plan_summary": "完善与卢浮集团间的合规沟通机制，完善税务管理系统及税务风险预警系统搭建",
       "source_page": 35,
@@ -528,6 +644,8 @@
       "report_id": "1225048147"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "绿色低碳与能耗管理",
       "plan_summary": "持续优化直营门店能耗治理工具，探索能碳范围三治理，启动温室气体减排等环境目标体系路径调研分析",
       "source_page": 35,

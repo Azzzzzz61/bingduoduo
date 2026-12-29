@@ -6,6 +6,8 @@
   },
   "plans": [
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "业务拓展与市场份额",
       "plan_summary": "加强滤光片业务拓展，巩固现有客户合作、提升市场份额，并深化2021年新客户和新产品合作以促进业务规模快速发展。",
       "source_page": 26,
@@ -15,6 +17,8 @@
       "report_id": "1213021550"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "研发投入与技术创新",
       "plan_summary": "加大研发投入、引进研发创新人才，加快新产品新工艺研发，并推动cover glass、晶圆镀膜、蓝玻璃旋涂等研发项目落地实施。",
       "source_page": 26,
@@ -24,6 +28,8 @@
       "report_id": "1213021550"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "管理创新与降本增效",
       "plan_summary": "推动生产管理系统优化升级和生产管理创新改善，持续推行降本增效措施，提高运营效率、降低经营成本。",
       "source_page": 26,
@@ -33,6 +39,8 @@
       "report_id": "1213021550"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人才引进与团队建设",
       "plan_summary": "加大高端人才尤其是研发、销售和管理创新型人才引进，并加大内部员工培训力度和投入，通过内培外招建设高水平经营管理团队。",
       "source_page": 26,
@@ -42,6 +50,8 @@
       "report_id": "1213021550"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "内部控制与资本运作",
       "plan_summary": "强化内部控制体系、优化公司治理，加强投资者关系管理，并提升资本运作能力、利用资本市场平台探索业务拓展方向以提升市场价值和经营规模。",
       "source_page": 26,
@@ -51,6 +61,8 @@
       "report_id": "1213021550"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "汇率风险管理",
       "plan_summary": "密切关注国际外汇市场动态，合理优化外币资产负债结构，适当开展远期外汇套期保值及相关业务以降低汇率波动影响。",
       "source_page": 27,
@@ -60,6 +72,8 @@
       "report_id": "1213021550"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "市场竞争应对",
       "plan_summary": "通过加大市场开拓力度、提升产品品质和客户服务水平，并持续加大研发投入推动技术创新，增强核心竞争力以保持竞争优势。",
       "source_page": 27,
@@ -69,6 +83,8 @@
       "report_id": "1213021550"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "客户集中风险应对",
       "plan_summary": "深化与老客户合作维持客户稳定，加大业务拓展力度开拓新客户，并加大新产品开发与研究，推动新业务、新市场开拓。",
       "source_page": 27,
@@ -78,6 +94,8 @@
       "report_id": "1213021550"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人力成本控制",
       "plan_summary": "通过持续技术改造、提高设备自动化程度等方式提升生产效率，降低人工成本上升的负面影响。",
       "source_page": 27,
@@ -87,6 +105,8 @@
       "report_id": "1213021550"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "管理能力提升",
       "plan_summary": "加强内部控制、优化公司治理结构、创新管理体制并引进新型管理人才，提高整体管理水平以适应规模扩大要求。",
       "source_page": 27,
@@ -96,6 +116,8 @@
       "report_id": "1213021550"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "业务拓展与客户布局",
       "plan_summary": "巩固深化现有客户合作、提升市场份额，并围绕智能手机、车载、安防、医疗等领域拓展新客户新业务",
       "source_page": 25,
@@ -105,6 +127,8 @@
       "report_id": "1216478926"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "研发投入与项目推进",
       "plan_summary": "加大研发投入、引进研发人才，推进光学薄膜面板、LIDAR光学元器件、微纳光学半导体光刻、TGV等研发项目进度和成果转化",
       "source_page": 26,
@@ -114,6 +138,8 @@
       "report_id": "1216478926"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "管理创新与降本增效",
       "plan_summary": "优化升级信息化管理系统，推动生产管理创新改善，持续推行降本增效措施以降低经营成本",
       "source_page": 26,
@@ -123,6 +149,8 @@
       "report_id": "1216478926"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "人才引进与团队建设",
       "plan_summary": "加大研发、销售和管理创新型高端人才引进，并加大内部员工培训投入",
       "source_page": 26,
@@ -132,6 +160,8 @@
       "report_id": "1216478926"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "内部控制与投资者关系",
       "plan_summary": "强化内部控制体系、优化治理结构，加强投资者关系管理并提升资本运作能力",
       "source_page": 26,
@@ -141,6 +171,8 @@
       "report_id": "1216478926"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "市场开拓与业务布局",
       "plan_summary": "强化客户服务能力，巩固深化与现有客户合作，并围绕智能手机、车载、安防、AR/VR、生物医疗等应用领域积极拓展新客户、新业务，促进业务规模扩大和布局完善。",
       "source_page": 28,
@@ -150,6 +182,8 @@
       "report_id": "1219831084"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "研发创新",
       "plan_summary": "加大研发投入，加强研发创新人才引进和培养，加快推进客户定点项目和新技术、新产品研发，着力推进微纳光学半导体光刻项目、TGV项目、镜头盖板项目等研发进度及成果转化。",
       "source_page": 28,
@@ -159,6 +193,8 @@
       "report_id": "1219831084"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "管理创新与降本增效",
       "plan_summary": "全面推进生产管理创新和改善，深入推行精细化管理，提高运营效率、降低经营成本，贯彻落实降本增效目标；深化ERP、MES等信息化管理系统应用，提升管理及智能制造水平。",
       "source_page": 28,
@@ -168,6 +204,8 @@
       "report_id": "1219831084"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人才引进与团队建设",
       "plan_summary": "加大高端人才尤其是研发、销售和管理创新型人才引进，加大内部员工培训力度和投入，持续推行员工在职深造和职业技能水平提升政策，通过内培外招建设高水平经营管理团队。",
       "source_page": 28,
@@ -177,6 +215,8 @@
       "report_id": "1219831084"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "内部控制与投资者关系管理",
       "plan_summary": "健全完善内部控制体系，优化公司治理结构，提升规范运作水平；加强投资者关系管理，保障沟通渠道通畅，适时安排特定对象现场参观调研；提升资本运作能力，利用资本市场平台探索业务拓展方向，提升市场价值和经营规模。",
       "source_page": 28,
@@ -186,6 +226,8 @@
       "report_id": "1219831084"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "汇率风险管理",
       "plan_summary": "密切关注国际外汇市场动态，合理优化外币资产负债结构，适当开展远期外汇套期保值及相关业务，降低汇率波动对经营成果的影响。",
       "source_page": 28,
@@ -195,6 +237,8 @@
       "report_id": "1219831084"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "应对市场竞争",
       "plan_summary": "通过提升产品品质和客户服务水平、加大市场开拓力度，持续加大研发投入，推动技术、产品升级创新及拓展延伸，优化业务布局，增强核心竞争力。",
       "source_page": 28,
@@ -204,6 +248,8 @@
       "report_id": "1219831084"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "应对产品与客户集中风险",
       "plan_summary": "稳固深化与老客户合作，加大业务拓展力度开拓新客户，加强新产品研究与开发，推动新业务落地及新市场拓展。",
       "source_page": 29,
@@ -213,6 +259,8 @@
       "report_id": "1219831084"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "应对人力成本上升",
       "plan_summary": "通过持续的技术改造、提高设备自动化程度等方式提升生产效率，降低人工成本上升的负面影响。",
       "source_page": 29,
@@ -222,6 +270,8 @@
       "report_id": "1219831084"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "应对管理风险",
       "plan_summary": "紧密结合发展战略规划，加强内部控制，优化公司治理结构，创新管理体系，不断引进新型管理人才，提高公司整体管理水平。",
       "source_page": 29,
@@ -231,6 +281,8 @@
       "report_id": "1219831084"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "总体经营思路",
       "plan_summary": "2025年聚焦年度经营目标，按“稳存量、调结构、促增量、谋发展”思路推进业务拓展、技术创新、精益生产和团队建设，巩固基石业务并拓展新业务增长点，优化产品结构、完善业务布局，增强综合实力和盈利能力。",
       "source_page": 23,
@@ -240,6 +292,8 @@
       "report_id": "1223306396"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "市场开拓与业务布局",
       "plan_summary": "围绕消费电子、智能汽车、安防监控、AR/VR等应用领域，同步布局国内和国际市场，开拓新客户、新业务，优化业务布局。",
       "source_page": 23,
@@ -249,6 +303,8 @@
       "report_id": "1223306396"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "客户合作与项目落地",
       "plan_summary": "加强与客户沟通、响应需求、跟进反馈，提升服务质量，在巩固现有合作基础上推进客户项目实施与落地，拓展新业务领域，建立并维护长期稳定合作关系。",
       "source_page": 23,
@@ -258,6 +314,8 @@
       "report_id": "1223306396"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "技术创新与研发",
       "plan_summary": "推进研发创新能力建设，优化研发资源配置，加强现有产品研发、精进技术工艺，加速客户定点项目推进与新产品投产及稳定量产，并适度推进前瞻性研发布局和技术储备。",
       "source_page": 23,
@@ -267,6 +325,8 @@
       "report_id": "1223306396"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "精细化管理与生产",
       "plan_summary": "贯彻精细化管理，加强生产过程管理，调整优化生产流程，提升生产智能化、自动化水平，加强工艺技术人员培养储备和内部协同，将安全管理落实到生产全过程。",
       "source_page": 23,
@@ -276,6 +336,8 @@
       "report_id": "1223306396"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "经营管理与成本控制",
       "plan_summary": "提升经营管理水平，深入推进全面预算管理和成本管理，加强部门沟通协调，强化目标落实，提升经营效率。",
       "source_page": 24,
@@ -285,6 +347,8 @@
       "report_id": "1223306396"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人才队伍建设",
       "plan_summary": "加强技术型和管理型高层次人才引进，加强关键岗位人才培养，开展多样化培训，鼓励学历和职业技能提升，优化人岗匹配度。",
       "source_page": 24,
@@ -294,6 +358,8 @@
       "report_id": "1223306396"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "汇率风险管理",
       "plan_summary": "密切关注国际外汇市场动态，合理优化外币资产负债结构，适当开展远期外汇套期保值及相关业务，降低汇率波动对经营成果的影响。",
       "source_page": 24,
@@ -303,6 +369,8 @@
       "report_id": "1223306396"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "市场竞争应对",
       "plan_summary": "通过提升产品品质和服务水平巩固客户满意度与粘性，通过技术研发推动产品升级创新及拓展延伸，优化产品结构、完善业务布局，增强核心竞争力。",
       "source_page": 24,
@@ -312,6 +380,8 @@
       "report_id": "1223306396"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "客户集中风险应对",
       "plan_summary": "稳固深化与现有客户合作，加大业务拓展力度开发新客户，加强新项目、新产品研发，推动新业务落地及新市场拓展。",
       "source_page": 24,
@@ -321,6 +391,8 @@
       "report_id": "1223306396"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人力成本风险应对",
       "plan_summary": "通过优化生产流程、技术升级改造、提高生产线自动化和智能化水平及加强员工技能培训提升生产效率，降低人工成本上升的负面影响。",
       "source_page": 24,
@@ -330,6 +402,8 @@
       "report_id": "1223306396"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "管理风险应对",
       "plan_summary": "结合发展战略规划，加强内部控制，优化公司治理结构，创新管理体系，引进高层次管理人才，提高整体管理水平。",
       "source_page": 24,
@@ -339,6 +413,8 @@
       "report_id": "1223306396"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "市场开拓与业务布局",
       "plan_summary": "持续深耕智能手机领域，纵深拓展现有业务，同时加速向智能驾驶、AR/VR、智能家居等应用领域布局，拓展增量空间。",
       "source_page": 24,
@@ -348,6 +424,8 @@
       "report_id": "1225236106"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "客户与渠道建设",
       "plan_summary": "加强重点客户关系维护、市场渠道开拓及产业链协同能力。",
       "source_page": 24,
@@ -357,6 +435,8 @@
       "report_id": "1225236106"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "技术创新与研发",
       "plan_summary": "系统推进研发创新能力建设，提升研发成果转化实效，持续精进成熟技术工艺并开展技术优化与开发创新。",
       "source_page": 24,
@@ -366,6 +446,8 @@
       "report_id": "1225236106"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "新项目量产交付",
       "plan_summary": "加快推动客户项目落地及后续业务承接，助力新项目实现量产交付。",
       "source_page": 24,
@@ -375,6 +457,8 @@
       "report_id": "1225236106"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "前瞻性研发",
       "plan_summary": "结合产业政策导向与市场发展趋势开展前瞻性研发，积累技术储备。",
       "source_page": 24,
@@ -384,6 +468,8 @@
       "report_id": "1225236106"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "精细化管理与成本管控",
       "plan_summary": "围绕年度经营目标逐级分解至部门、团队及岗位，深入推进全面预算管理与成本管控，强化目标执行跟踪与考核。",
       "source_page": 24,
@@ -393,6 +479,8 @@
       "report_id": "1225236106"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "生产端管理",
       "plan_summary": "持续加强过程管理，优化生产流程，提升智能化、自动化水平，强化专业工艺技术人员的培养与储备。",
       "source_page": 24,
@@ -402,6 +490,8 @@
       "report_id": "1225236106"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人才体系建设",
       "plan_summary": "精准引进技术型与管理型高层次人才，加大员工培养力度，动态优化人岗匹配机制。",
       "source_page": 24,
@@ -411,6 +501,8 @@
       "report_id": "1225236106"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "汇率风险管理",
       "plan_summary": "密切跟踪国际外汇市场走势，合理优化外币资产负债结构，并适时开展外汇套期保值业务。",
       "source_page": 25,
@@ -420,6 +512,8 @@
       "report_id": "1225236106"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "市场竞争应对",
       "plan_summary": "通过持续提升产品品质与服务水平巩固客户满意度及粘性，并通过技术研发推动产品创新升级与品类延伸。",
       "source_page": 25,
@@ -429,6 +523,8 @@
       "report_id": "1225236106"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "客户集中风险应对",
       "plan_summary": "稳固深化与现有客户的合作关系，加大市场拓展力度，积极开发新客户，并持续加强新项目、新产品的研发。",
       "source_page": 25,
@@ -438,6 +534,8 @@
       "report_id": "1225236106"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人力成本风险应对",
       "plan_summary": "通过持续优化生产流程、推进技术升级改造、提高生产线自动化程度与智能化水平，以及加强员工技能培训等方式提高生产效率。",
       "source_page": 25,
@@ -447,6 +545,8 @@
       "report_id": "1225236106"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "管理风险应对",
       "plan_summary": "紧密结合发展战略，加强内部控制，优化公司治理结构，创新管理体系，并积极引进高层次管理人才。",
       "source_page": 25,

@@ -6,6 +6,8 @@
   },
   "plans": [
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "矿产铜产量",
       "plan_summary": "2022年预计矿产铜86万吨",
       "source_page": 61,
@@ -15,6 +17,8 @@
       "report_id": "1225550236"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "矿产金产量",
       "plan_summary": "2022年预计矿产金60吨",
       "source_page": 61,
@@ -24,6 +28,8 @@
       "report_id": "1225550236"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "矿产锌（铅）产量",
       "plan_summary": "2022年预计矿产锌（铅）48万吨",
       "source_page": 61,
@@ -33,6 +39,8 @@
       "report_id": "1225550236"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "矿产银产量",
       "plan_summary": "2022年预计矿产银310吨",
       "source_page": 61,
@@ -42,6 +50,8 @@
       "report_id": "1225550236"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "铁精矿产量",
       "plan_summary": "2022年预计铁精矿320万吨",
       "source_page": 61,
@@ -51,6 +61,8 @@
       "report_id": "1225550236"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "项目建设投资支出",
       "plan_summary": "2022年预计项目建设（含技改）投资支出计划200亿元",
       "source_page": 61,
@@ -60,6 +72,8 @@
       "report_id": "1225550236"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "全球化运营管理体系",
       "plan_summary": "初步建成紫金特色全球化运营管理体系",
       "source_page": 61,
@@ -69,6 +83,8 @@
       "report_id": "1225550236"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "新能源新材料产业布局",
       "plan_summary": "发布能耗和碳排双控目标，制订新能源新材料板块发展规划",
       "source_page": 61,
@@ -78,6 +94,8 @@
       "report_id": "1225550236"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "新能源金属资源获取",
       "plan_summary": "以锂、钴、镍等为突破口，优先获取和开发新能源新材料金属矿产资源",
       "source_page": 61,
@@ -87,6 +105,8 @@
       "report_id": "1225550236"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "碳中和示范建设",
       "plan_summary": "率先推动福建紫金山铜金矿、紫金铜业建设“碳中和”示范矿山和企业",
       "source_page": 61,
@@ -96,6 +116,8 @@
       "report_id": "1225550236"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "生产经营指标",
       "plan_summary": "奋力实现生产经营指标“超预期”",
       "source_page": 61,
@@ -105,6 +127,8 @@
       "report_id": "1225550236"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "锌板块产量",
       "plan_summary": "锌板块争取超额完成产量规划指标",
       "source_page": 62,
@@ -114,6 +138,8 @@
       "report_id": "1225550236"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "阿根廷3Q锂盐湖项目",
       "plan_summary": "全力推进加快阿根廷3Q锂盐湖重磅项目建设破局",
       "source_page": 62,
@@ -123,6 +149,8 @@
       "report_id": "1225550236"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "资源获取与勘查",
       "plan_summary": "关注铜、金等紧缺矿种及锌等高潜力矿种，加大锂、钴、镍等新能源矿产资源获取",
       "source_page": 62,
@@ -132,6 +160,8 @@
       "report_id": "1225550236"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "国际化人才结构",
       "plan_summary": "全面推进管理与技术国际化人才实现“双50”目标",
       "source_page": 62,
@@ -141,6 +171,8 @@
       "report_id": "1225550236"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "2024年主要矿产品产量计划",
       "plan_summary": "2024年计划矿产铜111万吨、矿产金73.5吨、矿产锌（铅）47万吨、当量碳酸锂2.5万吨、矿产银420吨、矿产钼0.9万吨，为指导性指标。",
       "source_page": 56,
@@ -150,6 +182,8 @@
       "report_id": "1225550239"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "安全生产目标",
       "plan_summary": "坚持“零工亡”目标，重塑安全管理系统。",
       "source_page": 56,
@@ -159,6 +193,8 @@
       "report_id": "1225550239"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "成本控制",
       "plan_summary": "将控本纳入中心工作，坚决遏制成本上升趋势。",
       "source_page": 56,
@@ -168,6 +204,8 @@
       "report_id": "1225550239"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "投资管控",
       "plan_summary": "投资重点转向战略性主营矿种重大项目、快速增效项目，严控无效低效投资。",
       "source_page": 56,
@@ -177,6 +215,8 @@
       "report_id": "1225550239"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "建设投资成本与采购物流成本",
       "plan_summary": "严控建设投资成本，构建全球自主购销和物资保障体系，显著降低采购物流仓储成本。",
       "source_page": 56,
@@ -186,6 +226,8 @@
       "report_id": "1225550239"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "铜板块增量与稳产",
       "plan_summary": "推动巨龙铜矿二期及朱诺铜矿、卡莫阿铜矿三期及冶炼厂、丘卡卢-佩吉铜金矿下部矿带及JM铜矿等贡献增量，紫金山铜金矿、多宝山铜业、阿舍勒铜业稳产高产。",
       "source_page": 57,
@@ -195,6 +237,8 @@
       "report_id": "1225550239"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "金板块达产增效与投产",
       "plan_summary": "加快罗斯贝尔金矿、波格拉金矿、诺顿金田、奥罗拉金矿及山西紫金、贵州紫金等达产增效，确保武里蒂卡金矿、奥同克、泽拉夫尚、陇南紫金稳产增产，推进萨瓦亚尔顿金矿、海域金矿建成投产。",
       "source_page": 57,
@@ -204,6 +248,8 @@
       "report_id": "1225550239"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "锂项目建设运营",
       "plan_summary": "精准确定“两湖两矿”锂项目建设运营方式，道县硬岩锂矿、拉果错盐湖锂矿、3Q盐湖锂矿一期适时投产、二期启动建设，推进马诺诺锂矿东北部勘查开发及配套基础设施。",
       "source_page": 57,
@@ -213,6 +259,8 @@
       "report_id": "1225550239"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "钼等其他矿种协同增效",
       "plan_summary": "加快安徽金寨全球储量最大单体钼矿建设开发，协同巨龙铜矿、多宝山铜矿钼资源，推动公司成长为全球最重要钼生产企业。",
       "source_page": 57,
@@ -222,6 +270,8 @@
       "report_id": "1225550239"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "冶炼及新能源新材料产业链",
       "plan_summary": "实现冶炼及新能源新材料项目强链、延链、补链，探索在全球产业价值高地投资矿产冶炼加工基地的可行性。",
       "source_page": 57,
@@ -231,6 +281,8 @@
       "report_id": "1225550239"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "科技研发与关键问题攻关",
       "plan_summary": "全力以赴重组申报国家重点实验室，解决地、采、选、冶、环“卡脖子”关键问题。",
       "source_page": 57,
@@ -240,6 +292,8 @@
       "report_id": "1225550239"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "2025年主要矿产品产量计划",
       "plan_summary": "2025年计划矿产铜115万吨、矿产金85吨、矿产锌（铅）44万吨、当量碳酸锂4万吨、矿产银450吨、矿产钼1万吨，为指导性指标。",
       "source_page": 55,
@@ -249,6 +303,8 @@
       "report_id": "1225550234"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "成本控制与提质增效",
       "plan_summary": "以成本控制为抓手，落实“提质、控本、增效”工作总方针，实现经济社会效益最大化。",
       "source_page": 55,
@@ -258,6 +314,8 @@
       "report_id": "1225550234"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "产能释放与生产经营计划达成",
       "plan_summary": "新建和扩改项目力争“投产即达产”，严控不必要开支，全面达成生产经营各项计划任务指标。",
       "source_page": 56,
@@ -267,6 +325,8 @@
       "report_id": "1225550234"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "投资控制与降本",
       "plan_summary": "建设国际化全面预算管理体系，强化建设投资控制，强化贸易物流采购协同增效降本。",
       "source_page": 56,
@@ -276,6 +336,8 @@
       "report_id": "1225550234"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "重大建设项目推进",
       "plan_summary": "推进西藏巨龙铜矿二期及朱诺铜矿、雄村铜矿，黑龙江铜山深部矿、福建紫金山罗卜岭铜矿、安徽金寨钼矿等项目建设。",
       "source_page": 56,
@@ -285,6 +347,8 @@
       "report_id": "1225550234"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "境外项目建设与并购",
       "plan_summary": "推进塞尔维亚JM铜矿和丘卡卢-佩吉铜矿下部带崩落法采矿及玛格铜金矿、阿瑞那铜金矿、卡莫阿铜矿扩建及冶炼厂等项目建设，加快加纳Akyem金矿交割及后续技改。",
       "source_page": 56,
@@ -294,6 +358,8 @@
       "report_id": "1225550234"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "锂项目建设与收购",
       "plan_summary": "有序安排“两湖两矿”锂项目建设及投产，推进藏格矿业控制权收购及锂钾项目建设。",
       "source_page": 56,
@@ -303,6 +369,8 @@
       "report_id": "1225550234"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "供应链协同增效",
       "plan_summary": "发挥冶炼与加工及延伸材料、新能源产业和采购、物流、销售等供应链体系协同增效，推进采矿工程、矿建及安装自营。",
       "source_page": 56,
@@ -312,6 +380,8 @@
       "report_id": "1225550234"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "全球资源并购与找矿增储",
       "plan_summary": "适时面向全球资源并购及自主找矿勘查增储，实现主营矿种资源、产能及效益规模持续扩张。",
       "source_page": 56,
@@ -321,6 +391,8 @@
       "report_id": "1225550234"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "科技创新与智能化",
       "plan_summary": "攻克矿山综合找矿预测、高海拔露天采矿、大规模崩落法采矿、盐湖提锂工艺等原创性领先技术研发，加快智能化应用布局。",
       "source_page": 56,
@@ -330,6 +402,8 @@
       "report_id": "1225550234"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "海外冶炼加工基地与贸易物流一体化",
       "plan_summary": "研究推进海外资源材料冶炼加工基地近岸建设方案，推进贸易物流全球一体化管理，实现产融贸整体效率提升。",
       "source_page": 56,
@@ -339,6 +413,8 @@
       "report_id": "1225550234"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "ESG治理与节能降碳",
       "plan_summary": "完善紫金特色先进ESG治理体系，细化“一企一策”降碳路径，提升清洁可再生能源占比，驱动全产业链节能降碳。",
       "source_page": 56,
@@ -348,6 +424,8 @@
       "report_id": "1225550234"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "安全管理",
       "plan_summary": "构建紫金“大安全”观，补齐安全管理短板，严格承包商一体化管理，提升本质安全水平。",
       "source_page": 56,
@@ -357,6 +435,8 @@
       "report_id": "1225550234"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "2026年主要矿产品产量计划",
       "plan_summary": "2026年计划矿产金105吨、矿产铜120万吨、矿产银520吨、当量碳酸锂12万吨、矿产锌（铅）40万吨、矿产钼1.5万吨，为指导性指标。",
       "source_page": 57,
@@ -366,6 +446,8 @@
       "report_id": "1225550242"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "资源储备与找矿",
       "plan_summary": "以金、铜为重点矿种，稳固并提升锌、银、钼等矿产品产量及资源储备，力争自主找矿勘探实现新的重大突破。",
       "source_page": 57,
@@ -375,6 +457,8 @@
       "report_id": "1225550242"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "并购与战略性投资",
       "plan_summary": "持续关注优质上市企业并购重组机会，积极寻求通过战略性投资成为控股股东或重要股东。",
       "source_page": 57,
@@ -384,6 +468,8 @@
       "report_id": "1225550242"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "金铜主力矿种产能释放与重点项目建设",
       "plan_summary": "释放金、铜主力矿种产能，推进阿基姆、瑞果多、罗斯贝尔金矿技改扩建论证实施，推进丘卡卢-佩吉、JM铜矿、阿瑞那二期、朱诺、海域金矿等重点项目建设，推进卡莫阿-卡库拉卡库拉矿段复产和三期达产，开展巨龙铜矿三期论证。",
       "source_page": 57,
@@ -393,6 +479,8 @@
       "report_id": "1225550242"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "锂板块产能增长",
       "plan_summary": "实现“两湖两矿”项目全面达产并有序推进二期建设，加快藏格矿业锂板块资源潜力释放，推动公司成为全球最大的锂生产企业之一。",
       "source_page": 57,
@@ -402,6 +490,8 @@
       "report_id": "1225550242"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "锌（铅）与钼板块",
       "plan_summary": "稳固锌（铅）产量、推动伴生银矿山产能提升；加快沙坪沟钼矿建设，联同现有项目伴生钼资源，推动公司成为全球最大的钼生产企业之一。",
       "source_page": 57,
@@ -411,6 +501,8 @@
       "report_id": "1225550242"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "关键技术攻坚与自营体系建设",
       "plan_summary": "深化“矿石流五环归一”矿业工程管理模式应用，重点攻坚崩落法采矿、高原与深部绿色高效开采、低品位难选冶资源回收等关键技术，加强自营体系建设。",
       "source_page": 58,
@@ -420,6 +512,8 @@
       "report_id": "1225550242"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "数字智能化转型",
       "plan_summary": "推进生产经营活动信息化覆盖与智能化升级，打造高原矿山无人化、井下智能化、大型化装备应用等标杆项目，推动电动矿卡、智能装备在矿山规模化应用。",
       "source_page": 58,
@@ -429,6 +523,8 @@
       "report_id": "1225550242"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "成本控制与资金效率",
       "plan_summary": "把成本控制摆在运营核心位置，重视采矿、设备维修等关键环节自营能力建设，坚持“现金为王”开展项目全生命周期管理，将预算执行与资金效率纳入关键绩效评价。",
       "source_page": 58,
@@ -438,6 +534,8 @@
       "report_id": "1225550242"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "全球化运营与人才梯队",
       "plan_summary": "实现从“中国总部管理全球”到“全球体系运营全球”的思维与能力升级，大幅提升海外项目所在国本土高管、技术骨干比重，构建完善的人才梯队体系。",
       "source_page": 58,
@@ -447,6 +545,8 @@
       "report_id": "1225550242"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "安全生产",
       "plan_summary": "打赢安全生产翻身仗，提升本质安全水平，对隐患和违章行为“零容忍”，构建“一体化安全能力”，推动科技强安。",
       "source_page": 58,
@@ -456,6 +556,8 @@
       "report_id": "1225550242"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "依法合规与资产安全",
       "plan_summary": "加强国际通行规则和国别法律政策研究，遵从项目所在国家和地区法律、道德、社会、经济和人权标准，确保资产运行安全可靠。",
       "source_page": 58,

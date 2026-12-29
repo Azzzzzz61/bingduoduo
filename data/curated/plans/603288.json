@@ -6,6 +6,8 @@
   },
   "plans": [
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "营业收入目标",
       "plan_summary": "2022年公司计划营业收入目标为280亿元。",
       "source_page": 29,
@@ -15,6 +17,8 @@
       "report_id": "1212671753"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "利润目标",
       "plan_summary": "2022年公司计划利润目标为74.7亿元。",
       "source_page": 29,
@@ -24,6 +28,8 @@
       "report_id": "1212671753"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "市场转型与渠道拓展",
       "plan_summary": "加快市场转型发展，拉大酱油、蚝油、酱料三大核心品类领先优势，加快醋、料酒品类非常规发展，在新零售、大客户等渠道取得实质突破。",
       "source_page": 30,
@@ -33,6 +39,8 @@
       "report_id": "1212671753"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "基地建设与产能释放",
       "plan_summary": "有序加快各生产基地建设，加快产能释放。",
       "source_page": 30,
@@ -42,6 +50,8 @@
       "report_id": "1212671753"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "科技创新与研发投入",
       "plan_summary": "继续加大科研投入和创新力度，加快核心技术、前沿技术、核心菌种等研究及成果转化。",
       "source_page": 30,
@@ -51,6 +61,8 @@
       "report_id": "1212671753"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "产品创新与新消费",
       "plan_summary": "继续重视和加大产品创新力度，响应需求侧多元化、碎片化、个性化需求，推出更多有竞争力的产品。",
       "source_page": 30,
@@ -60,6 +72,8 @@
       "report_id": "1212671753"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "新业务突破",
       "plan_summary": "带动多产品、中央厨房、健康产业、出口业务等新业务取得非常规突破，加快多业务平台建立并快速做大。",
       "source_page": 30,
@@ -69,6 +83,8 @@
       "report_id": "1212671753"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "自主经营改革",
       "plan_summary": "深入推进事业部制、法人公司、各业务主体的自主经营模式改革，加快业务裂变和团队裂变。",
       "source_page": 30,
@@ -78,6 +94,8 @@
       "report_id": "1212671753"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "营业收入",
       "plan_summary": "2023年计划营业收入目标为281.7亿元",
       "source_page": 29,
@@ -87,6 +105,8 @@
       "report_id": "1216595423"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "归母净利润",
       "plan_summary": "2023年计划归母净利目标为68.2亿元",
       "source_page": 29,
@@ -96,6 +116,8 @@
       "report_id": "1216595423"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "核心产品品质与领先优势",
       "plan_summary": "继续坚守传统酿造工艺与现代化生产融合，坚持天然发酵，利用技术革新迭代全流程质量控制标准，以健康、美味、安全的产品保持调味品市场领先优势",
       "source_page": 29,
@@ -105,6 +127,8 @@
       "report_id": "1216595423"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "发酵核心技术研发",
       "plan_summary": "聚焦发酵核心技术研究，并有策略地将竞争优势延伸至更多业务板块",
       "source_page": 29,
@@ -114,6 +138,8 @@
       "report_id": "1216595423"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "渠道与营销",
       "plan_summary": "2023年着力提高消费产品品质、促进消费渠道全域发展、培育新型消费业态，夯实分销动销能力，以消费者为中心塑造新营销模式",
       "source_page": 29,
@@ -123,6 +149,8 @@
       "report_id": "1216595423"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "品质与食品安全保障",
       "plan_summary": "继续强化科技自立自强，在产品品质稳定与食品安全上打造更高保障体系",
       "source_page": 29,
@@ -132,6 +160,8 @@
       "report_id": "1216595423"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "内部体系改革与风险管控",
       "plan_summary": "有序推进企业内部体系和机制改革，从专业化角度为风险管控赋能，提升风险应对能力",
       "source_page": 29,
@@ -141,6 +171,8 @@
       "report_id": "1216595423"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "营业收入目标",
       "plan_summary": "2024年计划营业收入目标为275.1亿元",
       "source_page": 27,
@@ -150,6 +182,8 @@
       "report_id": "1219879610"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "归母净利润目标",
       "plan_summary": "2024年计划归母净利目标为62.3亿元",
       "source_page": 27,
@@ -159,6 +193,8 @@
       "report_id": "1219879610"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "精品工程与大单品培育",
       "plan_summary": "2024年及四五规划期间坚持精品工程方针，力争培育更多精品、大单品，引领各品类发展",
       "source_page": 28,
@@ -168,6 +204,8 @@
       "report_id": "1219879610"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "产品理念与市场职能穿透",
       "plan_summary": "2024年坚持用户为中心的产品理念，加快市场职能穿透，拉通研发端到销售端链条转型",
       "source_page": 28,
@@ -177,6 +215,8 @@
       "report_id": "1219879610"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "市场链能力重构",
       "plan_summary": "2024年通过提高网络承载力、夯实品类结构、创新营销业务模式推进市场链稳定发展",
       "source_page": 28,
@@ -186,6 +226,8 @@
       "report_id": "1219879610"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "供应链能力重构",
       "plan_summary": "2024年打造供应链极致服务能力，从园区布局、柔性供应网络、物流仓网体系等方面实现端到端系统性能力提升",
       "source_page": 28,
@@ -195,6 +237,8 @@
       "report_id": "1219879610"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "科技创新与竞争力",
       "plan_summary": "以科技创新为驱动，加大加速在行业中的科技竞争力",
       "source_page": 28,
@@ -204,6 +248,8 @@
       "report_id": "1219879610"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "自主经营机制",
       "plan_summary": "2024年继续深化推进自主经营，强化责权利匹配与业绩贡献分享机制",
       "source_page": 28,
@@ -213,6 +259,8 @@
       "report_id": "1219879610"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "绿色酿造与智能制造",
       "plan_summary": "坚持科技创新及智能制造发展，构建科技含量高、资源消耗低、环境污染少的绿色酿造发展模式",
       "source_page": 28,
@@ -222,6 +270,8 @@
       "report_id": "1219879610"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "科技立企与研发投入",
       "plan_summary": "2025年将“科技立企”作为核心工作，结合既有研发优势持续投入，并加强与相关方在科技领域的合作。",
       "source_page": 30,
@@ -231,6 +281,8 @@
       "report_id": "1222994233"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "生产制造转型升级",
       "plan_summary": "坚持精益化和数字化结合，推进生产制造向工业4.0转型升级，提高柔性响应能力、提升生产效率。",
       "source_page": 30,
@@ -240,6 +292,8 @@
       "report_id": "1222994233"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "生产基地建设",
       "plan_summary": "以高明生产基地为起点，持续打造更多具有国际领先水平的生产基地。",
       "source_page": 30,
@@ -249,6 +303,8 @@
       "report_id": "1222994233"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "市场网络与渠道建设",
       "plan_summary": "继续将市场网络向深、向前、向专布局，利用现有网络承载力并通过精细化营销和数字营销联动更多终端。",
       "source_page": 30,
@@ -258,6 +314,8 @@
       "report_id": "1222994233"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "多端口渠道体系",
       "plan_summary": "继续加快构建多端口渠道的体系化能力，用立体化销售渠道提升渠道竞争力。",
       "source_page": 30,
@@ -267,6 +325,8 @@
       "report_id": "1222994233"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "多品类协同发展",
       "plan_summary": "坚持多品类协同发展策略，用技术优势打磨产品，做好每一个细分品类。",
       "source_page": 30,
@@ -276,6 +336,8 @@
       "report_id": "1222994233"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "用户需求敏捷反应机制",
       "plan_summary": "加速构建洞察用户需求的敏捷反应机制，精准把握市场需求变化带来的机遇。",
       "source_page": 30,
@@ -285,6 +347,8 @@
       "report_id": "1222994233"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人才机制与自主经营管理",
       "plan_summary": "2025年持续升级机制模式和文化内核，并继续深化自主经营管理模式，激发员工活力及创造力。",
       "source_page": 30,
@@ -294,6 +358,8 @@
       "report_id": "1222994233"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "绿色发展与绿色供应链",
       "plan_summary": "建立和完善高科技、低能耗、少污染的绿色发展模式，携手供应链合作伙伴探索节能环保发展路线，打造绿色供应链。",
       "source_page": 30,
@@ -303,6 +369,8 @@
       "report_id": "1222994233"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "核心业务与基本盘",
       "plan_summary": "2026年强化核心品类质价比、心价比，围绕消费场景深挖产品应用价值，促进基本盘稳中有进发展。",
       "source_page": 43,
@@ -312,6 +380,8 @@
       "report_id": "1225038237"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "渠道建设",
       "plan_summary": "2026年迭代升级渠道优势，推动市场网络向深、向前、向专布局，精耕渠道、创新数字化营销、提效客制化及强化赋能体系。",
       "source_page": 44,
@@ -321,6 +391,8 @@
       "report_id": "1225038237"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "海外渠道",
       "plan_summary": "2026年有定力且有序推进海外渠道建设，务实走好海外发展每一步。",
       "source_page": 44,
@@ -330,6 +402,8 @@
       "report_id": "1225038237"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "研发投入与技术创新",
       "plan_summary": "2026年继续保持研发投入，围绕品质提升、风味优化和功能创新等方向持续突破。",
       "source_page": 44,
@@ -339,6 +413,8 @@
       "report_id": "1225038237"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "智能化与AI应用",
       "plan_summary": "2026年以高明灯塔工厂为标杆加速智能化生产基地打造升级，推动AI在研发、生产、供应链、营销、管理等全链条深度融合，提高全链运营效率。",
       "source_page": 44,
@@ -348,6 +424,8 @@
       "report_id": "1225038237"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "组织与激励机制",
       "plan_summary": "2026年继续深化自主经营管理模式，设置包括员工持股计划在内的多元激励机制。",
       "source_page": 44,
@@ -357,6 +435,8 @@
       "report_id": "1225038237"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "生态合作",
       "plan_summary": "2026年创造更多生态机会，让科技、信息、资源等在生态圈内流动赋能，以生态合力实现共赢。",
       "source_page": 44,

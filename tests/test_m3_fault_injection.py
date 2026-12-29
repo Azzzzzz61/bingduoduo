@@ -23,6 +23,7 @@ from unittest.mock import Mock, patch
 
 import fitz
 import requests
+from jsonschema import ValidationError
 
 from bingduoduo import cli, collect, extract, publish, sections, sync, verify
 from bingduoduo.classifications import digest
@@ -36,6 +37,7 @@ from bingduoduo.config import (
     save_json,
 )
 from bingduoduo.extract import BudgetExceeded, Engine, _empty_reason
+from bingduoduo.schemas import validate_plan_file
 
 
 def api_response(data: dict[str, Any], prompt_tokens: int = 100, completion_tokens: int = 50) -> Mock:
@@ -1117,6 +1119,66 @@ class CoverageStateVerifyTests(unittest.TestCase):
                 index=paths["index"], plans=paths["plans"], ledgers=paths["ledgers"],
             )
         return code, out.getvalue() + err.getvalue()
+
+    def test_verify_rejects_unaligned_native_and_forged_backfill(self) -> None:
+        paths = self.build_verify_files()
+        plan = dict(report_year=2024, planning_year=2025, report_id="1001", topic="收入",
+                    plan_summary="收入增长", source_page=1, source_quote="计划原文", target_type="可验事项")
+        ledger_path = paths["ledgers"] / "2025.json"
+        ledger = load_json(ledger_path)
+        item = ledger["companies"][0]["items"][0]
+        # 即便公司和年份碰巧在历史清单内，未标注或冒用标记的其他公告都不能跳过核验。
+        for origin in ({}, {"target_type_source": "backfill"}):
+            source = {**plan, **origin}
+            for label, sources, change in (
+                ("对齐", [source], {}),
+                ("LEN", [source, source], {}),
+                ("QUOTE", [source], {"plan_quote": "其他原句"}),
+                ("PAGE", [source], {"plan_page": 2}),
+                ("STATUS", [source], {"target_type": "方向表述", "status": "方向性"}),
+            ):
+                with self.subTest(origin=origin, label=label):
+                    save_json(paths["plans"] / "600048.json", dict(
+                        schema_version="1.0", company=dict(code="600048", name="保利发展"), plans=sources))
+                    ledger["companies"][0]["items"] = [{**item, **change}]
+                    save_json(ledger_path, ledger)
+                    result, output = self.run_isolated_verify(paths)
+                    if label == "对齐":
+                        self.assertEqual(result, 0, output)
+                    else:
+                        self.assertEqual(result, 1, output)
+                        self.assertIn("须保留全部计划" if label == "LEN" else "与原计划或分型不符", output)
+
+    def test_backfill_schema_and_routing(self) -> None:
+        data = dict(schema_version="1.0", company=dict(code="600048", name="保利发展"))
+        base = dict(report_year=2024, planning_year=2025, report_id="1001", topic="收入",
+                    plan_summary="收入增长", source_page=1, source_quote="营收增长10%",
+                    target_type_source="backfill")
+        valid = dict(base, target_type="数值")
+        validate_plan_file(dict(data, plans=[valid]))
+        for invalid in (base, dict(valid, target_type_source="legacy"), dict(valid, target_type="其他")):
+            with self.subTest(invalid=invalid), self.assertRaises(ValidationError):
+                validate_plan_file(dict(data, plans=[invalid]))
+        with self.assertRaisesRegex(ValueError, "回填分型与路由不符"):
+            validate_plan_file(dict(data, plans=[dict(valid, target_type="方向表述")]))
+        native = dict(valid)
+        del native["target_type_source"]
+        with self.assertRaisesRegex(ValueError, "同一公告"):
+            validate_plan_file(dict(data, plans=[valid, native]))
+        validate_plan_file(dict(data, plans=[valid, dict(native, report_id="1002",
+                                                         report_year=2025, planning_year=2026)]))
+
+    def test_backfill_requires_exact_published_pair(self) -> None:
+        plan = dict(report_id="1001", target_type_source="backfill", target_type="数值")
+        company = dict(code="600048", items=[dict(id="600048-2025-01", status="方向性")])
+        locks = {"600048-2025": digest([[plan], company])}
+        self.assertTrue(verify._matches_backfill([plan], company, 2025, locks))
+        self.assertFalse(verify._matches_backfill([plan, plan], company, 2025, locks))
+        self.assertFalse(verify._matches_backfill([plan], dict(company, items=[]), 2025, locks))
+        self.assertFalse(verify._matches_backfill([plan], company, 2026, locks))
+        del plan["target_type_source"]
+        locks["600048-2025"] = digest([[plan], company])
+        self.assertFalse(verify._matches_backfill([plan], company, 2025, locks))
 
     def test_verify_accepts_new_stock_states_and_rejects_bad_reasons(self) -> None:
         paths = self.build_verify_files()

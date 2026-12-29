@@ -6,6 +6,8 @@
   },
   "plans": [
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "汽车业务产能扩充",
       "plan_summary": "持续加大产能扩充力度，以满足快速爆发的市场需求",
       "source_page": 31,
@@ -15,6 +17,8 @@
       "report_id": "1212730520"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "乘用车产品矩阵与渠道",
       "plan_summary": "加速推陈出新，完善新能源汽车产品矩阵，并依托王朝网及海洋网等多渠道平台提供服务",
       "source_page": 31,
@@ -24,6 +28,8 @@
       "report_id": "1212730520"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "海外乘用车布局",
       "plan_summary": "继续加码新能源乘用车在全球范围内的布局",
       "source_page": 31,
@@ -33,6 +39,8 @@
       "report_id": "1212730520"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "汽车智能化",
       "plan_summary": "持续加大汽车智能化的开拓力度，探索与国际伙伴合作",
       "source_page": 31,
@@ -42,6 +50,8 @@
       "report_id": "1212730520"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "市场化布局与战略投资",
       "plan_summary": "培育更多具有市场竞争力的业务实现市场化运营，并通过战略投资在产业链上下游核心领域布局",
       "source_page": 31,
@@ -51,6 +61,8 @@
       "report_id": "1212730520"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "手机部件及组装业务",
       "plan_summary": "配合客户需求，积极扩大零部件及组装业务市场份额，深挖北美大客户核心产品业务机会",
       "source_page": 31,
@@ -60,6 +72,8 @@
       "report_id": "1212730520"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "汽车智能系统业务",
       "plan_summary": "继续累积技术研发经验，抢占海内外市场",
       "source_page": 32,
@@ -69,6 +83,8 @@
       "report_id": "1212730520"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "医疗健康业务",
       "plan_summary": "强化专业业务团队，加大研发投入，培养新的增长动力",
       "source_page": 32,
@@ -78,6 +94,8 @@
       "report_id": "1212730520"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "二次充电电池业务",
       "plan_summary": "推进新技术应用，拓展客户基础，推动相关产品市场份额持续提升",
       "source_page": 32,
@@ -87,6 +105,8 @@
       "report_id": "1212730520"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "光伏业务",
       "plan_summary": "集中资源推动产品转型升级及技术突破",
       "source_page": 32,
@@ -96,6 +116,8 @@
       "report_id": "1212730520"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "新能源汽车核心技术研发",
       "plan_summary": "继续深化新能源汽车核心技术研发，并于2023年1月正式发布「易四方」技术。",
       "source_page": 28,
@@ -105,6 +127,8 @@
       "report_id": "1216246589"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "高端品牌与品牌矩阵",
       "plan_summary": "2023年正式发布全新百万级高端品牌「仰望」，并推出一个专业性、个性化的全新品牌，形成四大品牌矩阵。",
       "source_page": 28,
@@ -114,6 +138,8 @@
       "report_id": "1216246589"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "新车型上市",
       "plan_summary": "「腾势N7」三月亮相并将于年内正式上市；「仰望U8」和「仰望U9」于一月亮相。",
       "source_page": 28,
@@ -123,6 +149,8 @@
       "report_id": "1216246589"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "海外乘用车业务",
       "plan_summary": "加速海外市场开拓，推进出海进程，携手合作伙伴深耕海外各地市场。",
       "source_page": 28,
@@ -132,6 +160,8 @@
       "report_id": "1216246589"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "纯电动大巴业务",
       "plan_summary": "继续助力全球公交系统绿色升级，推出零排放高质绿色环保公共交通产品及服务。",
       "source_page": 28,
@@ -141,6 +171,8 @@
       "report_id": "1216246589"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "城市轨道交通业务",
       "plan_summary": "推广「云轨」及「云巴」，不断开拓城市应用和国际合作。",
       "source_page": 28,
@@ -150,6 +182,8 @@
       "report_id": "1216246589"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "市场化布局与战略投资",
       "plan_summary": "培育更多具有市场竞争力的业务，实现市场化运营；通过战略投资等方式在产业链核心领域布局。",
       "source_page": 28,
@@ -159,6 +193,8 @@
       "report_id": "1216246589"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "二次充电电池业务",
       "plan_summary": "积极推进创新技术应用，进一步扩大客户基础和业务范围。",
       "source_page": 28,
@@ -168,6 +204,8 @@
       "report_id": "1216246589"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "光伏业务",
       "plan_summary": "集中资源，着力技术研发，推动产品转型升级。",
       "source_page": 28,
@@ -177,6 +215,8 @@
       "report_id": "1216246589"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "手机部件及组装业务",
       "plan_summary": "加大核心技术研发，强化垂直整合优势，深化大客户战略，持续加大研发投入。",
       "source_page": 29,
@@ -186,6 +226,8 @@
       "report_id": "1216246589"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "消费电子业务",
       "plan_summary": "深入参与海外大客户核心业务，提升核心产品份额并开拓新品类，聚焦安卓领域中高端产品。",
       "source_page": 29,
@@ -195,6 +237,8 @@
       "report_id": "1216246589"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "新型智能产品业务",
       "plan_summary": "加速推进与国内外客户的项目合作，把握全球新型智能产品市场机遇，带动业务规模迈向新高。",
       "source_page": 29,
@@ -204,6 +248,8 @@
       "report_id": "1216246589"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "新能源汽车市场",
       "plan_summary": "预期2024年中国新能源汽车市场延续强劲增长，进入千万辆级时代，渗透率有望再突破。",
       "source_page": 36,
@@ -213,6 +259,8 @@
       "report_id": "1219412018"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "汽车及电池业务战略",
       "plan_summary": "坚定发展战略，强化核心技术自主可控，提升产品竞争力，推进多品牌矩阵建设，加速业务出海。",
       "source_page": 36,
@@ -222,6 +270,8 @@
       "report_id": "1219412018"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "新能源乘用车核心技术",
       "plan_summary": "继续深化核心技术研发，夯实电动化优势，引领智能化发展。",
       "source_page": 36,
@@ -231,6 +281,8 @@
       "report_id": "1219412018"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "多品牌与产品矩阵",
       "plan_summary": "持续推进多品牌策略，完善产品矩阵，开启全新产品周期，多款新车型陆续释放。",
       "source_page": 36,
@@ -240,6 +292,8 @@
       "report_id": "1219412018"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "海外乘用车业务",
       "plan_summary": "加速开拓海外市场，拓宽产品矩阵，深耕海外市场，更多滚装船陆续投入运营保障出海运力。",
       "source_page": 36,
@@ -249,6 +303,8 @@
       "report_id": "1219412018"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "纯电动大巴",
       "plan_summary": "继续助力全球公交系统绿色升级，推出零排放高质量绿色环保公共交通产品及服务。",
       "source_page": 36,
@@ -258,6 +314,8 @@
       "report_id": "1219412018"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "城市轨道交通",
       "plan_summary": "在绿色低碳、智能智慧、集成高效等方面创新，推广云轨及云巴，开拓城市应用和国际合作。",
       "source_page": 37,
@@ -267,6 +325,8 @@
       "report_id": "1219412018"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "二次充电电池",
       "plan_summary": "持续提升自主创新和研发能力，推进新技术应用及产品升级，拓展客户基础和业务范围，提升市场份额。",
       "source_page": 37,
@@ -276,6 +336,8 @@
       "report_id": "1219412018"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "光伏业务",
       "plan_summary": "把握市场发展脉络，着力技术研发，集中资源投入，推动产品转型升级。",
       "source_page": 37,
@@ -285,6 +347,8 @@
       "report_id": "1219412018"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "手机部件及组装业务",
       "plan_summary": "把握市场机遇，布局核心技术研发及创新，加强垂直整合优势，深化大客户策略，带动业务及收入规模持续壮大。",
       "source_page": 37,
@@ -294,6 +358,8 @@
       "report_id": "1219412018"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "消费电子业务",
       "plan_summary": "把握AI、钛金属材料等新应用机遇，扩大市场份额，深挖海外大客户核心业务潜力，提高核心产品份额，开拓新品类。",
       "source_page": 37,
@@ -303,6 +369,8 @@
       "report_id": "1219412018"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "新型智能产品业务",
       "plan_summary": "看好AI服务器市场前景，持续投入研发资源，加大布局AI服务器相关产品和解决方案，开拓新品类和新市场。",
       "source_page": 37,
@@ -312,6 +380,8 @@
       "report_id": "1219412018"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "汽车及电池业务发展战略",
       "plan_summary": "坚定发展战略，强化核心技术自主可控，持续提升产品竞争力，推进多品牌矩阵建设，加速业务出海",
       "source_page": 42,
@@ -321,6 +391,8 @@
       "report_id": "1222881496"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "研发投入与智电技术",
       "plan_summary": "持续加大研发投入，深化电动化、智能化核心技术研发，推动产品升级",
       "source_page": 42,
@@ -330,6 +402,8 @@
       "report_id": "1222881496"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "品牌高端化与市场份额",
       "plan_summary": "完善品牌高端化战略布局，推出更多细分市场车型，持续提升汽车市场份额",
       "source_page": 42,
@@ -339,6 +413,8 @@
       "report_id": "1222881496"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "海外业务与产能布局",
       "plan_summary": "加速完善海外多区域产能布局及销售网络搭建，提升自有出口运力，深耕海外市场",
       "source_page": 42,
@@ -348,6 +424,8 @@
       "report_id": "1222881496"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "二次充电电池业务",
       "plan_summary": "提升自主创新和研发能力，推进新技术应用及产品升级，拓展客户基础与国内外业务范围，扩大市场份额",
       "source_page": 43,
@@ -357,6 +435,8 @@
       "report_id": "1222881496"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "光伏业务",
       "plan_summary": "紧抓市场趋势，推动技术突破，完善产品升级转型，满足国内外光伏装机需求",
       "source_page": 43,
@@ -366,6 +446,8 @@
       "report_id": "1222881496"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "手机部件及组装业务",
       "plan_summary": "加强核心技术研发及高端制造创新能力，提升垂直整合优势，深化大客户战略合作",
       "source_page": 43,
@@ -375,6 +457,8 @@
       "report_id": "1222881496"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "消费电子海外大客户业务",
       "plan_summary": "深挖海外大客户核心业务潜力，拓展产品品类，提高产品份额及扩大业务规模",
       "source_page": 43,
@@ -384,6 +468,8 @@
       "report_id": "1222881496"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "新型智能产品业务",
       "plan_summary": "依托研发实力、全球化布局和垂直整合优势，开拓高增长潜力的新品类和新市场",
       "source_page": 43,
@@ -393,6 +479,8 @@
       "report_id": "1222881496"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "闪充站建设",
       "plan_summary": "计划于2026年底前在全国建成总计20,000座闪充站，其中18,000座城区「站中站」、2,000座「高速站」。",
       "source_page": 49,
@@ -402,6 +490,8 @@
       "report_id": "1225045351"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "闪充站覆盖",
       "plan_summary": "城区「站中站」实现城区90%区域5公里内覆盖；高速站覆盖近三分之一高速服务区，平均间隔约100公里。",
       "source_page": 49,
@@ -411,6 +501,8 @@
       "report_id": "1225045351"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "插混车型续航",
       "plan_summary": "旗下多款热销插混轿车加推大电池DM-i版本，CLTC纯电续航跃升至210km，综合续航突破2,110km。",
       "source_page": 49,
@@ -420,6 +512,8 @@
       "report_id": "1225045351"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "海外业务拓展",
       "plan_summary": "依托新能源技术与产品优势，延展产品线、完善海外产能与销售网络、构建全球化供应链体系、搭建自有运力体系，并推进高端品牌出海。",
       "source_page": 50,
@@ -429,6 +523,8 @@
       "report_id": "1225045351"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "二次充电电池业务",
       "plan_summary": "通过全产业链整合、全球化布局、技术创新迭代与品牌影响力提升构筑核心壁垒，加快新产品及前沿技术产业化落地，深化国内外市场拓展。",
       "source_page": 50,
@@ -438,6 +534,8 @@
       "report_id": "1225045351"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "光伏业务",
       "plan_summary": "紧抓绿色能源转型机遇，突破关键技术与产品迭代升级，契合国内外光伏装机需求，稳健开拓高质量发展新空间。",
       "source_page": 50,
@@ -447,6 +545,8 @@
       "report_id": "1225045351"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "手机部件及组装业务",
       "plan_summary": "持续深耕核心技术研发，提升高端制造创新能力，加强垂直整合壁垒，深化大客户战略合作，巩固智能终端龙头地位并推动AI算力基础设施新兴业务加速成长。",
       "source_page": 50,
@@ -456,6 +556,8 @@
       "report_id": "1225045351"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "AI算力基础设施业务",
       "plan_summary": "2026年AI算力基础设施业务进入高速增长通道，服务器业务强劲增长，液冷产品进入规模化量产，拓展海内外新客户并加快电源、高速互联等新产品落地。",
       "source_page": 50,

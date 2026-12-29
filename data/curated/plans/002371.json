@@ -6,6 +6,8 @@
   },
   "plans": [
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "科技创新与核心产品竞争力",
       "plan_summary": "以市场需求为导向，加大集成电路先进制程装备研发力度，扩展现有核心装备工艺覆盖率，探索新技术领域产品开发；提升光伏材料、磁性材料及其他新材料设备技术水平并扩充产品线；立足储能及动力电池市场开展固态电池设备开发；持续进行精密电子元器件新产品开发，加快产品升级换代。",
       "source_page": 24,
@@ -15,6 +17,8 @@
       "report_id": "1213168473"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "重大项目建设",
       "plan_summary": "大力推进2021年募集资金项目建设，按计划达成阶段性目标；2022年“半导体装备产业化基地扩产项目（四期）”及“高精密电子元器件产业化基地扩产项目（三期）”全面开工建设，“高端半导体装备研发项目”按计划推进关键核心设备开发。",
       "source_page": 24,
@@ -24,6 +28,8 @@
       "report_id": "1213168473"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "重大项目建设",
       "plan_summary": "2022年“半导体装备产业化基地扩产项目（四期）”及“高精密电子元器件产业化基地扩产项目（三期）”全面开工建设，“高端半导体装备研发项目”按计划推进关键核心设备开发。",
       "source_page": 24,
@@ -33,6 +39,8 @@
       "report_id": "1213168473"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人才队伍建设",
       "plan_summary": "系统性完善干部选拔任用、培训、交流轮岗和退出管理；通过外部引进及内部培养相结合扩大核心人才队伍；完善任职资格体系和职级体系，提高人力资源使用效率。",
       "source_page": 24,
@@ -42,6 +50,8 @@
       "report_id": "1213168473"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "股权激励",
       "plan_summary": "推进股权激励计划实施，实现2018年股权激励计划第三期行权及2019年股权激励计划第一期行权/解除限售；探索多种形式激励模式。",
       "source_page": 24,
@@ -51,6 +61,8 @@
       "report_id": "1213168473"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "集成电路装备",
       "plan_summary": "持续优化产品性能，加速成熟产品市场占有率提升，加大新应用工艺拓展力度",
       "source_page": 26,
@@ -60,6 +72,8 @@
       "report_id": "1216690486"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "第三代半导体装备",
       "plan_summary": "继续深耕衬底和器件关键工艺装备技术，顺应6吋到8吋技术趋势，提升产品竞争力，实现第三代半导体装备业绩快速提升",
       "source_page": 26,
@@ -69,6 +83,8 @@
       "report_id": "1216690486"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "新能源光伏装备",
       "plan_summary": "紧密跟踪技术发展趋势，提前布局新产品/新技术路线，精准匹配客户需求，强化竞争优势构建",
       "source_page": 26,
@@ -78,6 +94,8 @@
       "report_id": "1216690486"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "真空装备",
       "plan_summary": "以PVD、CVD等先进薄膜制备技术为突破，以新能源、新材料、新工艺为开拓方向，实现半导体技术在工业领域的应用及拓展",
       "source_page": 26,
@@ -87,6 +105,8 @@
       "report_id": "1216690486"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "研发投入",
       "plan_summary": "2024年持续保持高强度研发投入，筑牢企业核心竞争力",
       "source_page": 31,
@@ -96,6 +116,8 @@
       "report_id": "1219908921"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "主业方向与新产品开发",
       "plan_summary": "坚持高端电子工艺装备和精密电子元器件主业，加快新技术、新产品、新应用开发与产业化及核心技术研发",
       "source_page": 31,
@@ -105,6 +127,8 @@
       "report_id": "1219908921"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人才队伍建设与激励机制",
       "plan_summary": "加大人才引进力度，制定人才规划与策略，探索建立可持续、市场化的中长期激励机制",
       "source_page": 31,
@@ -114,6 +138,8 @@
       "report_id": "1219908921"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "市场化经营机制改革",
       "plan_summary": "深化市场化经营机制改革，通过对标行业先进推动经营决策、科技创新、人才激励、产业布局等机制优化",
       "source_page": 31,
@@ -123,6 +149,8 @@
       "report_id": "1219908921"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "智能制造能力建设",
       "plan_summary": "以精益化、自动化、数字化、智能化为主线，加大模块化生产单元、新型数字设备及生产过程管理系统投入",
       "source_page": 31,
@@ -132,6 +160,8 @@
       "report_id": "1219908921"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "卓越绩效与质量提升",
       "plan_summary": "全面推行卓越绩效模式，优化流程、满足客户需求、鼓励创新，提升产品和服务质量及管理运营效率",
       "source_page": 31,
@@ -141,6 +171,8 @@
       "report_id": "1219908921"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "投资者回报与风险应对",
       "plan_summary": "加强投资者沟通、提高信息披露透明度，建立完善风险预警和应对机制",
       "source_page": 31,
@@ -150,6 +182,8 @@
       "report_id": "1219908921"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "战略投资与并购整合",
       "plan_summary": "2025年启动战略投资和并购整合，聚焦半导体设备领域，参与设立集成电路装备二期并购基金，支持国产装备、零部件等上下游关键领域。",
       "source_page": 40,
@@ -159,6 +193,8 @@
       "report_id": "1223309278"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "创新驱动与核心技术攻关",
       "plan_summary": "加大关键领域核心技术攻关力度，优化研发资源配置，加速创新成果转化，构建覆盖产品全生命周期的技术储备体系。",
       "source_page": 39,
@@ -168,6 +204,8 @@
       "report_id": "1223309278"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "运营效率与成本管控",
       "plan_summary": "在运营效率、成本管控、风险防范等重点领域实施精准优化，推进数字化、智能化转型与精益生产，构建质量更优、效率更高、成本更可控的制造能力。",
       "source_page": 40,
@@ -177,6 +215,8 @@
       "report_id": "1223309278"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "产品与市场拓展",
       "plan_summary": "持续开发新产品品类，优化产品结构，加强与新能源、AI芯片等新兴领域客户合作，提升产品工艺覆盖度和市场占有率。",
       "source_page": 41,
@@ -186,6 +226,8 @@
       "report_id": "1223309278"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "供应链自主可控",
       "plan_summary": "加快自主可控供应链生态建设、完善供应保障体系，提升零部件国产化率。",
       "source_page": 40,
@@ -195,6 +237,8 @@
       "report_id": "1223309278"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "半导体装备市场拓展",
       "plan_summary": "以高温、高真空、高压热处理、工业PVD、CVD设备为基础，拓展先进薄膜制备技术，加快半导体技术对光学、新型显示等领域赋能，提供全面解决方案。",
       "source_page": 42,
@@ -204,6 +248,8 @@
       "report_id": "1225122918"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "光伏与新型锂电设备",
       "plan_summary": "以扩散氧化、LPCVD、PECVD、热处理、PVD、ALD设备为基础，加快对光伏、新型锂电技术赋能，提供创新解决方案。",
       "source_page": 42,
@@ -213,6 +259,8 @@
       "report_id": "1225122918"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "客户服务与品牌建设",
       "plan_summary": "依托4大区域服务中心、6个备件调拨中心及8个核心备件库房搭建全生命周期服务体系，建立客户反馈—研发优化—产品迭代闭环，定制化成套设备解决方案。",
       "source_page": 42,
@@ -222,6 +270,8 @@
       "report_id": "1225122918"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人才激励与留存",
       "plan_summary": "通过股权激励、员工持股计划绑定核心技术骨干，搭建双导师制并与高校科研院所共建联合实验室，将核心人才流失率控制在较低水平。",
       "source_page": 42,
@@ -231,6 +281,8 @@
       "report_id": "1225122918"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "技术创新与产品对标",
       "plan_summary": "持续聚焦中高端制程，攻坚关键技术，通过基础研发与工程化应用协同推进，力争实现产品性能与国际头部企业对标。",
       "source_page": 42,
@@ -240,6 +292,8 @@
       "report_id": "1225122918"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "质量管控",
       "plan_summary": "以“成就客户，以质取胜”为质量方针，以“让北方华创成为值得信赖的高质量代名词”为质量目标，推动质量管控与技术创新双向驱动。",
       "source_page": 43,
@@ -249,6 +303,8 @@
       "report_id": "1225122918"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "市场竞争与成本管控",
       "plan_summary": "聚焦差异化竞争攻坚中高端制程设备，通过规模化生产、供应链集中采购降低生产成本，合理规划研发投入结构，优先锁定头部晶圆厂长期订单并拓展新兴应用场景。",
       "source_page": 43,
@@ -258,6 +314,8 @@
       "report_id": "1225122918"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "研发投入与技术迭代",
       "plan_summary": "持续加大研发投入，保持研发费用率稳定在高位，搭建全链条研发体系，加快中高端制程设备验证与量产节奏，并强化产学研协同与下游晶圆厂合作。",
       "source_page": 43,
@@ -267,6 +325,8 @@
       "report_id": "1225122918"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "供应链本土化与合规",
       "plan_summary": "继续推进核心零部件本土化替代，联合国内优质供应商开展技术攻关，建立国产化零部件验证与量产体系，构建多元化供应链并强化合规经营管理。",
       "source_page": 43,
@@ -276,6 +336,8 @@
       "report_id": "1225122918"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "并购整合",
       "plan_summary": "精准把控并购节奏，前期开展全面尽调，建立专业化整合团队，搭建技术整合平台，推动标的技术与现有产品体系融合并加速产业化落地。",
       "source_page": 44,

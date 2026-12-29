@@ -6,6 +6,8 @@
   },
   "plans": [
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "整体经营基调",
       "plan_summary": "2022年经营基调为稳健发展、利润健康、提升双满、竞争领先，保持合理增速、调优产品结构、提升核心资源投入产出比与业务盈利能力及利润率。",
       "source_page": 55,
@@ -15,6 +17,8 @@
       "report_id": "1212744421"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "产品规划",
       "plan_summary": "2022年持续优化网络营运模式，区分小件与大件两类货物，提供特快、标快、经济三大主系列产品，实现时效与服务区分的差异化交付。",
       "source_page": 56,
@@ -24,6 +28,8 @@
       "report_id": "1212744421"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "客户经营",
       "plan_summary": "围绕SKA、KA、SME、散单客户分层实施针对性策略，SKA以总对总战略合作提供差异化服务，KA聚焦行业端到端场景解决方案，SME做大业务规模，散单加大时效快递及电商退货散单业务挖掘。",
       "source_page": 56,
@@ -33,6 +39,8 @@
       "report_id": "1212744421"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "网络建设",
       "plan_summary": "持续创新变革营运模式，强化四网融通、科技提效、做强中转、优化陆网、规划筹建鄂州空网枢纽、推动末端网点雾化与数字化管理，实现提效降本。",
       "source_page": 56,
@@ -42,6 +50,8 @@
       "report_id": "1212744421"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "小件产品策略",
       "plan_summary": "2022年保持时效快递与经济快递占比结构平衡发展，时效快递扩展至逆向物流与电商退货领域并推动全环节小时级承诺，经济快递直营电商标快聚焦电商平台与品牌商家，加盟丰网速运聚焦中小客户。",
       "source_page": 56,
@@ -51,6 +61,8 @@
       "report_id": "1212744421"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "大件产品策略",
       "plan_summary": "2022年从扩大服务范围、提升大件时效、专业服务延伸三方面升级大件产品能力，搭建特快、标快、经济三层产品体系。",
       "source_page": 57,
@@ -60,6 +72,8 @@
       "report_id": "1212744421"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "冷运及医药策略",
       "plan_summary": "2022年生鲜速配继续精耕细作做大业务规模，食品冷运提升冷仓、整车、零担、仓配一体产品能力并布局全球食品供应链，医药物流优化仓运配资源、加速数智化升级并加深与上游生产企业战略合作。",
       "source_page": 57,
@@ -69,6 +83,8 @@
       "report_id": "1212744421"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "同城急送策略",
       "plan_summary": "2022年顺丰同城致力于成为优质、高效、全场景的第三方即时配送服务平台，拓展新兴即时配送场景、加大技术创新投入、扩大服务网络和客户规模并改善盈利能力。",
       "source_page": 57,
@@ -78,6 +94,8 @@
       "report_id": "1212744421"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "供应链及国际策略",
       "plan_summary": "国际快递推进全球化网络战略、强化关务能力并深耕东南亚市场；国际货运及代理扩大全货机国际航线网络布局；供应链坚持科技驱动，国内推广成功案例至头部及腰部客户，国际打造端到端国际供应链。",
       "source_page": 57,
@@ -87,6 +105,8 @@
       "report_id": "1212744421"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "整体经营基调",
       "plan_summary": "2023年坚持可持续健康发展，巩固产品时效与服务竞争优势，深耕行业解决方案，保持健康的收入质量与稳健的规模增长。",
       "source_page": 33,
@@ -96,6 +116,8 @@
       "report_id": "1216245203"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "利润健康",
       "plan_summary": "推动精益经营，调优产品成本结构，坚持精益化资源规划与成本管控，提升核心资源投入产出比，确保公司保持健康利润水平。",
       "source_page": 33,
@@ -105,6 +127,8 @@
       "report_id": "1216245203"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "底盘变革",
       "plan_summary": "深化营运模式变革，夯实服务底盘，强化多网融通下的端到端全盘规划能力，以数字化、智能化科技优化底盘能力，提升营运效率。",
       "source_page": 33,
@@ -114,6 +138,8 @@
       "report_id": "1216245203"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "融通突破",
       "plan_summary": "坚持组织、资源、人才、业务融通，实现功能精简、降本增效、专业能力复制推广并保持领先的服务竞争力。",
       "source_page": 33,
@@ -123,6 +149,8 @@
       "report_id": "1216245203"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "产品规划",
       "plan_summary": "2023年在现有产品规划基础上，结合内外部市场变化，做精产品、提升竞争力，以更长远的战略视角进行产品规划。",
       "source_page": 33,
@@ -132,6 +160,8 @@
       "report_id": "1216245203"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "产品定位与做精产品",
       "plan_summary": "明确各类产品定位，针对不同产品开展差异化资源投入构建壁垒；坚持产品端到端全环节优化，实现面客交付质量更优，全面提升客户体验。",
       "source_page": 33,
@@ -141,6 +171,8 @@
       "report_id": "1216245203"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "客户经营",
       "plan_summary": "SKA客户通过总对总战略合作打造行业标杆；KA客户聚焦行业提供端到端场景解决方案；SME客户融通各组织加速标准产品覆盖、做大业务规模；散单客户线上聚集规模流量、线下融通保障。",
       "source_page": 33,
@@ -150,6 +182,8 @@
       "report_id": "1216245203"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "网络建设-多网融通",
       "plan_summary": "扩大资源融通范围，将食品冷运、医药物流、新夏晖、嘉里物流等业务网络规划与运营纳入融通；中转环节提高坪效与资源利用率；运输环节提高整合配载与线路装载率；末端环节降低刚性成本、加密面客终端站点布局。",
       "source_page": 33,
@@ -159,6 +193,8 @@
       "report_id": "1216245203"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "营运能力",
       "plan_summary": "中转环节推动中转产能提升；陆运环节优化运力资源结构、提升自营及C端运力占比，实现全网运力实时监控与调度；末端环节优化小哥作业难度量化耗时模型并迭代数字化运营。",
       "source_page": 34,
@@ -168,6 +204,8 @@
       "report_id": "1216245203"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "时效快递策略",
       "plan_summary": "巩固时效绝对领先优势，提升空网、陆网资源利用率；同城半日达服务扩展至更多城市，保持退货业务稳定增长；航空大件精准投入、差异化拓展业务。",
       "source_page": 34,
@@ -177,6 +215,8 @@
       "report_id": "1216245203"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "经济快递策略",
       "plan_summary": "直营网络产品稳中求进，调优成本结构、实现边际成本效益最大化；丰网速运夯实网络建设、提高自主派送比例，保障电商平台客户体验指数排名稳居前列；仓配一体拓展优势行业客户并持续优化运营成本。",
       "source_page": 34,
@@ -186,6 +226,8 @@
       "report_id": "1216245203"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "快运策略",
       "plan_summary": "To C生活场景强化大件上楼及安装能力、降低成本反哺市场；To B生产场景聚焦工业件、商贸件，坚守“快”的主线、提升“专”的能力，提供高性价比大件陆运服务。",
       "source_page": 34,
@@ -195,6 +237,8 @@
       "report_id": "1216245203"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "冷运及医药策略",
       "plan_summary": "生鲜速配稳固传统强项市场份额并拓展新场景；食品冷运聚焦冰淇淋、低温奶、肉制品、预制菜等行业提升产品能力；医药物流构建平台服务、建立全国医药冷链物流“多仓协同”体系并拓展市场份额。",
       "source_page": 34,
@@ -204,6 +248,8 @@
       "report_id": "1216245203"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "同城急送策略",
       "plan_summary": "顺丰同城专注高质量增长，深耕全场景服务能力，持续拓展自有流量，投入底盘能力建设、科技能力创新和内部经营效率改善，持续提升盈利能力和造血能力。",
       "source_page": 34,
@@ -213,6 +259,8 @@
       "report_id": "1216245203"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "供应链及国际策略",
       "plan_summary": "国际快递深耕东南亚快递和跨境电商物流、辐射亚太、精进欧美产品竞争力并布局全球新兴区域；国际货运及代理开发更多特定货运航线；供应链打造高标准定制化解决方案并建设端到端智能化一体化服务系统。",
       "source_page": 34,
@@ -222,6 +270,8 @@
       "report_id": "1216245203"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "整体经营基调",
       "plan_summary": "坚持可持续健康发展，持续增强客户粘性、坚持健康可持续的业务增长、保持稳健的盈利能力。",
       "source_page": 68,
@@ -231,6 +281,8 @@
       "report_id": "1219410699"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "客户粘性与服务竞争力",
       "plan_summary": "从温度、速度、深度、广度四方面提升服务竞争力，推进网络营运模式变革，提高网络效率并改善服务品质。",
       "source_page": 68,
@@ -240,6 +292,8 @@
       "report_id": "1219410699"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "业务增长与出海战略",
       "plan_summary": "打造标准化组合套餐，深耕行业和场景，坚持出海战略做大国际业务规模，实现亚洲唯一战略目标。",
       "source_page": 68,
@@ -249,6 +303,8 @@
       "report_id": "1219410699"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "盈利能力与成本管控",
       "plan_summary": "调优收入、客户、产品、成本结构，落实精益经营和管理，坚持精细化成本管控，提高资源投入产出效益，保障平稳健康的利润水平。",
       "source_page": 68,
@@ -258,6 +314,8 @@
       "report_id": "1219410699"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "产品规划",
       "plan_summary": "延续一张网络、两类货物、三种时效理念，丰富优化细分场景产品矩阵，搭建大同城仓配城市服务能力，拓展空运新场景提升货量，灵活陆运模式及定价做大规模。",
       "source_page": 68,
@@ -267,6 +325,8 @@
       "report_id": "1219410699"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "SKA客户经营",
       "plan_summary": "围绕战略大客户及其生态链伙伴，拓展生态链上下游、突破新场景、打造智慧+绿色供应链。",
       "source_page": 68,
@@ -276,6 +336,8 @@
       "report_id": "1219410699"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "KA客户经营",
       "plan_summary": "推进总对总战略合作，打造标准化组合套餐并明确套餐销售目标与责任机制，快速拓展市场做大业务规模。",
       "source_page": 68,
@@ -285,6 +347,8 @@
       "report_id": "1219410699"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "SME客户经营",
       "plan_summary": "聚焦下沉市场，围绕行业和场景提供组合套餐方案，做大业务规模，提升客户粘性。",
       "source_page": 68,
@@ -294,6 +358,8 @@
       "report_id": "1219410699"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "散单客户经营",
       "plan_summary": "以攻占客户心智为核心，线上数字化运营流量变现，线下融通保障、区域精细化管理，协同作战实现增收。",
       "source_page": 68,
@@ -303,6 +369,8 @@
       "report_id": "1219410699"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "时效快递策略",
       "plan_summary": "发挥鄂州航空货运枢纽功能，精细化运营提高航空及陆运资源利用率，提升时效产品竞争力。",
       "source_page": 69,
@@ -312,6 +380,8 @@
       "report_id": "1219410699"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "经济快递策略",
       "plan_summary": "电商标快聚焦核心市场做大规模，精细产品与定价管理，推进环节降本，调优成本结构。",
       "source_page": 69,
@@ -321,6 +391,8 @@
       "report_id": "1219410699"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "快运策略",
       "plan_summary": "稳健发展专业精进，打造既快又准体验，深耕生活生产行业场景，通过规模效益、优化招采和共配模式持续降本。",
       "source_page": 69,
@@ -330,6 +402,8 @@
       "report_id": "1219410699"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "冷运及医药策略",
       "plan_summary": "稳固生鲜品类市场份额，建设仓配一体多级履约能力，升级拓展冷链网络，降本增效，深耕医药领域做大市占规模。",
       "source_page": 69,
@@ -339,6 +413,8 @@
       "report_id": "1219410699"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "同城即时配送策略",
       "plan_summary": "深耕全场景、全覆盖、全时段、全距离、全渠道服务能力，巩固规模效应、精进运营能力、提升中长期收入和利润空间。",
       "source_page": 70,
@@ -348,6 +424,8 @@
       "report_id": "1219410699"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "国际快递策略",
       "plan_summary": "改造升级海外快递网络，加强全球航空网络规划和清关能力建设，聚焦亚洲、美洲、欧洲三大核心网络，精益产品矩阵、调优成本结构。",
       "source_page": 70,
@@ -357,6 +435,8 @@
       "report_id": "1219410699"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "国际货运及代理策略",
       "plan_summary": "发挥协同效应挖掘客户进出口货运新场景和新业务商机，利用自有全货机、外部包机、陆运及海运资源提供更多服务组合。",
       "source_page": 70,
@@ -366,6 +446,8 @@
       "report_id": "1219410699"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "供应链策略",
       "plan_summary": "关注降低成本和提高服务附加价值，通过网络资源融通和共享提高资源利用率，加强供应链组织与其他业务板块能力融合，升级供应链数字化产品能力。",
       "source_page": 70,
@@ -375,6 +457,8 @@
       "report_id": "1219410699"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "网络建设-多网融通",
       "plan_summary": "深化现有融通举措，扩大快递网络与冷运及医药网络全环节融通，与嘉里物流、新夏晖融通由单环节向全环节延伸，试点推广管理融通。",
       "source_page": 70,
@@ -384,6 +468,8 @@
       "report_id": "1219410699"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "网络建设-营运优化",
       "plan_summary": "拓宽营运模式创新，夯实中转产能效能功能底盘，调优陆运资源结构降低运输单公斤成本，深化末端模式变革并升级小哥数字化管理。",
       "source_page": 70,
@@ -393,6 +479,8 @@
       "report_id": "1219410699"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "行业化策略",
       "plan_summary": "通过组织升级、打法迭代、能力提升三大举措推动行业化战略落地，实现各行业物流份额快速扩张。",
       "source_page": 61,
@@ -402,6 +490,8 @@
       "report_id": "1222943385"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "时效快递策略",
       "plan_summary": "打造顺丰特快为高端时效“灯塔”产品，增加高铁和航空即日达线路、加密即日达网络覆盖，扩大航空大件业务规模，加大3-5线城市网络布局投入。",
       "source_page": 61,
@@ -411,6 +501,8 @@
       "report_id": "1222943385"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "经济快递策略",
       "plan_summary": "推进经济快递产品结构化降本，从操作流程、运营环节、末端收派模式创新突破，结合激活经营机制挖掘下沉市场新增量、抢夺市场份额。",
       "source_page": 61,
@@ -420,6 +512,8 @@
       "report_id": "1222943385"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "快运策略",
       "plan_summary": "B2B场景扩大销售团队、拉直线路、优化集散模式、加大散航资源利用以提升工业大件时效和定价竞争力；B2C场景构建仓配一体能力、优化干线与末端配送模式。",
       "source_page": 61,
@@ -429,6 +523,8 @@
       "report_id": "1222943385"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "冷运及医药策略",
       "plan_summary": "生鲜寄递多维度赋能地区特色农产品推广销售；食品冷运聚焦仓配一体、大件、B2C配送、门店配送和跨境冷链五大场景；医药物流在精准温控领域调优资源及成本、做大业务规模并拓展灵活仓网资源。",
       "source_page": 61,
@@ -438,6 +534,8 @@
       "report_id": "1222943385"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "同城即时配送策略",
       "plan_summary": "坚持“高质量健康增长”经营目标，持续做大规模、做全场景、做好服务、做实网络，拓展实时履约服务边界并加强无人化和智能化技术应用。",
       "source_page": 61,
@@ -447,6 +545,8 @@
       "report_id": "1222943385"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "供应链及国际策略",
       "plan_summary": "发力跨境供应链及跨境电商领域，提升国际快递、海外仓及仓配一体竞争力；亚洲区域加强自营资源及能力建设、拓展定制化供应链业务；欧美区域以跨境电商为核心完善海外仓布局及外部合作供应商资源池。",
       "source_page": 62,
@@ -456,6 +556,8 @@
       "report_id": "1222943385"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "网络建设策略",
       "plan_summary": "通过“重构网络、精简节点、做精环节、丰富模式”等精益运营举措深化网络端到端资源效益，推动单位营运成本不断下降。",
       "source_page": 62,
@@ -465,6 +567,8 @@
       "report_id": "1222943385"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "中转环节建设",
       "plan_summary": "推进中转场聚合建设集约化提升规模效益，新增建设无人化容器转运中心，深化中转场自主经营并扩展中转场功能和提升中转效益。",
       "source_page": 62,
@@ -474,6 +578,8 @@
       "report_id": "1222943385"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "运输环节建设",
       "plan_summary": "改进转运模式与线路规划、增加直发线路、提高城市间连通率并投用更多大型车辆，提高往返组合型线路占比，强化自营车队投运，深化鄂州货运枢纽陆网转运模式推广。",
       "source_page": 62,
@@ -483,6 +589,8 @@
       "report_id": "1222943385"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "末端环节建设",
       "plan_summary": "通过用工模式优化、投入智能工具设备、深化中转场与终端收派区域直发等模式变革简化网点操作以实现降本。",
       "source_page": 62,
@@ -492,6 +600,8 @@
       "report_id": "1222943385"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "时效快递业务",
       "plan_summary": "紧跟文旅消费、情绪消费、即时零售等高增长场景，推出场景解决方案，布局线上触点网络并深耕景区、校园、CBD、住宅及乡镇等线下渠道，构建核心场景竞争壁垒。",
       "source_page": 81,
@@ -501,6 +611,8 @@
       "report_id": "1225057387"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "时效快递业务（高端与中端市场）",
       "plan_summary": "高端市场深化价值服务、强化“敢承诺、必赔付”服务保障；中端市场推进精细化经营与资源投放，提供差异化、方案化服务，从标准产品向场景解决方案延伸。",
       "source_page": 81,
@@ -510,6 +622,8 @@
       "report_id": "1225057387"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "经济快递业务",
       "plan_summary": "围绕电商B2C业务全链路深化服务，向上游延展仓储及增值服务、向下游延展售后安装及逆向物流，做深链路、做全场景。",
       "source_page": 81,
@@ -519,6 +633,8 @@
       "report_id": "1225057387"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "经济快递成本管控",
       "plan_summary": "深化转运及收派环节网络分层运营，推进精细化管理，优化端到端模式，实现票均收入稳健提升与单票成本有效下降。",
       "source_page": 81,
@@ -528,6 +644,8 @@
       "report_id": "1225057387"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "快运业务",
       "plan_summary": "积极拓展市场做大货量规模，坚持精细化经营提升效益；按客户分层强化面客能力，加大工业区销售队伍建设；强化核心线路竞争力，推进网络模式优化与线路拉直。",
       "source_page": 81,
@@ -537,6 +655,8 @@
       "report_id": "1225057387"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "快运业务（大件场景与供应链能力）",
       "plan_summary": "围绕大件业务场景制定差异化拓展策略，强化场景解决方案能力；持续升级面向供应链和国际业务的大件服务能力，投入专业设备工具，提升履约交付能力。",
       "source_page": 81,
@@ -546,6 +666,8 @@
       "report_id": "1225057387"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "同城即时配送业务",
       "plan_summary": "坚持“高质量健康增长”目标和独立第三方即时配送服务定位，深耕全场景、全品类、全时段、全距离、全渠道配送能力。",
       "source_page": 81,
@@ -555,6 +677,8 @@
       "report_id": "1225057387"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "同城即时配送（骑手生态与科技）",
       "plan_summary": "持续投入骑手生态建设，推进AI应用、无人配送技术深化应用，以精益化运营和科技提升服务质量、驱动提质增效。",
       "source_page": 81,
@@ -564,6 +688,8 @@
       "report_id": "1225057387"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "供应链业务-高科技行业",
       "plan_summary": "围绕从核心零部件精密制造到品牌出海的完整产业链，在采购、制造、销售、售后等关键供应链环节精准攻坚，成为领先的全球一体化完整产业链覆盖的高科技供应链服务提供商及综合解决方案专家。",
       "source_page": 82,
@@ -573,6 +699,8 @@
       "report_id": "1225057387"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "供应链业务-工业设备行业",
       "plan_summary": "通过“专业建设－规模复制－生态引领”路径，中长期建立工业供应链核心能力，实现从“物流服务商”到“供应链合作伙伴”转型。",
       "source_page": 82,
@@ -582,6 +710,8 @@
       "report_id": "1225057387"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "供应链业务-汽车行业",
       "plan_summary": "生产端深化服务头部客户、渗透中腰部客户第三方物流业务；后市场端推动多级仓储与灵活交付；出海方面聚焦汽车散件跨境供应及零部件企业本土化运营，建设海外仓储与末端配送网络。",
       "source_page": 82,
@@ -591,6 +721,8 @@
       "report_id": "1225057387"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "供应链业务-消费品行业",
       "plan_summary": "聚焦头部客户深化战略合作，重点深耕运动户外、日化美妆等高潜力赛道，加快建设“统仓+共运+共配”一体化，前瞻布局近场供应链网络。",
       "source_page": 82,
@@ -600,6 +732,8 @@
       "report_id": "1225057387"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "供应链业务-零售食品行业",
       "plan_summary": "聚焦头部客户打造标杆，针对腰部客户推出高适配标准化产品，批量渗透To C仓配、To B城配场景，布局O2O、国际进出口等高潜赛道。",
       "source_page": 82,
@@ -609,6 +743,8 @@
       "report_id": "1225057387"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "供应链业务-零售餐饮行业",
       "plan_summary": "仓配一体业务主攻高壁垒、高增长及健康毛利品类，致力于收入增长与结构优化；冷运大件业务深耕商超、门店与专业市场三大场景，通过模式复制、网络搭建及特色时令生鲜项目渗透实现高速增长。",
       "source_page": 82,
@@ -618,6 +754,8 @@
       "report_id": "1225057387"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "供应链业务-生命科学与医药行业",
       "plan_summary": "构建国内数智化合规体系与国际标准引领的双轮驱动机制，提供端到端服务解决方案，推动从单一快递产品向全链路集成供应链转型升级，在细分赛道形成可复制的供应链方案。",
       "source_page": 82,
@@ -627,6 +765,8 @@
       "report_id": "1225057387"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "国际业务策略",
       "plan_summary": "在巩固国际快递及跨境电商物流业务稳健发展的基础上，重点推动国际供应链业务发展，持续强化以亚洲为核心的服务能力，推动国际业务从“物流服务提供者”向“全球供应链方案伙伴”的价值升级。",
       "source_page": 83,
@@ -636,6 +776,8 @@
       "report_id": "1225057387"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "国际业务（核心物流通道与产品体系）",
       "plan_summary": "构建高效、稳定的核心物流通道；围绕高科技、工业设备、汽车、消费品等行业聚焦链主企业开展精准突破；以供应链产品矩阵为核心框架，聚焦跨境空海陆运输、海外仓及本土配送、供应链金融和科技服务赋能。",
       "source_page": 83,
@@ -645,6 +787,8 @@
       "report_id": "1225057387"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "网络建设策略",
       "plan_summary": "聚焦“网络分层与资源生态”、“端到端数智化运营”两大核心，提升整体运营能力和服务竞争力。",
       "source_page": 83,
@@ -654,6 +798,8 @@
       "report_id": "1225057387"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "网络分层与资源生态",
       "plan_summary": "坚持小件和大件网络分层原则，通过大件网络升级实现大件产品快递化；坚持小件产品快慢分离原则，构建适配经济型产品的网络模式与资源生态；协同外部资源构建生态。",
       "source_page": 83,
@@ -663,6 +809,8 @@
       "report_id": "1225057387"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "端到端数智化运营",
       "plan_summary": "持续推进信息化建设，深化数字化应用，通过构建规划智能体与履约智能体推动运营决策从局部最优向全局最优转变，全面提升网络时效、成本、质量的动态平衡能力。",
       "source_page": 83,
@@ -672,6 +820,8 @@
       "report_id": "1225057387"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "标准产品业务战略方向",
       "plan_summary": "坚持规模与效益并重，通过小件与大件业务双轮驱动巩固市场领导地位；小件业务聚焦利润良性增长与规模持续领先，大件业务以规模领先与利润同步提升为目标。",
       "source_page": 80,
@@ -681,6 +831,8 @@
       "report_id": "1225057387"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "供应链业务战略方向",
       "plan_summary": "深化向重点行业的渗透，推动供应链解决方案收入占比提升，在核心赛道确立规模领先优势，实现可持续的盈利性增长。",
       "source_page": 80,
@@ -690,6 +842,8 @@
       "report_id": "1225057387"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "国际业务战略方向",
       "plan_summary": "瞄准亚太市场，以规模比肩全球头部企业并实现持续盈利为核心目标，加速构建领先的跨境综合服务能力。",
       "source_page": 80,

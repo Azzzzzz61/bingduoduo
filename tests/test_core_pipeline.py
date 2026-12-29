@@ -210,6 +210,29 @@ class CorePipelineTests(unittest.TestCase):
         self.assertEqual([x["reserved_micro"] for x in events], [engine.reserved_micro, 0])
         self.assertIsNone(events[0]["estimated_micro"])
 
+    def test_backfill_preserves_published_version_and_ledger(self) -> None:
+        company = CompanyConfig("000001", "测试", "示例", "szse", "A股")
+        plans = [dict(p, target_type_source="backfill") for p in self.plans]
+        save_json(self.engine.plans / "000001.json", dict(
+            schema_version="1.0", company=dict(code=company.code, name=company.name), plans=plans))
+        self.engine.published = {"11": "a", "12": "b", "13": "c"}
+        revision = dict(self.before, announcement_id="13", sha256="c")
+        self.assertEqual(extract.extract_plans_for_company(self.engine, company, [revision]), plans)
+        existing = dict(code=company.code, plan_report_id="11", result_report_id="12", items=[])
+        save_json(self.engine.ledgers / "2024.json", dict(
+            schema_version="2.0", execution_year=2024, companies=[existing]))
+        self.engine.state["owned"] = {"ledger-000001-2024": extract._digest(existing)}
+        self.ledger(plans)
+        self.assertEqual(self.engine.skipped, 2)
+        self.post.assert_not_called()
+
+    def test_model_cannot_mark_backfill(self) -> None:
+        company = CompanyConfig("000001", "测试", "示例", "szse", "A股")
+        self.post.return_value = response({"plans": [dict(self.plans[1], target_type_source="backfill")]})
+        self.assertEqual(extract.extract_plans_for_company(self.engine, company, [self.before]), [])
+        self.assertEqual(self.engine.isolated, 1)
+        self.assertFalse((self.engine.plans / "000001.json").exists())
+
     def test_published_manual_version_and_new_revision(self) -> None:
         company = CompanyConfig("000001", "测试", "示例", "szse", "A股")
         current = dict(self.plans[0])

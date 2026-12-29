@@ -6,6 +6,8 @@
   },
   "plans": [
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "主营业务收入",
       "plan_summary": "2022年主营业务收入预算约同比增长25%",
       "source_page": 31,
@@ -15,6 +17,8 @@
       "report_id": "1212754057"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "成本费用",
       "plan_summary": "2022年成本费用预算约同比增长30%",
       "source_page": 31,
@@ -24,6 +28,8 @@
       "report_id": "1212754057"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "产品化战略",
       "plan_summary": "继续聚焦产品化战略，保持核心产品线全面领先，做大做强银保金及国际化业务",
       "source_page": 31,
@@ -33,6 +39,8 @@
       "report_id": "1212754057"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "数智化战略",
       "plan_summary": "建立数据智能领域第一品牌，推进市场数据和客户数据中心建设，实现核心业务数智化",
       "source_page": 31,
@@ -42,6 +50,8 @@
       "report_id": "1212754057"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "Light战略",
       "plan_summary": "打造统一Light技术品牌生态，在云原生、低延时、信创数据库、大数据、AI RPA、区块链等前沿技术持续投入",
       "source_page": 31,
@@ -51,6 +61,8 @@
       "report_id": "1212754057"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "EAAS战略",
       "plan_summary": "发展财富资管云、私募云服务、数据与组件订阅及BPO/KPO服务，提升增值服务收入占比",
       "source_page": 31,
@@ -60,6 +72,8 @@
       "report_id": "1212754057"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "研发投入",
       "plan_summary": "继续增加研发投入，保持行业技术领先地位，与客户加强联合创新",
       "source_page": 29,
@@ -69,6 +83,8 @@
       "report_id": "1212754057"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "主营业务收入",
       "plan_summary": "2023年主营业务收入预算约同比增长18%",
       "source_page": 31,
@@ -78,6 +94,8 @@
       "report_id": "1217147319"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "成本费用",
       "plan_summary": "2023年成本费用预算约同比增长18%",
       "source_page": 31,
@@ -87,6 +105,8 @@
       "report_id": "1217147319"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "收入增长与收入质量",
       "plan_summary": "2024年收入保持稳健增长，持续提升收入质量",
       "source_page": 31,
@@ -96,6 +116,8 @@
       "report_id": "1219392177"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "费用与经营效率",
       "plan_summary": "2024年费用增速低于收入增速，持续提升经营效率",
       "source_page": 31,
@@ -105,6 +127,8 @@
       "report_id": "1219392177"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "财务结构与经营现金流",
       "plan_summary": "2024年保持稳健的财务结构和经营现金流",
       "source_page": 31,
@@ -114,6 +138,8 @@
       "report_id": "1219392177"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "SaaS与数据服务业务",
       "plan_summary": "以更快速度发展SaaS和数据服务业务，抓住大模型等新技术机会形成新业务增长点",
       "source_page": 30,
@@ -123,6 +149,8 @@
       "report_id": "1219392177"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "收入质量与成本费用匹配",
       "plan_summary": "持续提升公司收入质量，成本费用增长与收入增长匹配，持续提升经营效率，保持稳健的财务结构和经营现金流。",
       "source_page": 29,
@@ -132,6 +160,8 @@
       "report_id": "1222946269"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "AI转型与内部效率",
       "plan_summary": "2026年全面拥抱AI，提升内部生产和管理效率，加快从传统软件模式向AI友好型软件转型。",
       "source_page": 29,
@@ -141,6 +171,8 @@
       "report_id": "1225046858"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "可持续性收入",
       "plan_summary": "推动收入从产品买断模式转向可预测的持续性收入模式，通过灵活分层定价、优先在中小客户推广订阅制服务，提升可持续性收入占比。",
       "source_page": 29,
@@ -150,6 +182,8 @@
       "report_id": "1225046858"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "产品工程分离",
       "plan_summary": "推进产品工程分离变革，实现定价体系标准化；产品端提升产品化率与标准化复制能力，工程端提升交付效率与客户满意度。",
       "source_page": 29,
@@ -159,6 +193,8 @@
       "report_id": "1225046858"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "自主可控",
       "plan_summary": "将自主可控提升至战略层面，加大资源投入，加强与上下游合作，确保高质量、按期完成自主可控上线任务。",
       "source_page": 29,
@@ -168,6 +204,8 @@
       "report_id": "1225046858"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "现金流与利润策略",
       "plan_summary": "继续坚持稳健的现金流和利润策略，动态匹配收入与费用，提高人均销售收入和人均利润。",
       "source_page": 30,

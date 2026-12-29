@@ -6,6 +6,8 @@
   },
   "plans": [
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "自持电站业务",
       "plan_summary": "继续扩大自持电站规模，推动在手电站项目按计划建设并网，以自投或收购方式增加优质自持电站规模，向全国高耗电、高购电等经济发达地区稳步扩张，保持发电业务收入和利润稳定增长。",
       "source_page": 32,
@@ -15,6 +17,8 @@
       "report_id": "1213104873"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "BIPV应用拓展",
       "plan_summary": "对新增电站项目根据客户需求积极拓展BIPV应用。",
       "source_page": 32,
@@ -24,6 +28,8 @@
       "report_id": "1213104873"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "分布式光伏项目开发建设及服务业务",
       "plan_summary": "在分布式光伏整县推进背景下，主动积极寻求与相关参与者深度合作，发挥EPC服务、运维服务经验和技术优势，进一步打开业务市场空间。",
       "source_page": 33,
@@ -33,6 +39,8 @@
       "report_id": "1213104873"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "充电桩投资与运营业务",
       "plan_summary": "依托现有分布式客户资源，在保证充电桩有效充电小时数及投资回报率的基础上，继续增加充电桩规模和数量，扩大覆盖范围。",
       "source_page": 33,
@@ -42,6 +50,8 @@
       "report_id": "1213104873"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "工商业分布式储能业务",
       "plan_summary": "依托分布式客户资源，逐步、优先向存量和新增光伏电站项目推广、应用、渗透，力争2022年度促成一定规模的储能项目落地。",
       "source_page": 33,
@@ -51,6 +61,8 @@
       "report_id": "1213104873"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "储能产品",
       "plan_summary": "对试制储能产品进一步打磨、优化，同步加快海内外市场渠道建设，争取早日完成储能产品设计定型和批量化生产及销售。",
       "source_page": 33,
@@ -60,6 +72,8 @@
       "report_id": "1213104873"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "碳排放交易市场",
       "plan_summary": "密切关注碳排放交易市场，持续跟踪相关政策及规则，积极准备与申请CCER交易相关的注册、备案手续。",
       "source_page": 33,
@@ -69,6 +83,8 @@
       "report_id": "1213104873"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "自持分布式电站建设与省外布局",
       "plan_summary": "全力推动在手电站项目按计划建设并网，向全国高耗电、高购电等经济发达地区稳步扩张，储备优质屋顶资源，提高分布式光伏市场占有率，保持发电业务收入和利润稳定增长。",
       "source_page": 34,
@@ -78,6 +94,8 @@
       "report_id": "1216128999"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "光伏发电业务省外布局",
       "plan_summary": "继续加快光伏发电业务向省外布局，提升市场占有率，未来省外自持电站装机及占比将进一步提升。",
       "source_page": 34,
@@ -87,6 +105,8 @@
       "report_id": "1216128999"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "工商业储能运营业务",
       "plan_summary": "在做好项目可行性分析前提下优先向分布式客户推广，争取本年度通过投资运营或实施EPC方式促成一定规模的储能项目落地。",
       "source_page": 34,
@@ -96,6 +116,8 @@
       "report_id": "1216128999"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "户储产品研发与制造",
       "plan_summary": "并离网储能逆变器预计2023年末取得欧盟认证证书、2024年实现批量生产；持续优化产品、完善供应链、搭建销售渠道，力争2023年取得一定销售成绩。",
       "source_page": 34,
@@ -105,6 +127,8 @@
       "report_id": "1216128999"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "EPC业务承接",
       "plan_summary": "在保证项目内部收益率及资金回款速度的前提下，积极承接EPC项目。",
       "source_page": 34,
@@ -114,6 +138,8 @@
       "report_id": "1216128999"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "DBT业务",
       "plan_summary": "对与业务策略不匹配的电站项目考虑以整体转让方式对外出售，通过DBT提高屋顶资源利用效率、为公司增收创利。",
       "source_page": 35,
@@ -123,6 +149,8 @@
       "report_id": "1216128999"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "充电桩业务",
       "plan_summary": "依托现有分布式客户资源，在保证充电桩有效充电小时数及投资回报率的基础上，稳步增加充电桩规模和数量。",
       "source_page": 35,
@@ -132,6 +160,8 @@
       "report_id": "1216128999"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "整体经营目标",
       "plan_summary": "保持稳健经营、稳中有进的发展节奏，力争实现收利双增的发展态势。",
       "source_page": 35,
@@ -141,6 +171,8 @@
       "report_id": "1216128999"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "自持分布式电站规模扩张",
       "plan_summary": "加快在手电站项目建设、并网节奏，推动向全国高耗电、高购电等经济发达地区稳步扩张，积极开发、储备优质屋顶资源，继续保持光伏发电业务量、利齐增的发展态势。",
       "source_page": 31,
@@ -150,6 +182,8 @@
       "report_id": "1219470105"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "省外装机规模扩张",
       "plan_summary": "立足本省、辐射全国，围绕当地电站项目以点带面向周边地区继续开发、渗透，推动省外自持电站装机及占比进一步提升。",
       "source_page": 31,
@@ -159,6 +193,8 @@
       "report_id": "1219470105"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "工商业储能运营业务",
       "plan_summary": "围绕分布式客户资源，优先筛选优质高耗能客户，视收益情况灵活投建工商业储能项目，争取在本年促成一定规模的项目落地。",
       "source_page": 31,
@@ -168,6 +204,8 @@
       "report_id": "1219470105"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "户用储能产品研发与制造",
       "plan_summary": "并离网储能逆变器预计2024年取得欧盟认证证书并实现批量生产；继续开发不同功率产品以实现全功率段覆盖；完善供应链、搭建销售渠道，力争2024年取得一定销售成绩。",
       "source_page": 32,
@@ -177,6 +215,8 @@
       "report_id": "1219470105"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "户用储能产品销售",
       "plan_summary": "在持续优化、打磨产品的基础上，大力完善供应链，加快搭建销售渠道，力争2024年取得一定销售成绩。",
       "source_page": 32,
@@ -186,6 +226,8 @@
       "report_id": "1219470105"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "分布式光伏电站业务",
       "plan_summary": "2025年加速在建电站并网，重点布局工业用电需求旺盛及电价较高区域，开发储备优质工商业屋顶资源，保障发电规模与经营效益同步提升。",
       "source_page": 31,
@@ -195,6 +237,8 @@
       "report_id": "1223278867"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "工商业储能运营业务",
       "plan_summary": "2025年依托现有分布式客户资源推动工商业储能规模化应用，打造工商业储能运营服务体系。",
       "source_page": 31,
@@ -204,6 +248,8 @@
       "report_id": "1223278867"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "户用储能产品业务",
       "plan_summary": "2025年加速户用储能产品的市场推广和产品销售，培育多元化盈利增长点。",
       "source_page": 31,
@@ -213,6 +259,8 @@
       "report_id": "1223278867"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "省外自持电站装机",
       "plan_summary": "未来进一步提升省外自持电站装机及占比。",
       "source_page": 31,
@@ -222,6 +270,8 @@
       "report_id": "1223278867"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "工商业储能业务拓展",
       "plan_summary": "下一步依托在手优质分布式客户资源精准转化，以EMC及EPC模式深度挖掘峰谷套利、需量管理商业价值，持续提升工商业储能资产IRR，加大业务拓展力度。",
       "source_page": 32,
@@ -231,6 +281,8 @@
       "report_id": "1223278867"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "户用储能产品研发与销售",
       "plan_summary": "生产端通过供应链整合降本增效，市场端构建线上电商+线下经销立体化渠道网络，产品研发向三相大功率储能逆变器延伸，加速产品出海，力争承接多批次、大批量订单，实现产品销售放量突破。",
       "source_page": 32,
@@ -240,6 +292,8 @@
       "report_id": "1223278867"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "新兴产业探索",
       "plan_summary": "重点瞄准新材料研发、智能微电网系统集成、储能技术突破等细分赛道，计划与高校及科研院所共建联合实验室或产业创新中心，以孵化培育、战略收购及股权投资等方式布局，争取未来3年内自主培育、孵化一家创新型公司。",
       "source_page": 32,
@@ -249,6 +303,8 @@
       "report_id": "1223278867"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "募投项目实施",
       "plan_summary": "分布式光伏电站建设项目实施期限延长至2025年10月，在保证合理投资收益前提下保障募投项目按期完成。",
       "source_page": 34,
@@ -258,6 +314,8 @@
       "report_id": "1223278867"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "分布式光伏业务布局与装机扩张",
       "plan_summary": "坚持“立足本省、辐射全国”，加速在建电站并网，重点布局工业用电需求旺盛及电价较高区域，开发储备优质工商业屋顶资源，持续提升省外自持电站装机规模及占比。",
       "source_page": 32,
@@ -267,6 +325,8 @@
       "report_id": "1225185631"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "工商业储能运营业务",
       "plan_summary": "依托存量优质分布式光伏客户资源，筛选高耗能优质客户，以EMC及EPC模式挖掘峰谷套利、需量管理、市场化电力交易等综合商业价值，提升储能资产IRR水平，推动业务从试点示范迈向规模化成熟应用。",
       "source_page": 33,
@@ -276,6 +336,8 @@
       "report_id": "1225185631"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "户用储能产品海外市场拓展",
       "plan_summary": "加大海外市场投入、加快产品出海节奏，完善海外售后服务体系，拓展大批量海外订单，推动户用储能业务规模化放量增长。",
       "source_page": 33,
@@ -285,6 +347,8 @@
       "report_id": "1225185631"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "新兴产业探索与创新公司培育",
       "plan_summary": "围绕太空光伏、人工智能应用、新材料研发、储能技术突破等方向，通过共建联合实验室或产业创新中心、孵化培育、战略并购、股权投资等方式，争取未来3年内投资并购或自主培育、孵化一家创新型公司。",
       "source_page": 33,
@@ -294,6 +358,8 @@
       "report_id": "1225185631"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "可转债募投项目“分布式光伏电站建设项目”实施期限",
       "plan_summary": "在保证自身合理投资收益的前提下，强化与合作客户沟通，协调人力物力资源配置，保障募投项目按期完成，实施期限延长至2026年10月。",
       "source_page": 35,

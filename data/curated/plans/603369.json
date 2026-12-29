@@ -6,6 +6,8 @@
   },
   "plans": [
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "营业收入",
       "plan_summary": "2022年营收目标75亿元，争取80亿元",
       "source_page": 29,
@@ -15,6 +17,8 @@
       "report_id": "1212941015"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "净利润",
       "plan_summary": "2022年净利润目标22.5亿元，争取23.5亿元",
       "source_page": 29,
@@ -24,6 +28,8 @@
       "report_id": "1212941015"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "市场营销",
       "plan_summary": "突出差异化、高端化、全国化“三化方略”，落实年度经营目标和投资计划",
       "source_page": 29,
@@ -33,6 +39,8 @@
       "report_id": "1212941015"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "V系产品",
       "plan_summary": "提升V系高度，完善V99联盟体运营机制，稳定价格体系，完善V3对标目标并实现快速放量",
       "source_page": 30,
@@ -42,6 +50,8 @@
       "report_id": "1212941015"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "开系产品",
       "plan_summary": "做强开系热度，夯实300-500元主流价格带影响力，提升单开、淡雅国缘份额",
       "source_page": 30,
@@ -51,6 +61,8 @@
       "report_id": "1212941015"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "今世缘品牌",
       "plan_summary": "强化今世缘品牌温度，聚焦喜庆场景和主流价位，注重D20产品布局培育，做大单品规模",
       "source_page": 30,
@@ -60,6 +72,8 @@
       "report_id": "1212941015"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "省外市场",
       "plan_summary": "拓宽省外突破广度，分类组建专业团队，聚力招引经销主体，确保重点市场运营质效",
       "source_page": 30,
@@ -69,6 +83,8 @@
       "report_id": "1212941015"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "治理与质量",
       "plan_summary": "落实“十四五”职能战略及年度经营目标，谋划年度重点项目，争创“省长质量奖”",
       "source_page": 30,
@@ -78,6 +94,8 @@
       "report_id": "1212941015"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "技改与绿色工厂",
       "plan_summary": "以申报国家级绿色工厂、白酒技术标准创新基地为抓手，加速推进南厂技改项目",
       "source_page": 30,
@@ -87,6 +105,8 @@
       "report_id": "1212941015"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "精益管理",
       "plan_summary": "争创5A标准化良好行为企业和酿酒十车间全国“五星级”现场，加大白酒酿造基础科研研究",
       "source_page": 30,
@@ -96,6 +116,8 @@
       "report_id": "1212941015"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "数字化与渠道",
       "plan_summary": "规范线上和商超渠道，探索新零售模式，推进南厂区信息化规划",
       "source_page": 30,
@@ -105,6 +127,8 @@
       "report_id": "1212941015"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人才机制",
       "plan_summary": "推进“人才再造战略”，实施技能大师培养、营销人员资格准入、骨干人才能力提升计划",
       "source_page": 30,
@@ -114,6 +138,8 @@
       "report_id": "1212941015"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "营业总收入",
       "plan_summary": "总营收100亿元左右",
       "source_page": 26,
@@ -123,6 +149,8 @@
       "report_id": "1216694799"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "净利润",
       "plan_summary": "净利润31亿元左右",
       "source_page": 26,
@@ -132,6 +160,8 @@
       "report_id": "1216694799"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "品牌管理",
       "plan_summary": "明确2023年为“品牌价值提升年”，构建品牌资产培育和评价体系及品牌管理全流程作业体系",
       "source_page": 26,
@@ -141,6 +171,8 @@
       "report_id": "1216694799"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "区域市场拓展",
       "plan_summary": "省内精耕攀顶、以县区为单位对标对表；省外确立重点板块市场并持续推进打造",
       "source_page": 26,
@@ -150,6 +182,8 @@
       "report_id": "1216694799"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "营销组织与队伍",
       "plan_summary": "优化以品牌事业部为利润中心的营销组织体系，管理体制由垂直向扁平矩阵转变，营销队伍有序扩容",
       "source_page": 26,
@@ -159,6 +193,8 @@
       "report_id": "1216694799"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "经销主体优化",
       "plan_summary": "2023年作为“经销主体优化提升年”，健全厂商共建、分级赋能、长效激励体系",
       "source_page": 26,
@@ -168,6 +204,8 @@
       "report_id": "1216694799"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "质量管理体系升级",
       "plan_summary": "制定全生命周期绿色产品管理要求，深入开展绿色供应链管理，实现质量闭环管理",
       "source_page": 26,
@@ -177,6 +215,8 @@
       "report_id": "1216694799"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "供应链协同体系升级",
       "plan_summary": "通过信息化、数字化实现全链条智能化管理，创新采购方法提升质量、控制成本，优化物流与库存",
       "source_page": 26,
@@ -186,6 +226,8 @@
       "report_id": "1216694799"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "风险管控体系升级",
       "plan_summary": "深化推进安全生产标准化一级企业创建项目，落实全员安全责任",
       "source_page": 26,
@@ -195,6 +237,8 @@
       "report_id": "1216694799"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "文旅融合项目",
       "plan_summary": "实施高沟酒非遗保护区提升改造和南厂区游客观光中心项目，打造工业与文化旅游示范基地",
       "source_page": 27,
@@ -204,6 +248,8 @@
       "report_id": "1216694799"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人力资源管理体系升级",
       "plan_summary": "加快推进“十百千”人才计划，实施管理接班人计划，启动管理干部、营销人才、技能人才、新员工等培训项目",
       "source_page": 27,
@@ -213,6 +259,8 @@
       "report_id": "1216694799"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "2024年总营收目标",
       "plan_summary": "2024年经营目标为总营收122亿元左右",
       "source_page": 23,
@@ -222,6 +270,8 @@
       "report_id": "1219917783"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "2024年净利润目标",
       "plan_summary": "2024年经营目标为净利润37亿元左右",
       "source_page": 23,
@@ -231,6 +281,8 @@
       "report_id": "1219917783"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "大事件营销与高端产品上市",
       "plan_summary": "将党费建厂80周年、国缘品牌创立20周年、A股主板上市10周年系列活动作为2024年大事件营销头版头条，与党建文化馆建设、千元价格带高端浓香产品上市等重点项目一体规划推进",
       "source_page": 23,
@@ -240,6 +292,8 @@
       "report_id": "1219917783"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "经销主体优化与品牌价值提升",
       "plan_summary": "继续推进经销主体优化、品牌价值提升，落实品牌、产品、区域、投入、战术、队伍六个聚焦策略",
       "source_page": 23,
@@ -249,6 +303,8 @@
       "report_id": "1219917783"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "省内精耕攀顶与省外攻城拔寨",
       "plan_summary": "省内持续推进精耕攀顶，省外坚持攻城拔寨并启动再造江苏工程",
       "source_page": 23,
@@ -258,6 +314,8 @@
       "report_id": "1219917783"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "全员能力素质评估与岗位任期制",
       "plan_summary": "开展全员能力素质评估，实行岗位任期制和契约化管理，努力实现人岗匹配",
       "source_page": 23,
@@ -267,6 +325,8 @@
       "report_id": "1219917783"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "全面实行绩效管理",
       "plan_summary": "做实绩效考核，打破部门内外部考核均衡性，合理拉开收入差距，实现付出与薪酬匹配",
       "source_page": 23,
@@ -276,6 +336,8 @@
       "report_id": "1219917783"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "岗位竞争机制",
       "plan_summary": "开展岗位胜任力评价和岗位竞争活动，让能者上、庸者下、劣者汰",
       "source_page": 23,
@@ -285,6 +347,8 @@
       "report_id": "1219917783"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "人才提升与一院三校平台",
       "plan_summary": "以管理团队党校、营销团队军校、技术团队技校为目标，全面启动一院三校平台建设，统筹提升老人、招引能人、培育新人",
       "source_page": 23,
@@ -294,6 +358,8 @@
       "report_id": "1219917783"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "文化赋能",
       "plan_summary": "升级文化理念，加强文化领域前端赋能，建好用好党建文化馆，推动文化旅游与情感营销、文创产品融合发展，上半年实施文化改革",
       "source_page": 24,
@@ -303,6 +369,8 @@
       "report_id": "1219917783"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "科技赋能与研发",
       "plan_summary": "发挥中国白酒绿色生态智能酿造科学技术研究院引领带动作用，开展关键技术攻关，与高校、科研院所构建研发联合体，加强科技成果转化",
       "source_page": 24,
@@ -312,6 +380,8 @@
       "report_id": "1219917783"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "数字赋能",
       "plan_summary": "搭建产业链平台，推动数字化与供应链、产品研发、品牌运营、渠道建设、营销服务深度融合，打通厂商店构建数据共享平台",
       "source_page": 24,
@@ -321,6 +391,8 @@
       "report_id": "1219917783"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "改革赋能与关键环节管控",
       "plan_summary": "进一步简政放权、理顺决策链条，高度重视市场营销、资金管理、食品安全、环境保护、安全生产等关键环节，确保市场稳、经营稳、队伍稳、资金稳",
       "source_page": 24,
@@ -330,6 +402,8 @@
       "report_id": "1219917783"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "资本赋能",
       "plan_summary": "安排相关部门研究提出可行方案，用好资本平台和资源优势，赋能市场、助力经营",
       "source_page": 24,
@@ -339,6 +413,8 @@
       "report_id": "1219917783"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "营业总收入",
       "plan_summary": "总营业收入同比增长5%-12%",
       "source_page": 25,
@@ -348,6 +424,8 @@
       "report_id": "1223416277"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "净利润",
       "plan_summary": "净利润增幅略低于收入增幅，保持利润增长与经营质量的动态平衡",
       "source_page": 25,
@@ -357,6 +435,8 @@
       "report_id": "1223416277"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "主要经济指标与省外市场增速",
       "plan_summary": "确保主要经济指标增幅高于行业平均水平，确保省外市场增速明显高于省内市场增速",
       "source_page": 25,
@@ -366,6 +446,8 @@
       "report_id": "1223416277"
     },
     {
+      "target_type": "数值",
+      "target_type_source": "backfill",
       "topic": "产能与贮能",
       "plan_summary": "加快建成投产2万吨清雅酱香车间及配套麸曲车间、新制曲中心，实现原酒8万吨产能目标",
       "source_page": 26,
@@ -375,6 +457,8 @@
       "report_id": "1223416277"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "品牌与产品",
       "plan_summary": "国缘V系聚焦V3加快放量，因地制宜培育V9和V6辐射长三角；国缘2049作为战略性高端浓香单品厚积薄发；老开系老品新做；今世缘品牌点上出彩、局部成势、场景增量；高沟品牌做出板块",
       "source_page": 26,
@@ -384,6 +468,8 @@
       "report_id": "1223416277"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "渠道与新零售",
       "plan_summary": "布局新零售开辟新渠道，加强文创产品开发与运营，开拓增量市场",
       "source_page": 26,
@@ -393,6 +479,8 @@
       "report_id": "1223416277"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "区域发展",
       "plan_summary": "省内精耕攀顶，提升县区市场、乡镇市场精耕密度与强度；省外攻城拔寨，落实六个聚焦，推进长三角一体化和环江苏板块化，打造国缘品牌为省外首要任务",
       "source_page": 26,
@@ -402,6 +490,8 @@
       "report_id": "1223416277"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "运营质效与数字化",
       "plan_summary": "推进政策全流程管理，实施市场优化提升工程，实行精准营销、精益营销；以产品、用户、场景、渠道数字化为目标，强化动销",
       "source_page": 26,
@@ -411,6 +501,8 @@
       "report_id": "1223416277"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "智能工厂与现场管理",
       "plan_summary": "对标领航级智能工厂，统筹推进智慧园区建设，打造智能化、可追溯、精细化生产管理体系；加快包装中心、仓储物流中心人机磨合，争创五星级现场",
       "source_page": 26,
@@ -420,6 +512,8 @@
       "report_id": "1223416277"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人才质量",
       "plan_summary": "推动“3333”战略人才工程落地见效，定期人才盘点、实施人才培养计划，重点招引高学历、高素质、高层次人才",
       "source_page": 26,
@@ -429,6 +523,8 @@
       "report_id": "1223416277"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "研发与创新",
       "plan_summary": "发挥产学研用体系优势提升研发平台水平，创新项目孵化机制，国缘V3争创绿色产品，提升原酒品质和优酒率，研究开辟酒类产品新领域",
       "source_page": 26,
@@ -438,6 +534,8 @@
       "report_id": "1223416277"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "管理变革",
       "plan_summary": "实施“塔基工程”，全面推广SDCA模式，建立基础管理标准化体系，落实“流程管事”，开展数据治理体系建设",
       "source_page": 26,
@@ -447,6 +545,8 @@
       "report_id": "1223416277"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "服务升级",
       "plan_summary": "启动“大服务”体系建设工程，组建市场服务小组，形成基于市场动态需求的智慧库管系统，优化库存库位",
       "source_page": 26,
@@ -456,6 +556,8 @@
       "report_id": "1223416277"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "绩效管理",
       "plan_summary": "细化量化绩效指标，开展动态岗位价值评估，提升员工和部门绩效考核实效",
       "source_page": 26,
@@ -465,6 +567,8 @@
       "report_id": "1223416277"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "市场份额与利润目标",
       "plan_summary": "2026年争取实现市场份额进一步增长，利润增幅高于行业平均。",
       "source_page": 26,
@@ -474,6 +578,8 @@
       "report_id": "1225245218"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "省内市场精耕",
       "plan_summary": "聚焦核心单品，深化千万级乡镇集群打造，推动苏南城乡一体化发展，优化产品结构、深化经销主体提升、赋能终端动销。",
       "source_page": 26,
@@ -483,6 +589,8 @@
       "report_id": "1225245218"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "省外市场突破",
       "plan_summary": "持续推进长三角一体化和环江苏板块化建设，扩大板块市场规模，提升省外市场贡献率。",
       "source_page": 26,
@@ -492,6 +600,8 @@
       "report_id": "1225245218"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "新兴市场与新渠道",
       "plan_summary": "加大新渠道投入，商超渠道强化精品零售联动，积极试水新酒饮赛道，创新定制化业务。",
       "source_page": 26,
@@ -501,6 +611,8 @@
       "report_id": "1225245218"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "品牌建设",
       "plan_summary": "以创牌30周年为契机整合品牌资源，放大品牌声量，提升品牌美誉度、知名度。",
       "source_page": 26,
@@ -510,6 +622,8 @@
       "report_id": "1225245218"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "绩效管理",
       "plan_summary": "2026年定为“绩效管理年”，完善绩效考评体系，建立职级与职务同升同降机制，实现薪酬与业绩强挂钩。",
       "source_page": 26,
@@ -519,6 +633,8 @@
       "report_id": "1225245218"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "管理流程简化",
       "plan_summary": "梳理简化流程，提升前后台协同效率，持续推广“SDCA”模式，加强跨部门协同性考核。",
       "source_page": 26,
@@ -528,6 +644,8 @@
       "report_id": "1225245218"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人才梯队",
       "plan_summary": "推进“3333”战略性人才工程，选拔中层年轻同志到院校培训，招引数字化人才。",
       "source_page": 27,
@@ -537,6 +655,8 @@
       "report_id": "1225245218"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "精益管理与成本控制",
       "plan_summary": "树立全员成本意识，从生产、营销、管理等环节减少资源浪费，优化大宗物资采购、用水用电用气管理、产品包装设计，精准管控市场费用。",
       "source_page": 27,
@@ -546,6 +666,8 @@
       "report_id": "1225245218"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "数智转型",
       "plan_summary": "推动AI技术在生产、经营、管理各领域深度应用，成立数字化营销中心，新招市场营销层面数字化人才，开展员工数字化技能培训。",
       "source_page": 27,
@@ -555,6 +677,8 @@
       "report_id": "1225245218"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "风险防控",
       "plan_summary": "统筹发展和安全，筑牢食品安全、生产安全、财务安全、舆情安全、市场风险安全等各条防线。",
       "source_page": 27,

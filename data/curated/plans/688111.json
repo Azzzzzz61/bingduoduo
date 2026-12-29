@@ -6,6 +6,8 @@
   },
   "plans": [
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "个人业务用户增长与增值服务",
       "plan_summary": "完善产品功能、增强移动端协作、优化云端体验，提升用户活跃度与黏性，引导总体用户基数持续增长；挖掘新的增值服务场景，提升稻壳儿平台内容资源专业度与丰富度。",
       "source_page": 48,
@@ -15,6 +17,8 @@
       "report_id": "1212652869"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "海外市场发展",
       "plan_summary": "在海外优势区域探索稳定发展路径，以产品核心竞争力带动海外市场健康发展。",
       "source_page": 48,
@@ -24,6 +28,8 @@
       "report_id": "1212652869"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "金山文档云协作与开放平台",
       "plan_summary": "强化在线文档及表格等云协作办公功能体验，提升品牌影响力与用户覆盖度，提升金山文档在线能力的用户认知度及使用黏性；构建金山文档开放平台，建立质量效能标准，提升研发效率及产品迭代效率。",
       "source_page": 48,
@@ -33,6 +39,8 @@
       "report_id": "1212652869"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "行业场景拓展",
       "plan_summary": "探索新的场景，深挖教育、电商、电子政务等优势行业用户需求，拓展更为广阔的市场空间。",
       "source_page": 48,
@@ -42,6 +50,8 @@
       "report_id": "1212652869"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "政企业务与机构订阅转型",
       "plan_summary": "完善金山数字办公平台解决方案功能，提升生态及渠道能力，开拓数字政府及产业数字化商机；推动政企头部客户从传统端办公向云化、协作化、智能化办公转型，推动头部客户从机构授权持续向机构订阅转型。",
       "source_page": 48,
@@ -51,6 +61,8 @@
       "report_id": "1212652869"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "信创业务与收入规模",
       "plan_summary": "依托信创领域市场及产品优势，强化流版一体、端云结合的产品能力，提升信创客户活跃度及黏性，打开信创行业增量空间，推动办公软件独立采购，力争扩大收入规模。",
       "source_page": 48,
@@ -60,6 +72,8 @@
       "report_id": "1212652869"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "品牌与生态合作",
       "plan_summary": "推进品牌战略工程，全面梳理产品矩阵和品牌定位，促进品牌形象升级；加大与生态伙伴合作力度，输出产品和技术能力，共建开放共赢的产业生态。",
       "source_page": 48,
@@ -69,6 +83,8 @@
       "report_id": "1212652869"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "技术研发与降本提效",
       "plan_summary": "围绕云及数字化做中长期技术储备，强化技术中台中枢能力，有效支撑业务需求，实现降本提效；强化现有产品稳定性与性能，强化版式软件国内市场领先地位，强化AI能力，搭建更高效的研发管理体系并围绕数据安全隐私开展重点建设。",
       "source_page": 48,
@@ -78,6 +94,8 @@
       "report_id": "1212652869"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "人力资源与研发人才培养",
       "plan_summary": "继续推行研发人员培养计划，搭建干部人才选用体系，迭代考核制度，完善薪酬体系改革，持续开展人才激励计划。",
       "source_page": 48,
@@ -87,6 +105,8 @@
       "report_id": "1212652869"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "技术研发与AI投入",
       "plan_summary": "继续围绕云、协作及AI做中长期技术储备，优化研发管理体系，培养技术人才，推动研发提效；重点加大AI领域研发投入，加强与生态伙伴战略合作，引入并储备AIGC及LLM领域优质技术和人才，挖掘全新AI应用场景，重构传统办公产品应用及服务模式。",
       "source_page": 50,
@@ -96,6 +116,8 @@
       "report_id": "1216181353"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "AI应用创新与技术突破",
       "plan_summary": "重点加大AI技术领域的应用创新与技术投入，力争实现更多技术突破。",
       "source_page": 50,
@@ -105,6 +127,8 @@
       "report_id": "1216181353"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "数字化办公平台产品迭代",
       "plan_summary": "数字化办公平台产品体系紧贴组织级用户需求迭代，为用户数据资产提供全生命周期管理服务，增强产品稳定性及对接能力，推动产品轻量化、开放化。",
       "source_page": 50,
@@ -114,6 +138,8 @@
       "report_id": "1216181353"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "WPS Office产品优化",
       "plan_summary": "持续优化WPS Office用户交互及视觉体验，强化云端及后台能力，扩容产品阵列，向更高级的智能化产品形态进阶。",
       "source_page": 51,
@@ -123,6 +149,8 @@
       "report_id": "1216181353"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "机构业务与政企客户转型",
       "plan_summary": "依托技术优势及流版一体、端云结合的产品服务能力，推动政企客户从传统端办公向云化、协作化、智能化办公转型。",
       "source_page": 51,
@@ -132,6 +160,8 @@
       "report_id": "1216181353"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "公有云与民营企业市场",
       "plan_summary": "在公有云市场进行商业模式创新探索，开拓民营企业市场。",
       "source_page": 51,
@@ -141,6 +171,8 @@
       "report_id": "1216181353"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "产品价值与市场份额",
       "plan_summary": "2025年以用户价值为核心优化产品体验、提升满意度，完善多平台产品功能与性能统一，推动用户活跃度和市场份额增长，并在信创领域持续深化发展、巩固领先地位。",
       "source_page": 47,
@@ -150,6 +182,8 @@
       "report_id": "1222847501"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "AI在办公领域的应用",
       "plan_summary": "面向个人用户将更多AI功能融入办公场景，推动AI技术在企业用户中的应用，实现AI核心应用在中大型企业的广泛复制和推广，政务AI服务深入更多政府部门，并赋能企业提升私域知识处理能力。",
       "source_page": 48,
@@ -159,6 +193,8 @@
       "report_id": "1222847501"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "WPS 365竞争力",
       "plan_summary": "专注功能优化，推动WPS 365保持行业领先，探索合作与生态建设，打造更多标杆案例，提升客户活跃度，进而实现收入快速增长。",
       "source_page": 48,
@@ -168,6 +204,8 @@
       "report_id": "1222847501"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "全球化战略布局",
       "plan_summary": "深入分析不同地区需求，优化产品功能、提升用户体验，建立多元化合作伙伴关系，将品牌影响力扩展至新兴市场和成熟经济体。",
       "source_page": 48,
@@ -177,6 +215,8 @@
       "report_id": "1222847501"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "AI Agent产品研发与落地",
       "plan_summary": "2026年重点布局Agent产品研发与落地，对标国际一线AI办公Agent能力标准，推动AI办公从文档处理向基于Agent的全流程任务自动化转化。",
       "source_page": 47,
@@ -186,6 +226,8 @@
       "report_id": "1225032227"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "AI研发效率与人才队伍建设",
       "plan_summary": "全面提升AI研发效率，加快完善AI人才队伍建设与培养，打造高水平AI研发团队。",
       "source_page": 47,
@@ -195,6 +237,8 @@
       "report_id": "1225032227"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "AI产品体验与全球活跃用户",
       "plan_summary": "持续优化AI产品体验，提升全球AI活跃用户数量。",
       "source_page": 47,
@@ -204,6 +248,8 @@
       "report_id": "1225032227"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "WPS 365 AI协作竞争力",
       "plan_summary": "持续强化WPS 365在AI协作领域的核心竞争力，聚焦功能增强与用户体验优化，完善数字员工等Agent产品矩阵。",
       "source_page": 47,
@@ -213,6 +259,8 @@
       "report_id": "1225032227"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "智能体生态与客户活跃度",
       "plan_summary": "通过开放能力建设与智能体生态构建核心竞争优势，深化行业共创合作，推动Agent能力多业务场景适配，持续提升客户活跃度与粘性。",
       "source_page": 47,
@@ -222,6 +270,8 @@
       "report_id": "1225032227"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "国际化战略布局",
       "plan_summary": "深化国际化战略布局，优化WPS AI本地化功能与用户体验，建立多元化全球合作伙伴关系，将品牌影响力扩展至新兴市场和成熟经济体。",
       "source_page": 47,
@@ -231,6 +281,8 @@
       "report_id": "1225032227"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "产品与技术：WPS 365及WPS AI体系落地",
       "plan_summary": "按规划完善WPS 365及WPS AI体系相关产品落地，确保关键产品按时上线，实现产品与服务体系协同发展。",
       "source_page": 51,
@@ -240,6 +292,8 @@
       "report_id": "1219361803"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "WPS 365协作能力与API上线",
       "plan_summary": "在WPS 365体系中强化跨端、跨产品协作能力，提升用户体验，推动相关API上线，拓展更多产品应用场景。",
       "source_page": 51,
@@ -249,6 +303,8 @@
       "report_id": "1219361803"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "云服务部署能力",
       "plan_summary": "加强公/私网部署能力，满足各行业特定用户需求。",
       "source_page": 51,
@@ -258,6 +314,8 @@
       "report_id": "1219361803"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "WPS AI创新功能与智能化效率",
       "plan_summary": "在WPS AI体系中推出更多创新功能，提高AI与办公应用融合度，提升办公服务智能化处理效率。",
       "source_page": 51,
@@ -267,6 +325,8 @@
       "report_id": "1219361803"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "AI产品稳定性与交互体验",
       "plan_summary": "持续优化产品稳定性及对接能力，实现产品轻量化和开放化，并持续优化AI领域交互体验、强化生态能力、丰富产品阵列。",
       "source_page": 51,
@@ -276,6 +336,8 @@
       "report_id": "1219361803"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "商业运营：用户增长与收入结构优化",
       "plan_summary": "以协作和AI为驱动业务增长的关键动力，制定更精准的营销策略，实现用户群体持续增长和优化收入结构。",
       "source_page": 51,
@@ -285,6 +347,8 @@
       "report_id": "1219361803"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "公有云商业模式创新与民营企业市场",
       "plan_summary": "抓住市场机遇，在公有云市场进行商业模式创新探索，以开拓民营企业市场。",
       "source_page": 51,
@@ -294,6 +358,8 @@
       "report_id": "1219361803"
     },
     {
+      "target_type": "可验事项",
+      "target_type_source": "backfill",
       "topic": "WPS 365售前售后团队建设",
       "plan_summary": "建立一支成熟的WPS 365售前、售后团队，为用户提供全方位服务支持。",
       "source_page": 51,
@@ -303,6 +369,8 @@
       "report_id": "1219361803"
     },
     {
+      "target_type": "方向表述",
+      "target_type_source": "backfill",
       "topic": "品牌与渠道能力",
       "plan_summary": "持续强化品牌和渠道能力，提升公司知名度和影响力，审慎应对市场竞争。",
       "source_page": 51,
