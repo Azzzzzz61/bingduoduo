@@ -1,0 +1,319 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "601118",
+    "name": "海南橡胶"
+  },
+  "plans": [
+    {
+      "target_type": "数值",
+      "topic": "营业收入同比增长目标",
+      "plan_summary": "2022年公司力争实现营业收入同比增长15%。",
+      "source_page": 25,
+      "source_quote": "2022 年，公司力争实现营业收入同比增长15%，干胶产量11.6 万吨，贸易量140 万吨。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212869910"
+    },
+    {
+      "target_type": "数值",
+      "topic": "干胶产量目标",
+      "plan_summary": "2022年公司力争实现干胶产量11.6万吨。",
+      "source_page": 25,
+      "source_quote": "2022 年，公司力争实现营业收入同比增长15%，干胶产量11.6 万吨，贸易量140 万吨。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212869910"
+    },
+    {
+      "target_type": "数值",
+      "topic": "贸易量目标",
+      "plan_summary": "2022年公司力争实现贸易量140万吨。",
+      "source_page": 25,
+      "source_quote": "2022 年，公司力争实现营业收入同比增长15%，干胶产量11.6 万吨，贸易量140 万吨。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212869910"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "国企改革收官任务",
+      "plan_summary": "2022年完成国企改革三年行动、双百行动以及对标世界一流管理提升行动的目标任务。",
+      "source_page": 25,
+      "source_quote": "坚决打好国企改革收官战，完成国企改革三年行动、双百行动以及对标世界一流管理提升行动的目标任务，持续推动公司管理水平提升。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212869910"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "加工厂现代化改造与产品升级",
+      "plan_summary": "加快加工厂设施设备、工艺技术、生产管理和产品质量改造提升，加大轮胎及乳胶制品终端市场开拓力度。",
+      "source_page": 25,
+      "source_quote": "加快加工厂设施设备、工艺技术、生产管理和产品质量改造与提升，提高工业制造能力、产品附加值以及品质一致性。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212869910"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "衍生品合规风控与海外治理",
+      "plan_summary": "强化橡胶贸易现货、期货等衍生品业务合规和风控统筹管理，防范期现货套保敞口风险。",
+      "source_page": 25,
+      "source_quote": "强化对公司橡胶贸易现货、期货等衍生品业务合规和风控统筹管理，防范期现货套保敞口风险。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212869910"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业收入目标",
+      "plan_summary": "2023年公司力争实现营业收入360亿元。",
+      "source_page": 27,
+      "source_quote": "2023 年，公司力争实现营业收入360 亿元，干胶产量13.8 万吨，加工量115 万吨，销售贸易量245 万吨（不含受托管理的KM 公司和ART 公司）。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216664658"
+    },
+    {
+      "target_type": "数值",
+      "topic": "干胶产量目标",
+      "plan_summary": "2023年公司力争实现干胶产量13.8万吨。",
+      "source_page": 27,
+      "source_quote": "2023 年，公司力争实现营业收入360 亿元，干胶产量13.8 万吨，加工量115 万吨，销售贸易量245 万吨（不含受托管理的KM 公司和ART 公司）。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216664658"
+    },
+    {
+      "target_type": "数值",
+      "topic": "橡胶加工量目标",
+      "plan_summary": "2023年公司力争实现加工量115万吨。",
+      "source_page": 27,
+      "source_quote": "2023 年，公司力争实现营业收入360 亿元，干胶产量13.8 万吨，加工量115 万吨，销售贸易量245 万吨（不含受托管理的KM 公司和ART 公司）。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216664658"
+    },
+    {
+      "target_type": "数值",
+      "topic": "销售贸易量目标",
+      "plan_summary": "2023年公司力争实现销售贸易量245万吨（不含受托管理的KM公司和ART公司）。",
+      "source_page": 27,
+      "source_quote": "2023 年，公司力争实现营业收入360 亿元，干胶产量13.8 万吨，加工量115 万吨，销售贸易量245 万吨（不含受托管理的KM 公司和ART 公司）。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216664658"
+    },
+    {
+      "target_type": "数值",
+      "topic": "基层职工收入增长目标",
+      "plan_summary": "2023年实现一线管理人员和胶工收入增长10%以上。",
+      "source_page": 27,
+      "source_quote": "持续提高基层职工收入，实现一线管理人员和胶工收入增长10%以上。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216664658"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "合盛农业并购后管理一体化",
+      "plan_summary": "加快推进并购合盛农业后的管理一体化，加强总部服务能力建设，提升战略决策与专业化管理水平。",
+      "source_page": 27,
+      "source_quote": "加快推进并购合盛农业后的管理一体化，加强总部服务能力建设，提高战略决策能力和专业化管理水平。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216664658"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "合规管理与数字化风控",
+      "plan_summary": "加强合规管理体系建设，梳理归集制度体系，应用期现货与风控系统打造数字化风控体系。",
+      "source_page": 28,
+      "source_quote": "加强合规管理体系建设，加快公司各方面制度体系梳理、归集，建立覆盖全面、权责清晰、务实高效的企业合规管理体系，进一步规范企业管理。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216664658"
+    },
+    {
+      "target_type": "数值",
+      "topic": "橡胶加工量目标",
+      "plan_summary": "2024年公司力争实现加工量110万吨。",
+      "source_page": 30,
+      "source_quote": "公司力争实现加工量110 万吨，销售贸易量450 万吨（不含受托管理的KM 公司和ART 公司）。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219927665"
+    },
+    {
+      "target_type": "数值",
+      "topic": "销售贸易量目标",
+      "plan_summary": "2024年公司力争实现销售贸易量450万吨（不含受托管理的KM公司和ART公司）。",
+      "source_page": 30,
+      "source_quote": "公司力争实现加工量110 万吨，销售贸易量450 万吨（不含受托管理的KM 公司和ART 公司）。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219927665"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "总部合规体系建设",
+      "plan_summary": "2024年完成总部合规体系建设，并逐步向分、子公司推广实施。",
+      "source_page": 30,
+      "source_quote": "完成总部合规体系建设，逐步向分、子公司推广实施",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219927665"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "全球购销网络布局优化",
+      "plan_summary": "以R1公司和合盛农业为龙头优化全球购销网络布局，增强主产区低成本货源掌控与主销区客户覆盖能力。",
+      "source_page": 30,
+      "source_quote": "以R1 公司和合盛农业为龙头，动态优化调整全球购销网络布局，不断增强对主产区的低成本货源掌控能力和主销区的客户覆盖能力",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219927665"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "亏损治理与成本压降",
+      "plan_summary": "加快推进亏损企业治理和“两非”“两资”清理，通过仓储运费对标、集中采购及压降费用实现降本增效。",
+      "source_page": 30,
+      "source_quote": "加快推进亏损企业治理和“两非”“两资”清理，盘活闲置资产，发挥资产效益；通过仓储运费对标、物料集中采购、压降费用支出等方式严格管控成本,实现降本增效。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219927665"
+    },
+    {
+      "target_type": "数值",
+      "topic": "橡胶加工量目标",
+      "plan_summary": "2025年公司力争实现橡胶加工量110万吨。",
+      "source_page": 28,
+      "source_quote": "公司力争实现橡胶加工量110 万吨，销售贸易量380 万吨（不含受托管理的KM 公司和ART 公司）。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223325262"
+    },
+    {
+      "target_type": "数值",
+      "topic": "销售贸易量目标",
+      "plan_summary": "2025年公司力争实现销售贸易量380万吨（不含受托管理的KM公司和ART公司）。",
+      "source_page": 28,
+      "source_quote": "公司力争实现橡胶加工量110 万吨，销售贸易量380 万吨（不含受托管理的KM 公司和ART 公司）。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223325262"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "环保督察问题整改",
+      "plan_summary": "推进安全生产三年治本攻坚，完成环保督察问题整改。",
+      "source_page": 29,
+      "source_quote": "推进安全生产三年治本攻坚，完成环保督察问题整改",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223325262"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "全球初加工产能布局",
+      "plan_summary": "拓展大湄公河次区域加工能力，加快非洲科特迪瓦工厂产能扩张，优化印度尼西亚加工产能结构。",
+      "source_page": 28,
+      "source_quote": "优化全球初加工产能布局，拓展大湄公河次区域加工能力，加快非洲科特迪瓦工厂产能扩张，优化印度尼西亚加工产能结构",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223325262"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "亏损治理与资产盘活",
+      "plan_summary": "持续做好亏损企业治理及“两非”“两资”清理，开展僵尸与亏损企业清理注销和存量资产盘活。",
+      "source_page": 28,
+      "source_quote": "持续做好亏损企业治理及“两非”“两资”清理，开展僵尸企业、亏损企业清理注销和存量资产盘活。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223325262"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "全公司存货风控推广",
+      "plan_summary": "将存货风控机制从贸易板块推广至全公司，实施月度询证、年度盘点与高龄库存监控。",
+      "source_page": 29,
+      "source_quote": "将存货风控机制从贸易板块推广至全公司，实施月度询证、年度盘点与高龄库存监控",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223325262"
+    },
+    {
+      "target_type": "数值",
+      "topic": "引进研发机构数量目标",
+      "plan_summary": "2026年引进1-2家研发机构共建研发中心或实验室。",
+      "source_page": 35,
+      "source_quote": "引进1-2 家研发机构共建研发中心或实验室，提升创新合力；集中攻关1-2 项产业核心技术，形成规范与工艺赋能产业创新。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225245540"
+    },
+    {
+      "target_type": "数值",
+      "topic": "产业核心技术攻关数量目标",
+      "plan_summary": "2026年集中攻关1-2项产业核心技术。",
+      "source_page": 35,
+      "source_quote": "引进1-2 家研发机构共建研发中心或实验室，提升创新合力；集中攻关1-2 项产业核心技术，形成规范与工艺赋能产业创新。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225245540"
+    },
+    {
+      "target_type": "数值",
+      "topic": "智能割胶机中试规模目标",
+      "plan_summary": "2026年扩大智能割胶机中试规模至20万台以上。",
+      "source_page": 35,
+      "source_quote": "扩大智能割胶机中试规模至20 万台以上，优化设备性能",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225245540"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "老挝锦森二期及柬埔寨公司布局",
+      "plan_summary": "加快推进老挝锦森二期项目落地，推动柬埔寨公司设立运营，通过租赁、并购或新建实现新增产能落地。",
+      "source_page": 35,
+      "source_quote": "加快推进老挝锦森二期项目落地，推动柬埔寨公司设立运营，通过租赁、并购或新建实现新增产能落地",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225245540"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "喀麦隆种植园减亏扭亏",
+      "plan_summary": "落实海外种植板块亏损治理，清理冗员降本增效，尽快实现喀麦隆种植园减亏扭亏。",
+      "source_page": 35,
+      "source_quote": "落实海外种植板块亏损治理，提高精细化管理能力，清理冗员降本增效，尽快实现喀麦隆种植园减亏扭亏",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225245540"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "建成特种胶中试基地",
+      "plan_summary": "加快关键核心科技成果转化，建成特种胶中试基地，推进环氧胶等中试项目技术熟化。",
+      "source_page": 35,
+      "source_quote": "加快关键核心科技成果转化，建成特种胶中试基地，推进环氧胶等中试项目技术熟化，提升中试转化能力",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225245540"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "全面风险管理与海外风控拓展",
+      "plan_summary": "完善加工贸易风控体系并拓展至种植与深加工，建立风控大数据与风险清单，逐步将国内风控要求拓展至海外。",
+      "source_page": 36,
+      "source_quote": "实行全面风险管理，完善加工贸易风控体系，拓展至种植与深加工，建立风控大数据与风险清单",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225245540"
+    }
+  ]
+}

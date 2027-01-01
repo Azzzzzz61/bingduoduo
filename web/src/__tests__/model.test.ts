@@ -26,9 +26,9 @@ beforeAll(() => {
 });
 
 describe('manifest & directory 真实契约兼容性', () => {
-  it('完整加载 240 家公司、19 门类、83 行业大类与 insights 聚合块', () => {
+  it('完整加载 280 家公司、19 门类、83 行业大类与 insights 聚合块', () => {
     expect(site.companies.length).toBe(site.summary.company_count);
-    expect(site.companies.length).toBeGreaterThanOrEqual(240);
+    expect(site.companies.length).toBeGreaterThanOrEqual(280);
     expect(site.insights).toBeDefined();
     expect(site.insights!.sectors.length).toBe(19);
     expect(site.insights!.industries.length).toBe(83);

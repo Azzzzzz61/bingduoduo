@@ -1,0 +1,369 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "603799",
+    "name": "华友钴业"
+  },
+  "plans": [
+    {
+      "target_type": "可验事项",
+      "topic": "产销量稳步增长",
+      "plan_summary": "畅通国内国外产业循环并强化全产业链协同，实现产量销量稳步增长。",
+      "source_page": 38,
+      "source_quote": "畅通国内国外产业循环、强化全产业链协同协调、实现产量销量稳步增长",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213051008"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "印尼湿法项目达产与建设",
+      "plan_summary": "印尼华越湿法项目尽快实现达产达标，并全力推进华科、华飞等项目建设进度。",
+      "source_page": 39,
+      "source_quote": "印尼区华越湿法项目将尽快实现达产达标，全力推进华科、华飞等项目建设进度；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213051008"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "津巴布韦前景锂矿开发",
+      "plan_summary": "非洲区加快推进津巴布韦前景锂矿开发建设。",
+      "source_page": 39,
+      "source_quote": "非洲区加快推进津巴布韦前景锂矿开发建设；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213051008"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "国内正极及镍盐项目建成",
+      "plan_summary": "推进成都巴莫正极材料三期、桐乡华浦和浦华二期、衢州硫酸镍及前驱体正极材料项目尽快建成。",
+      "source_page": 39,
+      "source_quote": "成都区巴莫科技正极材料三期项目、桐乡区华浦和浦华项目二期、衢州区硫酸镍、前驱体、正极材料项目尽快建成。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213051008"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "科研投入与技术协同",
+      "plan_summary": "加大科研投入、优化科技管理并加强上下游技术合作，推进六化融合与技术攻关。",
+      "source_page": 39,
+      "source_quote": "加大科研投入、优化科技管理、加强上下游技术合作、加快产业链技术进步",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213051008"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "节能降耗与低碳制造",
+      "plan_summary": "调整能源使用结构，扩大清洁能源使用占比并降低单吨产品碳排放量。",
+      "source_page": 40,
+      "source_quote": "调整能源使用结构，扩大清洁能源使用占比，降低单吨产品碳排放量；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213051008"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "生产组织与增节降",
+      "plan_summary": "提升生产水平和交付能力，全面开展增节降活动并完善质量管理体系。",
+      "source_page": 39,
+      "source_quote": "在生产方面，公司将坚定生产目标、精心生产组织、提高生产水平、提升交付能力，全面开展增节降活动，不断完善质量管理体系",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216667740"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "印尼华越配套投产及华飞华山建设",
+      "plan_summary": "印尼华越项目尽快实现选矿厂及长输管道建成投产，按规划推进华飞、华山等项目建设进度。",
+      "source_page": 39,
+      "source_quote": "印尼区华越项目尽快实现选矿厂及长输管道建成投产，按规划推进华飞、华山等项目建设进度；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216667740"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "非洲前景锂矿达产达标",
+      "plan_summary": "非洲区加快推进津巴布韦前景锂矿项目达产达标。",
+      "source_page": 39,
+      "source_quote": "非洲区加快推进津巴布韦前景锂矿项目达产达标；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216667740"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "国内锂电材料项目建成",
+      "plan_summary": "推动广西、成都、桐乡、衢州等地电镍、硫酸镍、碳酸锂、前驱体、正极材料等项目尽快建成。",
+      "source_page": 39,
+      "source_quote": "广西区、成都区、桐乡区、衢州区等地电镍、硫酸镍、碳酸锂、前驱体、正极材料等项目尽快建成。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216667740"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "绿色制造与低碳工厂建设",
+      "plan_summary": "加大节能降耗与低碳技术投入，推进低碳、零碳及绿电工厂建设并优化能源结构。",
+      "source_page": 40,
+      "source_quote": "推进低碳工厂、零碳工厂、绿电工厂建设，优化能源结构、提高能源效率，构建产业绿色制造体系；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216667740"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "资金与资产管理保障",
+      "plan_summary": "加强资金管理保障项目资金到位和资金链安全，盘活闲置资产并优化资产结构。",
+      "source_page": 40,
+      "source_quote": "加强资金管理，确保项目资金到位、流动资金充足、资金链安全稳定；加强资产管理，盘活闲置资产、优化资产结构；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216667740"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "IPD产品研发全覆盖",
+      "plan_summary": "聚焦高电压、高镍化产品趋势，推进重点领域IPD产品研发全覆盖并加强与客户联合研发。",
+      "source_page": 36,
+      "source_quote": "聚焦高电压、高镍化的产品趋势，实现重大趋势、重点领域的IPD 产品研发全覆盖；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219696330"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "国内外市场开拓",
+      "plan_summary": "稳固提升中国市场、重点突破日韩市场、有序开拓欧美市场，扩大存量并抢夺增量订单。",
+      "source_page": 37,
+      "source_quote": "在市场方面，公司将稳固提升中国市场、重点突破日韩市场、有序开拓欧美市场，扩大存量订单份额、抢夺增量订单机会",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219696330"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "印尼华翔及Pomalaa项目",
+      "plan_summary": "推进印尼华翔项目尽快建成达产达标，重点推进与福特、淡水河谷印尼合作的Pomalaa项目。",
+      "source_page": 37,
+      "source_quote": "华翔项目尽快建成、达产达标；重点推进与福特、淡水河谷印尼合作的Pomalaa 项目。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219696330"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "亚洲合资项目落地建设",
+      "plan_summary": "推动与LG化学、POSCO FUTURE M等多个亚洲合作项目尽快落地、启动建设。",
+      "source_page": 37,
+      "source_quote": "亚洲区与LG 化学、POSCO FUTURE M 等多个合作项目尽快落地、启动建设。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219696330"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "欧洲匈牙利项目建设",
+      "plan_summary": "推进欧洲区匈牙利正极材料项目建设，打造公司国际化灯塔项目。",
+      "source_page": 37,
+      "source_quote": "欧洲区匈牙利正极材料项目要打造成公司国际化的灯塔项目。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219696330"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "国内基地建设进度统筹",
+      "plan_summary": "根据市场变化统筹调整衢州、玉林、成都、桐乡等地项目产能规模和建设进度。",
+      "source_page": 37,
+      "source_quote": "国内衢州、玉林、成都、桐乡等地项目将根据市场变化等因素，对项目的产能规模、建设进度作出相应调整",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219696330"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "全面预算管理",
+      "plan_summary": "加强全面预算管理，增强财务预算和经营计划的约束力并推进划小核算单位。",
+      "source_page": 37,
+      "source_quote": "公司将加强全面预算管理，增强财务预算、经营计划的约束力。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219696330"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "循环科技再生业务拓展",
+      "plan_summary": "做大做强循环科技板块，推广废料换材料模式并布局国内外循环再生业务。",
+      "source_page": 38,
+      "source_quote": "做大做强循环科技板块，推广“废料换材料”的废旧动力电池循环再生模式，布局国内外循环再生业务",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219696330"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "科研计划管理",
+      "plan_summary": "滚动实施330科研计划，健全研发项目立项、跟进及验收机制以提高成功率。",
+      "source_page": 32,
+      "source_quote": "加强科研计划管理，滚动实施330 科研计划，建立健全研发项目的立项评审、过程跟进及验收评价机制，提高研发项目的成功率；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223152968"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "优势业务与市场份额",
+      "plan_summary": "保持钴业务和四钴产品行业领先地位，优化锂电材料客户结构和市场结构。",
+      "source_page": 32,
+      "source_quote": "进一步巩固和放大优势业务，保持钴业务和四钴产品的行业领先地位；发挥公司一体化的产业优势，优化锂电材料的客户结构和市场结构",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223152968"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "印尼华能前驱体项目达产",
+      "plan_summary": "印尼区华能5万吨前驱体项目力争早日达产达标。",
+      "source_page": 32,
+      "source_quote": "印尼区，华能5 万吨前驱体项目力争早日达产达标；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223152968"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "印尼Pomalaa及Sorowako项目",
+      "plan_summary": "加快推进与淡水河谷、福特合作的Pomalaa湿法项目建设，做好Sorowako湿法项目前期工作。",
+      "source_page": 32,
+      "source_quote": "加快推进与淡水河谷、福特公司合作的Pomalaa 湿法项目建设；做好Sorowako 湿法项目前期工作；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223152968"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "匈牙利与津巴布韦项目推进",
+      "plan_summary": "严控投资成本稳步推进匈牙利正极材料项目，按规划实施津巴布韦硫酸锂项目建设。",
+      "source_page": 32,
+      "source_quote": "欧洲区，匈牙利正极材料项目在严控投资成本的前提下稳步推进；非洲区，按规划实施津巴布韦硫酸锂项目建设；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223152968"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "国内基地资产运营效率",
+      "plan_summary": "衢州和广西基地统筹资源、调整结构、盘活资产以提升资产运营效率。",
+      "source_page": 32,
+      "source_quote": "国内衢州、广西基地要统筹资源、调整结构、盘活资产，进一步提升资产运营效率。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223152968"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "财务结构与现金流管理",
+      "plan_summary": "优化财务结构，加强现金流管理、拓宽融资渠道并提升经营风险防控能力。",
+      "source_page": 33,
+      "source_quote": "进一步优化公司的财务结构，加强现金流管理，拓宽融资渠道，提升经营风险防控能力。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223152968"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "新产品研发与成果转化",
+      "plan_summary": "建立研发一代、量产一代、储备一代的新产品研发模式，加强科技成果转化。",
+      "source_page": 29,
+      "source_quote": "聚焦“产品领先”的竞争战略，建立“研发一代、量产一代、储备一代”的新产品研发模式；加强科技成果转化，推动创新技术落地应用",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225083106"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "镍及锂电材料市场份额",
+      "plan_summary": "在巩固钴行业领先地位基础上，提高镍市占率并扩大三元前驱体及三元正极材料市场份额。",
+      "source_page": 30,
+      "source_quote": "在巩固钴行业领先地位的基础上，提高镍行业的市场占有率，扩大三元前驱体、三元正极材料等锂电材料的市场份额。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225083106"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "印尼Pomalaa湿法项目投产",
+      "plan_summary": "稳步建设年产12万吨镍金属量Pomalaa湿法项目，确保2026年内建成投产。",
+      "source_page": 30,
+      "source_quote": "印尼区，稳步建设年产12 万吨镍金属量Pomalaa 湿法项目，确保年内建成投产；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225083106"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "印尼Sorowako湿法项目开工",
+      "plan_summary": "启动年产6万吨镍金属量Sorowako湿法项目建设。",
+      "source_page": 30,
+      "source_quote": "启动年产6 万吨镍金属量Sorowako 湿法项目建设；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225083106"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "津巴布韦硫酸锂项目达产",
+      "plan_summary": "津巴布韦硫酸锂项目按计划建成投产基础上，力争早日实现达产、超产。",
+      "source_page": 30,
+      "source_quote": "非洲区，津巴布韦硫酸锂项目在按计划建成投产的基础上，力争早日实现达产、超产；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225083106"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "匈牙利正极材料项目交付",
+      "plan_summary": "欧洲区匈牙利正极材料项目尽快实现产品交付。",
+      "source_page": 30,
+      "source_quote": "欧洲区，匈牙利正极材料项目尽快实现产品交付，放大国际化经营与产业协同优势。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225083106"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "原辅料供应体系韧性",
+      "plan_summary": "构建产地多元、物流多样的原辅料供应体系，强化关键物料保供与风险研判。",
+      "source_page": 30,
+      "source_quote": "构建“产地多元、物流多样”的原辅料供应体系，强化关键物料的保供能力与风险研判",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225083106"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "海外废旧电池回收产能布局",
+      "plan_summary": "推进绿色转型并在海外布局废旧电池回收产能。",
+      "source_page": 30,
+      "source_quote": "并在海外布局废旧电池回收产能，为产业链提供绿色闭环解决方案，引领行业绿色发展。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225083106"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "提质增效重回报专项行动",
+      "plan_summary": "制定并实施公司2026年度“提质增效重回报”专项行动方案。",
+      "source_page": 30,
+      "source_quote": "制定并实施公司2026 年度“提质增效重回报”专项行动方案。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225083106"
+    }
+  ]
+}

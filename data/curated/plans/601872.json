@@ -1,0 +1,319 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "601872",
+    "name": "招商轮船"
+  },
+  "plans": [
+    {
+      "target_type": "数值",
+      "topic": "营业收入目标",
+      "plan_summary": "2022年营业收入目标增长5%以上，不低于256亿元。",
+      "source_page": 48,
+      "source_quote": "2022 年公司的主要经营目标为：营业收入增长5%以上，不低于256 亿元；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212698866"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业成本控制目标",
+      "plan_summary": "2022年营业成本控制在204亿元左右。",
+      "source_page": 48,
+      "source_quote": "营业成本控制在204 亿元左右，力争保持和提升主营业务毛利水平，控制各项费用，继续争取较好的利润回报。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212698866"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "多用途船续建项目",
+      "plan_summary": "2022年内推进续建4艘6.2万吨级多用途船（报告日首艘“明勤”轮已交付）。",
+      "source_page": 49,
+      "source_quote": "2022 年内，公司将推进续建4 艘6.2 万吨级多用途船（截止报告日第一艘“明勤”轮已经交付并完成首个出口风电设备航次）",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212698866"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "油轮及LNG等新造船项目推进",
+      "plan_summary": "持续推进新建3艘Aframax油轮、脱硫塔加装及新建LNG船、集装箱船项目。",
+      "source_page": 49,
+      "source_quote": "持续推进新建3 艘Aframax 油轮项目、加装脱硫塔项目和新建LNG 船项目、新造集装箱船项目，",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212698866"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2022年资本性开支预算",
+      "plan_summary": "根据已确定资本开支计划，2022年预计资本性开支33亿元。",
+      "source_page": 49,
+      "source_quote": "未来三年的资本性开支预计144.8亿元，其中2022-2024 年分别为33 亿元、54.9 亿元，56.9 亿元；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212698866"
+    },
+    {
+      "target_type": "数值",
+      "topic": "未来三年资本性开支总计",
+      "plan_summary": "2022-2024年未来三年预计资本性开支合计144.8亿元（分年33亿、54.9亿、56.9亿元）。",
+      "source_page": 49,
+      "source_quote": "根据公司目前已经确定的资本开支计划，未来三年的资本性开支预计144.8亿元，其中2022-2024 年分别为33 亿元、54.9 亿元，56.9 亿元；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212698866"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业收入目标",
+      "plan_summary": "2023年争取实现营业收入不低于297亿元。",
+      "source_page": 45,
+      "source_quote": "本公司2023 年的经营目标为：争取实现营业收入不低于297 亿元，",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216258171"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业成本控制目标",
+      "plan_summary": "2023年营业成本目标为222亿元左右。",
+      "source_page": 45,
+      "source_quote": "营业成本222 亿元左右。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216258171"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "新造船项目推进",
+      "plan_summary": "2023年继续推进油轮、LNG运输船、支线集装箱船、甲醇双燃料汽车滚装船等新造船项目。",
+      "source_page": 45,
+      "source_quote": "2023 年，本公司将继续推进前期已经披露的油轮（1 艘VLCC 已经于年初交付、3 艘Aframax 陆续开工建造）、LNG 运输船、支线集装箱船、甲醇双燃料汽车滚装船等新造船项目，",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216258171"
+    },
+    {
+      "target_type": "数值",
+      "topic": "未来三年资本性开支预计",
+      "plan_summary": "根据已确定计划，未来三年资本性开支合计预计约220亿元。",
+      "source_page": 46,
+      "source_quote": "根据公司目前已经确定的资本开支计划，未来三年的资本性开支合计预计约220 亿元；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216258171"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "数字化转型与绿色低碳",
+      "plan_summary": "加快企业数字化转型，推进绿色低碳发展并加快全球布局。",
+      "source_page": 45,
+      "source_quote": "二是必须坚持守正创新，加快企业数字化转型；三是必须坚持问题导向，树立强烈的风险意识；四是必须坚持系统观念，统筹推进管理提升；五是必须坚持胸怀天下，推进绿色低碳发展，加快全球布局；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216258171"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业收入目标",
+      "plan_summary": "2024年争取实现营业收入不低于272.6亿元。",
+      "source_page": 39,
+      "source_quote": "本公司2024 年经营目标为：争取实现营业收入不低于272.6 亿元，",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219428402"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "利润和股东回报增长",
+      "plan_summary": "控制成本费用，力争实现利润和股东回报水平均实现较好增长。",
+      "source_page": 39,
+      "source_quote": "同时控制成本费用，力争实现利润和股东回报水平均实现较好增长。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219428402"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "新造船项目推进",
+      "plan_summary": "2024年继续推进油轮、LNG运输船、甲醇双燃料汽车滚装船等已披露新造船项目。",
+      "source_page": 39,
+      "source_quote": "2024 年，本公司将继续推进前期已披露的油轮、LNG 运输船、甲醇双燃料汽车滚装船、卡姆萨尔型散货船、散杂多用途船等新造船项目，同时推动公司船队质量和有效运力提升。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219428402"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年资本性开支预计",
+      "plan_summary": "根据已确定计划，2024年预计资本性开支约为82亿元。",
+      "source_page": 39,
+      "source_quote": "预计资本性开支2024 年约为82 亿元、2025 年约为98 亿元；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219428402"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2025年资本性开支预计",
+      "plan_summary": "根据已确定计划，2025年预计资本性开支约为98亿元。",
+      "source_page": 39,
+      "source_quote": "预计资本性开支2024 年约为82 亿元、2025 年约为98 亿元；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219428402"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "数字化与绿色化产业升级",
+      "plan_summary": "围绕产业数字化和数字产业化推进数字化建设，按既定目标实施碳减排及替代燃料应用。",
+      "source_page": 39,
+      "source_quote": "围绕“产业数字化”和“数字产业化”推动数字化建设，对内提升管理效能，实现更透明、高效、绿色、安全等业务目标；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219428402"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "油轮与散货核心板块运营",
+      "plan_summary": "巩固全球VLCC领先地位并深化战略客户合作；散货板块聚焦船型更新与西非矿产运输项目。",
+      "source_page": 43,
+      "source_quote": "2025 年度，公司油轮板块将巩固全球VLCC 领先地位，优化全球经营能力，深化与战略客户的合作；散货板块聚焦船型现代化更新与新能源应用，推进西非矿产运输项目，创新经营模式提升市场份额；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222929334"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "LNG船主控平台首制船交付",
+      "plan_summary": "着力LNG船主控平台首制船的高质量交付，强化自主船舶管理能力。",
+      "source_page": 43,
+      "source_quote": "LNG 船板块着力主控平台首制船的高质量交付，强化自主船舶管理能力建设，打造专业化人才梯队；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222929334"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "集装箱东南亚市场前三强目标",
+      "plan_summary": "集装箱运输板块瞄准东南亚市场前三强目标，强化港航物流协同及多元运力扩充。",
+      "source_page": 43,
+      "source_quote": "集装箱运输板块瞄准东南亚市场前三强目标，强化港航物流协同，通过多元运力扩充策略完善区域网络布局。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222929334"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "数智科技与大模型赋能",
+      "plan_summary": "突破航贸数字化、航运AI与绿色低碳技术，依托大模型迭代智能化产品并构建碳资产数字化管理平台。",
+      "source_page": 44,
+      "source_quote": "数智科技板块，公司将重点突破航贸数字化、航运人工智能和绿色低碳技术三大领域，开发电子提单全场景应用，依托GPT、DeepSeek 等大模型，打造和快速迭代航运智能化产品，构建碳资产数字化管理平台。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222929334"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2025年新造船开工数量",
+      "plan_summary": "2025年计划开工建造船舶22艘（含CLNG公司3艘）。",
+      "source_page": 44,
+      "source_quote": "2025 年计划开工建造船舶22 艘（含CLNG 公司3 艘）。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222929334"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2025年预计新造船交付数量",
+      "plan_summary": "预计2025年有14艘新造船交付（含7艘LNG船、2艘滚装船、2艘散货船、3艘多用途重吊船）。",
+      "source_page": 44,
+      "source_quote": "预计2025 年有14 艘新造船交付，包括7 艘LNG 船（含CLNG 公司4 艘）、2 艘9300 车位甲醇双燃料PCTC、2 艘82000 载重吨级的节能型卡姆萨散货船、3 艘6.2 万载重吨级多用途重吊船。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222929334"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2025年资本性开支预计",
+      "plan_summary": "根据已确定计划，2025年预计资本性开支约为117亿元。",
+      "source_page": 44,
+      "source_quote": "预计资本性开支2025 年约为117 亿元，2026 年约为142 亿元；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222929334"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2026年资本性开支预计",
+      "plan_summary": "根据已确定计划，2026年预计资本性开支约为142亿元。",
+      "source_page": 44,
+      "source_quote": "预计资本性开支2025 年约为117 亿元，2026 年约为142 亿元；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222929334"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2026年预计新造船交付数量",
+      "plan_summary": "2026年预计有28艘新造船交付（含油轮2艘、散货船2艘、招商气运LNG船14艘、滚装船4艘、多用途船1艘、CLNG公司LNG船5艘）。",
+      "source_page": 44,
+      "source_quote": "2026 年公司预计有28 艘新造船交付（含海宏香港2 艘油轮，香港明华2 艘散货船，招商气运14 艘LNG 船，招商滚装4 艘滚装船，上海明华1 艘多用途船，CLNG 公司5 艘LNG 船），",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225037458"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "营业收入与利润毛利经营要求",
+      "plan_summary": "力争实现营业收入和船队高质量发展，保持安全生产稳定，提升毛利并控制成本费用。",
+      "source_page": 44,
+      "source_quote": "董事会要求，公司全年力争再次实现营业收入和船队发展的高质量增长，保持安全生产形势稳定，力争保持和提升主营业务毛利水平，控制各项成本费用，继续取得良好的利润回报。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225037458"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "LNG船存量项目新船按期交付",
+      "plan_summary": "LNG船板块坚持长约为主，提升长约比例，确保存量项目新船按期交付。",
+      "source_page": 43,
+      "source_quote": "LNG 船板块继续执行“长约为主、短期为辅”策略，拓展优质客户，提升长约比例，同时加强即期市场经营能力，确保存量项目新船按期交付；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225037458"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "集装箱新航线开辟",
+      "plan_summary": "优化华北－菲律宾、印西等航线，稳妥推进华南海防航线、波斯湾航线等新航线开辟。",
+      "source_page": 43,
+      "source_quote": "优化现有华北－菲律宾、印西等航线效率，稳妥推进华南海防航线、波斯湾航线等新航线开辟工作，强化港航物流协同，提升盈利能力；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225037458"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "数据科技与智能航运建设",
+      "plan_summary": "突破航运大数据、AI和绿色低碳技术，打造智能航运平台并推广电子提单。",
+      "source_page": 43,
+      "source_quote": "数据科技板块，公司将重点突破航运大数据、AI 和绿色低碳技术，打造智能航运平台，创新区块链技术应用，推广电子提单等数字化产品，建设智能船舶管理系统。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225037458"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "海外区域战略布局",
+      "plan_summary": "实施“扎根香港、深耕东南亚、精耕欧洲、细耕中东拉美、拓展非洲”布局，推进西芒杜项目。",
+      "source_page": 43,
+      "source_quote": "海外战略实施“扎根香港、深耕东南亚、精耕欧洲、细耕中东拉美、拓展非洲”的布局：夯实香港大本营地位，打造数字化航运服务平台；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225037458"
+    }
+  ]
+}

@@ -39,14 +39,14 @@ from bingduoduo.schemas import LEDGER_STATUSES, validate_companies_config
 class ClassificationTests(unittest.TestCase):
     def test_identity_and_coverage(self) -> None:
         codes = set(load_config().by_code())
-        self.assertEqual(len(codes), 240)
+        self.assertEqual(len(codes), 280)
         capco, csi = snapshots()
         self.assertEqual(codes, set(capco["mappings"]))
         self.assertEqual(codes, set(csi["mappings"]))
         self.assertEqual(len({row["sector_code"] for row in capco["mappings"].values()}), 19)
         self.assertEqual(len({row["industry_code"] for row in capco["mappings"].values()}), 83)
         self.assertEqual(Counter(csi["mappings"].values()),
-                         {"沪深300": 161, "中证500": 47, "中证1000": 16, "其他": 16})
+                         {"沪深300": 172, "中证500": 63, "中证1000": 28, "其他": 17})
         for key in ("industry", "cap_tier"):
             raw = load_json(CONFIG_PATH)
             raw["companies"][0][key] = "无效"
@@ -96,13 +96,13 @@ class ShardTests(unittest.TestCase):
         manifest = self.files["manifest.json"]
         directory = self.files["directory.json"]
         self.assertNotIn("companies", manifest)
-        self.assertEqual(manifest["summary"]["company_count"], 240)
-        self.assertEqual(manifest["summary"]["report_count"], 1223)
-        self.assertEqual(manifest["summary"]["plan_count"], 8144)
-        self.assertEqual(manifest["summary"]["ledger_item_count"], 6564)
-        self.assertEqual(len(directory), 240)
+        self.assertEqual(manifest["summary"]["company_count"], 280)
+        self.assertEqual(manifest["summary"]["report_count"], 1427)
+        self.assertEqual(manifest["summary"]["plan_count"], 9480)
+        self.assertEqual(manifest["summary"]["ledger_item_count"], 7626)
+        self.assertEqual(len(directory), 280)
         self.assertEqual(len(directory), manifest["summary"]["company_count"])
-        self.assertEqual(len(self.files), 246)
+        self.assertEqual(len(self.files), 286)
         self.assertEqual(len(self.files), 2 + len(directory) + len(manifest["execution_years"]))
         for company in directory:
             self.assertFalse({"ledgers", "plans_by_year", "reports"} & company.keys())
@@ -309,7 +309,7 @@ class ShardTests(unittest.TestCase):
         # 19 门类全覆盖与守恒
         sectors = insights["sectors"]
         self.assertEqual(len(sectors), 19)
-        self.assertEqual(sum(s["company_count"] for s in sectors), 240)
+        self.assertEqual(sum(s["company_count"] for s in sectors), 280)
         self.assertEqual(sum(s["total_items"] for s in sectors), total_items)
         self.assertEqual((sum(s["Q"] for s in sectors), sum(s["D"] for s in sectors), sum(s["H"] for s in sectors)),
                          (total_q, total_d, total_h))
@@ -317,7 +317,7 @@ class ShardTests(unittest.TestCase):
         # 83 行业大类全覆盖、分级与守恒
         industries = insights["industries"]
         self.assertEqual(len(industries), 83)
-        self.assertEqual(sum(i["company_count"] for i in industries), 240)
+        self.assertEqual(sum(i["company_count"] for i in industries), 280)
         self.assertEqual(sum(i["total_items"] for i in industries), total_items)
         self.assertEqual((sum(i["Q"] for i in industries), sum(i["D"] for i in industries), sum(i["H"] for i in industries)),
                          (total_q, total_d, total_h))
@@ -329,7 +329,7 @@ class ShardTests(unittest.TestCase):
         # 指数分层守恒
         tiers = insights["index_tiers"]
         self.assertEqual([t["tier"] for t in tiers], ["沪深300", "中证500", "中证1000", "其他"])
-        self.assertEqual(sum(t["company_count"] for t in tiers), 240)
+        self.assertEqual(sum(t["company_count"] for t in tiers), 280)
         self.assertEqual((sum(t["Q"] for t in tiers), sum(t["D"] for t in tiers), sum(t["H"] for t in tiers)),
                          (total_q, total_d, total_h))
 
@@ -355,7 +355,7 @@ class ShardTests(unittest.TestCase):
         self.assertGreater(lp["ranking_eligible_count"], 0)
         self.assertEqual(len(lp["top_delivery"]), min(8, lp["ranking_eligible_count"]))
         self.assertTrue(all(r["D"] >= 4 for r in lp["low_delivery"]))
-        self.assertEqual(sum(lp["archetype_counts"].values()), 240)
+        self.assertEqual(sum(lp["archetype_counts"].values()), 280)
         self.assertEqual(lp["directional_only_count"], lp["archetype_counts"]["directional_only"])
         cd = lp["consistent_downgrades"]
         self.assertGreaterEqual(cd["ge_2_years_count"], cd["all_4_years_count"])

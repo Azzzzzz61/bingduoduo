@@ -1,0 +1,219 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "601618",
+    "name": "中国中冶"
+  },
+  "plans": [
+    {
+      "target_type": "数值",
+      "topic": "营业收入目标",
+      "plan_summary": "2022年计划实现营业收入5,500亿元。",
+      "source_page": 38,
+      "source_quote": "2022 年，本公司计划实现营业收入5,500 亿元，实现新签合同额12,500 亿元。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212728527"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新签合同额目标",
+      "plan_summary": "2022年计划实现新签合同额12,500亿元。",
+      "source_page": 38,
+      "source_quote": "2022 年，本公司计划实现营业收入5,500 亿元，实现新签合同额12,500 亿元。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212728527"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "数字化转型与智能建造",
+      "plan_summary": "2022年继续推动数字化转型，力争成为智能建造龙头企业。",
+      "source_page": 37,
+      "source_quote": "公司2022 年将继续推动数字化转型，成为智能建造的龙头企业，在新一轮建筑业数字化发展的大潮中抢占先机。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212728527"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业收入目标",
+      "plan_summary": "2023年计划实现营业收入6,600亿元。",
+      "source_page": 41,
+      "source_quote": "2023 年，本公司计划实现营业收入6,600 亿元，实现新签合同额14,000 亿元。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216259993"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新签合同额目标",
+      "plan_summary": "2023年计划实现新签合同额14,000亿元。",
+      "source_page": 41,
+      "source_quote": "2023 年，本公司计划实现营业收入6,600 亿元，实现新签合同额14,000 亿元。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216259993"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "数字化转型与智能建造",
+      "plan_summary": "2023年继续推动数字化转型，力争成为智能建造龙头企业。",
+      "source_page": 40,
+      "source_quote": "公司2023 年将继续推动数字化转型，成为智能建造的龙头企业，在新一轮建筑业数字化发展的大潮中抢占先机。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216259993"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业收入目标",
+      "plan_summary": "2024年计划实现营业收入6,600亿元，较2023年营业收入增加4.13%。",
+      "source_page": 43,
+      "source_quote": "2024 年，本公司计划实现营业收入6,600 亿元，较2023 年营业收入增加4.13%；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219443291"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新签合同额目标",
+      "plan_summary": "2024年计划实现新签合同额15,000亿元，较2023年同比增加5.28%。",
+      "source_page": 43,
+      "source_quote": "计划实现新签合同额15,000 亿元，较2023 年新签合同额同比增加5.28%。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219443291"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "重点区域市场深耕",
+      "plan_summary": "深入落实“1+M+N”区域市场布局，在粤港澳大湾区、长三角、雄安新区和海外重点市场集中深耕。",
+      "source_page": 42,
+      "source_quote": "同时，公司将深入落实“1+M+N”区域市场布局，聚焦经济发达地区、国家战略区域，在粤港澳大湾区、长三角经济圈、雄安新区和海外重点市场，集中兵力扎实深耕，",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219443291"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "基础管理提升行动",
+      "plan_summary": "强化基础管理提升三年行动，推动2024年持续健康快速发展。",
+      "source_page": 43,
+      "source_quote": "一手抓管理，强化基础管理提升三年行动，推动公司在2024 年实现持续健康快速发展。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219443291"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业收入目标",
+      "plan_summary": "2025年计划实现营业收入5,640亿元。",
+      "source_page": 44,
+      "source_quote": "2025 年，本公司计划实现营业收入5,640 亿元；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222951596"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新签合同额目标",
+      "plan_summary": "2025年计划实现新签合同额11,500亿元。",
+      "source_page": 44,
+      "source_quote": "计划实现新签合同额11,500 亿元。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222951596"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "海外市场拓展",
+      "plan_summary": "在海外市场继续发力，利用属地化资源，在风险可控前提下加快“走出去”步伐。",
+      "source_page": 44,
+      "source_quote": "同时，在海外市场继续发力，充分利用属地化资源，深耕细作，在风险可控的前提下，加快“走出去”步伐。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222951596"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "项目履约与结算回款",
+      "plan_summary": "抓细项目管理策划、目标管理责任制落地和项目结算回款，增强项目履约能力。",
+      "source_page": 44,
+      "source_quote": "进一步落实《工程项目管理手册》要求，抓细项目管理策划、抓好目标管理责任制落地、抓实项目结算回款，强化目标管理责任考核，",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222951596"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "基础管理制度巩固",
+      "plan_summary": "总结基础管理提升三年行动成效，将经验做法巩固深化为制度机制。",
+      "source_page": 44,
+      "source_quote": "全面总结基础管理提升三年行动工作成效，将好的经验做法巩固深化为制度机制，",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222951596"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "科技与产业创新融合",
+      "plan_summary": "聚焦建筑业工业化、数字化、绿色化“三化融合”，形成创新产业链集群，加速产业升级。",
+      "source_page": 44,
+      "source_quote": "聚焦建筑业工业化、数字化、绿色化“三化融合”，形成创新产业链集群，加速产业升级，",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222951596"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业收入目标",
+      "plan_summary": "2026年计划实现营业收入4,000亿元以上。",
+      "source_page": 39,
+      "source_quote": "2026 年，本公司计划实现营业收入4,000 亿元以上；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225064610"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新签合同额目标",
+      "plan_summary": "2026年计划实现新签合同额10,000亿元以上。",
+      "source_page": 39,
+      "source_quote": "计划实现新签合同额10,000 亿元以上。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225064610"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "精细化与算账经营",
+      "plan_summary": "摒弃规模扩张粗放发展模式，强化算账经营与精细化管理，提升运营效率与价值创造能力。",
+      "source_page": 39,
+      "source_quote": "坚决摒弃规模扩张粗放发展模式，强化算账经营与精细化管理，全面提升运营效率与价值创造能力。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225064610"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "国际业务体系强化",
+      "plan_summary": "强化海外业务体系建设，抢占海外增量市场高点，强化项目履约与国际化人才培养。",
+      "source_page": 39,
+      "source_quote": "强化海外业务体系建设，夯实国际化发展根基；聚焦核心主体，抢占海外增量市场高点；聚焦项目履约，强化人才培养，构建国际化竞争新优势。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225064610"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "五特色业务与战新产业布局",
+      "plan_summary": "将“五特色”精准聚焦工程服务、新型材料、高端装备、能源环保、数智应用，布局战新与未来产业。",
+      "source_page": 40,
+      "source_quote": "尤其将“五特色”精准聚焦于“工程服务、新型材料、高端装备、能源环保、数智应用”，系统布局战新产业、未来产业，打造优质核心竞争力，",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225064610"
+    }
+  ]
+}

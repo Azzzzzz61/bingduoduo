@@ -1,0 +1,379 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "600612",
+    "name": "老凤祥"
+  },
+  "plans": [
+    {
+      "target_type": "数值",
+      "topic": "营业总收入预算目标",
+      "plan_summary": "2022年预算营业总收入630.99亿元，比2021年实际完成值增长7.51%。",
+      "source_page": 31,
+      "source_quote": "——营业总收入630.99 亿元，比2021 年实际完成值增长7.51%；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213223783"
+    },
+    {
+      "target_type": "数值",
+      "topic": "利润总额预算目标",
+      "plan_summary": "2022年预算利润总额31.33亿元，比2021年下降3.35%（扣除非经常性动迁补偿影响同比增长6.20%）。",
+      "source_page": 31,
+      "source_quote": "——利润总额31.33 亿元，比2021 年实际完成值下降3.35%；扣除2021 年上海三星文教动迁补偿收入非经常性损益的影响，同比增长6.20%；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213223783"
+    },
+    {
+      "target_type": "数值",
+      "topic": "归属于上市公司股东的净利润预算目标",
+      "plan_summary": "2022年预算归属于上市公司股东的净利润17.28亿元，比2021年下降7.90%（扣除非经常性动迁补偿影响同比增长4.28%）。",
+      "source_page": 31,
+      "source_quote": "——归属于上市公司股东的净利润17.28 亿元，比 2021 年实际完成值下降7.90 %，扣除2021 年上海三星文教动迁补偿收入的非经常性损益影响，同比增长4.28%。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213223783"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新增门店及经销网点目标",
+      "plan_summary": "2022年全年力争新增银楼专卖店（加盟店）、经销网点（专柜）不少于300家。",
+      "source_page": 31,
+      "source_quote": "全年力争新增银楼专卖店（加盟店）、经销网点（专柜）不少于300 家。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213223783"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "B股转H股项目推进",
+      "plan_summary": "根据市场情况推进B股转H股项目。",
+      "source_page": 31,
+      "source_quote": "根据市场情况推进B 股转H 股项目。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213223783"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "信息化系统建设",
+      "plan_summary": "2022年加快推进公司信息化系统建设，为3年内建立统一信息数据管理平台奠定基础。",
+      "source_page": 32,
+      "source_quote": "2022 年，公司将加快推进公司信息化系统的建设，为3 年内建立统一信息数据管理平台奠定基础。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213223783"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业总收入预算目标",
+      "plan_summary": "2023年预算营业总收入665.00亿元，比2022年实际完成值增长5.54%。",
+      "source_page": 31,
+      "source_quote": "——营业总收入665.00 亿元，比2022 年实际完成值增长5.54%；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216650841"
+    },
+    {
+      "target_type": "数值",
+      "topic": "利润总额预算目标",
+      "plan_summary": "2023年预算利润总额32.00亿元，比2022年实际完成值增长5.70%。",
+      "source_page": 31,
+      "source_quote": "——利润总额32.00 亿元，比2022 年实际完成值增长5.70%；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216650841"
+    },
+    {
+      "target_type": "数值",
+      "topic": "归属于上市公司股东的净利润预算目标",
+      "plan_summary": "2023年预算归属于上市公司股东的净利润18.00亿元，比2022年实际完成值增长5.83%。",
+      "source_page": 31,
+      "source_quote": "——归属于上市公司股东的净利润18.00 亿元，比 2022 年实际完成值增长5.83%。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216650841"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新增门店及经销网点目标",
+      "plan_summary": "2023年全年力争新增银楼专卖店（加盟店）、经销网点（专柜）不少于350家。",
+      "source_page": 31,
+      "source_quote": "全年力争新增银楼专卖店（加盟店）、经销网点（专柜）不少于350 家。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216650841"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "股权结构与板块运营架构调整",
+      "plan_summary": "2023年继续调整文教用品板块股权结构，持续优化工艺美术板块整体运营架构。",
+      "source_page": 31,
+      "source_quote": "年内，我们将继续调整文教用品板块的股权结构，促进文教用品板块集约化发展；持续优化工艺美术板块的整体运营架构，提升产业竞争力；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216650841"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "对标CNAS质检中心检测室建设",
+      "plan_summary": "文教用品板块建立对标CNAS的质检中心检测室，加快形成三位一体研发和制造体系。",
+      "source_page": 32,
+      "source_quote": "建立对标CNAS 的质检中心的检测室，加快形成“成品试验室→中试车间→成品车间”三位一体的铅笔研发和成品制造体系",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216650841"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "两大旗舰店更新改造对外营业",
+      "plan_summary": "2023年内计划完成“南京西路190项目”以及“和平饭店项目”旗舰店更新改造并对外营业。",
+      "source_page": 32,
+      "source_quote": "年内，计划完成“南京西路190 项目”以及“和平饭店项目”旗舰店的更新改造对外营业，展示老凤祥品牌新形象。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216650841"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业总收入预算目标",
+      "plan_summary": "2024年预算营业总收入750.07亿元，比2023年实际完成值增长5.00%。",
+      "source_page": 27,
+      "source_quote": "——营业总收入750.07 亿元，比2023 年实际完成值增长5.00%；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219907095"
+    },
+    {
+      "target_type": "数值",
+      "topic": "利润总额预算目标",
+      "plan_summary": "2024年预算利润总额41.38亿元，比2023年实际完成值增长4.00%。",
+      "source_page": 27,
+      "source_quote": "——利润总额41.38 亿元，比2023 年实际完成值增长4.00%；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219907095"
+    },
+    {
+      "target_type": "数值",
+      "topic": "归属于上市公司股东的净利润预算目标",
+      "plan_summary": "2024年预算归属于上市公司股东的净利润23.04亿元，比2023年实际完成值增长4.04%。",
+      "source_page": 27,
+      "source_quote": "——归属于上市公司股东的净利润23.04 亿元，比2023 年实际完成值增长4.04%。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219907095"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "漕溪路园区改造工程启动",
+      "plan_summary": "2024年内启动漕溪路园区改造工程，加快推动工业上楼。",
+      "source_page": 27,
+      "source_quote": "公司将于年内启动漕溪路园区改造工程，加快推动工业上楼，切实打造新型智造空间。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219907095"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "试点企业供应链系统上线运行",
+      "plan_summary": "2024年努力完成全部试点企业的供应链系统上线运行并进行完善。",
+      "source_page": 27,
+      "source_quote": "努力完成全部试点企业的供应链系统上线运行并进行完善，实现科研、生产、销售全生命周期的进一步规范化、效益化和系统化。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219907095"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "东北地区销售公司筹建",
+      "plan_summary": "重点做好老凤祥东北地区销售公司筹建工作，加快整合东北地区市场渠道。",
+      "source_page": 27,
+      "source_quote": "重点做好老凤祥东北地区销售公司的筹建工作，加快整合东北地区市场渠道，打造新格局、创造新机遇。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219907095"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新增门店及经销网点目标",
+      "plan_summary": "2024年全年新增专卖店、经销网点（专柜）不少于300家。",
+      "source_page": 27,
+      "source_quote": "全年新增专卖店、经销网点（专柜）不少于300 家。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219907095"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "对标CNAS质量检测室建成",
+      "plan_summary": "文教用品板块2024年全面完成对标CNAS的质量检测室建设。",
+      "source_page": 28,
+      "source_quote": "文教用品板块：全面完成对标CNAS 的质量检测室建设，扩大自主检测品类范围，进一步提升质检水平。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219907095"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "ESG治理架构构建",
+      "plan_summary": "2024年内构建四层级公司ESG治理架构，明确领导班子职责分工。",
+      "source_page": 28,
+      "source_quote": "年内，构建由公司董事会、董事会战略委员会、公司管理层ESG 工作领导小组、ESG 执行层构成的公司ESG 治理架构，明确领导班子成员职责分工",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219907095"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业总收入预算目标",
+      "plan_summary": "2025年预算营业总收入490亿元。",
+      "source_page": 28,
+      "source_quote": "2025 年主要经济指标的预算目标为：营业总收入490 亿元、利润总额25.5 亿元、归属于上市公司股东的净利润14.7 亿元。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223368310"
+    },
+    {
+      "target_type": "数值",
+      "topic": "利润总额预算目标",
+      "plan_summary": "2025年预算利润总额25.5亿元。",
+      "source_page": 28,
+      "source_quote": "2025 年主要经济指标的预算目标为：营业总收入490 亿元、利润总额25.5 亿元、归属于上市公司股东的净利润14.7 亿元。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223368310"
+    },
+    {
+      "target_type": "数值",
+      "topic": "归属于上市公司股东的净利润预算目标",
+      "plan_summary": "2025年预算归属于上市公司股东的净利润14.7亿元。",
+      "source_page": 28,
+      "source_quote": "2025 年主要经济指标的预算目标为：营业总收入490 亿元、利润总额25.5 亿元、归属于上市公司股东的净利润14.7 亿元。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223368310"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "东北市场拓展与区域配送中心建设",
+      "plan_summary": "加快东北市场拓展，制定营销策略，推动区域配送中心建设。",
+      "source_page": 28,
+      "source_quote": "加快东北市场的拓展，制定适合东三省市场的营销策略，推动区域配送中心建设，优化区域划分和人员配置",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223368310"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "线上线下渠道融合发展",
+      "plan_summary": "依托天猫官方旗舰店等渠道，规范电商平台运营，加快推进线上线下融合发展。",
+      "source_page": 29,
+      "source_quote": "年内公司将从聚焦标杆性旗舰店运营、规范电商平台乱象、治理假冒店铺、注重消费者口碑和拓展其他电商渠道要点着手，加快推进线上线下融合发展。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223368310"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "漕溪路园区智造空间项目",
+      "plan_summary": "推进漕溪路园区“智造空间”项目建设，打造新型智造空间标杆。",
+      "source_page": 29,
+      "source_quote": "推进漕溪路园区“智造空间”项目，打造成形成新质生产力、体现新型智造空间的标杆项目。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223368310"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "发布2025年度ESG报告",
+      "plan_summary": "于2025年年度报告规定的披露时间发布《公司2025年度ESG报告》。",
+      "source_page": 29,
+      "source_quote": "深入开展公司ESG 报告的有关工作，并于2025 年年度报告规定的披露时间发布《公司2025 年度ESG 报告》。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223368310"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业总收入预算目标",
+      "plan_summary": "2026年预算营业总收入380亿元。",
+      "source_page": 29,
+      "source_quote": "2026 年主要经济指标的预算目标为：营业总收入380 亿元；利润总额22 亿元；归属于上市公司股东的净利润12.80 亿元。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225164758"
+    },
+    {
+      "target_type": "数值",
+      "topic": "利润总额预算目标",
+      "plan_summary": "2026年预算利润总额22亿元。",
+      "source_page": 29,
+      "source_quote": "2026 年主要经济指标的预算目标为：营业总收入380 亿元；利润总额22 亿元；归属于上市公司股东的净利润12.80 亿元。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225164758"
+    },
+    {
+      "target_type": "数值",
+      "topic": "归属于上市公司股东的净利润预算目标",
+      "plan_summary": "2026年预算归属于上市公司股东的净利润12.80亿元。",
+      "source_page": 29,
+      "source_quote": "2026 年主要经济指标的预算目标为：营业总收入380 亿元；利润总额22 亿元；归属于上市公司股东的净利润12.80 亿元。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225164758"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "直营渠道与一二线城市布局优化",
+      "plan_summary": "2026年探索成立区域合资公司增加直营渠道，加大一二线城市线下布局调整并拓展境外门店。",
+      "source_page": 29,
+      "source_quote": "2026 年以成立区域合资公司、探索新型合作经营模式为方向，增加直营渠道，通过强化终端市场管控与服务保障，持续提升区域销售业绩；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225164758"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "启动黄金回收业务",
+      "plan_summary": "2026年启动黄金回收业务，形成“回收—精炼—循环利用”闭环。",
+      "source_page": 29,
+      "source_quote": "启动黄金回收业务，形成“回收—精炼—循环利用”的闭环，拓展产业范围",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225164758"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "推出AI眼镜新产品",
+      "plan_summary": "推出辅助中老年人的AI眼镜产品，拓展新产品赛道。",
+      "source_page": 30,
+      "source_quote": "推出辅助中老年人的AI 眼镜产品，做好新产品赛道拓展。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225164758"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "企业微信会员系统与OA系统上线",
+      "plan_summary": "有序推动企业微信会员服务系统与集团内部协同办公OA系统上线运行。",
+      "source_page": 30,
+      "source_quote": "有序推动企业微信会员服务系统与集团内部协同办公OA 系统上线运行并不断优化完善，夯实客户运营与内部协同基础；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225164758"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "漕溪路总部智造空间项目建设",
+      "plan_summary": "重点推进漕溪路总部“工业上楼”智造空间项目，加快建成战略基地。",
+      "source_page": 31,
+      "source_quote": "重点推进漕溪路总部“工业上楼”智造空间项目，加快建成“智慧运营+高端制造”的战略基地",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225164758"
+    }
+  ]
+}

@@ -1,0 +1,349 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "603099",
+    "name": "长白山"
+  },
+  "plans": [
+    {
+      "target_type": "数值",
+      "topic": "营业收入计划",
+      "plan_summary": "2022年计划实现营业收入3.6亿元。",
+      "source_page": 18,
+      "source_quote": "2022 年公司计划营收3.6 亿元，实现净利润414.17 万元。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212721587"
+    },
+    {
+      "target_type": "数值",
+      "topic": "净利润计划",
+      "plan_summary": "2022年计划实现净利润414.17万元。",
+      "source_page": 18,
+      "source_quote": "2022 年公司计划营收3.6 亿元，实现净利润414.17 万元。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212721587"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "租车小程序上线与高铁站网点增设",
+      "plan_summary": "上线“长白山租车”小程序，引入智能化管理系统，增设长白山高铁站服务网点。",
+      "source_page": 18,
+      "source_quote": "上线“长白山租车”小程序，引入自驾租车智能化管理系统，开展线下酒店、旅行社“点对点”合作营销，增设长白山高铁站服务网点等，",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212721587"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "火山温泉部落与雪乡项目推进",
+      "plan_summary": "加快火山温泉部落、长白山雪乡等项目，构建“大长白山”业态格局。",
+      "source_page": 18,
+      "source_quote": "加快火山温泉部落、长白山雪乡等项目，推动构建5A 级主景区、4A 旅游名镇、周边6 家托管景区差异互补、高效联动的“大长白山”高品质业态产品新格局。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212721587"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "雪乡民宿与温泉部落二期项目",
+      "plan_summary": "加快推进雪乡民宿项目与火山温泉部落二期项目。",
+      "source_page": 18,
+      "source_quote": "加快推进雪乡民宿项目，打造森工文化、林场文化生态冰雪度假目的地。加快火山温泉部落二期项目，",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212721587"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "易游线上线下业务拓展",
+      "plan_summary": "持续拓展易游公司线上线下业务，构建产品研发和终端销售一体联动模式。",
+      "source_page": 18,
+      "source_quote": "持续拓展易游公司线上线下业务，加快构建产品研发和终端销售一体联动模式，",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212721587"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "内控风险管理与成本控制",
+      "plan_summary": "深化内部控制和风险管理，强化质量标准体系建设及节能降耗、成本控制。",
+      "source_page": 18,
+      "source_quote": "持续深化公司内部控制和风险管理，强化质量标准体系建设，加强服务标准、产品质量和人才队伍建设，深化节能降耗、成本控制，推动公司治理与效率效益协同发展。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212721587"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "松花江旅游项目运营与改造",
+      "plan_summary": "提升水上景区管理标准，做好松花江旅游项目运营管理、设施改造、营销导流和交通保障。",
+      "source_page": 20,
+      "source_quote": "公司今年重点将围绕提升水上景区管理标准，做好松花江旅游项目运营管理、设施改造、营销导流、交通保障等工作。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216469861"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "全域多型交通保障体系",
+      "plan_summary": "完善车辆车型与配套设施，丰富多型交通，优化“城区景区、域内域外”交通保障体系。",
+      "source_page": 20,
+      "source_quote": "丰富景区接驳、网约专车、城际班线、机场快线、租车自驾等多型交通，串点成线、纵横交叉，不断优化“城区景区、域内域外”交通保障体系。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216469861"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "温泉部落二期及冰雪项目建设",
+      "plan_summary": "加快温泉部落二期项目建设，升级西南坡林海雪原穿越和三坡野雪公园项目。",
+      "source_page": 20,
+      "source_quote": "加快温泉部落二期项目建设，发挥冰雪温泉“一冷一热”资源优势，打造集观光度假、温泉养生、冰雪体验为一体的冰雪温泉旅游度假区。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216469861"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "新媒体营销推广",
+      "plan_summary": "借助抖音、小红书等平台策划四季特色短视频内容，实现精准营销突破。",
+      "source_page": 20,
+      "source_quote": "运用新媒体营销小组团队，充分借助抖音、小红书等平台，策划编制富有地域特色、四季特色的短视频内容，大力宣传长白山旅游资源和旅游产品，讲好长白山故事，实现精准营销新突破。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216469861"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "质量提升攻坚与国家级标准化试点",
+      "plan_summary": "成立质量管理部，启动“国家级服务业标准化试点”争创工作。",
+      "source_page": 21,
+      "source_quote": "确定今年为“质量提升攻坚年”，成立质量管理部，启动“国家级服务业标准化试点”争创工作。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216469861"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "老旧车辆更新与换乘体验改善",
+      "plan_summary": "逐批推进老旧车辆维护升级和迭代更新，完善候车及车载设施功能。",
+      "source_page": 21,
+      "source_quote": "逐批逐次推进老旧车辆维护升级和迭代更新，完善遮阳雨棚、候车座椅、车载导览等设施功能，进一步提升旅游换乘体验。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216469861"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "节能降耗与激励机制改革",
+      "plan_summary": "深化节能降耗、成本控制，实施子公司经理层任期制契约化与工资总额预算管理。",
+      "source_page": 21,
+      "source_quote": "深化节能降耗、成本控制，提高财务管理水平。实施子公司经理层成员任期制和契约化管理和工资总额预算管理，",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216469861"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "老旧车辆更新与新增购置",
+      "plan_summary": "有序推进老旧车辆更新和新增购置车辆，拓展城市公共交通业务。",
+      "source_page": 19,
+      "source_quote": "有序推进老旧车辆更新，新增购置车辆，缓解旅游交通高负荷高强度与当前市场旺盛需求之间的矛盾。拓展城市公共交通业务，提升全域集散枢纽交通链接能力。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219373488"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "温泉部落二期项目建设",
+      "plan_summary": "加快温泉部落二期项目建设，提升运力配置并扩大定制化产品流量。",
+      "source_page": 19,
+      "source_quote": "加快温泉部落二期项目建设。提升运力配置，扩大“日出日落”等定制化产品流量，拉长“开放时间”置换“承载空间”。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219373488"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "冰雪产品布局与项目投资",
+      "plan_summary": "聚焦“长白天下雪”品牌IP，深化冰雪产品布局并加大冰雪项目投资。",
+      "source_page": 19,
+      "source_quote": "聚焦“长白天下雪”品牌IP，深化冰雪产品布局，加大冰雪项目投资，",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219373488"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "新兴业态打造与资源整合",
+      "plan_summary": "持续打造“雪绒花”“云顶市集”等新兴业态，丰富特色消费。",
+      "source_page": 19,
+      "source_quote": "持续打造以“雪绒花”“云顶市集”的新兴业态，丰富假日消费、街区消费、民俗消费、婚恋消费等特色消费，",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219373488"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "立体营销与四季品牌推广",
+      "plan_summary": "实施“形象宣传+产品落地”立体营销，加强四季品牌打造推广。",
+      "source_page": 19,
+      "source_quote": "实施“形象宣传+产品落地”的立体营销，推动跨界合作、品牌共建。加强长白天下雪、飘雪温泉、长白春雪、22 度夏天等品牌打造推广。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219373488"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "西、南景区设施改造升级",
+      "plan_summary": "推进景区国际化提升，重点加强西、南景区设施改造升级，扩大景区环境容量。",
+      "source_page": 17,
+      "source_quote": "持续推进景区国际化提升，重点加强西、南景区设施改造升级，扩大景区环境容量。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223278765"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "恩都里项目旺季前全面营业",
+      "plan_summary": "加快恩都里餐饮、民宿项目施工，确保旺季前商业全面营业。",
+      "source_page": 17,
+      "source_quote": "恩都里项目，加快推进餐饮、民宿项目施工，确保旺季前商业全面营业。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223278765"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "温泉部落二期主体封顶与运营节点",
+      "plan_summary": "温泉部落二期2025年实现主体封顶，2026年底具备运营条件。",
+      "source_page": 17,
+      "source_quote": "温泉部落二期，2025 年实现主体封顶，2026 年底具备运营条件。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223278765"
+    },
+    {
+      "target_type": "数值",
+      "topic": "年中酒店在管房间总数目标",
+      "plan_summary": "2025年年中公司酒店在管房间总数达到1500间。",
+      "source_page": 17,
+      "source_quote": "年中公司酒店在管房间总数达到1500 间，年末有望达到1800 间。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223278765"
+    },
+    {
+      "target_type": "数值",
+      "topic": "年末酒店在管房间总数目标",
+      "plan_summary": "2025年年末公司酒店在管房间总数有望达到1800间。",
+      "source_page": 17,
+      "source_quote": "年中公司酒店在管房间总数达到1500 间，年末有望达到1800 间。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223278765"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "蓝景酒店并购整合",
+      "plan_summary": "开展蓝景酒店并购整合，打造长白山中高端温泉消费聚集地。",
+      "source_page": 17,
+      "source_quote": "开展蓝景酒店并购整合，放大火山温泉部落优势，打造长白山中高端温泉消费聚集地。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223278765"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "成立产品营销事业部",
+      "plan_summary": "成立产品营销事业部，整合线上线下营销渠道。",
+      "source_page": 17,
+      "source_quote": "成立产品营销事业部。整合线上线下营销渠道，挖掘提炼核心品牌价值，",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223278765"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "六类运营管理团队建设",
+      "plan_summary": "打造景区管理、交通运营、酒店管理、度假服务、商管运营、产品策划营销“六个管理团队”。",
+      "source_page": 17,
+      "source_quote": "打造景区管理、交通运营、酒店管理、度假服务、商管运营、产品策划营销“六个管理团队”。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223278765"
+    },
+    {
+      "target_type": "数值",
+      "topic": "市值管理目标",
+      "plan_summary": "保证公司市值稳定在百亿以上。",
+      "source_page": 17,
+      "source_quote": "突出主业优势，优化产业布局，提质效、防风险、促合规，保证市值稳定在百亿以上。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223278765"
+    },
+    {
+      "target_type": "数值",
+      "topic": "游客满意度目标",
+      "plan_summary": "对标新版5A标准开展全员技能轮训，确保游客满意度保持99%以上。",
+      "source_page": 32,
+      "source_quote": "对标新版5A标准开展全员技能轮训，确保游客满意度保持99%以上。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225034756"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "景区基础设施与智慧管理平台升级",
+      "plan_summary": "推进北景区廊道、南景区集散中心建设，更新接驳车辆，升级智慧管理平台并运用AI优化票务轮候与客流预警。",
+      "source_page": 32,
+      "source_quote": "推进北景区廊道、南景区集散中心等基础设施建设，更新接驳车辆优化交通体系，升级智慧管理平台并运用AI技术优化票务轮候与客流预警，",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225034756"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "景城融合与主题度假片区打造",
+      "plan_summary": "以二道白河为核心打造七大主题度假片区，常态化运营5元巴士并推出组合套餐与五大产品体系。",
+      "source_page": 32,
+      "source_quote": "以二道白河为核心打造七大主题度假片区，推动游客从“一日游”向“多日度假”转变，实现宣传推广、交通服务、产品体验一体化，常态化运营5 元巴士，推出“景区+城区”组合套餐与五大产品体系，",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225034756"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "温泉部落二期等重点项目提速",
+      "plan_summary": "提速温泉部落二期等重点项目建设，打造中高端康养目的地。",
+      "source_page": 32,
+      "source_quote": "提速温泉部落二期等重点项目建设，突出火山温泉特色打造中高端康养目的地，",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225034756"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "区域协同整合与跨区域精品线路",
+      "plan_summary": "依托高铁与G331国道联动周边资源，打造“长白山+”跨区域精品线路并统一服务标准。",
+      "source_page": 32,
+      "source_quote": "依托高铁与G331 国道联动周边资源打造“长白山+”跨区域精品线路，统一服务标准提升区域旅游整体品质。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225034756"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "合规管理与重点领域风险防控",
+      "plan_summary": "深化合规管理体系建设，强化战略、财务、安全等重点领域风险防控。",
+      "source_page": 32,
+      "source_quote": "深化合规管理体系建设，强化战略、财务、安全等重点领域风险防控，提升上市公司治理效能。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225034756"
+    }
+  ]
+}

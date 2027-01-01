@@ -1,0 +1,339 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "600704",
+    "name": "物产中大"
+  },
+  "plans": [
+    {
+      "target_type": "数值",
+      "topic": "营业总收入预算目标",
+      "plan_summary": "2022年公司预算营业总收入5700亿元。",
+      "source_page": 32,
+      "source_quote": "2022 年，公司预算营业总收入5700 亿元，营业总成本控制在5649 亿元。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213108746"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业总成本控制目标",
+      "plan_summary": "2022年公司营业总成本控制在5649亿元。",
+      "source_page": 32,
+      "source_quote": "2022 年，公司预算营业总收入5700 亿元，营业总成本控制在5649 亿元。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213108746"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "战略性新兴产业布局与并购重组",
+      "plan_summary": "加快对新能源、新材料、数字经济等新兴产业的战略性布局，推进符合战略目标的并购重组。",
+      "source_page": 32,
+      "source_quote": "加快对新兴产业的战略性布局，重点发力新能源、新材料、数字经济等领域",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213108746"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "CRM与客商管理系统建设",
+      "plan_summary": "加快公司CRM系统建设，尽快建成360度客商管理系统。",
+      "source_page": 32,
+      "source_quote": "加快公司CRM 系统建设，尽快建成360 度客商管理系统，完善客商的分层分级管理",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213108746"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "智慧大脑与数字化示范工程",
+      "plan_summary": "按照数据可视化、数据预警、数据智能三个阶段推进智慧大脑项目建设，推进数字化示范工程。",
+      "source_page": 33,
+      "source_quote": "做好智慧大脑项目的顶层设计，按照数据可视化、数据预警、数据智能三个阶段，有计划、分步骤实施推进。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213108746"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "资本运作与降低资产负债率",
+      "plan_summary": "做好优先股试点工作，引入战略投资者，优化股权结构，降低资产负债率。",
+      "source_page": 33,
+      "source_quote": "走出去对接优质外部资金，引入战略投资者，优化股权结构，降低公司和成员公司资产负债率。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213108746"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "风控与内控审计法务数字化",
+      "plan_summary": "把控资金、货权等关键节点，加快推进审计、内控、法务数字化平台项目建设。",
+      "source_page": 33,
+      "source_quote": "加强监督检查，持续推进内控、审计和专项检查等重点工作，加快推进审计、内控、法务数字化平台项目建设，提升工作效能。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213108746"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业总收入预算目标",
+      "plan_summary": "2023年公司预算营业总收入5800亿元。",
+      "source_page": 34,
+      "source_quote": "2023 年，公司预算营业总收入5800 亿元，营业总成本控制在5738.55 亿元以内",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216561074"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业总成本控制目标",
+      "plan_summary": "2023年公司营业总成本控制在5738.55亿元以内。",
+      "source_page": 34,
+      "source_quote": "2023 年，公司预算营业总收入5800 亿元，营业总成本控制在5738.55 亿元以内",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216561074"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "共富养老产业生态构建",
+      "plan_summary": "以供应链思维锚定“百店万户”目标，加快构建养老产业生态。",
+      "source_page": 34,
+      "source_quote": "聚焦共富养老持续发力。以供应链思维系统谋划，锚定“百店万户”目标，加快在构建养老产业生态上的探索实践",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216561074"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "金融控股平台搭建",
+      "plan_summary": "借助数字化手段完善金融风控体系，逐步搭建以核心金融牌照为依托的旗舰型金融控股平台。",
+      "source_page": 34,
+      "source_quote": "借助数字化手段完善金融风控体系，逐步搭建以核心金融牌照为依托的旗舰型金融控股平台。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216561074"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "特色板块二次证券化与分拆上市准备",
+      "plan_summary": "按照公司二次证券化总体部署，对照证监会分拆上市相关要求推进特色板块分拆上市准备。",
+      "source_page": 35,
+      "source_quote": "按照公司二次证券化的总体部署，特色板块按照成熟一个推进一个的总体原则，对照证监会分拆上市相关要求，找问题、补短板、抓落实。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216561074"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "数字化1+3+1两年行动目标",
+      "plan_summary": "围绕“1+3+1”两年行动目标建设大基础平台、大管控/大数据/大办公平台及智慧供应链大集成技术平台。",
+      "source_page": 35,
+      "source_quote": "重点围绕“1+3+1”两年行动目标有序推进、抓出实效。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216561074"
+    },
+    {
+      "target_type": "数值",
+      "topic": "年轻干部占比目标",
+      "plan_summary": "持续推动年轻干部“五鹰”计划，力争40岁以下年轻干部占比常态化保持15%。",
+      "source_page": 35,
+      "source_quote": "持续推动年轻干部“五鹰”计划培养，加大年轻干部选拔力度，力争40 岁以下年轻干部占比常态化保持15%。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216561074"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业总收入预算目标",
+      "plan_summary": "2024年公司预算营业总收入5850亿元。",
+      "source_page": 42,
+      "source_quote": "2024 年，公司预算营业总收入5850 亿元，营业总成本控制在5791.27 亿元以内",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219876609"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业总成本控制目标",
+      "plan_summary": "2024年公司营业总成本控制在5791.27亿元以内。",
+      "source_page": 42,
+      "source_quote": "2024 年，公司预算营业总收入5850 亿元，营业总成本控制在5791.27 亿元以内",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219876609"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "战略资源布局与合规贸易",
+      "plan_summary": "严格落实国资委“十不准”要求，加快特种金属、矿产、油气等重要战略资源布局。",
+      "source_page": 43,
+      "source_quote": "重点加快特种金属、矿产、油气等重要战略资源布局，推动初级产品来源更加多元，贸易通道更加顺畅",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219876609"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "新能源产业链与EPC运营能力",
+      "plan_summary": "聚焦新型储能、光储充一体化、绿色智慧物流三条新能源产业链，提升新能源项目EPC运营能力。",
+      "source_page": 44,
+      "source_quote": "聚焦新型储能、光储充一体化、绿色智慧物流三条“新能源产业链”，构建新能源“投、产、运、供、研”五位一体产业阵型，提升新能源项目EPC 运营能力。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219876609"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "数字化平台建设与升级",
+      "plan_summary": "构建信创领域大办公平台、迭代升级精确服务大数据平台和风险可测大管控平台。",
+      "source_page": 44,
+      "source_quote": "积极构建信创领域的安全高效大办公平台、迭代升级精确服务大数据平台和风险可测大管控平台，全力打造全链条全周期数字化集成服务商。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219876609"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "内控数字化平台与审计闭环",
+      "plan_summary": "推进“内控深化提升”项目成果落地，完善内控数字化平台，落实审计三年行动计划。",
+      "source_page": 44,
+      "source_quote": "积极推进“内控深化提升”项目成果落地见效，完善内控数字化平台；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219876609"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业总收入预算目标",
+      "plan_summary": "2025年公司预算营业总收入6000亿元。",
+      "source_page": 38,
+      "source_quote": "2025 年，公司预算营业总收入6000 亿元，营业总成本控制在5964.87 亿元以内。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223375082"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业总成本控制目标",
+      "plan_summary": "2025年公司营业总成本控制在5964.87亿元以内。",
+      "source_page": 38,
+      "source_quote": "2025 年，公司预算营业总收入6000 亿元，营业总成本控制在5964.87 亿元以内。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223375082"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "一带一路海外网络与汽车出口",
+      "plan_summary": "优化“一带一路”沿线海外布局网络建设，持续发力二手车和新车出口特色业务。",
+      "source_page": 38,
+      "source_quote": "优化“一带一路”沿线国家海外布局网络建设，拓展有效国际业务，将汽车出口等特色业务做出品牌。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223375082"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "战略性重组与专业化整合",
+      "plan_summary": "推进不同子公司间和不同层级间的战略性重组和专业化整合。",
+      "source_page": 39,
+      "source_quote": "以同质化整合为突破口，以优势企业为主体，加快推进不同子公司间和不同层级间的战略性重组和专业化整合",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223375082"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "科技创新与循环经济开发",
+      "plan_summary": "加大技改与研发力度，探索污泥、生物质综合利用、废轮胎示范、虚拟电厂等新能源及循环经济产业。",
+      "source_page": 39,
+      "source_quote": "持续探索“污泥、生物质综合利用、废轮胎示范、虚拟电厂”等新能源发展之路，积极做好循环经济产业开发。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223375082"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "市值管理与发布ESG报告",
+      "plan_summary": "灵活实施股东增持、股份回购、股权激励、分红优化、发布ESG报告等多种市值管理方式。",
+      "source_page": 39,
+      "source_quote": "结合资本市场走势，灵活实施股东增持、股份回购、股权激励、分红优化、发布ESG 报告等多种方式促进公司市值管理，进一步提高信息披露质量与水平。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223375082"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业总收入预算目标",
+      "plan_summary": "2026年公司预算营业总收入6000亿元。",
+      "source_page": 40,
+      "source_quote": "2026 年，公司预算营业总收入6000 亿元，营业总成本控制在5971 亿元以内。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225202697"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业总成本控制目标",
+      "plan_summary": "2026年公司营业总成本控制在5971亿元以内。",
+      "source_page": 40,
+      "source_quote": "2026 年，公司预算营业总收入6000 亿元，营业总成本控制在5971 亿元以内。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225202697"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "浙江国际大宗商品交易中心升级",
+      "plan_summary": "积极推动浙江国际大宗商品交易中心数字化、智能化、国际化转型升级。",
+      "source_page": 40,
+      "source_quote": "在巩固油气领域优势的基础上，积极推动浙江国际大宗商品交易中心数字化、智能化、国际化转型升级",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225202697"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "人工智能+行动与创新平台建设",
+      "plan_summary": "扎实做好“人工智能+”行动，加快推进浙江省重点实验室、新型研发机构等创新平台建设。",
+      "source_page": 40,
+      "source_quote": "系统建立产学研用协同创新机制，加快推进浙江省重点实验室、新型研发机构等创新平台建设，加快数字化与智能化升级。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225202697"
+    },
+    {
+      "target_type": "数值",
+      "topic": "现金分红比例规划（2026-2028）",
+      "plan_summary": "推动落实未来三年分红规划，2026-2028年度每年度拟分配的现金分红比例不低于归母净利润的35%。",
+      "source_page": 41,
+      "source_quote": "推动落实未来三年分红规划，2026-2028 年度每年度拟分配的现金分红比例不低于归母净利润的35%，常态化开展股份回购注销",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225202697"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "关键金属领域并购与全链条构建",
+      "plan_summary": "聚焦关键金属领域，构建“原料供应-冶炼加工-贸易分销”完整链条，加快并购行业优质资产。",
+      "source_page": 41,
+      "source_quote": "聚焦关键金属领域，构建“原料供应-冶炼加工-贸易分销”的完整链条，加快并购行业优质资产，打造行业龙头企业。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225202697"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "内控信息化与全程可追溯风险管控",
+      "plan_summary": "进一步推动内控信息化建设，确保实现业务流、资金流、信息流全程可追溯。",
+      "source_page": 41,
+      "source_quote": "健全全过程风险管控机制，进一步推动内控信息化建设，确保实现业务流、资金流、信息流全程可追溯。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225202697"
+    }
+  ]
+}

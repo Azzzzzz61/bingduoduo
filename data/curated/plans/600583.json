@@ -1,0 +1,299 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "600583",
+    "name": "海油工程"
+  },
+  "plans": [
+    {
+      "target_type": "数值",
+      "topic": "海上油气田项目投产数量",
+      "plan_summary": "2022年国内有11个海上油气田项目建成投产。",
+      "source_page": 33,
+      "source_quote": "展望2022 年，公司工作量预计保持增长，国内有11 个海上油气田项目要建成投产，其他国内外项目要按进度实施",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212631880"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业收入增长目标",
+      "plan_summary": "预计2022年收入较2021年增长约20%。",
+      "source_page": 33,
+      "source_quote": "因总体工作量增长，预计公司2022 年收入较2021 年增长约20%。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212631880"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业成本占营业收入比例",
+      "plan_summary": "2022年努力把营业成本占营业收入的比例控制在90%以内。",
+      "source_page": 33,
+      "source_quote": "公司将努力把营业成本占营业收入的比例控制在90%以内，",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212631880"
+    },
+    {
+      "target_type": "数值",
+      "topic": "三项费用占营业收入比例",
+      "plan_summary": "2022年三项费用（销售费用、管理费用含研发费用、财务费用）占营业收入的比例控制在6%以内。",
+      "source_page": 33,
+      "source_quote": "三项费用（销售费用、管理费用含研发费用、财务费用）占营业收入的比例控制在6%以内。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212631880"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "重点油气增储上产项目建设",
+      "plan_summary": "2022年重点保障垦利6-1、陆丰15-1/22-1、恩平15-1/10-2/15-2/20-4及渤中-垦利岸电等重点工程项目按期建成投产。",
+      "source_page": 33,
+      "source_quote": "重点保障垦利6-1 油田10-1N 区块开发、垦利6-1 油田5-1、5-2、6-1 区块开发、陆丰15-1/22-1 油田开发、恩平15-1/10-2/15-2/20-4 油田群联合开发、渤中-垦利岸电等重点工程项目建设。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212631880"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "数字化平台与智能工厂建设",
+      "plan_summary": "稳步推进数字化平台、天津临港智能工厂建设，加快数据标准化建设进度。",
+      "source_page": 34,
+      "source_quote": "按照公司业已确定的数字化顶层设计，加快数字化转型发展，稳步推进数字化平台、天津临港智能工厂建设，加快数据标准化建设进度，提升数字化交付能力",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212631880"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "降本提质增效3.0",
+      "plan_summary": "打造降本提质增效3.0，以业财融合为主线持续优化成本管控体系。",
+      "source_page": 34,
+      "source_quote": "在公司降本提质增效2.0 基础上，打造更高效益、更精益化的降本提质增效3.0，以“业财融合”为主线，持续优化成本管控体系",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212631880"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "海外区域中心本地化建设",
+      "plan_summary": "立足中海油国际市场稳步开拓其他国际市场，加强三个海外区域中心实体化本地化建设。",
+      "source_page": 34,
+      "source_quote": "海外市场将立足中海油国际市场，稳步开拓其它国际市场，加强公司三个海外区域中心实体化本地化建设，提升资源配置能力和市场拓展能力",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212631880"
+    },
+    {
+      "target_type": "数值",
+      "topic": "工程项目建成交付数量",
+      "plan_summary": "2023年全年预计将有21个工程项目建成交付。",
+      "source_page": 34,
+      "source_quote": "展望2023 年，公司工作量饱满，全年预计将有21 个工程项目建成交付。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216167486"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "收入稳健增长预期",
+      "plan_summary": "预计2023年收入较2022年稳健增长。",
+      "source_page": 34,
+      "source_quote": "预计公司2023 年收入较2022 年稳健增长。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216167486"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业成本占营业收入比例",
+      "plan_summary": "2023年努力把营业成本占营业收入的比例控制在90%以内。",
+      "source_page": 34,
+      "source_quote": "公司将努力把营业成本占营业收入的比例控制在90%以内，",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216167486"
+    },
+    {
+      "target_type": "数值",
+      "topic": "四项费用占营业收入比例",
+      "plan_summary": "2023年销售费用、管理费用、研发费用、财务费用合计占营业收入的比例控制在5%以内。",
+      "source_page": 34,
+      "source_quote": "销售费用、管理费用、研发费用、财务费用合计占营业收入的比例控制在5%以内。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216167486"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "重点工程项目按期投产",
+      "plan_summary": "2023年重点保障文昌浮式风电、恩平15-1二氧化碳回注封存、天津LNG二期、唐山LNG一阶段、漳州LNG等项目按期投产。",
+      "source_page": 35,
+      "source_quote": "重点保障文昌浮式风电、恩平15-1 二氧化碳回注封存、天津LNG 二期，唐山LNG 一阶段，漳州LNG 等重点工程项目按期投产。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216167486"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "海外与清洁能源市场开拓",
+      "plan_summary": "围绕战略规划持续发力，力争海外市场和清洁能源市场开发再获新突破。",
+      "source_page": 35,
+      "source_quote": "围绕公司战略规划持续发力，努力在海外市场和清洁能源市场开发再获新突破。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216167486"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "一利稳定增长五率持续优化",
+      "plan_summary": "2024年努力实现“一利稳定增长，五率持续优化”。",
+      "source_page": 33,
+      "source_quote": "2024 年是全面实施“十四五”规划的攻坚之年，也是公司打造高质量发展新能力的关键一年，公司将努力实现“一利稳定增长，五率持续优化”。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219331268"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "收入稳健增长预期",
+      "plan_summary": "预计2024年收入较2023年稳健增长。",
+      "source_page": 33,
+      "source_quote": "预计公司2024 年收入较2023 年稳健增长。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219331268"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业成本占营业收入比例",
+      "plan_summary": "2024年努力把营业成本占营业收入的比例控制在90%以内。",
+      "source_page": 33,
+      "source_quote": "公司将努力把营业成本占营业收入的比例控制在90%以内，",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219331268"
+    },
+    {
+      "target_type": "数值",
+      "topic": "四项费用占营业收入比例",
+      "plan_summary": "2024年销售费用、管理费用、研发费用、财务费用合计占营业收入的比例控制在5%以内。",
+      "source_page": 33,
+      "source_quote": "销售费用、管理费用、研发费用、财务费用合计占营业收入的比例控制在5%以内。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219331268"
+    },
+    {
+      "target_type": "数值",
+      "topic": "工程项目建成交付数量",
+      "plan_summary": "2024年全年预计将有33个工程项目建成交付。",
+      "source_page": 33,
+      "source_quote": "展望2024 年，公司工作量依然饱满，全年预计将有33 个工程项目建成交付。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219331268"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "陆上业务与节能环保延伸",
+      "plan_summary": "积极拓展陆上炼化一体化、油气终端等业务，探索布局废弃物处置和回收再利用等节能环保产业。",
+      "source_page": 27,
+      "source_quote": "积极拓展陆上炼化一体化、油气终端等业务，探索布局废弃物处置和回收再利用等节能环保产业，推动公司由海上向陆地延伸；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222821781"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "海上新能源及新兴市场拓展",
+      "plan_summary": "稳步拓展浮式风电、CCS/CCUS、氢能、海上光伏、FLNG、工程专业船舶等新市场。",
+      "source_page": 27,
+      "source_quote": "稳步拓展浮式风电、CCS/CCUS、氢能、海上光伏、FLNG、工程专业船舶等新市场，推动公司由传统油气业务向新兴产业延伸。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222821781"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "深水浮式与水下技术体系建成",
+      "plan_summary": "力争2025年建成1500米级浮式储油装置、水下生产系统技术体系。",
+      "source_page": 27,
+      "source_quote": "力争2025 年建成1500 米级浮式储油装置、水下生产系统技术体系。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222821781"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "核心效益指标看板与价值管理",
+      "plan_summary": "深入推进价值管理，建立核心效益指标看板，提升成本竞争优势。",
+      "source_page": 28,
+      "source_quote": "深入推进价值管理，建立核心效益指标看板，通过价值指标引领公司发展，提升公司成本竞争优势。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222821781"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "管理系统迁移整合与数据治理",
+      "plan_summary": "以数字化技术平台为基座，推进各层级管理系统迁移、整合和应用提升。",
+      "source_page": 28,
+      "source_quote": "深度释放数据治理效能，以数字化技术平台为基座，加快推进各层级管理系统迁移、整合和应用提升",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222821781"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "国际化高端市场拓展",
+      "plan_summary": "2026年持续深化客户交流与国际合作，大力拓展国际高端市场，获取海外项目，扩大份额。",
+      "source_page": 27,
+      "source_quote": "聚焦国际化发展，持续深化客户交流与国际合作，大力拓展国际高端市场，获取海外项目，扩大国际市场份额。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225023892"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "未来产业研发体系布局",
+      "plan_summary": "在全场景漂浮式风电产品、智能制造机器人、国产化软件等方向布局未来产业研发。",
+      "source_page": 27,
+      "source_quote": "在全场景漂浮式风电产品、智能制造机器人、国产化软件等未来能源、未来制造、未来信息方向布局未来产业研发。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225023892"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "全成本管控指标体系建设",
+      "plan_summary": "全面建立标准统一、层次清晰的成本管控指标体系，提升全成本管控精准性。",
+      "source_page": 28,
+      "source_quote": "全面建立标准统一、层次清晰的成本管控指标体系，提升公司全成本管控的精准性、前瞻性，夯实成本竞争优势。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225023892"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "全球供应链建设与风险管控",
+      "plan_summary": "持续完善全球供应链建设，加大资源统筹力度，前瞻性识别各类风险，提升运营效率。",
+      "source_page": 28,
+      "source_quote": "持续完善全球供应链建设，加大资源统筹力度，前瞻性识别各类风险，提升运营效率。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225023892"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "数字化转型场景建设任务",
+      "plan_summary": "全面提升数据管理能力，以释放数据价值为导向，完成数字化转型场景建设任务。",
+      "source_page": 28,
+      "source_quote": "全面提升数据管理能力，以释放数据价值为导向，完成数字化转型场景建设任务。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225023892"
+    }
+  ]
+}

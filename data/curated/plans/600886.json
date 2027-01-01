@@ -1,0 +1,239 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "600886",
+    "name": "国投电力"
+  },
+  "plans": [
+    {
+      "target_type": "数值",
+      "topic": "发电量计划",
+      "plan_summary": "2022年公司合并范围内企业合计计划完成发电量1,655亿千瓦时。",
+      "source_page": 35,
+      "source_quote": "2022 年，公司合并范围内企业合计计划完成发电量1,655 亿千瓦时。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213224199"
+    },
+    {
+      "target_type": "数值",
+      "topic": "全年对外投资计划",
+      "plan_summary": "2022年公司计划对外投资总额72.4亿元。",
+      "source_page": 35,
+      "source_quote": "2022 年，公司计划对外投资总额72.4 亿元。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213224199"
+    },
+    {
+      "target_type": "数值",
+      "topic": "境内融资计划",
+      "plan_summary": "2022年公司本部全年计划境内融资总额102亿元人民币。",
+      "source_page": 35,
+      "source_quote": "2022 年，公司本部全年计划境内融资总额102 亿元人民币，计划通过公开发行公司债、中期票据、可续期公司债等债券满足资金需求",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213224199"
+    },
+    {
+      "target_type": "数值",
+      "topic": "境外融资计划",
+      "plan_summary": "2022年公司及境外全资子公司计划境外融资总额112亿人民币等值外币。",
+      "source_page": 35,
+      "source_quote": "公司及境外全资子公司计划境外融资总额112 亿人民币等值外币，计划通过融实国际控股有限公司及其子公司和金融机构贷款解决。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213224199"
+    },
+    {
+      "target_type": "数值",
+      "topic": "“十四五”末控股装机及清洁能源占比目标",
+      "plan_summary": "远期目标：“十四五”末公司规划控股装机容量达5000万千瓦，其中清洁能源装机占比约为72%。",
+      "source_page": 35,
+      "source_quote": "具体目标：“十四五”末，公司规划控股装机容量将达5000 万千瓦，其中清洁能源装机占比约为72%。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213224199"
+    },
+    {
+      "target_type": "数值",
+      "topic": "发电量计划",
+      "plan_summary": "2023年国投电力合并范围内企业合计计划完成发电量1,671亿千瓦时。",
+      "source_page": 39,
+      "source_quote": "2023 年，国投电力合并范围内企业合计计划完成发电量1,671 亿千瓦时。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216691537"
+    },
+    {
+      "target_type": "数值",
+      "topic": "全年对外投资计划",
+      "plan_summary": "2023年国投电力计划对外投资总额76.25亿元。",
+      "source_page": 39,
+      "source_quote": "2023 年，国投电力计划对外投资总额76.25 亿元。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216691537"
+    },
+    {
+      "target_type": "数值",
+      "topic": "境内融资计划",
+      "plan_summary": "2023年公司本部全年计划境内融资总额105亿元人民币。",
+      "source_page": 39,
+      "source_quote": "2023 年，公司本部全年计划境内融资总额105 亿元人民币，计划通过发行公司债、中期票据、可续期公司债等满足资金需求",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216691537"
+    },
+    {
+      "target_type": "数值",
+      "topic": "境外融资计划",
+      "plan_summary": "2023年公司及境外全资子公司计划境外融资总额62亿人民币等值外币。",
+      "source_page": 40,
+      "source_quote": "2023 年，公司及境外全资子公司计划境外融资总额62 亿人民币等值外币，计划通过向融实国际控股有限公司及其子公司和金融机构贷款解决。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216691537"
+    },
+    {
+      "target_type": "数值",
+      "topic": "股权投资计划",
+      "plan_summary": "2024年国投电力股权投资计划64.1亿元。",
+      "source_page": 39,
+      "source_quote": "2024 年，国投电力股权投资计划64.1 亿元，基本建设投资计划346.5 亿元。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219911056"
+    },
+    {
+      "target_type": "数值",
+      "topic": "基本建设投资计划",
+      "plan_summary": "2024年国投电力基本建设投资计划346.5亿元。",
+      "source_page": 39,
+      "source_quote": "2024 年，国投电力股权投资计划64.1 亿元，基本建设投资计划346.5 亿元。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219911056"
+    },
+    {
+      "target_type": "数值",
+      "topic": "境内融资计划",
+      "plan_summary": "2024年公司本部全年计划境内融资总额210亿元人民币。",
+      "source_page": 39,
+      "source_quote": "2024 年，公司本部全年计划境内融资总额210 亿元人民币，计划通过发行公司债、中期票据、可续期公司债等满足资金需求",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219911056"
+    },
+    {
+      "target_type": "数值",
+      "topic": "境外融资计划",
+      "plan_summary": "2024年公司及境外全资子公司计划境外融资总额38.50亿人民币等值外币。",
+      "source_page": 39,
+      "source_quote": "2024 年，公司及境外全资子公司计划境外融资总额38.50 亿人民币等值外币，计划通过向融实国际控股有限公司及其子公司和金融机构贷款解决。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219911056"
+    },
+    {
+      "target_type": "数值",
+      "topic": "股权投资计划",
+      "plan_summary": "2025年国投电力股权投资计划45.6亿元。",
+      "source_page": 37,
+      "source_quote": "2025 年，国投电力股权投资计划45.6 亿元，基本建设投资计划307 亿元。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223414927"
+    },
+    {
+      "target_type": "数值",
+      "topic": "基本建设投资计划",
+      "plan_summary": "2025年国投电力基本建设投资计划307亿元。",
+      "source_page": 37,
+      "source_quote": "2025 年，国投电力股权投资计划45.6 亿元，基本建设投资计划307 亿元。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223414927"
+    },
+    {
+      "target_type": "数值",
+      "topic": "境内融资计划",
+      "plan_summary": "2025年公司本部全年计划境内融资总额130亿元人民币。",
+      "source_page": 37,
+      "source_quote": "2025 年，公司本部全年计划境内融资总额130 亿元人民币，拟通过发行债券，以及向国家开发投资集团有限公司、国投财务有限公司、银行等金融机构进行筹资。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223414927"
+    },
+    {
+      "target_type": "数值",
+      "topic": "境外债务融资计划",
+      "plan_summary": "2025年公司及境外全资子公司计划境外债务融资总额157.3亿元人民币等值外币。",
+      "source_page": 37,
+      "source_quote": "2025 年，公司及境外全资子公司计划境外债务融资总额157.3 亿元人民币等值外币，拟通过向融实国际财资管理有限公司、其他金融机构等进行筹资。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223414927"
+    },
+    {
+      "target_type": "数值",
+      "topic": "股权投资计划",
+      "plan_summary": "2026年公司股权投资计划72.7亿元。",
+      "source_page": 40,
+      "source_quote": "2026 年，公司股权投资计划72.7 亿元，基本建设投资计划244.5 亿元。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225257700"
+    },
+    {
+      "target_type": "数值",
+      "topic": "基本建设投资计划",
+      "plan_summary": "2026年公司基本建设投资计划244.5亿元。",
+      "source_page": 40,
+      "source_quote": "2026 年，公司股权投资计划72.7 亿元，基本建设投资计划244.5 亿元。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225257700"
+    },
+    {
+      "target_type": "数值",
+      "topic": "境内融资计划",
+      "plan_summary": "2026年公司本部全年计划境内融资总额123亿元人民币。",
+      "source_page": 40,
+      "source_quote": "2026 年，公司本部全年计划境内融资总额123 亿元人民币，拟通过发行债券，以及向国家开发投资集团有限公司、国投财务有限公司、银行等金融机构进行筹资。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225257700"
+    },
+    {
+      "target_type": "数值",
+      "topic": "境外债务融资计划",
+      "plan_summary": "2026年公司及境外全资子公司计划境外债务融资总额177亿元人民币等值外币。",
+      "source_page": 40,
+      "source_quote": "2026 年，公司及境外全资子公司计划境外债务融资总额177 亿元人民币等值外币，拟通过向融实国际财资管理有限公司、其他金融机构等进行筹资。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225257700"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "雅砻江流域基地建设与电源结构优化",
+      "plan_summary": "以雅砻江流域水风光一体化基地建设为核心，稳步扩大优质清洁能源装机规模，持续优化电源结构。",
+      "source_page": 40,
+      "source_quote": "一是结构优化，以雅砻江流域水风光一体化基地建设为核心，加快构建多元互补、清洁低碳的能源发展格局，稳步扩大优质清洁能源装机规模，持续优化电源结构",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225257700"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "资产负债率与投资回报管控",
+      "plan_summary": "严控资产负债率管控红线，持续提升投资回报率与股东回报水平。",
+      "source_page": 40,
+      "source_quote": "二是质量优化，严控资产负债率管控红线、持续提升投资回报率与股东回报水平，持续夯实经营根基，全面提升可持续发展能力",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225257700"
+    }
+  ]
+}

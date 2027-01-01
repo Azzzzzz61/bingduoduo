@@ -1,0 +1,699 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "600489",
+    "name": "中金黄金"
+  },
+  "plans": [
+    {
+      "target_type": "数值",
+      "topic": "精炼金产量目标",
+      "plan_summary": "2022年计划生产精炼金58.61吨。",
+      "source_page": 25,
+      "source_quote": "2022 年公司计划：精炼金58.61 吨，矿产金19.51 吨，冶炼金33.63 吨；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213003737"
+    },
+    {
+      "target_type": "数值",
+      "topic": "矿产金产量目标",
+      "plan_summary": "2022年计划生产矿产金19.51吨。",
+      "source_page": 25,
+      "source_quote": "2022 年公司计划：精炼金58.61 吨，矿产金19.51 吨，冶炼金33.63 吨；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213003737"
+    },
+    {
+      "target_type": "数值",
+      "topic": "冶炼金产量目标",
+      "plan_summary": "2022年计划生产冶炼金33.63吨。",
+      "source_page": 25,
+      "source_quote": "2022 年公司计划：精炼金58.61 吨，矿产金19.51 吨，冶炼金33.63 吨；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213003737"
+    },
+    {
+      "target_type": "数值",
+      "topic": "电解铜产量目标",
+      "plan_summary": "2022年计划生产电解铜372,814.69吨。",
+      "source_page": 25,
+      "source_quote": "生产电解铜372,814.69吨，矿山铜78,029.20 吨；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213003737"
+    },
+    {
+      "target_type": "数值",
+      "topic": "矿山铜产量目标",
+      "plan_summary": "2022年计划生产矿山铜78,029.20吨。",
+      "source_page": 25,
+      "source_quote": "生产电解铜372,814.69吨，矿山铜78,029.20 吨；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213003737"
+    },
+    {
+      "target_type": "数值",
+      "topic": "电解银产量目标",
+      "plan_summary": "2022年计划生产电解银272,060.89千克。",
+      "source_page": 25,
+      "source_quote": "电解银272,060.89 千克，矿山银57,534.60 千克；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213003737"
+    },
+    {
+      "target_type": "数值",
+      "topic": "矿山银产量目标",
+      "plan_summary": "2022年计划生产矿山银57,534.60千克。",
+      "source_page": 25,
+      "source_quote": "电解银272,060.89 千克，矿山银57,534.60 千克；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213003737"
+    },
+    {
+      "target_type": "数值",
+      "topic": "硫酸产量目标",
+      "plan_summary": "2022年计划生产硫酸150.61万吨。",
+      "source_page": 25,
+      "source_quote": "硫酸150.61 万吨，铁精矿15.10 万吨；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213003737"
+    },
+    {
+      "target_type": "数值",
+      "topic": "铁精矿产量目标",
+      "plan_summary": "2022年计划生产铁精矿15.10万吨。",
+      "source_page": 25,
+      "source_quote": "硫酸150.61 万吨，铁精矿15.10 万吨；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213003737"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新增金金属储量目标",
+      "plan_summary": "2022年计划新增金金属储量27吨。",
+      "source_page": 25,
+      "source_quote": "新增金金属储量27 吨，铜金属储量2420 吨。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213003737"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新增铜金属储量目标",
+      "plan_summary": "2022年计划新增铜金属储量2420吨。",
+      "source_page": 25,
+      "source_quote": "新增金金属储量27 吨，铜金属储量2420 吨。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213003737"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "国企改革三年行动收官",
+      "plan_summary": "2022年聚焦重点攻坚，确保国企改革三年行动任务按期高质量完成。",
+      "source_page": 26,
+      "source_quote": "2022年是国企改革三年行动的收官之年，公司将聚焦重点攻坚，确保三年行动任务按期高质量完成。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213003737"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "重点项目建设进度",
+      "plan_summary": "确保完成内蒙古矿业堆浸项目、安徽太平中深部采选改扩建项目和辽宁新都整体搬迁改造项目进度。",
+      "source_page": 26,
+      "source_quote": "确保完成内蒙古矿业堆浸项目、安徽太平中深部采选改扩建项目和辽宁新都整体搬迁改造项目进度。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213003737"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "亏损企业治理",
+      "plan_summary": "对亏损企业治理等改革重难点领域分类施策、精准发力。",
+      "source_page": 26,
+      "source_quote": "对于亏损企业治理等改革的重难点领域，公司将分类施策、精准发力。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213003737"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "外围矿权并购与合作开发",
+      "plan_summary": "加速开展条件成熟的现有矿山外围矿权并购，挖掘优势金铜矿业权项目。",
+      "source_page": 26,
+      "source_quote": "一是紧盯周边，加速开展条件成熟的现有矿山外围矿权并购，继续推动与地方政府、地勘单位合作，挖掘优势金铜矿业权项目。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213003737"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "资产注入与不良资产退出",
+      "plan_summary": "积极推进优质资产注入和不良资产退出，提升资产质量和盈利能力。",
+      "source_page": 27,
+      "source_quote": "公司将在提升业绩水平的同时，积极推进优质资产注入和不良资产退出，切实提升资产质量和盈利能力。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213003737"
+    },
+    {
+      "target_type": "数值",
+      "topic": "矿产金产量目标",
+      "plan_summary": "2023年计划生产矿产金19.37吨。",
+      "source_page": 26,
+      "source_quote": "2023 年公司计划：矿产金19.37 吨，冶炼金34.22 吨，精炼金45.26 吨；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216625057"
+    },
+    {
+      "target_type": "数值",
+      "topic": "冶炼金产量目标",
+      "plan_summary": "2023年计划生产冶炼金34.22吨。",
+      "source_page": 26,
+      "source_quote": "2023 年公司计划：矿产金19.37 吨，冶炼金34.22 吨，精炼金45.26 吨；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216625057"
+    },
+    {
+      "target_type": "数值",
+      "topic": "精炼金产量目标",
+      "plan_summary": "2023年计划生产精炼金45.26吨。",
+      "source_page": 26,
+      "source_quote": "2023 年公司计划：矿产金19.37 吨，冶炼金34.22 吨，精炼金45.26 吨；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216625057"
+    },
+    {
+      "target_type": "数值",
+      "topic": "电解铜产量目标",
+      "plan_summary": "2023年计划生产电解铜393,392.27吨。",
+      "source_page": 26,
+      "source_quote": "生产电解铜393,392.27吨，矿山铜76,400.00 吨；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216625057"
+    },
+    {
+      "target_type": "数值",
+      "topic": "矿山铜产量目标",
+      "plan_summary": "2023年计划生产矿山铜76,400.00吨。",
+      "source_page": 26,
+      "source_quote": "生产电解铜393,392.27吨，矿山铜76,400.00 吨；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216625057"
+    },
+    {
+      "target_type": "数值",
+      "topic": "电解银产量目标",
+      "plan_summary": "2023年计划生产电解银304,771.61千克。",
+      "source_page": 26,
+      "source_quote": "电解银304,771.61 千克，矿山银62,602.13 千克；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216625057"
+    },
+    {
+      "target_type": "数值",
+      "topic": "矿山银产量目标",
+      "plan_summary": "2023年计划生产矿山银62,602.13千克。",
+      "source_page": 26,
+      "source_quote": "电解银304,771.61 千克，矿山银62,602.13 千克；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216625057"
+    },
+    {
+      "target_type": "数值",
+      "topic": "硫酸产量目标",
+      "plan_summary": "2023年计划生产硫酸156.33万吨。",
+      "source_page": 26,
+      "source_quote": "硫酸156.33 万吨，铁精矿19.25 万吨；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216625057"
+    },
+    {
+      "target_type": "数值",
+      "topic": "铁精矿产量目标",
+      "plan_summary": "2023年计划生产铁精矿19.25万吨。",
+      "source_page": 26,
+      "source_quote": "硫酸156.33 万吨，铁精矿19.25 万吨；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216625057"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新增金金属储量目标",
+      "plan_summary": "2023年计划新增金金属储量27.9吨。",
+      "source_page": 26,
+      "source_quote": "新增金金属储量27.9 吨，铜金属储量8.1 万吨。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216625057"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新增铜金属储量目标",
+      "plan_summary": "2023年计划新增铜金属储量8.1万吨。",
+      "source_page": 26,
+      "source_quote": "新增金金属储量27.9 吨，铜金属储量8.1 万吨。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216625057"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "优质资产并购与低效资产清退",
+      "plan_summary": "积极推动优质资产并购，同时加快推进低效无效资产清退，提升资产质量。",
+      "source_page": 26,
+      "source_quote": "积极推动优质资产并购的同时，加快推进低效无效资产清退，努力提升资产质量。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216625057"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "地质探矿增储",
+      "plan_summary": "加强地质探矿和项目并购，持续开展找矿突破战略行动，加大探矿增储力度。",
+      "source_page": 26,
+      "source_quote": "二是加强地质探矿和项目并购，持续开展找矿突破战略行动，加大探矿增储工作力度。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216625057"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "成本压降与治亏压减",
+      "plan_summary": "深化全过程成本管控、稳步做好成本压降，分类治理亏损企业。",
+      "source_page": 26,
+      "source_quote": "坚持成本领先战略，持续深化全过程成本管控，从管理决策、工艺工序、科技创新、管控措施上深挖降本潜力，稳步做好成本压降。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216625057"
+    },
+    {
+      "target_type": "数值",
+      "topic": "矿产金产量目标",
+      "plan_summary": "2024年计划生产矿产金18.63吨。",
+      "source_page": 29,
+      "source_quote": "2024 年公司计划：矿产金18.63 吨，冶炼金37.63 吨；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219875735"
+    },
+    {
+      "target_type": "数值",
+      "topic": "冶炼金产量目标",
+      "plan_summary": "2024年计划生产冶炼金37.63吨。",
+      "source_page": 29,
+      "source_quote": "2024 年公司计划：矿产金18.63 吨，冶炼金37.63 吨；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219875735"
+    },
+    {
+      "target_type": "数值",
+      "topic": "矿山铜产量目标",
+      "plan_summary": "2024年计划生产矿山铜7.61万吨。",
+      "source_page": 29,
+      "source_quote": "矿山铜7.61 万吨，电解铜39.23 万吨；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219875735"
+    },
+    {
+      "target_type": "数值",
+      "topic": "电解铜产量目标",
+      "plan_summary": "2024年计划生产电解铜39.23万吨。",
+      "source_page": 29,
+      "source_quote": "矿山铜7.61 万吨，电解铜39.23 万吨；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219875735"
+    },
+    {
+      "target_type": "数值",
+      "topic": "矿山银产量目标",
+      "plan_summary": "2024年计划生产矿山银67.56吨。",
+      "source_page": 29,
+      "source_quote": "矿山银67.56 吨，电解银313.70 吨；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219875735"
+    },
+    {
+      "target_type": "数值",
+      "topic": "电解银产量目标",
+      "plan_summary": "2024年计划生产电解银313.70吨。",
+      "source_page": 29,
+      "source_quote": "矿山银67.56 吨，电解银313.70 吨；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219875735"
+    },
+    {
+      "target_type": "数值",
+      "topic": "硫酸产量目标",
+      "plan_summary": "2024年计划生产硫酸157.18万吨。",
+      "source_page": 29,
+      "source_quote": "硫酸157.18 万吨，铁精矿25.75 万吨。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219875735"
+    },
+    {
+      "target_type": "数值",
+      "topic": "铁精矿产量目标",
+      "plan_summary": "2024年计划生产铁精矿25.75万吨。",
+      "source_page": 29,
+      "source_quote": "硫酸157.18 万吨，铁精矿25.75 万吨。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219875735"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新增金金属资源量目标",
+      "plan_summary": "2024年计划新增金金属资源量26.86吨。",
+      "source_page": 29,
+      "source_quote": "新增金金属资源量26.86 吨、铜金属资源量4.7 万吨。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219875735"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新增铜金属资源量目标",
+      "plan_summary": "2024年计划新增铜金属资源量4.7万吨。",
+      "source_page": 29,
+      "source_quote": "新增金金属资源量26.86 吨、铜金属资源量4.7 万吨。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219875735"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "亏损企业治理",
+      "plan_summary": "持续强化亏损企业治理，确保亏损面和亏损额持续下降。",
+      "source_page": 29,
+      "source_quote": "持续强化亏损企业治理，确保亏损面和亏损额持续下降。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219875735"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "全周期降本节支",
+      "plan_summary": "践行“一切成本皆可控”理念，加大全周期降本节支力度。",
+      "source_page": 29,
+      "source_quote": "践行“一切成本皆可控”理念，加大全周期降本节支力度。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219875735"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "地质勘探与周边资源整合",
+      "plan_summary": "加大国内重点成矿区带地质勘探力度，推进周边资源拓展及深部找矿与整合。",
+      "source_page": 29,
+      "source_quote": "加大国内重点成矿区带地质勘探工作力度，全力推进周边资源拓展及深部找矿，持续加大对企业周边区域资源的整合力度",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219875735"
+    },
+    {
+      "target_type": "数值",
+      "topic": "矿产金产量目标",
+      "plan_summary": "2025年计划生产矿产金18.17吨。",
+      "source_page": 28,
+      "source_quote": "2025 年公司计划：矿产金18.17 吨，冶炼金35.30 吨；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223413290"
+    },
+    {
+      "target_type": "数值",
+      "topic": "冶炼金产量目标",
+      "plan_summary": "2025年计划生产冶炼金35.30吨。",
+      "source_page": 28,
+      "source_quote": "2025 年公司计划：矿产金18.17 吨，冶炼金35.30 吨；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223413290"
+    },
+    {
+      "target_type": "数值",
+      "topic": "矿山铜产量目标",
+      "plan_summary": "2025年计划生产矿山铜7.94万吨。",
+      "source_page": 28,
+      "source_quote": "矿山铜7.94 万吨，电解铜39.62 万吨；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223413290"
+    },
+    {
+      "target_type": "数值",
+      "topic": "电解铜产量目标",
+      "plan_summary": "2025年计划生产电解铜39.62万吨。",
+      "source_page": 28,
+      "source_quote": "矿山铜7.94 万吨，电解铜39.62 万吨；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223413290"
+    },
+    {
+      "target_type": "数值",
+      "topic": "矿山银产量目标",
+      "plan_summary": "2025年计划生产矿山银72.55吨。",
+      "source_page": 28,
+      "source_quote": "矿山银72.55 吨，电解银253.02 吨；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223413290"
+    },
+    {
+      "target_type": "数值",
+      "topic": "电解银产量目标",
+      "plan_summary": "2025年计划生产电解银253.02吨。",
+      "source_page": 28,
+      "source_quote": "矿山银72.55 吨，电解银253.02 吨；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223413290"
+    },
+    {
+      "target_type": "数值",
+      "topic": "硫酸产量目标",
+      "plan_summary": "2025年计划生产硫酸161.76万吨。",
+      "source_page": 28,
+      "source_quote": "硫酸161.76 万吨，铁精矿31.00 万吨。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223413290"
+    },
+    {
+      "target_type": "数值",
+      "topic": "铁精矿产量目标",
+      "plan_summary": "2025年计划生产铁精矿31.00万吨。",
+      "source_page": 28,
+      "source_quote": "硫酸161.76 万吨，铁精矿31.00 万吨。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223413290"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新增金金属资源量目标",
+      "plan_summary": "2025年计划新增金金属资源量33.5吨。",
+      "source_page": 28,
+      "source_quote": "新增金金属资源量33.5 吨、铜金属资源量12 万吨。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223413290"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新增铜金属资源量目标",
+      "plan_summary": "2025年计划新增铜金属资源量12万吨。",
+      "source_page": 28,
+      "source_quote": "新增金金属资源量33.5 吨、铜金属资源量12 万吨。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223413290"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "改革深化提升行动剩余任务",
+      "plan_summary": "2025年按时完成改革深化提升行动和对标世界一流企业价值创造行动剩余任务。",
+      "source_page": 28,
+      "source_quote": "落实好改革提升重点任务，按时完成改革深化提升行动和对标世界一流企业价值创造行动的剩余任务，提升改革实效。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223413290"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "黄金集团优质资产注入",
+      "plan_summary": "谋划好黄金集团优质资产持续注入，提高注入效率，提升储量产能。",
+      "source_page": 28,
+      "source_quote": "谋划好黄金集团优质资产的持续注入，提高资产注入效率，持续提升储量产能。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223413290"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "研发投入强度与信息化建设",
+      "plan_summary": "提升研发经费投入强度，重点抓好生产、财务、安全等信息化系统建设。",
+      "source_page": 29,
+      "source_quote": "以突出科技产出、科技成果、科技转化实效为导向完善科技创新体系，提升研发经费投入强度，注重发挥科技赋能作用。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223413290"
+    },
+    {
+      "target_type": "数值",
+      "topic": "矿产金产量目标",
+      "plan_summary": "2026年计划生产矿产金18.72吨。",
+      "source_page": 27,
+      "source_quote": "2026 年公司计划：矿产金18.72 吨，冶炼金37.12 吨；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225232907"
+    },
+    {
+      "target_type": "数值",
+      "topic": "冶炼金产量目标",
+      "plan_summary": "2026年计划生产冶炼金37.12吨。",
+      "source_page": 27,
+      "source_quote": "2026 年公司计划：矿产金18.72 吨，冶炼金37.12 吨；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225232907"
+    },
+    {
+      "target_type": "数值",
+      "topic": "矿山铜产量目标",
+      "plan_summary": "2026年计划生产矿山铜7.65万吨。",
+      "source_page": 27,
+      "source_quote": "矿山铜7.65 万吨，电解铜39.79 万吨；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225232907"
+    },
+    {
+      "target_type": "数值",
+      "topic": "电解铜产量目标",
+      "plan_summary": "2026年计划生产电解铜39.79万吨。",
+      "source_page": 27,
+      "source_quote": "矿山铜7.65 万吨，电解铜39.79 万吨；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225232907"
+    },
+    {
+      "target_type": "数值",
+      "topic": "矿山银产量目标",
+      "plan_summary": "2026年计划生产矿山银67.92吨。",
+      "source_page": 27,
+      "source_quote": "矿山银67.92 吨，电解银309.45 吨；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225232907"
+    },
+    {
+      "target_type": "数值",
+      "topic": "电解银产量目标",
+      "plan_summary": "2026年计划生产电解银309.45吨。",
+      "source_page": 27,
+      "source_quote": "矿山银67.92 吨，电解银309.45 吨；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225232907"
+    },
+    {
+      "target_type": "数值",
+      "topic": "硫酸产量目标",
+      "plan_summary": "2026年计划生产硫酸160.61万吨。",
+      "source_page": 27,
+      "source_quote": "硫酸160.61 万吨，铁精矿26.81 万吨。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225232907"
+    },
+    {
+      "target_type": "数值",
+      "topic": "铁精矿产量目标",
+      "plan_summary": "2026年计划生产铁精矿26.81万吨。",
+      "source_page": 27,
+      "source_quote": "硫酸160.61 万吨，铁精矿26.81 万吨。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225232907"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新增金金属量目标",
+      "plan_summary": "2026年计划新增金金属量39.3吨。",
+      "source_page": 27,
+      "source_quote": "新增金金属量39.3 吨、铜金属量6 万吨。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225232907"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新增铜金属量目标",
+      "plan_summary": "2026年计划新增铜金属量6万吨。",
+      "source_page": 27,
+      "source_quote": "新增金金属量39.3 吨、铜金属量6 万吨。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225232907"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "成本管控深化年",
+      "plan_summary": "实施“成本管控深化年”专项行动，加强分类督导和精细化管控，以科技赋能降本。",
+      "source_page": 28,
+      "source_quote": "实施“成本管控深化年”专项行动，加强分类督导和精细化管控，以科技赋能系统降本潜力，全力以赴完成全年生产经营任务。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225232907"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "区域整合增储与项目并购",
+      "plan_summary": "加大区域整合增储力度，加速推进周边项目并购进度。",
+      "source_page": 28,
+      "source_quote": "加大区域整合增储力度，以重点项目为依托，发挥区位优势，加速推进周边项目并购进度。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225232907"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "数字化资源管控平台建设",
+      "plan_summary": "聚焦资源储量动态台账管理和生产矿量平衡管控，加快数字化资源管控平台建设。",
+      "source_page": 28,
+      "source_quote": "聚焦资源储量动态台账管理和生产矿量平衡管控两大重点领域，加快数字化资源管控平台建设，加强矿业权全生命周期管理",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225232907"
+    }
+  ]
+}

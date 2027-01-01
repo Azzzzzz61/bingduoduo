@@ -1,0 +1,469 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "002128",
+    "name": "电投能源"
+  },
+  "plans": [
+    {
+      "target_type": "数值",
+      "topic": "年度投资计划",
+      "plan_summary": "2022年计划投资657,791万元（其中大中型基建466,432万元全部用于新能源项目，技术改造115,654万元，科技数字化39,965万元，小型基建35,740万元），资金来源均为企业自筹。",
+      "source_page": 36,
+      "source_quote": "2022年计划投资657,791万元。其中：大中型基建466,432万元全部用于新能源项目，技术改造115,654万元，科技数字化39,965万元，小型基建35,740万元。资金来源均为企业自筹方式。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212922664"
+    },
+    {
+      "target_type": "数值",
+      "topic": "原煤产量计划",
+      "plan_summary": "2022年计划原煤生产4,600万吨，与上年4,598万吨基本持平。",
+      "source_page": 36,
+      "source_quote": "2022年计划原煤生产4,600万吨，与上年4,598万吨基本持平；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212922664"
+    },
+    {
+      "target_type": "数值",
+      "topic": "发电量计划",
+      "plan_summary": "2022年计划发电量79.25亿千瓦时，比上年增加3.01亿千瓦时，增幅3.95%。",
+      "source_page": 36,
+      "source_quote": "计划发电量79.25亿千瓦时，比上年76.24亿千瓦时增加3.01亿千瓦时，增幅3.95%；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212922664"
+    },
+    {
+      "target_type": "数值",
+      "topic": "电解铝产量计划",
+      "plan_summary": "2022年计划电解铝产量86万吨，比上年减少1.87万吨，降幅2.12%。",
+      "source_page": 36,
+      "source_quote": "计划电解铝产量86万吨，比上年87.87万吨减少1.87万吨，降幅2.12%。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212922664"
+    },
+    {
+      "target_type": "数值",
+      "topic": "原煤销量计划",
+      "plan_summary": "2022年计划原煤销售4,600万吨，比上年减少4万吨。",
+      "source_page": 36,
+      "source_quote": "2022年计划原煤销售4,600万吨，与上年4,604万吨比减少4万吨；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212922664"
+    },
+    {
+      "target_type": "数值",
+      "topic": "售电量计划",
+      "plan_summary": "2022年计划售电量71.89亿千瓦时，比上年增加3.00亿千瓦时，涨幅4.35%。",
+      "source_page": 36,
+      "source_quote": "计划售电量71.89亿千瓦时，比上年68.89亿千瓦时增加3.00亿千瓦时，涨幅4.35%；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212922664"
+    },
+    {
+      "target_type": "数值",
+      "topic": "电解铝销量计划",
+      "plan_summary": "2022年计划电解铝销量86万吨，比上年减少2.03万吨，降幅2.31%。",
+      "source_page": 36,
+      "source_quote": "计划电解铝销量86万吨，比上年88.03万吨减少2.03万吨，降幅2.31%。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212922664"
+    },
+    {
+      "target_type": "数值",
+      "topic": "利润总额计划",
+      "plan_summary": "2022年计划利润总额560,791万元（煤炭214,087万元、电力56,806万元、电解铝289,898万元），与上年基本持平。",
+      "source_page": 37,
+      "source_quote": "2022年计划利润总额560,791万元，其中：煤炭利润总额214,087万元；电力利润总额56,806万元；电解铝利润总额289,898万元。与上年562,131万元基本持平。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212922664"
+    },
+    {
+      "target_type": "数值",
+      "topic": "归母净利润计划",
+      "plan_summary": "2022年计划归属于母公司所有者的净利润总额354,577万元（煤炭134,909万元、电力37,032万元、电解铝182,636万元）。",
+      "source_page": 37,
+      "source_quote": "2022年计划归属于母公司所有者的净利润总额354,577万元，其中：煤炭归属于母公司所有者的净利润134,909万元；电力归属于母公司所有者的净利润37,032万元；电解铝归属于母公司所有者的净利润182,636万元。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212922664"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "在建新能源项目2023年并网发电",
+      "plan_summary": "通辽百万新能源基地外送项目、阿巴嘎旗别力古台500MW风电项目、阿拉善40万风电项目及火电灵活性改造消纳新能源试点风光项目计划2023年全部并网发电。",
+      "source_page": 44,
+      "source_quote": "通辽百万新能源基地外送项目、阿巴嘎旗别力古台500MW 风电项目、阿拉善40 万风电项目进展顺利、霍煤鸿骏电力分公司火电灵活性改造促进市场化消纳新能源试点光伏和风电项目工程建设进度取得显著进展，计划2023 年全部并网发电。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216579436"
+    },
+    {
+      "target_type": "数值",
+      "topic": "年度投资计划",
+      "plan_summary": "2023年计划投资674,828万元（其中大中型基建453,677万元，技术改造151,008万元，科技数字化45,143万元，小型基建25,000万元），资金来源均为企业自筹。",
+      "source_page": 44,
+      "source_quote": "2023 年计划投资674828 万元。其中：大中型基建453677 万元，技术改造151008 万元，科技数字化45143 万元，小型基建25000 万元。资金来源均为企业自筹方式。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216579436"
+    },
+    {
+      "target_type": "数值",
+      "topic": "原煤产量计划",
+      "plan_summary": "2023年计划原煤生产4,600万吨，与上年持平。",
+      "source_page": 45,
+      "source_quote": "2023 年计划原煤生产4,600 万吨，与上年持平；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216579436"
+    },
+    {
+      "target_type": "数值",
+      "topic": "发电量计划",
+      "plan_summary": "2023年计划发电量88.79亿千瓦时，比上年增加3.88亿千瓦时，增幅4.57%。",
+      "source_page": 45,
+      "source_quote": "计划发电量88.79 亿千瓦时，比上年84.91 亿千瓦时增加3.88 亿千瓦时，增幅4.57%；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216579436"
+    },
+    {
+      "target_type": "数值",
+      "topic": "电解铝产量计划",
+      "plan_summary": "2023年计划电解铝产量86万吨，比上年减少0.35万吨，降幅0.4%。",
+      "source_page": 45,
+      "source_quote": "计划电解铝产量86 万吨，比上年86.35 万吨减少0.35 万吨，降幅0.4%。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216579436"
+    },
+    {
+      "target_type": "数值",
+      "topic": "原煤销量计划",
+      "plan_summary": "2023年计划原煤销售4,600万吨，与上年持平。",
+      "source_page": 45,
+      "source_quote": "2023 年计划原煤销售4,600 万吨，与上年持平；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216579436"
+    },
+    {
+      "target_type": "数值",
+      "topic": "售电量计划",
+      "plan_summary": "2023年计划售电量82.74亿千瓦时，比上年增加5.44亿千瓦时，涨幅7.04%。",
+      "source_page": 45,
+      "source_quote": "计划售电量82.74 亿千瓦时，比上年77.3 亿千瓦时增加5.44 亿千瓦时，涨幅7.04%；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216579436"
+    },
+    {
+      "target_type": "数值",
+      "topic": "电解铝销量计划",
+      "plan_summary": "2023年计划电解铝销量86万吨，比上年减少0.17万吨，降幅0.2%。",
+      "source_page": 45,
+      "source_quote": "计划电解铝销量86 万吨，比上年86.17 万吨减少0.17 万吨，降幅0.2%。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216579436"
+    },
+    {
+      "target_type": "数值",
+      "topic": "利润总额计划",
+      "plan_summary": "2023年计划利润总额480,545万元（煤炭335,834万元、电力40,278万元、电解铝127,757万元），较上年减少77,829万元。",
+      "source_page": 45,
+      "source_quote": "2023 年计划利润总额480,545 万元，其中：煤炭利润总额335,834 万元；电力利润总额40,278 万元；电解铝利润总额127,757 万元。与上年558,374 万元减少77,829 万元，主要是铝业板块售价降低影响。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216579436"
+    },
+    {
+      "target_type": "数值",
+      "topic": "归母净利润计划",
+      "plan_summary": "2023年计划归属于母公司所有者的净利润总额343,111万元（煤炭211,609万元、电力26,257万元、电解铝80,487万元）。",
+      "source_page": 45,
+      "source_quote": "2023 年计划归属于母公司所有者的净利润总额343,111 万元，其中：煤炭归属于母公司所有者的净利润211,609 万元；电力归属于母公司所有者的净利润26,257 万元；电解铝归属于母公司所有者的净利润80,487 万元。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216579436"
+    },
+    {
+      "target_type": "数值",
+      "topic": "年度投资计划",
+      "plan_summary": "2024年计划投资74.94亿元（其中大中型基建46.93亿元，技术改造21.58亿元，科技数字化3.51亿元，小型基建2.92亿元），资金来源均为企业自筹。",
+      "source_page": 48,
+      "source_quote": "2024 年计划投资74.94 亿元。其中：大中型基建46.93 亿元，技术改造21.58 亿元，科技数字化3.51 亿元，小型基建2.92 亿元。资金来源均为企业自筹方式。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1220540631"
+    },
+    {
+      "target_type": "数值",
+      "topic": "原煤产量计划",
+      "plan_summary": "2024年计划原煤生产4,800万吨。",
+      "source_page": 48,
+      "source_quote": "2024 年计划原煤生产4,800 万吨；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1220540631"
+    },
+    {
+      "target_type": "数值",
+      "topic": "发电量计划",
+      "plan_summary": "2024年计划发电量263.36亿千瓦时（含自备电厂发电量132.67亿千瓦时）。",
+      "source_page": 48,
+      "source_quote": "计划发电量263.36 亿千瓦时（含自备电厂发电量132.67 亿千瓦时）；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1220540631"
+    },
+    {
+      "target_type": "数值",
+      "topic": "电解铝产量计划",
+      "plan_summary": "2024年计划电解铝产量88万吨。",
+      "source_page": 48,
+      "source_quote": "计划电解铝产量88 万吨。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1220540631"
+    },
+    {
+      "target_type": "数值",
+      "topic": "原煤销量计划",
+      "plan_summary": "2024年计划原煤销售4,800万吨。",
+      "source_page": 48,
+      "source_quote": "2024 年计划原煤销售4,800 万吨；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1220540631"
+    },
+    {
+      "target_type": "数值",
+      "topic": "售电量计划",
+      "plan_summary": "2024年计划售电量123.3亿千瓦时。",
+      "source_page": 48,
+      "source_quote": "计划售电量123.3 亿千瓦时；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1220540631"
+    },
+    {
+      "target_type": "数值",
+      "topic": "电解铝销量计划",
+      "plan_summary": "2024年计划电解铝销量88万吨。",
+      "source_page": 48,
+      "source_quote": "计划电解铝销量88 万吨。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1220540631"
+    },
+    {
+      "target_type": "数值",
+      "topic": "利润总额计划",
+      "plan_summary": "2024年计划利润总额64.87亿元。",
+      "source_page": 48,
+      "source_quote": "2024 年计划利润总额64.87 亿元。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1220540631"
+    },
+    {
+      "target_type": "数值",
+      "topic": "归母净利润计划",
+      "plan_summary": "2024年计划归属于母公司所有者的净利润49.2亿元。",
+      "source_page": 48,
+      "source_quote": "2024 年计划归属于母公司所有者的净利润49.2 亿元。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1220540631"
+    },
+    {
+      "target_type": "数值",
+      "topic": "年度投资计划",
+      "plan_summary": "2025年计划投资1,191,419万元（其中大中型基建950,749万元、技术改造163,253万元、科技数字化25,999万元、小型基建投资36,000万元、参股投资15,000万元、公务用车购置418万元）。",
+      "source_page": 66,
+      "source_quote": "2025 年计划投资1,191,419 万元。其中：大中型基建950,749 万元、技术改造163,253 万元、科技数字化25,999 万元、小型基建投资36,000 万元、参股投资15,000 万元、公务用车购置418 万元。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223271311"
+    },
+    {
+      "target_type": "数值",
+      "topic": "原煤产量计划",
+      "plan_summary": "2025年计划原煤生产4,800万吨。",
+      "source_page": 66,
+      "source_quote": "2025 年计划原煤生产4,800 万吨；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223271311"
+    },
+    {
+      "target_type": "数值",
+      "topic": "发电量计划",
+      "plan_summary": "2025年计划发电量270.26亿千瓦时（含自备电厂发电量133.79亿千瓦时）。",
+      "source_page": 66,
+      "source_quote": "计划发电量270.26 亿千瓦时（含自备电厂发电量133.79 亿千瓦时）；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223271311"
+    },
+    {
+      "target_type": "数值",
+      "topic": "电解铝产量计划",
+      "plan_summary": "2025年计划电解铝产量90万吨。",
+      "source_page": 66,
+      "source_quote": "计划电解铝产量90 万吨。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223271311"
+    },
+    {
+      "target_type": "数值",
+      "topic": "原煤销量计划",
+      "plan_summary": "2025年计划销售原煤4,824.03万吨。",
+      "source_page": 67,
+      "source_quote": "2025 年计划销售原煤4,824.03 万吨；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223271311"
+    },
+    {
+      "target_type": "数值",
+      "topic": "售电量计划",
+      "plan_summary": "2025年计划销售电量131.87亿千瓦时。",
+      "source_page": 67,
+      "source_quote": "计划销售电量131.87 亿千瓦时；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223271311"
+    },
+    {
+      "target_type": "数值",
+      "topic": "电解铝销量计划",
+      "plan_summary": "2025年销售计划项下电解铝计划90万吨（原文笔误写作“计划电解铝产量90 万吨”）。",
+      "source_page": 67,
+      "source_quote": "2025 年计划销售原煤4,824.03 万吨；计划销售电量131.87 亿千瓦时；计划电解铝产量90 万吨。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223271311"
+    },
+    {
+      "target_type": "数值",
+      "topic": "利润总额计划",
+      "plan_summary": "2025年利润预计完成76.58亿元。",
+      "source_page": 67,
+      "source_quote": "2025 年利润预计完成76.58 亿元，归属于母公司所有者的净利润59.23 亿元。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223271311"
+    },
+    {
+      "target_type": "数值",
+      "topic": "归母净利润计划",
+      "plan_summary": "2025年预计完成归属于母公司所有者的净利润59.23亿元。",
+      "source_page": 67,
+      "source_quote": "2025 年利润预计完成76.58 亿元，归属于母公司所有者的净利润59.23 亿元。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223271311"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "扎铝二期项目全容量投产",
+      "plan_summary": "通辽市扎哈淖尔35万吨绿电铝项目（扎铝二期）预计2026年6月份实现全容量投产（35万吨为项目设计产能定语）。",
+      "source_page": 65,
+      "source_quote": "截至2025 年底，通辽市扎哈淖尔35 万吨绿电铝项目（扎铝二期）已建成并实现首批电解槽成功通电，预计2026 年6 月份实现全容量投产。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225102909"
+    },
+    {
+      "target_type": "数值",
+      "topic": "年度投资计划",
+      "plan_summary": "2026年计划投资239,808万元（其中大中型基建72,678万元、技术改造150,399万元、科技数字化8,195万元、参股投资8,476万元、公务车购置60万元），资金来源为自有资金和项目贷款等。",
+      "source_page": 67,
+      "source_quote": "2026 年计划投资239,808 万元。其中：大中型基建72,678 万元、技术改造150,399 万元、科技数字化8,195 万元、参股投资8,476 万元、公务车购置60 万元。资金来源为自有资金和项目贷款等。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225102909"
+    },
+    {
+      "target_type": "数值",
+      "topic": "原煤产量计划",
+      "plan_summary": "2026年计划原煤生产4,800万吨。",
+      "source_page": 68,
+      "source_quote": "2026 年计划原煤生产4,800 万吨；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225102909"
+    },
+    {
+      "target_type": "数值",
+      "topic": "发电量计划",
+      "plan_summary": "2026年计划发电量311.73亿千瓦时（含自备电厂发电量156.39亿千瓦时）。",
+      "source_page": 68,
+      "source_quote": "计划发电量311.73 亿千瓦时（含自备电厂发电量156.39 亿千瓦时）；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225102909"
+    },
+    {
+      "target_type": "数值",
+      "topic": "电解铝产量计划",
+      "plan_summary": "2026年计划电解铝产量118.37万吨。",
+      "source_page": 68,
+      "source_quote": "计划电解铝产量118.37 万吨。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225102909"
+    },
+    {
+      "target_type": "数值",
+      "topic": "原煤销量计划",
+      "plan_summary": "2026年计划销售原煤4,803万吨。",
+      "source_page": 68,
+      "source_quote": "2026 年计划销售原煤4,803 万吨；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225102909"
+    },
+    {
+      "target_type": "数值",
+      "topic": "售电量计划",
+      "plan_summary": "2026年计划销售电量151.42亿千瓦时。",
+      "source_page": 68,
+      "source_quote": "计划销售电量151.42 亿千瓦时；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225102909"
+    },
+    {
+      "target_type": "数值",
+      "topic": "电解铝销量计划",
+      "plan_summary": "2026年计划电解铝销量117.48万吨。",
+      "source_page": 68,
+      "source_quote": "计划电解铝销量117.48 万吨。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225102909"
+    },
+    {
+      "target_type": "数值",
+      "topic": "利润总额计划",
+      "plan_summary": "2026年利润预计完成86.19亿元。",
+      "source_page": 68,
+      "source_quote": "2026 年利润预计完成86.19 亿元。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225102909"
+    }
+  ]
+}

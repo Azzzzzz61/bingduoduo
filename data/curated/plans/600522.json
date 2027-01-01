@@ -1,0 +1,389 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "600522",
+    "name": "中天科技"
+  },
+  "plans": [
+    {
+      "target_type": "可验事项",
+      "topic": "国内海缆基地新建与海工合资",
+      "plan_summary": "在汕尾、大丰新建海缆生产基地，在阳江、盐城合资成立海洋工程施工公司。",
+      "source_page": 63,
+      "source_quote": "公司分别在汕尾、大丰新建海缆生产基地，在阳江、盐城与产业链龙头伙伴合资成立海洋工程施工公司",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213261440"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "如东共享储能电站项目",
+      "plan_summary": "积极推进如东500MW/1GWh共享储能电站项目落地建设。",
+      "source_page": 64,
+      "source_quote": "正在积极推进如东500MW/1GWh 共享储能电站项目，项目落地后将成为全国现阶段最大规模的集中式储能电站",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213261440"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "通信高端技术攻关",
+      "plan_summary": "实施少模多芯研发、高纯石英产品、细径高强系列光纤、400G光模块等关键高端技术攻关。",
+      "source_page": 67,
+      "source_quote": "积极补短板，实施少模多芯研发、高纯石英产品、细径高强系列光纤、400G 光模块等关键高端技术攻关，向技术高点迈进",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213261440"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "海外光纤光缆扩产与三大研发中心",
+      "plan_summary": "有序扩充摩洛哥、印度和印尼光纤光缆产能，打造欧洲、拉美和东南亚三大区域研发中心。",
+      "source_page": 68,
+      "source_quote": "公司正在有序扩充位于摩洛哥、印度和印尼的光纤光缆产能，形成区域快速交付能力；加强海外研发队伍建设，打造欧洲、拉美和东南亚三大区域研发中心",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213261440"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "增设海外销售公司和办事处",
+      "plan_summary": "2022年持续完善国际营销服务体系建设，进一步增设海外销售公司和办事处。",
+      "source_page": 68,
+      "source_quote": "2022 年，在国际贸易方面，公司将持续完善国际营销服务体系建设，进一步增设海外销售公司和办事处。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213261440"
+    },
+    {
+      "target_type": "数值",
+      "topic": "海外新拳头产品销售额目标（十四五）",
+      "plan_summary": "着力培育高压电缆、金具、射频、宽带等新拳头产品，力争“十四五”期间成为销售额破亿美元的新增长极。",
+      "source_page": 68,
+      "source_quote": "在坚持深耕传统优势产品的同时，着力培育高压电缆、金具、射频、宽带等“新拳头”产品，力争十四五期间发展成为销售额破亿美元的新增长极；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213261440"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "进军国际新能源总包领域",
+      "plan_summary": "在有序交付通信、电力境外总包项目基础上，全面进军风电、太阳能、大型储能等国际新能源总包领域。",
+      "source_page": 68,
+      "source_quote": "在有序交付通信、电力板块境外总包工程项目的基础上，全面进军风电、太阳能、大型储能（BESS）等国际新能源总包领域。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213261440"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "1600T深远海风电施工平台投运",
+      "plan_summary": "与金风科技合资建造的1600T深远海风电施工平台预计2023年三季度投运。",
+      "source_page": 56,
+      "source_quote": "与金风科技合资建造的1600T 深远海风电施工平台，采用“运输+储存+起重”一体化模式，大幅提升风机部件吊装效率，降低工程建设成本，预计2023 年三季度投运，年施工能力达100 台；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216579001"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "5000T起重船建造与投运安排",
+      "plan_summary": "与海力风电合资建造的5000T起重船预计2024年一季度投运，用于20MW机组基础及升压站安装施工。",
+      "source_page": 56,
+      "source_quote": "与海力风电合资建造的5000T 起重船，预计2024 年一季度投运，用于20MW 机组单桩、导管架等多种型式基础施工以及升压站基础和上部组块安装施工，年打桩效率超120 根。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216579001"
+    },
+    {
+      "target_type": "数值",
+      "topic": "热置换液冷技术综合能耗降幅",
+      "plan_summary": "研发热置换液冷专利技术，使储能系统综合能耗降低20%。",
+      "source_page": 58,
+      "source_quote": "研发热置换液冷专利技术，综合能耗降低20%；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216579001"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "钠离子电池小批量生产验证",
+      "plan_summary": "已完成储能用钠离子电池产品技术开发并确定关键材料体系，后续重点进行小批量生产验证。",
+      "source_page": 58,
+      "source_quote": "公司已完成适用于储能市场的钠离子电池产品技术开发，并确定关键材料体系，后续重点进行小批量生产验证，同时完善不断工艺。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216579001"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "海外储能市场突破",
+      "plan_summary": "从海外团队建设、产品开发、认证配套等方面落实举措，实现海外储能业绩突破。",
+      "source_page": 58,
+      "source_quote": "公司从海外团队建设、产品开发、认证配套等多方面落实行动举措，实现海外业绩重大突破。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216579001"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "氢能装备研发测试中心建设",
+      "plan_summary": "打造千万级氢能研发测试中心，用于新工艺、新材料、新算法研发测试。",
+      "source_page": 59,
+      "source_quote": "为进一步论证产品的先进性及可靠性，公司将斥资打造千万级研发测试中心，用于氢能装备新工艺、新材料、新算法的研发测试工作",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216579001"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "海外通信拳头产品布局",
+      "plan_summary": "2023年培育ODN、模块化电源、数据缆等拳头产品，布局北美、拉美、中东及东亚市场。",
+      "source_page": 60,
+      "source_quote": "2023 年公司将紧抓全球FTTH 和5G 建设发展契机，着力培育ODN 产品、模块化电源、数据缆、光电复合缆、室分漏缆等拳头产品，迅速布局北美、拉美、中东及东亚市场",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216579001"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "精确制造2.0与质量规划",
+      "plan_summary": "2024年推进由“精细制造1.0”升华到“精确制造2.0”，制定三年质量战略规划。",
+      "source_page": 50,
+      "source_quote": "由“精细制造1.0”升华到“精确制造2.0”，从定性到定量，制定三年质量战略规划，开启2.0 新时代大门，谱写质量卓越新篇章。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219839967"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "AI在线质检与设备焕新行动",
+      "plan_summary": "2024年全面启动“AI在线质检”、设备“焕新工程”专项行动。",
+      "source_page": 50,
+      "source_quote": "全面启动“AI 在线质检”、设备“焕新工程”专项行动，全球对标，洋为中用",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219839967"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "浙江海缆制造基地建设",
+      "plan_summary": "后续推进浙江海缆制造基地建设，进一步扩大产业规模。",
+      "source_page": 51,
+      "source_quote": "后续将推进浙江海缆制造基地的建设，进一步扩大产业规模。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219839967"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "海工施工船舶出海",
+      "plan_summary": "积极打造自有运输船舶，推动海上风电打桩和风机吊装船舶出海，拓展国际海工服务。",
+      "source_page": 51,
+      "source_quote": "积极打造自有运输船舶、推动海上风电打桩和风机吊装船舶出海，为国际客户提供全行业、全领域的海上施工和工程服务。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219839967"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "海上光伏示范项目建设",
+      "plan_summary": "计划开展海上光伏示范项目建设，打造海上光伏样板工程。",
+      "source_page": 53,
+      "source_quote": "公司将积极与相关设计单位和设备厂家开展项目调研及技术研发工作，计划开展海上光伏示范项目建设",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219839967"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "海外储能业务拓展",
+      "plan_summary": "从专业团队搭建、国际认证、第三方保险配套等多方面推进海外储能项目突破。",
+      "source_page": 53,
+      "source_quote": "海外市场，公司从专业储能团队搭建、国际认证、行业第三方保险配套等多方面落实行动举措，通过丰富的产品系列，提供完善的储能成套解决方案，满足当地客户需求，实现海外储能项目大规模突破。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219839967"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "加氢机与氢能装备市场开拓",
+      "plan_summary": "以加氢机为抓手争取外部订单，加大制、加氢设备自主开发并争取示范项目订单。",
+      "source_page": 53,
+      "source_quote": "加大制、加氢设备的自主开发，多方面、多渠道对公司进行宣传，争取示范项目订单。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219839967"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "通信境外产能与认证布局",
+      "plan_summary": "进一步完善境外产能配置，深化国际专利布局，开展碳足迹和产品生命周期认证。",
+      "source_page": 54,
+      "source_quote": "在国际市场，进一步完善境外产能配置，深化国际专利布局，开展碳足迹和产品生命周期认证，夯实光纤光缆等产品的综合国际竞争力；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219839967"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "超高压海缆新产品研发",
+      "plan_summary": "着力开发750kV及以上交流海缆、±800kV及以上直流海缆、高压动态海缆等深远海产品。",
+      "source_page": 66,
+      "source_quote": "中天科技将着力开发750kV 及以上交流海缆、±800kV 及以上直流海缆、高压动态海缆等面向深远海能源传输系统解决方案的产品",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223276666"
+    },
+    {
+      "target_type": "数值",
+      "topic": "科技成果转化数量目标",
+      "plan_summary": "2025年规划19项科技成果转化为生产力。",
+      "source_page": 67,
+      "source_quote": "公司2025 年规划19 项科技成果转化为生产力。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223276666"
+    },
+    {
+      "target_type": "数值",
+      "topic": "国际市场新产品新技术规划",
+      "plan_summary": "2025年规划面向国际市场的14项新产品、新技术。",
+      "source_page": 67,
+      "source_quote": "公司2025 年规划面向国际市场的14 项新产品、新技术。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223276666"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "土耳其新型电力系统环保电缆项目",
+      "plan_summary": "依托土耳其全资子公司得美电缆通过募集资金建设新型电力系统环保电缆项目。",
+      "source_page": 67,
+      "source_quote": "公司位于土耳其的全资子公司——得美电缆，充分发挥地理位置优势、品牌效应以及超高压电缆技术专长，通过募集资金建设“新型电力系统环保电缆项目”",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223276666"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "光伏组件与叠层电池研发",
+      "plan_summary": "重点推进N型TOPCon组件量产效率突破、研发海上光伏高可靠性组件并布局钙钛矿/晶硅叠层电池技术。",
+      "source_page": 67,
+      "source_quote": "在技术研发层面，公司重点推进N 型TOPCon 组件量产效率突破、研发海上光伏用高可靠性组件、布局钙钛矿/晶硅叠层电池技术。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223276666"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "算力光通信研发与产能提升",
+      "plan_summary": "2025年推进高带宽多模光纤产能提升，扩大G.654光纤应用，聚焦空芯/多芯光纤研发与量产。",
+      "source_page": 70,
+      "source_quote": "推进高带宽多模光纤产能提升，满足算力市场需求；扩大G.654 光纤在相关领域的应用；同时紧抓5G-A 发展机遇，聚焦空芯光纤、多芯光纤等下一代通信技术的研发与量产",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223276666"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "营销组织架构优化",
+      "plan_summary": "推进营销组织架构优化和流程再造，打造更加扁平化、敏捷化的组织体系。",
+      "source_page": 70,
+      "source_quote": "同时，公司将推进营销组织架构优化和流程再造，打造更加扁平化、敏捷化的组织体系",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223276666"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "6G与空天地海通信产品研制",
+      "plan_summary": "前瞻布局空天地海一体化通信及6G前沿技术，重点研制卫星通信终端、空芯光纤等产品。",
+      "source_page": 61,
+      "source_quote": "前瞻布局空天地海一体化通信、6G 前沿技术，重点进行卫星通信终端、空地3D 立体天线、C+L 波段空芯光纤、O 波段空芯光纤跳线等产品的研制与升级",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225177318"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "政企市场方案规模化落地",
+      "plan_summary": "2026年依托智算中心基础设施、企业级全光网络等能力拓展互联网、金融、能源、交通行业头部客户。",
+      "source_page": 61,
+      "source_quote": "2026 年，公司将依托智算中心基础设施、企业级全光网络、特种场景通信等核心能力，精准拓展互联网、金融、能源、交通等关键行业头部客户。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225177318"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "特高压柔性直流及动态海缆攻坚",
+      "plan_summary": "重点攻坚±800kV柔性直流海缆技术，研发新一代动态海缆。",
+      "source_page": 62,
+      "source_quote": "未来重点攻坚±800kV 柔性直流海缆技术，攻克更高电压、更大截面难题，巩固远海大容量输电全球领先地位；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225177318"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "东南亚海风施工落地",
+      "plan_summary": "全球化布局聚焦东南亚，推进菲律宾、越南风电场施工落地，探索海外油气工程机遇。",
+      "source_page": 63,
+      "source_quote": "全球化布局聚焦东南亚，推进菲律宾、越南风电场施工落地，探索海外油气工程机遇；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225177318"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "海外电力产品制造基地规划",
+      "plan_summary": "规划在欧洲、美洲、非洲、中东、东南亚等地建设电力产品制造基地。",
+      "source_page": 64,
+      "source_quote": "规划在欧洲、美洲、非洲、中东、东南亚等地建设电力产品制造基地。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225177318"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "半固态量产与全固态研发",
+      "plan_summary": "推进半固态电池量产与全固态研发，力争循环寿命突破万次并实现低成本规模化。",
+      "source_page": 64,
+      "source_quote": "承担江苏省科技重大专项，全力推进半固态量产与全固态研发，突破循环寿命、本质安全、成本控制关键指标，力争循环寿命突破万次并实现低成本规模化",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225177318"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "7MWh+液冷储能系统推出",
+      "plan_summary": "推出7MWh+液冷储能系统，覆盖4h-8h中长时储能需求。",
+      "source_page": 64,
+      "source_quote": "推出7MWh+液冷储能系统，覆盖4h-8h 中长时储能需求，前瞻布局“十五五”长时储能市场；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225177318"
+    },
+    {
+      "target_type": "数值",
+      "topic": "自有零碳园区绿电与减碳目标",
+      "plan_summary": "实现自有园区100%绿电供应，年减碳3500吨，形成可复制推广的零碳园区范式。",
+      "source_page": 65,
+      "source_quote": "实现自有园区100%绿电供应，年减碳3500 吨，形成可复制、可推广的零碳园区范式",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225177318"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "高端电子铜箔与PI薄膜研发量产",
+      "plan_summary": "聚焦RTF、HVLP系列高频高速电子铜箔研发攻坚与规模化量产。",
+      "source_page": 65,
+      "source_quote": "聚焦RTF、HVLP 系列高频高速核心特色产品，加快研发攻坚与规模化量产",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225177318"
+    }
+  ]
+}

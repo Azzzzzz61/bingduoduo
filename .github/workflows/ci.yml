@@ -98,7 +98,7 @@ jobs:
 
           root = pathlib.Path("web/public/data")
           files = sorted(p for p in root.rglob("*.json") if p.is_file())
-          assert len(files) >= 246, f"Expected >= 246 JSON shards, got {len(files)}"
+          assert len(files) >= 286, f"Expected >= 286 JSON shards, got {len(files)}"
 
           bad_perms = []
           for p in files:
@@ -109,7 +109,7 @@ jobs:
 
           manifest = json.loads((root / "manifest.json").read_text(encoding="utf-8"))
           directory = json.loads((root / "directory.json").read_text(encoding="utf-8"))
-          assert manifest["summary"]["company_count"] == len(directory) == 240, (
+          assert manifest["summary"]["company_count"] == len(directory) == 280, (
               f"Company count mismatch: manifest={manifest['summary']['company_count']}, dir={len(directory)}"
           )
           for year in manifest["execution_years"]:
