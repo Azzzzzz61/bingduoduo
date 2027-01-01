@@ -2,11 +2,13 @@ PYTHON ?= python3
 PYTHONPATH := src
 AGENT_DIR ?= data/cache/agent_batch
 
-.PHONY: help collect collect-locked sections verify build-data web-install dev build-web build build-offline test test-fast
+.PHONY: help collect collect-locked sections verify cache-gc-dry cache-gc build-data web-install dev build-web build build-offline test test-fast
 
 help:
 	@echo "饼多多 常用一键命令："
-	@echo "  make verify           全量 QA 校验（已登记公司、锁定原件哈希、历年计划与跨年对账原句）"
+	@echo "  make verify           全量 QA 校验（已登记公司、锁定原件哈希、历年计划与跨年对账原句，支持 ARGS='--workers N'）"
+	@echo "  make cache-gc-dry     演练模式扫描未被引用的孤儿 PDF、sidecar 与孤儿切片（0 删除）"
+	@echo "  make cache-gc         安全清理孤儿 PDF、sidecar 与孤儿切片（保留全部锁定 PDF 与历史批跑目录）"
 	@echo "  make build-data       校验并生成前端数据包 web/public/data"
 	@echo "  make dev              更新数据并启动本地前端预览（自动打开浏览器访问 http://localhost:5173）"
 	@echo "  make build            校验数据与前端类型，生成 web/dist/ 和离线版饼多多.html"
@@ -35,7 +37,13 @@ sections:
 	PYTHONPATH=$(PYTHONPATH) $(PYTHON) -m bingduoduo sections
 
 verify:
-	PYTHONPATH=$(PYTHONPATH) $(PYTHON) -m bingduoduo verify
+	PYTHONPATH=$(PYTHONPATH) $(PYTHON) -m bingduoduo verify $(ARGS)
+
+cache-gc-dry:
+	PYTHONPATH=$(PYTHONPATH) $(PYTHON) -m bingduoduo cache-gc
+
+cache-gc:
+	PYTHONPATH=$(PYTHONPATH) $(PYTHON) -m bingduoduo cache-gc --apply
 
 build-data:
 	PYTHONPATH=$(PYTHONPATH) $(PYTHON) -m bingduoduo build
@@ -68,7 +76,8 @@ FAST_TESTS := \
 	tests/test_batch3_gate.py \
 	tests/test_batch5_gate.py \
 	tests/test_batch6_gate.py \
-	tests/test_batch7_gate.py
+	tests/test_batch7_gate.py \
+	tests/test_p2_hardening.py
 
 test-fast:
 	PYTHONPATH=$(PYTHONPATH) $(PYTHON) -m unittest -v $(FAST_TESTS)

@@ -2,12 +2,14 @@
 
 from __future__ import annotations
 
+import multiprocessing
+import os
 import re
 import sys
+from concurrent.futures import ProcessPoolExecutor
 from contextlib import contextmanager
-from typing import Callable, Iterator
 from pathlib import Path
-from typing import Any
+from typing import Any, Callable, Iterator
 
 import fitz
 from jsonschema import ValidationError
@@ -31,6 +33,15 @@ from .config import (
     pdf_path_for,
 )
 from .schemas import routed_type, validate_ledger_file, validate_plan_file
+
+_ORIG_FITZ_OPEN = fitz.open
+_ORIG_PDF_PATH_FOR = pdf_path_for
+_ORIG_COMPUTE_SHA256 = compute_sha256
+
+
+def default_verify_workers() -> int:
+    """默认并行校验进程数：Apple Silicon 与常规多核甜点上限 6 路。"""
+    return min(6, os.cpu_count() or 4)
 
 
 def _matches_backfill(sources: list[dict[str, Any]], company: dict[str, Any],
@@ -176,10 +187,116 @@ def company_documents() -> Iterator[Callable[[str], fitz.Document]]:
             doc.close()
 
 
+def _run_pdf_check(cached: _CachedDoc, spec: tuple[Any, ...]) -> None:
+    """执行单条纯数据描述符核验任务（进程安全，无闭包依赖）。"""
+    kind = spec[0]
+    if kind == "quote":
+        _, _, page, quote, context = spec
+        verify_quote_in_pdf(cached, page, quote, context)
+    elif kind == "baseline":
+        _, _, base_page, base_quote, item_id, metric, plan_page, plan_quote = spec
+        verify_quote_in_pdf(cached, base_page, base_quote, item_id)
+        if metric == "全年整车销量" and plan_quote == metric:
+            end = cached.normalized_text(plan_page)
+            start = cached.normalized_text(base_page)
+            # 续页开头只允许年报名称及页码，不能跨过其他指标摘取数值。
+            prefix = re.split(r"年度报告\d+/\d+", start, maxsplit=1)[-1]
+            if not end.endswith(metric) or not prefix.startswith(normalize_text(base_quote)):
+                raise ValueError(f"{item_id} 跨页销量目标不连续")
+    elif kind == "category":
+        _, _, item_id, metric, header_page, result_page, table_category, page_sums = spec
+        verify_category(
+            cached,
+            {
+                "id": item_id,
+                "metric": metric,
+                "table_header": {"page": header_page},
+                "result_page": result_page,
+                "table_category": table_category,
+                "page_sums": page_sums,
+            },
+        )
+    else:
+        raise ValueError(f"未知的 PDF 核验任务类型：{kind}")
+
+
+def _verify_pdf_job(
+    job: tuple[
+        int,
+        str,
+        str,
+        str,
+        int,
+        str,
+        dict[str, Any] | None,
+        dict[str, Any] | None,
+        list[tuple[Any, ...]],
+        int | None,
+    ],
+) -> tuple[int, bool, list[str], list[tuple[int, str]], tuple[str, int, str] | None]:
+    """单份 PDF 的完整核验单元：全量 SHA-256 + 封面复核 + 全部物理页引文核验。"""
+    (
+        report_idx,
+        rid,
+        path_str,
+        company,
+        year,
+        expected_sha,
+        report_for_review,
+        review_entry,
+        checks,
+        vanke_page,
+    ) = job
+    path = Path(path_str)
+    report_errors: list[str] = []
+    check_errors: list[tuple[int, str]] = []
+    vanke_result: tuple[str, int, str] | None = None
+
+    if not path.exists():
+        report_errors.append(f"缺少本地 PDF 缓存：{company} {year} ({path.name})")
+        return (report_idx, False, report_errors, check_errors, None)
+
+    if compute_sha256(path) != expected_sha:
+        report_errors.append(f"PDF SHA-256 哈希不匹配：{company} {year} ({path.name})")
+        return (report_idx, False, report_errors, check_errors, None)
+
+    need_open = (review_entry is not None) or bool(checks) or (vanke_page is not None)
+    verified_pdf = True
+    if need_open:
+        doc = fitz.open(path)
+        try:
+            if review_entry is not None and report_for_review is not None:
+                from .collect import check_review
+
+                try:
+                    check_review(doc, report_for_review, review_entry)
+                except (KeyError, ValueError, RuntimeError) as exc:
+                    report_errors.append(f"{rid} 封面复核失败：{exc}")
+                    verified_pdf = False
+            if checks or vanke_page is not None:
+                cached = _CachedDoc(doc)
+                for spec in checks:
+                    order = spec[1]
+                    try:
+                        _run_pdf_check(cached, spec)
+                    except ValueError as exc:
+                        check_errors.append((order, str(exc)))
+                if vanke_page is not None and 1 <= vanke_page <= len(cached):
+                    vanke_result = (rid, vanke_page, cached.raw_text(vanke_page))
+        finally:
+            doc.close()
+
+    return (report_idx, verified_pdf, report_errors, check_errors, vanke_result)
+
+
 def run_verify(skip_pdf_check: bool = False, *, config: Path = CONFIG_PATH,
                manifest_path: Path = MANIFEST_PATH, index: Path = SECTIONS_INDEX_PATH,
-               plans: Path = CURATED_PLANS_DIR, ledgers: Path = CURATED_LEDGERS_DIR) -> int:
+               plans: Path = CURATED_PLANS_DIR, ledgers: Path = CURATED_LEDGERS_DIR,
+               workers: int | None = None) -> int:
     """执行全链路 QA 质量校验，打印可读报告并返回退出码。"""
+    effective_workers = default_verify_workers() if workers is None else workers
+    if effective_workers < 1:
+        raise ValueError("workers 必须为正整数")
     errors: list[str] = []
     print("== 饼多多 数据质量全量校验 ==")
 
@@ -232,33 +349,14 @@ def run_verify(skip_pdf_check: bool = False, *, config: Path = CONFIG_PATH,
             errors.append(f"{code} {year} 缺少覆盖原因")
 
     # 离线分片复用本模块，但无需加载采集配置。
-    from .collect import IDENTITY_REVIEWS, TEXT_ISSUE, check_review
+    from .collect import IDENTITY_REVIEWS, TEXT_ISSUE
 
     for report in reports:
         reviewed = report.get("sha256") in IDENTITY_REVIEWS
         if (reviewed and report.get("text_issue") != TEXT_ISSUE) or ("text_issue" in report and not reviewed):
             errors.append(f"{report['announcement_id']} 文字层异常标记与封面复核记录冲突")
 
-    verified_pdfs = 0
-    if not skip_pdf_check:
-        for report in reports:
-            path = pdf_path_for(report["announcement_id"])
-            if not path.exists():
-                errors.append(f"缺少本地 PDF 缓存：{report['company']} {report['year']} ({path.name})")
-                continue
-            if compute_sha256(path) != report["sha256"]:
-                errors.append(f"PDF SHA-256 哈希不匹配：{report['company']} {report['year']} ({path.name})")
-                continue
-            if report["sha256"] in IDENTITY_REVIEWS:
-                try:
-                    with fitz.open(path) as doc:
-                        check_review(doc, report, IDENTITY_REVIEWS[report["sha256"]])
-                except (KeyError, ValueError, RuntimeError) as exc:
-                    errors.append(f"{report['announcement_id']} 封面复核失败：{exc}")
-                    continue
-            verified_pdfs += 1
-        print(f"[PASS] PDF 原件缓存: {verified_pdfs}/{len(reports)} 份 SHA-256 校验通过")
-    else:
+    if skip_pdf_check:
         print(f"[SKIP] 跳过本地 PDF 原件哈希与原文匹配（共 {len(reports)} 份清单记录）")
 
     # 3. 校验章节切片索引
@@ -283,13 +381,41 @@ def run_verify(skip_pdf_check: bool = False, *, config: Path = CONFIG_PATH,
     else:
         errors.append(f"缺少章节索引文件：{SECTIONS_INDEX_PATH}")
 
-    # 4. 校验所有公司历年经营计划文件（所有 PDF 引文按公告 ID 汇总后单次打开并缓存页文本）
-    pdf_tasks: dict[str, list[tuple[int, Callable[[_CachedDoc], None]]]] = {}
+    # 4. 校验所有公司历年经营计划文件（收集纯数据元组描述符，统一按公告 ID 校验）
+    pdf_tasks: dict[str, list[tuple[Any, ...]]] = {}
     task_order = 0
 
-    def queue_pdf_check(rid: str, check: Callable[[_CachedDoc], None]) -> None:
+    def queue_quote(rid: str, page: int, quote: str, context: str) -> None:
         nonlocal task_order
-        pdf_tasks.setdefault(rid, []).append((task_order, check))
+        pdf_tasks.setdefault(rid, []).append(("quote", task_order, page, quote, context))
+        task_order += 1
+
+    def queue_baseline(rid: str, item: dict[str, Any], base: dict[str, Any]) -> None:
+        nonlocal task_order
+        pdf_tasks.setdefault(rid, []).append((
+            "baseline",
+            task_order,
+            base["page"],
+            base["quote"],
+            item["id"],
+            item["metric"],
+            item["plan_page"],
+            item["plan_quote"],
+        ))
+        task_order += 1
+
+    def queue_category(rid: str, item: dict[str, Any]) -> None:
+        nonlocal task_order
+        pdf_tasks.setdefault(rid, []).append((
+            "category",
+            task_order,
+            item["id"],
+            item["metric"],
+            item["table_header"]["page"],
+            item["result_page"],
+            item["table_category"],
+            list(item["page_sums"]),
+        ))
         task_order += 1
 
     plan_files = sorted(plans.glob("*.json"))
@@ -326,16 +452,14 @@ def run_verify(skip_pdf_check: bool = False, *, config: Path = CONFIG_PATH,
                 )
                 continue
             if not skip_pdf_check:
-                page = entry["source_page"]
-                quote = entry["source_quote"]
-                ctx = f"历年计划 {company_name} {entry['report_year']}「{entry['topic']}」"
-                queue_pdf_check(
+                queue_quote(
                     rid,
-                    lambda doc, p=page, q=quote, c=ctx: verify_quote_in_pdf(doc, p, q, c),
+                    entry["source_page"],
+                    entry["source_quote"],
+                    f"历年计划 {company_name} {entry['report_year']}「{entry['topic']}」",
                 )
-    print(f"[PASS] 历年经营计划: {len(plan_files)} 家公司共 {total_plans} 条，Schema 与原句核验完成")
 
-    # 5. 校验所有年度对账账本文件
+    # 5. 校验所有年度对账账本文件（每份账本仅读取一次）
     ledger_files = sorted(ledgers.glob("*.json"))
     if not ledger_files and not coverage:
         errors.append("data/curated/ledgers/ 中没有任何对账账本")
@@ -343,16 +467,19 @@ def run_verify(skip_pdf_check: bool = False, *, config: Path = CONFIG_PATH,
     total_ledger_items = 0
     # 锁定正式库中回填时已有差异的配对。暂存发布也使用同一份基线，不能由候选数据自证。
     backfill_locks = load_json(MANIFEST_PATH.with_name("backfill_alignment.json"))
-    ledger_years = {int(p.stem) for p in ledger_files}
-    result_ids = {(c["code"], int(p.stem)): c["result_report_id"]
-                  for p in ledger_files for c in load_json(p)["companies"]}
+    loaded_ledgers = [(p, load_json(p)) for p in ledger_files]
+    ledger_years = {int(p.stem) for p, _ in loaded_ledgers}
+    result_ids = {
+        (c["code"], int(p.stem)): c["result_report_id"]
+        for p, ledger in loaded_ledgers
+        for c in ledger["companies"]
+    }
     for pair, row in coverage.items():
         if pair in covered_pairs:
             expected = "已对账" if pair in result_ids else "无可核对计划"
             if row.get("status") != expected:
                 errors.append(f"{pair} 覆盖状态与实际账本冲突，应为{expected}")
-    for ledger_path in ledger_files:
-        ledger = load_json(ledger_path)
+    for ledger_path, ledger in loaded_ledgers:
         validate_ledger_file(ledger)
         exec_year = ledger["execution_year"]
         if ledger["schema_version"] == "2.0":
@@ -387,15 +514,17 @@ def run_verify(skip_pdf_check: bool = False, *, config: Path = CONFIG_PATH,
 
             if not skip_pdf_check:
                 shift = comp["target_shift"]
-                queue_pdf_check(
+                queue_quote(
                     plan_rid,
-                    lambda doc, p=shift["before_page"], q=shift["before_quote"],
-                    c=f"跨年变化(原目标) {code} {exec_year}": verify_quote_in_pdf(doc, p, q, c),
+                    shift["before_page"],
+                    shift["before_quote"],
+                    f"跨年变化(原目标) {code} {exec_year}",
                 )
-                queue_pdf_check(
+                queue_quote(
                     result_rid,
-                    lambda doc, p=shift["next_page"], q=shift["next_quote"],
-                    c=f"跨年变化(新目标) {code} {exec_year}": verify_quote_in_pdf(doc, p, q, c),
+                    shift["next_page"],
+                    shift["next_quote"],
+                    f"跨年变化(新目标) {code} {exec_year}",
                 )
 
             sources = plan_sources.get((code, plan_rid), [])
@@ -423,55 +552,43 @@ def run_verify(skip_pdf_check: bool = False, *, config: Path = CONFIG_PATH,
                     continue
                 if not skip_pdf_check:
                     item_id = item["id"]
-                    queue_pdf_check(
+                    queue_quote(
                         plan_rid,
-                        lambda doc, p=item["plan_page"], q=item["plan_quote"],
-                        c=f"对账原计划 {item_id}「{item['metric']}」": verify_quote_in_pdf(doc, p, q, c),
+                        item["plan_page"],
+                        item["plan_quote"],
+                        f"对账原计划 {item_id}「{item['metric']}」",
                     )
                     if "baseline" in item:
-                        base = item["baseline"]
-
-                        def _check_baseline(
-                            doc: _CachedDoc,
-                            item: dict[str, Any] = item,
-                            base: dict[str, Any] = base,
-                        ) -> None:
-                            verify_quote_in_pdf(doc, base["page"], base["quote"], item["id"])
-                            if item["metric"] == "全年整车销量" and item["plan_quote"] == item["metric"]:
-                                end = doc.normalized_text(item["plan_page"])
-                                start = doc.normalized_text(base["page"])
-                                # 续页开头只允许年报名称及页码，不能跨过其他指标摘取数值。
-                                prefix = re.split(r"年度报告\d+/\d+", start, maxsplit=1)[-1]
-                                if not end.endswith(item["metric"]) or not prefix.startswith(normalize_text(base["quote"])):
-                                    raise ValueError(f"{item['id']} 跨页销量目标不连续")
-
-                        queue_pdf_check(plan_rid, _check_baseline)
+                        queue_baseline(plan_rid, item, item["baseline"])
                     if "table_category" in item:
-                        queue_pdf_check(result_rid, lambda doc, it=item: verify_category(doc, it))
+                        queue_category(result_rid, item)
                     if "maturity" in item:
                         for key, target_rid in (("baseline", plan_rid), ("result", result_ids[code, due])):
                             evidence = item["maturity"][key]
-                            queue_pdf_check(
+                            queue_quote(
                                 target_rid,
-                                lambda doc, p=evidence["page"], q=evidence["quote"],
-                                c=f"跨年核验 {item_id}": verify_quote_in_pdf(doc, p, q, c),
+                                evidence["page"],
+                                evidence["quote"],
+                                f"跨年核验 {item_id}",
                             )
                     for key in ("table_header", "partial_evidence", "supplement"):
                         if key in item:
                             extra = item[key]
-                            queue_pdf_check(
+                            queue_quote(
                                 result_rid,
-                                lambda doc, p=extra["page"], q=extra["quote"],
-                                c=f"补充证据 {item_id}": verify_quote_in_pdf(doc, p, q, c),
+                                extra["page"],
+                                extra["quote"],
+                                f"补充证据 {item_id}",
                             )
                     if item["result_page"] is not None and item["result_quote"] is not None:
-                        queue_pdf_check(
+                        queue_quote(
                             result_rid,
-                            lambda doc, p=item["result_page"], q=item["result_quote"],
-                            c=f"对账实绩 {item_id}「{item['metric']}」": verify_quote_in_pdf(doc, p, q, c),
+                            item["result_page"],
+                            item["result_quote"],
+                            f"对账实绩 {item_id}「{item['metric']}」",
                         )
 
-    # 统一按公告 ID 逐份打开 PDF，复用页文本缓存后立即关闭，避免重复 fitz.open 与句柄泄漏。
+    # 统一按公告 ID 逐份执行全量 SHA-256、封面复核与物理页引文核验（零缓存，进程安全并行）。
     vanke_targets: dict[str, int] = {}
     vanke_pages: dict[tuple[str, int], str] = {}
     if (not skip_pdf_check and "000002" in companies_by_code
@@ -482,25 +599,60 @@ def run_verify(skip_pdf_check: bool = False, *, config: Path = CONFIG_PATH,
             elif r["code"] == "000002" and r["year"] == 2024:
                 vanke_targets[r["announcement_id"]] = 20
 
-    if not skip_pdf_check and pdf_tasks:
+    if not skip_pdf_check:
+        pdf_jobs = []
+        for idx, report in enumerate(reports):
+            rid = report["announcement_id"]
+            path = pdf_path_for(rid)
+            review_entry = IDENTITY_REVIEWS.get(report["sha256"])
+            pdf_jobs.append((
+                idx,
+                rid,
+                str(path),
+                report["company"],
+                report["year"],
+                report["sha256"],
+                report if review_entry is not None else None,
+                review_entry,
+                pdf_tasks.get(rid, []),
+                vanke_targets.get(rid),
+            ))
+
+        use_parallel = (
+            effective_workers > 1
+            and len(pdf_jobs) > 4
+            and fitz.open is _ORIG_FITZ_OPEN
+            and pdf_path_for is _ORIG_PDF_PATH_FOR
+            and compute_sha256 is _ORIG_COMPUTE_SHA256
+        )
+        if use_parallel:
+            # 按文件体积降序调度，避免末尾大型年报拖尾。
+            scheduled_jobs = sorted(
+                pdf_jobs,
+                key=lambda job: -(os.path.getsize(job[2]) if os.path.exists(job[2]) else 0),
+            )
+            mp_ctx = multiprocessing.get_context("spawn")
+            with ProcessPoolExecutor(max_workers=effective_workers, mp_context=mp_ctx) as pool:
+                results = list(pool.map(_verify_pdf_job, scheduled_jobs, chunksize=4))
+            results.sort(key=lambda item: item[0])
+        else:
+            results = [_verify_pdf_job(job) for job in pdf_jobs]
+
+        verified_pdfs = 0
         pdf_errors: list[tuple[int, str]] = []
-        for rid, checks in pdf_tasks.items():
-            doc = fitz.open(pdf_path_for(rid))
-            try:
-                cached = _CachedDoc(doc)
-                for order, check in checks:
-                    try:
-                        check(cached)
-                    except ValueError as exc:
-                        pdf_errors.append((order, str(exc)))
-                target_page = vanke_targets.get(rid)
-                if target_page is not None and 1 <= target_page <= len(cached):
-                    vanke_pages[(rid, target_page)] = cached.raw_text(target_page)
-            finally:
-                doc.close()
+        for _, pdf_ok, report_errs, check_errs, vanke_res in results:
+            if pdf_ok:
+                verified_pdfs += 1
+            errors.extend(report_errs)
+            pdf_errors.extend(check_errs)
+            if vanke_res is not None:
+                v_rid, v_page, v_text = vanke_res
+                vanke_pages[(v_rid, v_page)] = v_text
         for _, err in sorted(pdf_errors, key=lambda pair: pair[0]):
             errors.append(err)
+        print(f"[PASS] PDF 原件缓存: {verified_pdfs}/{len(reports)} 份 SHA-256 校验通过")
 
+    print(f"[PASS] 历年经营计划: {len(plan_files)} 家公司共 {total_plans} 条，Schema 与原句核验完成")
     print(f"[PASS] 年度对账账本: {len(ledger_files)} 个年份共 {total_ledger_items} 条，枚举与原文核验完成")
 
     # 6. 万科基准样例复算

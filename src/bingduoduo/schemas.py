@@ -9,7 +9,7 @@ from typing import Any
 
 from .evaluation import has_quantity, maturity_result, validate_items
 
-from jsonschema import validate
+from jsonschema import Draft202012Validator
 
 MARKETS: tuple[str, ...] = ("A股", "港股", "美股", "日股", "欧股")
 
@@ -382,9 +382,21 @@ _item.update({
 })
 
 
+def _compile_validator(schema: dict[str, Any]) -> Draft202012Validator:
+    """模块加载时预编译 Draft 2020-12 校验器，消除重复元 Schema 校验开销。"""
+    Draft202012Validator.check_schema(schema)
+    return Draft202012Validator(schema)
+
+
+_COMPANIES_CONFIG_VALIDATOR = _compile_validator(COMPANIES_CONFIG_SCHEMA)
+_PLAN_FILE_VALIDATOR = _compile_validator(PLAN_FILE_SCHEMA)
+_LEDGER_FILE_VALIDATOR = _compile_validator(LEDGER_FILE_SCHEMA)
+_LEDGER_V2_VALIDATOR = _compile_validator(LEDGER_V2_SCHEMA)
+
+
 def validate_companies_config(data: dict[str, Any]) -> None:
     """校验 config/companies.json 结构与年份逻辑。"""
-    validate(instance=data, schema=COMPANIES_CONFIG_SCHEMA)
+    _COMPANIES_CONFIG_VALIDATOR.validate(data)
     if data["first_year"] > data["last_year"]:
         raise ValueError("配置错误：first_year 不能大于 last_year")
     for company in data["companies"]:
@@ -397,7 +409,7 @@ def validate_companies_config(data: dict[str, Any]) -> None:
 
 def validate_plan_file(data: dict[str, Any]) -> None:
     """校验单个公司历年计划文件（data/curated/plans/{code}.json）。"""
-    validate(instance=data, schema=PLAN_FILE_SCHEMA)
+    _PLAN_FILE_VALIDATOR.validate(data)
     origins: dict[str, bool] = {}
     for item in data["plans"]:
         backfill = item.get("target_type_source") == "backfill"
@@ -415,7 +427,7 @@ def validate_plan_file(data: dict[str, Any]) -> None:
 def validate_ledger_file(data: dict[str, Any]) -> None:
     """校验年度对账文件（data/curated/ledgers/{year}.json）及业务一致性约束。"""
     v2 = data.get("schema_version") == "2.0"
-    validate(instance=data, schema=LEDGER_V2_SCHEMA if v2 else LEDGER_FILE_SCHEMA)
+    (_LEDGER_V2_VALIDATOR if v2 else _LEDGER_FILE_VALIDATOR).validate(data)
     exec_year = data["execution_year"]
     if data["plan_report_year"] != exec_year - 1 or data["result_report_year"] != exec_year:
         raise ValueError(

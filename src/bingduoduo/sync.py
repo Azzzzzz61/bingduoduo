@@ -33,6 +33,7 @@ from .config import (
     MANIFEST_PATH,
     PILOT_PATH,
     ROOT,
+    SECTIONS_CACHE_DIR,
     SECTIONS_INDEX_PATH,
     CompanyConfig,
     ProjectConfig,
@@ -173,10 +174,15 @@ def _scan(cfg: ProjectConfig, selected: tuple[CompanyConfig, ...], stage: Path,
                     raise ValueError(load_json(output)[0]["error"])
                 return load_json(output)[0]
 
-            # 正式索引没有切片版本，不能将旧索引写入新版断点。批次外仍保留原索引。
+            # 批次外保留正式索引原版本与页码区间，不触发无关公司重切；若旧索引缺 version 则从缓存补齐。
             previous = index.get(rid, {})
             if code not in selected_codes and previous.get("sha256") == report["sha256"] and "error" not in previous:
-                section = previous
+                if "version" not in previous:
+                    cache_file = SECTIONS_CACHE_DIR / f"{rid}.json"
+                    cached_ver = load_json(cache_file).get("version") if cache_file.is_file() else None
+                    section = {**previous, "version": cached_ver}
+                else:
+                    section = previous
             else:
                 section = _checkpoint(code, year, "sections",
                                       dict(report=report, version=SECTION_CACHE_VERSION,

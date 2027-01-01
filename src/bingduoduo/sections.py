@@ -69,6 +69,7 @@ _NEXT_MAJOR_RE = re.compile(
     r"环境[与和]社会责任|环境、社会[和与、](?:公司)?治理(?:信息|[（(]ESG[）)])?|"
     r"可持续发展(?:报告|信息|工作)|企业管治报告|监事会报告|财务报告|审计报告|股[份本]变动[及与和]股东情况)"
 )
+_ESG_SUBSECTION_RE = re.compile(r"^(?:\d+[.．、]?)?环境、社会[和与、](?:公司)?治理[（(]ESG[）)]$")
 _OUTLOOK_END = {"业务概览", "财务概览", "财务报表分析", "执行新保险合同准则", "资金需求、融资渠道和融资能力",
                 "风险和应对", "可能面对的风险", "面对的经营风险", "可能面对的主要风险及应对举措",
                 "社会责任", "环境、社会、治理", "可持续发展工作"}
@@ -255,9 +256,21 @@ def iter_management_lines(
                     iter_page_lines(doc[next_toc_page + toc_offset - 1])
                 ) if 1 <= next_toc_page + toc_offset <= len(doc) else False:
                     toc_end_page = next_toc_page + toc_offset
+        mdna_header = any(
+            k in seen_major and r[2][1] < page.rect.height * 0.12 for k, r in zip(keys, rows)
+        )
+
+        def is_inline_esg(idx: int, k: str, r: tuple[int, str, list[float]]) -> bool:
+            """识别管理层章内嵌 ESG 子章节（如太保 7 / 环境、社会和治理（ESG）），避免误判为下一大章。"""
+            if k.startswith("第") or (k, page_idx + 1) in toc:
+                return False
+            if not _ESG_SUBSECTION_RE.fullmatch(k) or r[2][1] < page.rect.height * 0.12:
+                return False
+            return mdna_header or (idx > 0 and bool(re.fullmatch(r"\d{1,2}", keys[idx - 1])))
+
         if active:
             for i, (key, row) in enumerate(zip(keys, rows)):
-                if not _NEXT_MAJOR_RE.fullmatch(key):
+                if not _NEXT_MAJOR_RE.fullmatch(key) or is_inline_esg(i, key, row):
                     continue
                 # 「其他」勾选项和不适用声明不应单独把治理首页带入结果上下文。
                 if key.startswith("第") and all(
@@ -310,7 +323,7 @@ def iter_management_lines(
                     numeric_chapter = int(number[1])
                 active = True
                 numbered |= combined_key.startswith("第")
-            if active and _NEXT_MAJOR_RE.fullmatch(combined_key):
+            if active and _NEXT_MAJOR_RE.fullmatch(combined_key) and not is_inline_esg(i, combined_key, row):
                 # 表内「内含价值」及段内「公司治理」也会独占一行，只认页顶或书签指向的独立章。
                 standalone = combined_key not in {"内含价值", "公司治理"} or (combined_key, page_idx + 1) in toc
                 if combined_key.startswith("第") or (not numbered and standalone):
@@ -720,6 +733,7 @@ def run_sections(records: list[dict[str, Any]] | None = None, output: Path = SEC
                 sections.append(
                     {"kind": kind, "title": title, "first": pages[0], "last": pages[-1]}
                 )
+            item["version"] = payload.get("version", SECTION_CACHE_VERSION)
             item["sections"] = sections
             item["chunks"] = len(chunks)
         except (RuntimeError, OSError, ValueError) as exc:

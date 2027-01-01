@@ -10,6 +10,7 @@ import requests
 from jsonschema import ValidationError
 
 from .build import run_build
+from .cache_gc import run_cache_gc
 from .collect import lookup_company, run_collect
 from .config import PILOT_PATH, load_config
 from .sections import run_sections
@@ -36,6 +37,19 @@ def build_parser() -> argparse.ArgumentParser:
         "--skip-pdf-check",
         action="store_true",
         help="跳过本地 PDF 文件读取与原文匹配（仅用于无 PDF 缓存的 CI 环境）",
+    )
+    verify_cmd.add_argument(
+        "--workers",
+        type=int,
+        default=None,
+        help="并行校验进程数（默认 min(6, CPU 核数)，设为 1 强制单进程）",
+    )
+
+    gc_cmd = sub.add_parser("cache-gc", help="安全清理未被引用的孤儿 PDF、sidecar 与孤儿切片（默认演练模式）")
+    gc_cmd.add_argument(
+        "--apply",
+        action="store_true",
+        help="真正执行删除（不传则仅 dry-run 打印清单与可释放空间）",
     )
 
     build_cmd = sub.add_parser("build", help="校验并生成前端消费数据包 web/public/data")
@@ -85,6 +99,10 @@ def main(argv: list[str] | None = None) -> int:
             merge_companies(companies)
             print("已登记，请运行 make sync 补齐年报并核验。")
             return 0
+        if args.command == "verify":
+            return run_verify(skip_pdf_check=args.skip_pdf_check, workers=args.workers)
+        if args.command == "cache-gc":
+            return run_cache_gc(apply=args.apply)
     except (ValueError, RuntimeError, OSError, KeyError, ValidationError,
             requests.RequestException, subprocess.CalledProcessError) as exc:
         print(f"执行失败：{exc}", file=sys.stderr)
@@ -93,8 +111,6 @@ def main(argv: list[str] | None = None) -> int:
         return run_collect(locked=args.locked, refresh=args.refresh)
     if args.command == "sections":
         return run_sections()
-    if args.command == "verify":
-        return run_verify(skip_pdf_check=args.skip_pdf_check)
     if args.command == "build":
         return run_build(skip_pdf_check=args.skip_pdf_check)
     return 1

@@ -415,6 +415,7 @@ flowchart LR
 ### 3.2 持续集成与自动部署
 
 - **CI（`.github/workflows/ci.yml`）**：在 `main` 分支推送与 PR 时并行运行 Python 检查（Python 3.9、`ruff check src tests scripts`、`python3 -m bingduoduo verify --skip-pdf-check`、`make test-fast` 快速逻辑单测）与前端检查（Node 22 + pnpm、`pnpm test` Vitest 单测、`tsc --noEmit`、`pnpm build` 及 `web/public/data/` 权限与核心 JSON 完整性校验）。
+- **本地全量校验与缓存清理**：`make verify` 默认以多进程并行（`--workers`，上限 `min(6, CPU 核数)`，设为 `1` 强制单进程）执行无缓存全量 SHA-256 与物理页原句核验；测试 Mock 环境自动回退单进程。`make cache-gc-dry` 演练扫描未在 `reports.json`、`pdf_identity_reviews.json`、`data/curated/` 中引用的孤儿 PDF、配套 sidecar 与孤儿切片，`make cache-gc`（`python3 -m bingduoduo cache-gc --apply`）安全清理上述孤儿文件，不触碰 `verified/`、`stages/`、`agent_batch_*` 等历史留痕目录。
 - **GitHub Pages（`.github/workflows/pages.yml`）**：在 `main` 推送或手动触发时基于已提交的 `data/curated/` 与 `config/` 重建校验分片、打包 `web/dist/` 并自动发布至 `https://azzzzzz61.github.io/bingduoduo/`，同时上传当次构建生成的离线单页 `饼多多.html` 作为可下载产物。
 
 ---
