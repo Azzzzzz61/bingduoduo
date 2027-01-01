@@ -40,7 +40,7 @@ from .config import (
 HEADERS = {"User-Agent": "Mozilla/5.0", "Referer": "https://www.cninfo.com.cn/"}
 CNINFO_QUERY_URL = "https://www.cninfo.com.cn/new/hisAnnouncement/query"
 SHANGHAI_TZ = timezone(timedelta(hours=8))
-COLLECT_VERSION = "7"  # 目录检索和 PDF 身份校验共同使用的断点版本
+COLLECT_VERSION = "8"  # 目录检索和 PDF 身份校验共同使用的断点版本
 
 T = TypeVar("T")
 
@@ -163,7 +163,7 @@ def discover_reports(company: CompanyConfig, cfg: ProjectConfig, *, max_pages: i
     """查询年报公告。巨潮对「年报」和「年度报告」的检索结果并不等价。"""
     title_pattern = re.compile(
         rf"(?:{company.code}_)?(?:(?:[\u4e00-\u9fffA-Za-z（）()·]+有限公司|[\u4e00-\u9fffA-Za-z*]{{2,8}}|{re.escape(company.name)})[：:_]?)?"
-        r"\s*(20\d{2})\s*年_?(?:年?度报告?|年报(?:报告)?)(?:[（(]?(?:全文|挂网版)[)）]?)?(?:[（(](?:更新前|更新后|修订版|更正版|修订稿|更新版|更正后)[)）])?"
+        r"(?:公司)?\s*(20\d{2})\s*年_?(?:年?度报告?|年报(?:报告)?)(?:(?:[（(]|_\s*)?(?:全文|挂网版)[)）]?)?(?:[（(](?:更新前|更新后|修订版|更正版|修订稿|更新版|更正后)[)）])?(?:20\d{6})?"
     )
     short = rf"(?:{company.code}_)?{re.escape(company.name)}[：:_]?\s*年报"
     rows: dict[str, dict[str, Any]] = {}

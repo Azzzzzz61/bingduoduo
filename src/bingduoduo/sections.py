@@ -25,7 +25,7 @@ from .config import (
 )
 
 # 章节切片格式版本（与本地缓存兼容）
-SECTION_CACHE_VERSION = "9.8"
+SECTION_CACHE_VERSION = "9.9"
 
 _CN_NUM = "一二三四五六七八九十百"
 _HEADING_LEVELS = [
@@ -39,7 +39,7 @@ _HEADING_LEVELS = [
 _HEADING_PREFIX_RE = re.compile("|".join(_HEADING_LEVELS))
 
 _OUTLOOK_RE = re.compile(
-    r"(?:公司)?(?:对|关于)?(?:公司)?(?:未来发展(?:的)?(?:展望|讨论与分析)|"
+    r"(?:公司)?(?:对|关于)?(?:公司)?(?:未来发展(?:的|和|与)?(?:展望|讨论与分析)|"
     r"(?:未来)?发展战略(?:和未来一年经营计划)?|未来展望|前景展望与应对措施|"
     r"(?:20\d\d|二[〇零][一二三四五六七八九][〇零一二三四五六七八九])年展望|"
     r"(?:环境|形势)与展望|战略(?:制定及)?执行情况|(?:20\d\d年)?业务展望(?:[及和]面对的经营风险)?)"
@@ -59,8 +59,9 @@ _ANNUAL_TARGET = re.compile(r"20\d\d年[，,]?(?:本)?(?:公司|集团)计划[^�
 _MAJOR_MDNA_RE = re.compile(
     r"(?:\d+[.．、]?)?讨论[与及]分析|"
     rf"(?:{_CHAPTER}|[{_CN_NUM}]+、|[（(][{_CN_NUM}]+[）)]|\d+[.．、]?)?"
+    r"(?:按[\u4e00-\u9fff]{2,12}编制的)?"
     r"(?:(?:管理层|经营层|经营情况)的?讨论[与及]分析|经营业绩回顾[与及](?:分析|展望))|"
-    rf"(?:{_CHAPTER})?(?:董事[局会]报告书?|董事长报告书?|业务概览)"
+    rf"(?:{_CHAPTER})?(?:董事[局会]报告书?(?:[及与和](?:管理层|经营层|经营情况)的?讨论[与及]分析)?|董事长报告书?|业务概览)"
 )
 _NEXT_MAJOR_RE = re.compile(
     rf"(?:{_CHAPTER}|[{_CN_NUM}]+、|\d+[.．、]?)?(?:内含价值(?:报告)?|"
@@ -99,8 +100,40 @@ def iter_page_lines(page: fitz.Page) -> Iterator[tuple[int, str, list[float]]]:
             yield (page.number + 1, raw, bbox)
 
 
+_CROSS_CHAPTER_REF = re.compile(
+    rf"(?:详情)?(?:请)?(?:参见|详见|参阅)本报告(?:之)?[“\"「]?{_CHAPTER}"
+)
+_CTRL_RE = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f]")
+
+
+def _is_section_mini_toc(rows: list[tuple[int, str, list[float]]], page_num: int) -> bool:
+    """识别行首带 2–3 位页码且短行聚集的章节小目录扉页（如 '16  经营情况讨论与分析'）。"""
+    if not rows or len(rows) > 25:
+        return False
+    keys = [normalize_text(row[1]).replace("\u200c", "") for row in rows]
+    if any(re.search("[。，；]", k) for k in keys if len(k) > 30) or any(len(k) > 45 for k in keys):
+        return False
+    if any(re.search(r"[\d,]+(?:\.\d+)?\s*[%万元亿元]", raw) for _, raw, _ in rows):
+        return False
+    page_refs: list[int] = []
+    for _, raw, _ in rows:
+        match = re.match(r"^\s*(\d{2,3})\s+[\u4e00-\u9fff]", raw)
+        if match:
+            page_refs.append(int(match.group(1)))
+    return (
+        len(page_refs) >= 3
+        and len(page_refs) * 2 >= len(rows)
+        and page_refs == sorted(page_refs)
+        and page_refs[0] >= 2
+        and page_refs[-1] - page_refs[0] >= 5
+        and any(b - a >= 2 for a, b in zip(page_refs, page_refs[1:]))
+        and page_refs[-1] >= page_num
+    )
+
+
 def iter_management_lines(
-    doc: fitz.Document, *, header_pages: set[int] | None = None, outlook_pages: set[int] | None = None
+    doc: fitz.Document, *, header_pages: set[int] | None = None, outlook_pages: set[int] | None = None,
+    ignore_toc_start: bool = False,
 ) -> Iterator[tuple[int, str, list[float]]]:
     """定位管理层讨论与分析（MD&A）主章节，遍历其间所有正文行。"""
     toc = [(normalize_text(title), n) for _, title, n in doc.get_toc() if n > 0]
@@ -108,7 +141,7 @@ def iter_management_lines(
     toc_outlook = {n for title, n in toc if title == "展望"}
     if outlook_pages is not None:
         outlook_pages.update(toc_outlook)
-    bookmarks = [(title, n) for title, n in toc if _MAJOR_MDNA_RE.fullmatch(title)]
+    bookmarks = [] if ignore_toc_start else [(title, n) for title, n in toc if _MAJOR_MDNA_RE.fullmatch(title)]
     # 部分年报只在奇数页侧栏印主标题，书签直接指向经营分析首个子章节。
     if not bookmarks and any(title == "未来发展展望" for title, _ in toc):
         bookmarks = [(title, n) for title, n in toc if title in ("客户经营分析", "主要业务经营分析")]
@@ -196,6 +229,8 @@ def iter_management_lines(
                 and no_prose):
             continue
         if active and no_prose and dotted_toc and any(_MAJOR_MDNA_RE.fullmatch(k) for k in keys):
+            continue
+        if _is_section_mini_toc(rows, page_idx + 1):
             continue
         # 备查文件和签署页也会单列「董事会报告」，无效书签同样不能开启正文。
         if not active and page_idx >= len(doc) * 0.9:
@@ -373,6 +408,8 @@ def resolve_section_ranges(
         if heading_depth(key) == 1 and len(key) <= 55:
             current_l1 = key
         level1_by_idx[i] = current_l1
+    pending_refs: list[tuple[int, int, str]] = []
+    substantive_anchor = False
     for anchor_idx, kind in anchors:
         if kind == "project_table" and anchor_idx not in tracks:
             # 独立项目表只有在已被选中的展望/计划章节内出现才收录
@@ -495,8 +532,21 @@ def resolve_section_ranges(
                        for k in page_keys):
                 break
             end_idx = start
+        # A+H 双规则年报在「按内地规则编制」章内仅写跨章索引（如“参见第四章 董事会报告”）时，
+        # 优先保留实质展望正文，避免与第四章正文混切导致页码跳变或偏短。
+        body_keys = keys[anchor_idx + 1 : end_idx]
+        body_text = "".join(body_keys)
+        if body_keys and len(body_keys) <= 4 and len(body_text) <= 120 and _CROSS_CHAPTER_REF.search(body_text):
+            pending_refs.append((anchor_idx, end_idx, kind))
+            continue
+        substantive_anchor = True
         for cursor in range(anchor_idx, end_idx):
             tracks[cursor] = (anchor_idx, kind)
+
+    if not substantive_anchor:
+        for anchor_idx, end_idx, kind in pending_refs:
+            for cursor in range(anchor_idx, end_idx):
+                tracks[cursor] = (anchor_idx, kind)
 
     return tracks
 
@@ -582,10 +632,30 @@ def extract_sections(report_row: dict[str, Any]) -> dict[str, Any]:
     outlook_pages: set[int] = set()
     with fitz.open(path) as doc:
         lines = list(iter_management_lines(doc, header_pages=header_pages, outlook_pages=outlook_pages))
-
-    if not lines:
-        raise ValueError("未定位管理层讨论与分析，需人工核查")
-    covered = resolve_section_ranges(lines, header_pages=header_pages, outlook_pages=outlook_pages)
+        if not lines:
+            raise ValueError("未定位管理层讨论与分析，需人工核查")
+        covered = resolve_section_ranges(lines, header_pages=header_pages, outlook_pages=outlook_pages)
+        # 若书签直接跳过前置董事会报告导致只切到跨章指引句，则从首页回退重扫以定位前置实质展望。
+        body_text = "".join(
+            normalize_text(lines[i][1]) for i, (anchor, _) in covered.items() if i != anchor
+        )
+        if body_text and len(body_text) <= 120 and _CROSS_CHAPTER_REF.search(body_text):
+            fb_header: set[int] = set()
+            fb_outlook: set[int] = set()
+            fb_lines = list(
+                iter_management_lines(
+                    doc, header_pages=fb_header, outlook_pages=fb_outlook, ignore_toc_start=True
+                )
+            )
+            if fb_lines:
+                fb_covered = resolve_section_ranges(
+                    fb_lines, header_pages=fb_header, outlook_pages=fb_outlook
+                )
+                fb_body = "".join(
+                    normalize_text(fb_lines[i][1]) for i, (anchor, _) in fb_covered.items() if i != anchor
+                )
+                if len(fb_body) > len(body_text):
+                    lines, covered = fb_lines, fb_covered
     chunks: list[dict[str, Any]] = []
     for group_key, line_indices in groupby(
         sorted(covered),
@@ -692,7 +762,7 @@ def build_plan_context(report_row: dict[str, Any], budget: int = 16000) -> str:
 _CONSOLIDATED = r"合\s*[并幵]\s*(?:及\s*(?:(?:母\s*)?公\s*司|银\s*行)\s*)?"
 _INCOME = re.compile(
     _CONSOLIDATED + r"利\s*润\s*表(?:[ \t]*和\s*(?:母\s*公\s*司\s*)?利\s*润\s*表)?"
-    r"(?=[ \t]*(?:\n|$|[（(]|[-－]\s*续|20\d\d年|单位))"
+    r"(?=[ \t\x00-\x08\x0b\x0c\x0e-\x1f]*(?:\n|$|[（(]|[-－]\s*续|20\d\d年|单位))"
 )
 _FIN_END = re.compile(
     r"(?:母\s*公\s*司|本\s*公\s*司|公\s*司|个\s*别)\s*利\s*润\s*表|"
@@ -701,7 +771,7 @@ _FIN_END = re.compile(
 )
 # 下一张报表的抬头可能另占数行，不能把仅含抬头的物理页计入利润表。
 _FIN_HEADER = re.compile(
-    rf"(?:{_CHAPTER}财务报告|财务报表|第\d+页|[一二三四五六七八九十零〇]+年年报|"
+    rf"(?:{_CHAPTER}财务报告|财务报表|第\d+页|[一二三四五六七八九十零〇]+年年?报|"
     r"[\u4e00-\u9fff（）()A-Za-z]+有限公司|[\u4e00-\u9fff]*20\d\d年年?度报告(?:全文|（A股）)?|"
     r"20\d\d年(?:12月31日(?:止年度)?|度)|[\d、./\-])+"
 )
@@ -723,36 +793,40 @@ def table_pages(doc: fitz.Document, numbers: range, *, income: bool) -> dict[int
         start, end, header = _BUSINESS, _BUSINESS_END, _BUSINESS_HEADER
     pages: dict[int, str] = {}
     for n in numbers:
-        text = doc[n - 1].get_text()
+        raw_text = doc[n - 1].get_text()
+        clean_text = _CTRL_RE.sub(" ", raw_text)
         if not pages:
-            match = start.search(text)
-            if not match or "目录" in normalize_text(text):
+            match = start.search(clean_text)
+            if not match or "目录" in normalize_text(clean_text):
                 continue
-            if income and re.search(r"(?m)^\s*财务报表附注\s*[（(]", text[:match.start()]):
+            if income and re.search(r"(?m)^\s*财务报表附注\s*[（(]", clean_text[:match.start()]):
                 continue
-            unit = _UNIT.search(text, max(0, match.start() - 35), match.start())
-            text = text[unit.start() if unit else match.start():]
+            unit = _UNIT.search(clean_text, max(0, match.start() - 35), match.start())
+            offset = unit.start() if unit else match.start()
+            raw_text = raw_text[offset:]
+            clean_text = clean_text[offset:]
         # 「合并及公司利润表（续）」或同页重复标题含「公司利润表」，不能据此截断。
         if income:
-            spans = [m.span() for m in _INCOME.finditer(text)]
-            title = _INCOME.search(text)
+            spans = [m.span() for m in _INCOME.finditer(clean_text)]
+            title = _INCOME.search(clean_text)
             cut = next(
-                (m for m in end.finditer(text, title.end() if title else 0)
+                (m for m in end.finditer(clean_text, title.end() if title else 0)
                  if not any(s <= m.start() < e for s, e in spans)),
                 None,
             )
         else:
             title = None
-            cut = end.search(text)
-        part = text[:cut.start()] if cut else text
-        header_only = cut and header.fullmatch(normalize_text(part))
+            cut = end.search(clean_text)
+        part = raw_text[:cut.start()] if cut else raw_text
+        clean_part = clean_text[:cut.start()] if cut else clean_text
+        header_only = cut and header.fullmatch(normalize_text(clean_part))
         # 双语年报下一张表的页眉常只含中英文品牌与页码，或目录侧栏。
         if income and cut and not title and re.fullmatch(
             r"(?:[\u4e00-\u9fff]{2,12}[A-Za-z]{3,40}\d{1,4}|[\u4e00-\u9fff\d]*ANNUALREPORT[\u4e00-\u9fff\d]*)",
-            normalize_text(part),
+            normalize_text(clean_part),
         ):
             header_only = True
-        if part.strip() and not header_only:
+        if clean_part.strip() and not header_only:
             pages[n] = part
         if cut or len(pages) >= 8:
             if income and not _INCOME_ROW.search(normalize_text("".join(pages.values()))):
