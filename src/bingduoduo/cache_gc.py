@@ -226,6 +226,6 @@ def run_cache_gc(
     print(
         f"[DONE] 已安全删除 {deleted} 个孤儿缓存文件，释放 {total_bytes / _MIB:.2f} MiB；"
         f"{len(required_on_disk)}/{len(required_on_disk)} 份锁定 PDF 100% 完好，"
-        f"历史批跑与断点目录未触碰。"
+        "历史批跑与断点目录未触碰。"
     )
     return 0
