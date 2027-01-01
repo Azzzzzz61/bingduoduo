@@ -40,7 +40,7 @@ from .config import (
 HEADERS = {"User-Agent": "Mozilla/5.0", "Referer": "https://www.cninfo.com.cn/"}
 CNINFO_QUERY_URL = "https://www.cninfo.com.cn/new/hisAnnouncement/query"
 SHANGHAI_TZ = timezone(timedelta(hours=8))
-COLLECT_VERSION = "8"  # 目录检索和 PDF 身份校验共同使用的断点版本
+COLLECT_VERSION = "9"  # 目录检索和 PDF 身份校验共同使用的断点版本
 
 T = TypeVar("T")
 
@@ -227,13 +227,69 @@ class IdentityError(ValueError):
 
 
 # 仅登记已逐份查看封面图像的原件。哈希、公告、封面与两处独立文字证据缺一不可。
-IDENTITY_REVIEWS = load_json(ROOT / "config/pdf_identity_reviews.json")
+# 其中含 former_name 的复核项仅用于曾用名身份核验（文字层完整，不标 text_issue）；其余对应文字层编码异常原件。
+_RAW_IDENTITY_REVIEWS = load_json(ROOT / "config/pdf_identity_reviews.json")
+for _sha, _review in _RAW_IDENTITY_REVIEWS.items():
+    if "sha256" in _review and _review["sha256"] != _sha:
+        raise ValueError(f"身份复核记录键与 sha256 字段不一致：{_sha}")
+IDENTITY_REVIEWS = {
+    sha: review for sha, review in _RAW_IDENTITY_REVIEWS.items() if not review.get("former_name")
+}
+FORMER_NAME_REVIEWS = {
+    sha: review for sha, review in _RAW_IDENTITY_REVIEWS.items() if review.get("former_name")
+}
 TEXT_ISSUE = "年报管理层讨论与分析文字层编码异常，未抽取经营计划，相关跨年对账需人工复核"
 _CN_DIGITS = str.maketrans("〇零一二三四五六七八九", "00123456789")
 
 
-def check_review(doc: fitz.Document, row: dict[str, Any], review: dict[str, Any]) -> None:
+def check_review(doc: fitz.Document, row: dict[str, Any], review: dict[str, Any], *, file_sha: str = "") -> None:
     year, issuer = row["year"], review["issuer"]
+    former_name = review.get("former_name")
+    if former_name is not None:
+        former_short = review.get("former_short_name")
+        expected_sha = review.get("sha256")
+        code_page = review.get("code_page")
+        note = review.get("note")
+        actual_sha = file_sha or row.get("sha256", "")
+        if (not isinstance(former_name, str) or not former_name.strip()
+                or not isinstance(former_short, str) or not former_short.strip()
+                or not isinstance(note, str) or not note.strip()
+                or not isinstance(expected_sha, str) or not re.fullmatch(r"[0-9a-f]{64}", expected_sha)
+                or actual_sha != expected_sha
+                or (row.get("sha256") and row["sha256"] != expected_sha)
+                or any(row[k] != review[k] for k in ("company", "code", "year"))
+                or row["announcement_id"] not in review["announcement_ids"]
+                or issuer != former_name
+                or len(doc) < 10 or len(doc) != review["pages"]
+                or review["cover_page"] != 1
+                or review["cover"] != f"{former_name} {year}年年度报告 {row['code']}"
+                or not isinstance(code_page, int) or isinstance(code_page, bool)
+                or not 1 <= code_page <= min(20, len(doc))
+                or not 1 < review["header_page"] <= min(20, len(doc))
+                or not 1 <= review["statement_page"] <= len(doc)
+                or review.get("statement_type") != "审计意见"):
+            raise ValueError("曾用名原件与身份复核记录不符")
+        cover_text = normalize_text(doc[0].get_text())
+        header_text = normalize_text(doc[review["header_page"] - 1].get_text())
+        code_text = normalize_text(doc[code_page - 1].get_text())
+        statement_text = normalize_text(doc[review["statement_page"] - 1].get_text())
+        norm_former = normalize_text(former_name)
+        norm_short = normalize_text(former_short)
+        code = normalize_text(row["code"])
+        if (f"{norm_former}{year}年年度报告" not in cover_text
+                or f"{norm_former}{year}年年度报告" not in header_text):
+            raise ValueError("曾用名复核记录缺少封面或页眉曾用名及报告年份佐证")
+        if (f"股票代码{code}" not in code_text
+                or norm_short not in code_text
+                or norm_former not in code_text):
+            raise ValueError("曾用名复核记录缺少股票代码或曾用名公司简介佐证")
+        audit_pattern = re.compile(
+            rf"我们审计了{re.escape(norm_former)}[（(]以下简称[“\"']?{re.escape(norm_short)}(?:公司)?[”\"']?[)）]财务报表"
+        )
+        if (not audit_pattern.search(statement_text)
+                or f"{year}年12月31日的合并及母公司资产负债表" not in statement_text):
+            raise ValueError("曾用名复核记录缺少审计意见曾用名及会计期佐证")
+        return
     # 部分封面仅列品牌、年份和代码，另核对签字审计意见中的法定全称和会计期。
     audit = review.get("statement_type") == "审计意见"
     cover = (f"{row['company']} {year}年度报告 股票代码 {row['code']}" if audit
@@ -263,10 +319,13 @@ def check_review(doc: fitz.Document, row: dict[str, Any], review: dict[str, Any]
 def _check_identity(doc: fitz.Document, row: dict[str, Any], *, file_sha: str = "") -> int:
     """复核原件只接受实算文件哈希。普通年报后移到公司简介时须同页出现代码和简称。"""
     if file_sha in IDENTITY_REVIEWS:
-        check_review(doc, row, IDENTITY_REVIEWS[file_sha])
+        check_review(doc, row, IDENTITY_REVIEWS[file_sha], file_sha=file_sha)
         return len(doc)
     if "text_issue" in row:
         raise ValueError("文字层异常原件缺少对应哈希的封面复核记录")
+    if file_sha in FORMER_NAME_REVIEWS:
+        check_review(doc, row, FORMER_NAME_REVIEWS[file_sha], file_sha=file_sha)
+        return len(doc)
     front = [unicodedata.normalize("NFKC", re.sub(r"\s+", "", doc[i].get_text())) for i in range(min(6, len(doc)))]
     text = "".join(front)
     year = str(row["year"])

@@ -23,5 +23,23 @@
     "statement_page": 143,
     "statement_type": "审计意见",
     "issuer": "袁隆平农业高科技股份有限公司"
+  },
+  "9b7ab3dd59072aed627917cc8311c1170cbec634e78d40e418801bb1f4d3a298": {
+    "announcement_ids": ["1212840883"],
+    "code": "002858",
+    "company": "力盛体育",
+    "year": 2021,
+    "pages": 192,
+    "cover_page": 1,
+    "cover": "上海力盛赛车文化股份有限公司 2021年年度报告 002858",
+    "header_page": 2,
+    "code_page": 7,
+    "statement_page": 84,
+    "statement_type": "审计意见",
+    "issuer": "上海力盛赛车文化股份有限公司",
+    "former_name": "上海力盛赛车文化股份有限公司",
+    "former_short_name": "力盛赛车",
+    "sha256": "9b7ab3dd59072aed627917cc8311c1170cbec634e78d40e418801bb1f4d3a298",
+    "note": "公司 2022 年由上海力盛赛车文化股份有限公司（力盛赛车）更名为力盛体育，2021 年报文字层完整，仅曾用名触发封面身份核验"
   }
 }
