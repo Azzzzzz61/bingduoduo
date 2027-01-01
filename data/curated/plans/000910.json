@@ -1,0 +1,269 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "000910",
+    "name": "大亚圣象"
+  },
+  "plans": [
+    {
+      "target_type": "方向表述",
+      "topic": "精益管理与原料保障",
+      "plan_summary": "2022年继续通过精益化管理统筹安排，做好原材料等资源保障工作",
+      "source_page": 23,
+      "source_quote": "继续通过精益化管理，统筹安排，做好原材料等资源保障工作",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212705334"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "客户粘性与盈利能力提升",
+      "plan_summary": "通过提升产品性能和服务提高客户粘性，进一步提升公司盈利能力",
+      "source_page": 24,
+      "source_quote": "提高客户粘性，进一步提升公司盈利能力。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212705334"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "绿色智能制造与研发投入",
+      "plan_summary": "坚持绿色智能制造，加大技术、研发、安全、环保投入，注重设备升级与工艺改造",
+      "source_page": 24,
+      "source_quote": "公司将坚持绿色智能制造，走可持续发展道路，加大技术、研发、安全、环保投入，注重设备升级和工艺改造",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212705334"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "数字营销与多渠道大家居拓展",
+      "plan_summary": "通过数字营销赋能新零售，在零售、大客户、国际市场齐头并进并拓展新型地材领域市场",
+      "source_page": 24,
+      "source_quote": "通过数字营销赋能新零售；在零售端、企业大客户、国际市场等多领域齐头并进，向大家居产业方向延伸，快速拓展新型地材领域市场",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212705334"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "现金分红与股东回报",
+      "plan_summary": "严格执行现金分红政策，保持利润分配政策的连续性与稳定性",
+      "source_page": 24,
+      "source_quote": "公司将依照监管机构的要求和《公司章程》的规定，严格执行现金分红政策，保持利润分配政策的连续性与稳定性",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212705334"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "公司治理与决策风险管控",
+      "plan_summary": "进一步健全完善公司治理，加强内部管理并控制企业决策风险",
+      "source_page": 24,
+      "source_quote": "进一步健全和完善公司治理，加强内部管理，控制企业决策风险，提高企业综合管理水平。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212705334"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "整装业务模式与全渠道布局",
+      "plan_summary": "2023年发展五位一体的整装业务模式，聚焦客户思维开展全渠道布局",
+      "source_page": 22,
+      "source_quote": "发展五位一体的整装业务模式，聚焦客户思维，开展全渠道布局",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216233602"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "精益生产与工艺改造",
+      "plan_summary": "持续推行精益生产管理，标准化规范化运营并注重设备升级、流程再造和工艺改造",
+      "source_page": 22,
+      "source_quote": "公司内部持续推行精益生产管理，进一步标准化、规范化整体运营，注重设备升级、流程再造和工艺改造",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216233602"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "品牌宣传与新零售渠道拓展",
+      "plan_summary": "通过数字营销赋能新零售，多领域齐头并进向大家居延伸并拓展新型地材市场",
+      "source_page": 22,
+      "source_quote": "通过数字营销赋能新零售；在零售端、企业大客户、国际市场等多领域齐头并进，向大家居产业方向延伸，快速拓展新型地材领域市场",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216233602"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "现金分红政策执行",
+      "plan_summary": "严格执行现金分红政策，保持利润分配政策的连续性与稳定性",
+      "source_page": 22,
+      "source_quote": "公司将依照监管机构的要求和《公司章程》的规定，严格执行现金分红政策，保持利润分配政策的连续性与稳定性",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216233602"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "治理完善与内部考核",
+      "plan_summary": "进一步健全完善公司治理，加强内部管理和考核并控制企业决策风险",
+      "source_page": 22,
+      "source_quote": "进一步健全和完善公司治理，加强内部管理和考核，控制企业决策风险，提高企业综合管理水平。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216233602"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "铝板带和电池箔项目建设",
+      "plan_summary": "推进广西百色铝板带和电池箔项目投资建设，实现电池箔铝加工领域产业布局",
+      "source_page": 25,
+      "source_quote": "此外，公司将积极推进铝板带和电池箔项目的投资建设，立足广西百色市的资源优势、经济发展专项政策优势",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219442740"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "卓越运营管理体系建设",
+      "plan_summary": "以精益运营为基础，逐步建立完善的卓越运营管理体系，全面优化战略流程与资源",
+      "source_page": 25,
+      "source_quote": "公司以精益运营为基础，逐步建立完善的卓越运营管理体系，通过对整个组织的战略、流程、人员和资源进行全面的优化和管理",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219442740"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "数字化系统投入",
+      "plan_summary": "2024年持续投入MES、工程KA、PLM、OMS等数字化系统，加强数据化管理能力",
+      "source_page": 25,
+      "source_quote": "2024 年公司在数字化系统上将持续投入，如MES 系统、工程KA 管理系统、PLM 系统、OMS 系统等，加强数据化管理能力",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219442740"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "多通路整合营销创新",
+      "plan_summary": "在传统通路基础上整合工程通路、设计师通路和电商通路，走向上下游一体化",
+      "source_page": 25,
+      "source_quote": "在通路上以传统通路为基础，整合工程通路、设计师通路、电商通路走向上下游一体化",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219442740"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "铝板带和电池箔项目建设投产",
+      "plan_summary": "积极推进广西百色铝板带和电池箔项目的建设和投产",
+      "source_page": 25,
+      "source_quote": "此外，公司将积极推进铝板带和电池箔项目的建设和投产，立足广西百色市的资源优势、经济发展专项政策优势",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222924717"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "卓越运营与精益制造",
+      "plan_summary": "2025年坚持精益化管理和精细化生产，逐步建立完善卓越运营管理体系",
+      "source_page": 25,
+      "source_quote": "要始终坚持精益化管理和精细化生产，逐步建立完善的卓越运营管理体系，全方位覆盖企业的各个业务领域，确保各项工作高效协同运转，实现精益制造，赋能持续发展。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222924717"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "产业链供应链双循环建设",
+      "plan_summary": "逐步完善产业链与供应链在国内国际的双循环建设，深挖国内并拓展国际市场",
+      "source_page": 25,
+      "source_quote": "逐步完善产业链、供应链在国内国际的双循环建设，一方面，深挖国内市场潜力，加强与上下游企业的深度合作与协同发展，打通堵点、消除断点",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222924717"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "研发创新与产品体系搭建",
+      "plan_summary": "围绕应用场景锚定研发方向，丰富产品结构并拓展品类，搭建多层次产品体系",
+      "source_page": 25,
+      "source_quote": "坚持以研发创新为龙头，产品为导向。紧密围绕应用场景，精准锚定研发方向，全力实现关键科技突破；面向用户需求，丰富产品结构，积极拓展产品品类，搭建全方位、多层次的产品体系",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222924717"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "多元渠道与新零售融合",
+      "plan_summary": "拓宽多元渠道并构建线上线下新零售融合模式，加强营销队伍建设",
+      "source_page": 25,
+      "source_quote": "洞察市场需求，精准把握家居消费脉搏；拓宽多元渠道，构建线上线下新零售融合模式；建设营销队伍，提升市场开拓能力。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222924717"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "子品牌与品牌矩阵构建",
+      "plan_summary": "明确市场定位并推出细分市场子品牌，整合资源构建品牌矩阵",
+      "source_page": 25,
+      "source_quote": "明确市场定位，推出针对细分市场的子品牌，整合企业资源，构建品牌矩阵。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222924717"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "卓越运营管理体系建设",
+      "plan_summary": "2026年坚持精益化管理和精细化生产，逐步建立完善卓越运营管理体系",
+      "source_page": 25,
+      "source_quote": "要始终坚持精益化管理和精细化生产，逐步建立完善的卓越运营管理体系，全方位覆盖企业的各个业务领域，确保各项工作高效协同运转，实现精益制造，赋能持续发展。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225055374"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "双链国内国际双循环建设",
+      "plan_summary": "逐步完善产业链与供应链在国内国际双循环建设，加强与上下游及全球优质客户合作",
+      "source_page": 25,
+      "source_quote": "逐步完善产业链、供应链在国内国际的双循环建设，一方面，深挖国内市场潜力，加强与上下游企业的深度合作与协同发展，打通堵点、消除断点",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225055374"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "多层次品牌矩阵打造",
+      "plan_summary": "聚焦细分领域打造专业化子品牌，整合优化资源构建多层次品牌矩阵",
+      "source_page": 25,
+      "source_quote": "进一步明晰市场定位，聚焦细分领域打造专业化子品牌，整合优化企业资源，构建多层次品牌矩阵；持续夯实品牌建设，全面提升以品牌为核心的综合竞争力。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225055374"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "年产12万吨铝板带项目运营与效益提升",
+      "plan_summary": "年产12万吨铝板带项目已进入试产运行阶段，2026年继续优化要素配置并突出经营效益提升",
+      "source_page": 25,
+      "source_quote": "投资新建的年产12 万吨铝板带项目已进入试产运行阶段，标志着公司正依托技术升级实现公司在铝加工领域的产业布局，为公司带来新的利润增长点，2026 年公司将继续优化要素资源配置，聚焦产品攻坚方向，突出经营效益提升。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225055374"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "市场开拓与组织效能提升",
+      "plan_summary": "创新经营管理思路，强化市场开拓力度，增强组织创变力和战斗力",
+      "source_page": 25,
+      "source_quote": "创新经营管理思路，强化市场开拓力度，更好地增强组织的创变力和战斗力，用更适宜的体制机制推进企业高质量发展。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225055374"
+    }
+  ]
+}

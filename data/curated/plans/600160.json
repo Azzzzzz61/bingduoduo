@@ -1,0 +1,629 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "600160",
+    "name": "巨化股份"
+  },
+  "plans": [
+    {
+      "target_type": "数值",
+      "topic": "营业总收入计划",
+      "plan_summary": "2022年计划营业总收入191亿元，比上年增长6.19%。",
+      "source_page": 71,
+      "source_quote": "营业总收入 191 6.19",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213021705"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业总成本计划",
+      "plan_summary": "2022年计划营业总成本177亿元，比上年增长4.11%。",
+      "source_page": 71,
+      "source_quote": "营业总成本 177 4.11",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213021705"
+    },
+    {
+      "target_type": "数值",
+      "topic": "期间费用计划",
+      "plan_summary": "2022年计划销售、管理、研发、财务费用合计20.07亿元，比上年增长7.21%。",
+      "source_page": 71,
+      "source_quote": "销售、管理、研发、财务费用 20.07 7.21",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213021705"
+    },
+    {
+      "target_type": "数值",
+      "topic": "研发费用计划",
+      "plan_summary": "2022年计划研发费用6.5亿元，比上年下降0.61%。",
+      "source_page": 71,
+      "source_quote": "其中：研发费用 6.5 -0.61",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213021705"
+    },
+    {
+      "target_type": "数值",
+      "topic": "固定资产投资费用计划",
+      "plan_summary": "2022年计划固定资产投资费用24.54亿元，比上年增长24.13%。",
+      "source_page": 71,
+      "source_quote": "固定资产投资费用 24.54 24.13",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213021705"
+    },
+    {
+      "target_type": "数值",
+      "topic": "重大安全事故控制目标",
+      "plan_summary": "2022年计划重大安全事故0起。",
+      "source_page": 71,
+      "source_quote": "重大安全事故（单位：起） 0 0",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213021705"
+    },
+    {
+      "target_type": "数值",
+      "topic": "重大环境事故控制目标",
+      "plan_summary": "2022年计划重大环境事故0起。",
+      "source_page": 71,
+      "source_quote": "重大环境事故（单位：起） 0 0",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213021705"
+    },
+    {
+      "target_type": "数值",
+      "topic": "资金净流入计划",
+      "plan_summary": "预计2022年度公司资金净流入1亿元，融资利率预计不高于市场平均水平。",
+      "source_page": 71,
+      "source_quote": "公司预计， 2022 年度公司资金净流入1 亿元。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213021705"
+    },
+    {
+      "target_type": "数值",
+      "topic": "科技创新项目及费用计划",
+      "plan_summary": "2022年安排科技创新项目111项，总费用11.54亿元（本年度费用5.06亿元）。",
+      "source_page": 72,
+      "source_quote": "全年安排科技创新项目111 项，总费用11.54 亿元（本年度费用5.06 亿元）",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213021705"
+    },
+    {
+      "target_type": "数值",
+      "topic": "科研成果转化与专利目标",
+      "plan_summary": "2022年力争科研成果转化4项，新申请专利50项，授权专利25项以上。",
+      "source_page": 72,
+      "source_quote": "力争全年科研成果转化4 项，新申请专利50 项，授权专利25 项以上。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213021705"
+    },
+    {
+      "target_type": "数值",
+      "topic": "固定资产投资项目数量与金额",
+      "plan_summary": "2022年安排固定资产投资项目63项（含前期项目9项），本年度投资额23.54亿元、用款24.54亿元。",
+      "source_page": 72,
+      "source_quote": "全年安排固定资产投资项目63 项（含前期项目9 项），本年度投资额23.54 亿元、用款24.54 亿元",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213021705"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "重点技改扩能项目建成",
+      "plan_summary": "2022年力争抓紧建成新增8.55kt/a悬浮PTFE技改项目、新增10.1kt/aPTFE扩能项目、10kt/aPVDF项目二期B段、5000吨/年巨芯冷却液（一期1000t/a）等重点项目。",
+      "source_page": 72,
+      "source_quote": "力争抓紧建成新增8.55kt/a 悬浮PTFE 技改项目、新增10.1kt/aPTFE 扩能项目、新增5kt/a HFP 技改项目、新增7kt/a 氟橡胶技改项目、10kt/aPVDF项目二期B 段、新增48kt/a VDF 技改扩建项目、5000 吨/年巨芯冷却液（一期1000t/a）",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213021705"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业总收入计划",
+      "plan_summary": "2023年计划营业总收入216.6亿元，比上年增长0.80%。",
+      "source_page": 75,
+      "source_quote": "营业总收入 216.6 0.80",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216489945"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业总成本计划",
+      "plan_summary": "2023年计划营业总成本196.09亿元，比上年增长2.78%。",
+      "source_page": 75,
+      "source_quote": "营业总成本 196.09 2.78",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216489945"
+    },
+    {
+      "target_type": "数值",
+      "topic": "期间费用计划",
+      "plan_summary": "2023年计划销售、管理、研发、财务费用合计21.46亿元，比上年增长34.40%。",
+      "source_page": 75,
+      "source_quote": "销售、管理、研发、财务费用 21.46 34.40",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216489945"
+    },
+    {
+      "target_type": "数值",
+      "topic": "研发费用计划",
+      "plan_summary": "2023年计划研发费用10.3亿元，比上年增长25.02%。",
+      "source_page": 75,
+      "source_quote": "其中：研发费用 10.3 25.02",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216489945"
+    },
+    {
+      "target_type": "数值",
+      "topic": "固定资产投资费用计划",
+      "plan_summary": "2023年计划固定资产投资费用20.78亿元，比上年下降38.55%。",
+      "source_page": 75,
+      "source_quote": "固定资产投资费用 20.78 -38.55",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216489945"
+    },
+    {
+      "target_type": "数值",
+      "topic": "重大安全事故控制目标",
+      "plan_summary": "2023年计划重大安全事故0起。",
+      "source_page": 75,
+      "source_quote": "重大安全事故（单位：起） 0 0",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216489945"
+    },
+    {
+      "target_type": "数值",
+      "topic": "重大环境事故控制目标",
+      "plan_summary": "2023年计划重大环境事故0起。",
+      "source_page": 75,
+      "source_quote": "重大环境事故（单位：起） 0 0",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216489945"
+    },
+    {
+      "target_type": "数值",
+      "topic": "资金净流入计划",
+      "plan_summary": "预计2023年度公司资金净流入0.33亿元。",
+      "source_page": 75,
+      "source_quote": "公司预计， 2023 年度公司资金净流入0.33 亿元。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216489945"
+    },
+    {
+      "target_type": "数值",
+      "topic": "研发投入及项目结构计划",
+      "plan_summary": "2023年计划安排研发投入10.3亿元，其中科技创新项目138项（总费用15.23亿元）、重点科技计划和政策争取项目4项（2.44亿元）、信息化项目14项（0.98亿元）。",
+      "source_page": 76,
+      "source_quote": "计划安排研发投入10.3 亿元。其中：科技创新项目138 项（总费用15.23 亿元）；国家和省级重点科技计划和政策争取项目4 项（总费用2.44 亿元）；信息化项目14 项（总费用0.98 亿元）。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216489945"
+    },
+    {
+      "target_type": "数值",
+      "topic": "科研成果转化与专利目标",
+      "plan_summary": "2023年力争科研成果转化3项，新申请专利60项，授权专利40项以上。",
+      "source_page": 76,
+      "source_quote": "力争全年科研成果转化3 项，新申请专利60 项，授权专利40 项以上。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216489945"
+    },
+    {
+      "target_type": "数值",
+      "topic": "固定资产投资项目数量计划",
+      "plan_summary": "2023年计划安排固定资产投资费用20.78亿元，实施固定资产投资项目56项（含前期项目8项）。",
+      "source_page": 76,
+      "source_quote": "计划安排固定资产投资费用20.78 亿元。实施固定资产投资项目56 项（含前期项目8 项）",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216489945"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "新建扩建产能达标与数字化绿色化",
+      "plan_summary": "突出抓好新建、扩建产能的达标达产达效，持续推进“三零”工程迭代升级，建立能源碳资产管理平台。",
+      "source_page": 76,
+      "source_quote": "突出抓好新建、扩建产能的达标达产达效，全力拓展公司氟聚合物、氟化液、PVDC 等高性能氟氯化工新材料市场，优化产出结构，推进公司产业链的高端化进程。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216489945"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业总收入计划",
+      "plan_summary": "2024年计划营业总收入240亿元，比上年增长16.19%。",
+      "source_page": 82,
+      "source_quote": "营业总收入 240 16.19",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219650081"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业总成本计划",
+      "plan_summary": "2024年计划营业总成本222亿元，比上年增长12.12%。",
+      "source_page": 82,
+      "source_quote": "营业总成本 222 12.12",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219650081"
+    },
+    {
+      "target_type": "数值",
+      "topic": "期间费用计划",
+      "plan_summary": "2024年计划销售、管理、研发、财务费用合计23.46亿元，比上年增长30.19%。",
+      "source_page": 82,
+      "source_quote": "销售、管理、研发、财务费用 23.46 30.19",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219650081"
+    },
+    {
+      "target_type": "数值",
+      "topic": "研发费用计划",
+      "plan_summary": "2024年计划研发费用10.08亿元，比上年增长0.70%。",
+      "source_page": 82,
+      "source_quote": "其中：研发费用 10.08 0.70",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219650081"
+    },
+    {
+      "target_type": "数值",
+      "topic": "固定资产投资费用计划",
+      "plan_summary": "2024年计划固定资产投资费用34.09亿元，比上年增长48.67%。",
+      "source_page": 83,
+      "source_quote": "固定资产投资费用 34.09 48.67",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219650081"
+    },
+    {
+      "target_type": "数值",
+      "topic": "重大安全事故控制目标",
+      "plan_summary": "2024年计划重大安全事故0起。",
+      "source_page": 83,
+      "source_quote": "重大安全事故（单位：起） 0 0",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219650081"
+    },
+    {
+      "target_type": "数值",
+      "topic": "重大环境事故控制目标",
+      "plan_summary": "2024年计划重大环境事故0起。",
+      "source_page": 83,
+      "source_quote": "重大环境事故（单位：起） 0 0",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219650081"
+    },
+    {
+      "target_type": "数值",
+      "topic": "资金净流出预计",
+      "plan_summary": "预计2024年度公司资金净流出57.17亿元，阶段性资金缺口通过对外融资解决。",
+      "source_page": 83,
+      "source_quote": "公司预计， 2024 年度公司资金净流出57.17 亿元。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219650081"
+    },
+    {
+      "target_type": "数值",
+      "topic": "科技创新及信息化项目计划",
+      "plan_summary": "2024年计划安排科技创新项目154项（总费用16.72亿元、年度计划费用10.08亿元），重点项目13项，信息化项目9项（年度计划费用0.49亿元）。",
+      "source_page": 84,
+      "source_quote": "全年计划安排科技创新项目154 项（总费用16.72 亿元、年度计划费用10.08 亿元）；其中重点项目13 项（费用3.72 亿元，年度计划费用2.31 亿元）；计划信息化项目单列9 项（总费用0.64 亿元、年度计划费用0.49 亿元）",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219650081"
+    },
+    {
+      "target_type": "数值",
+      "topic": "固定资产投资项目数量与金额",
+      "plan_summary": "2024年安排固定资产投资项目68项（含前期项目3项），本年度计划投资额33.93亿元、用款34.09亿元。",
+      "source_page": 84,
+      "source_quote": "全年安排固定资产投资项目68 项（含前期项目3 项），其中：本年度计划投资额33.93 亿元、用款34.09 亿元",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219650081"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "重点新材料项目建设",
+      "plan_summary": "2024年重点组织好10kt/a FEP、10kt/a PFA、150kt/a特种聚酯切片新材料、500t/a全氟磺酸树脂等重点项目建设。",
+      "source_page": 84,
+      "source_quote": "重点组织好10kt/a FEP、10kt/a PFA、150kt/a 特种聚酯切片新材料、500t/a 全氟磺酸树脂等重点项目建设和重点产品挖潜提质节能技术改造",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219650081"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "制冷剂产销分离与1+3基地建设",
+      "plan_summary": "实施氟制冷剂产业链产销分离、集约经营模式，深化以本埠为核心的“1+3”基地建设及飞源化工协同。",
+      "source_page": 83,
+      "source_quote": "实施氟制冷剂产业链产销分离、集约经营模式，以形成集约效应，掌握市场主动。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219650081"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业总收入计划",
+      "plan_summary": "2025年计划营业总收入254.22亿元，比上年增长3.92%。",
+      "source_page": 88,
+      "source_quote": "营业总收入 254.22 3.92",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223274514"
+    },
+    {
+      "target_type": "数值",
+      "topic": "期间费用计划",
+      "plan_summary": "2025年计划销售、管理、研发、财务费用合计24.02亿元，比上年增长17.59%。",
+      "source_page": 88,
+      "source_quote": "销售、管理、研发、财务费用 24.02 17.59",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223274514"
+    },
+    {
+      "target_type": "数值",
+      "topic": "研发费用计划",
+      "plan_summary": "2025年计划研发费用10.24亿元，比上年下降2.89%。",
+      "source_page": 88,
+      "source_quote": "其中：研发费用 10.24 -2.89",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223274514"
+    },
+    {
+      "target_type": "数值",
+      "topic": "固定资产投资费用计划",
+      "plan_summary": "2025年计划固定资产投资费用79.67亿元，比上年增长222.94%。",
+      "source_page": 88,
+      "source_quote": "固定资产投资费用 79.67 222.94",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223274514"
+    },
+    {
+      "target_type": "数值",
+      "topic": "重大安全事故控制目标",
+      "plan_summary": "2025年计划重大安全事故0起。",
+      "source_page": 88,
+      "source_quote": "重大安全事故（单位：起） 0 0",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223274514"
+    },
+    {
+      "target_type": "数值",
+      "topic": "重大环境事故控制目标",
+      "plan_summary": "2025年计划重大环境事故0起。",
+      "source_page": 88,
+      "source_quote": "重大环境事故（单位：起） 0 0",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223274514"
+    },
+    {
+      "target_type": "数值",
+      "topic": "资金净流出预计",
+      "plan_summary": "预计2025年公司资金净流出为617,879.50万元。",
+      "source_page": 88,
+      "source_quote": "预计，2025 年公司资金净流出为617,879.50 万元",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223274514"
+    },
+    {
+      "target_type": "数值",
+      "topic": "拟融资计划",
+      "plan_summary": "2025年拟融资700,000万元（短期借款220,000万元，长期借款480,000万元），满足生产经营及投资需求。",
+      "source_page": 89,
+      "source_quote": "2025 年拟融资700,000 万元（其中短期借款220,000 万元，长期借款480,000 万元）。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223274514"
+    },
+    {
+      "target_type": "数值",
+      "topic": "科技创新项目及费用计划",
+      "plan_summary": "2025年计划安排科技创新项目186项（总费用22.89亿元、年度计划费用11.46亿元），重点科技计划和政策争取项目15项，信息化项目7项。",
+      "source_page": 90,
+      "source_quote": "全年计划安排科技创新项目186 项（总费用22.89 亿元、年度计划费用11.46 亿元）",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223274514"
+    },
+    {
+      "target_type": "数值",
+      "topic": "科研成果转化与专利目标",
+      "plan_summary": "2025年力争科研成果转化3项，新申请专利90项，授权专利70项以上。",
+      "source_page": 90,
+      "source_quote": "力争科研成果转化3 项，新申请专利90 项，授权专利70 项以上；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223274514"
+    },
+    {
+      "target_type": "数值",
+      "topic": "固定资产投资项目数量与金额",
+      "plan_summary": "2025年安排固定资产投资项目31项（含前期项目4项），本年度计划投资额77.26亿元、用款78.47亿元。",
+      "source_page": 90,
+      "source_quote": "全年安排固定资产投资项目31 项（含前期项目4 项），其中：本年度计划投资额77.26 亿元、用款78.47 亿元。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223274514"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "治理制度修订与现金分红",
+      "plan_summary": "完成董事会审计委员会人员职能调整及《公司章程》等制度修订，建立市值管理制度并实施2025年现金分红。",
+      "source_page": 90,
+      "source_quote": "完成董事会审计委员会的人员和职能调整，行使监事会监督职能，并相应完成《公司章程》等公司治理制度修订；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223274514"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "阿联酋基地发展与甘肃巨化项目",
+      "plan_summary": "加强阿联酋基地氟制冷剂经营管理、加快新项目投产并争取HFCs配额；全力支持甘肃巨化项目建设高质量推进。",
+      "source_page": 89,
+      "source_quote": "全力支持甘肃巨化项目建设高质量推进。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223274514"
+    },
+    {
+      "target_type": "数值",
+      "topic": "营业总收入计划",
+      "plan_summary": "2026年计划营业总收入269.34亿元，比上年下降0.21%。",
+      "source_page": 100,
+      "source_quote": "营业总收入 269.34 -0.21%",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225147997"
+    },
+    {
+      "target_type": "数值",
+      "topic": "期间费用计划",
+      "plan_summary": "2026年计划销售、管理、研发、财务费用合计24.37亿元，比上年增长11.19%。",
+      "source_page": 100,
+      "source_quote": "销售、管理、研发、财务费用 24.37 11.19%",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225147997"
+    },
+    {
+      "target_type": "数值",
+      "topic": "研发费用计划",
+      "plan_summary": "2026年计划研发费用10.32亿元，比上年下降7.92%。",
+      "source_page": 100,
+      "source_quote": "其中：研发费用 10.32 -7.92",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225147997"
+    },
+    {
+      "target_type": "数值",
+      "topic": "固定资产投资费用计划",
+      "plan_summary": "2026年计划固定资产投资费用93.42亿元，比上年增长20.26%。",
+      "source_page": 100,
+      "source_quote": "固定资产投资费用 93.42 20.26",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225147997"
+    },
+    {
+      "target_type": "数值",
+      "topic": "重大安全事故控制目标",
+      "plan_summary": "2026年计划重大安全事故0起。",
+      "source_page": 100,
+      "source_quote": "重大安全事故（单位：起） 0 0",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225147997"
+    },
+    {
+      "target_type": "数值",
+      "topic": "重大环境事故控制目标",
+      "plan_summary": "2026年计划重大环境事故0起。",
+      "source_page": 100,
+      "source_quote": "重大环境事故（单位：起） 0 0",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225147997"
+    },
+    {
+      "target_type": "数值",
+      "topic": "资金净流出预计",
+      "plan_summary": "预计2026年公司资金净流出为1,121,193.95万元。",
+      "source_page": 100,
+      "source_quote": "预计2026 年公司资金净流出为1,121,193.95 万元",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225147997"
+    },
+    {
+      "target_type": "数值",
+      "topic": "拟融资净额计划",
+      "plan_summary": "2026年拟融资净额900,000万元（短期借款150,000万元，长期借款750,000万元）。",
+      "source_page": 101,
+      "source_quote": "2026 年拟融资净额900,000 万元（其中短期借款150,000 万元，长期借款750,000 万元）。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225147997"
+    },
+    {
+      "target_type": "数值",
+      "topic": "股权与固定资产投资计划",
+      "plan_summary": "2026年安排股权投资25亿元，固定资产投资项目32项（含前期项目5项），本年度计划投资额87.47亿元、用款93.42亿元。",
+      "source_page": 101,
+      "source_quote": "全年安排股权投资25 亿元，固定资产投资项目32 项（含前期项目5 项），其中：本年度计划投资额87.47 亿元、用款93.42 亿元",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225147997"
+    },
+    {
+      "target_type": "数值",
+      "topic": "科技创新项目及费用计划",
+      "plan_summary": "2026年计划安排科技创新项目188项（总费用22.89亿元、年度计划费用11.46亿元）。",
+      "source_page": 101,
+      "source_quote": "全年计划安排科技创新项目188 项（总费用22.89 亿元、年度计划费用11.46 亿元）",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225147997"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "阿联酋GFCF配额争取与重点项目建设",
+      "plan_summary": "全力支持阿联酋GFCF公司争取HFCs配额并确保满负荷运行，加快飞源化工R32、全氟磺酸树脂项目及甘肃巨化氟氯一体化项目建设。",
+      "source_page": 101,
+      "source_quote": "加快推进飞源化工R32 项目、全氟磺酸树脂项目等建设，集中资源和力量投入甘肃巨化氟氯一体化项目建设，提高产业竞争优势。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225147997"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "四零四无与数智化架构落地",
+      "plan_summary": "巩固“三零两无”成果，加快“四零四无”项目落地，推进JHEA数字化架构和“AI+数据+平台+应用”建设新模式。",
+      "source_page": 102,
+      "source_quote": "推进“智能制造+智慧管理”，以JHEA 数字化架构为核心，构建“AI+数据+平台+应用”数字化建设新模式，推动数字化底座全面落地，提升业务敏捷需求响应、跨系统协同和标准化服务供给能力。。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225147997"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "2026年现金分红实施",
+      "plan_summary": "落实《股东回报规划（2024-2026年）》，保持连续稳定的利润分配政策，实施2026年现金分红。",
+      "source_page": 102,
+      "source_quote": "落实《股东回报规划（2024-2026 年）》，保持连续稳定的利润分配政策，实施2026 年现金分红，提高投资者获得感。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225147997"
+    }
+  ]
+}

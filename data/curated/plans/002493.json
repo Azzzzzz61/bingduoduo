@@ -1,0 +1,259 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "002493",
+    "name": "荣盛石化"
+  },
+  "plans": [
+    {
+      "target_type": "方向表述",
+      "topic": "多基地新项目建设推进",
+      "plan_summary": "保障浙石化高负荷稳定运行，加快推进浙江、辽宁、海南等基地新项目建设",
+      "source_page": 44,
+      "source_quote": "相关部门要加快推进浙江、辽宁、海南等基地新项目建设，尤其是重点跟踪新材料领域绿色项目的实时进展，强化产业链上下游之间的协调联动。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213105311"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "绿色石化技术创新与减油增化",
+      "plan_summary": "依托绿色石化技术创新中心聚焦碳捕捉、高端石化新材料研发，推进减油增化",
+      "source_page": 44,
+      "source_quote": "要利用好浙石化新成立的绿色石化技术创新中心项目，聚焦碳捕捉和利用、高端石化新材料、石化前沿技术等领域的研究和开发，推进荣盛进一步“减油增化”。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213105311"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "数字化智能化工厂建设",
+      "plan_summary": "2022年继续围绕打造数字化、智能化工厂推进产业升级与智能生产",
+      "source_page": 44,
+      "source_quote": "2022 年，我们将继续围绕打造数字化、智能化工厂的目标，实现产业升级和智能生产。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213105311"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "聚酯机器换人与智慧物流",
+      "plan_summary": "聚酯板块加快传统生产线机器换人，开发全流程智慧物流体系",
+      "source_page": 44,
+      "source_quote": "在聚酯板块，加快传统生产线的机器换人，并开发全流程的智慧物流体系",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213105311"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "人才评价与技能队伍建设",
+      "plan_summary": "深入推进管理族、专业族和生产作业三类人员评价工作并加强培训与引进",
+      "source_page": 44,
+      "source_quote": "2022 年我们要深入推进这项工作，按管理族、专业族和生产作业三类人员进行评价",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213105311"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "现有装置稳运与在建项目推进",
+      "plan_summary": "保障现有装置高效稳定运行并释放效益，推进在建项目顺利实施",
+      "source_page": 40,
+      "source_quote": "一方面保障现有装置的高效稳定运行，不断释放效益，同时要推进在建项目的顺利实施",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216478209"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "高端新材料与多基地项目建设",
+      "plan_summary": "投资聚焦高端新材料绿色项目，加快浙江、大连、海南等基地新项目建设",
+      "source_page": 41,
+      "source_quote": "依托大炼化平台优势，我们要将投资目光转向高端新材料领域，尤其是重点跟踪新材料领域绿色项目的实时进展，公司及各子公司也要加快推进浙江、大连、海南等基地新项目建设。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216478209"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "全员绩效考核与品质提升",
+      "plan_summary": "持续完善全员绩效考核制度，动态调整供需水平并提升产品品质",
+      "source_page": 41,
+      "source_quote": "因此我们将持续推行和完善全员绩效考核制度，在采购、生产和销售环节上坚持以市场为导向，根据生产和市场的实际情况，动态调整供需水平，以大质量管理为核心进一步提升产品品质。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216478209"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "研发投入与机器换人落地",
+      "plan_summary": "加大研发投入并围绕数字化智能化工厂目标推进机器换人项目落地",
+      "source_page": 41,
+      "source_quote": "不断加大研发投入，为后续项目的筹划及时提供技术支撑。同时继续围绕打造数字化、智能化工厂的目标，持续大力推进机器换人项目落地",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216478209"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "人才培养与储备",
+      "plan_summary": "有计划、有针对性开展人才培养与储备，构建立体化人才培养格局",
+      "source_page": 41,
+      "source_quote": "有计划、有针对性地开展人才培养和储备工作，努力构建多形式、多途径、立体化的人才培养格局",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216478209"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "产销策略调整与风险防控",
+      "plan_summary": "密切跟踪政策与市场行情变化，灵活调整产销策略并做好风险防控",
+      "source_page": 46,
+      "source_quote": "在企业正常经营的状态下灵活调整产销策略并及时做好风险防控",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219828048"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "沙特阿美及金塘新材料项目落地",
+      "plan_summary": "科学谋划并推进与沙特阿美谅解备忘录及金塘新材料等重大项目执行落地",
+      "source_page": 46,
+      "source_quote": "新年伊始，我们接连对外发布了《关于与沙特阿美石油有限公司签署谅解备忘录的公告》和《关于投资建设金塘新材料项目的公告》，这些重大项目的执行落地需要我们内外兼顾、科学谋划。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219828048"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "高端新材料研发与产学研用融合",
+      "plan_summary": "推动产学研用深度融合，加速高端新材料研发创新及绿色共性技术攻关",
+      "source_page": 46,
+      "source_quote": "我们将进一步地去推动产学研用的深度融合，加速高端新材料的研发与创新，关注“卡脖子”和高精尖领域，加快产业结构调整",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219828048"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "人才自主培养与队伍建设",
+      "plan_summary": "统筹推进各类人才队伍建设，走好人才自主培养之路",
+      "source_page": 46,
+      "source_quote": "我们将持续统筹推进各类人才队伍建设，坚定走好人才自主培养之路",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219828048"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "工艺优化与供应链降本增效",
+      "plan_summary": "依托炼化一体化优势探索工艺优化、挖掘节能潜力并从供应链整体降本增效",
+      "source_page": 47,
+      "source_quote": "借助炼化一体化优势，突出专业化、集约化、精细化提升，进一步探索工艺路线创新与优化；从科学规划和管理优化中，挖掘节能潜力，优化信息管理手段，并从供应链整体角度降本增效",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223285131"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "金塘新材料及浙石化聚烯烃项目建设",
+      "plan_summary": "全速推进金塘新材料、浙石化聚烯烃项目建设并攻关国产化替代技术",
+      "source_page": 48,
+      "source_quote": "我们要前瞻布局，全速推进金塘新材料、浙石化聚烯烃项目建设，高效统筹，强链补链，打造差异化竞争优势",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223285131"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "高水平国际合作与全球市场开拓",
+      "plan_summary": "扩大高水平国际合作并探索创新合作模式，巩固和开拓全球市场",
+      "source_page": 48,
+      "source_quote": "扩大高水平国际合作，探索创新合作模式，实现资源互补、市场互补，开创互利共赢新局面。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223285131"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "节能减排与数智化生产提升",
+      "plan_summary": "推进节能减排协同增效，运用数字化智能化技术提高生产效率",
+      "source_page": 48,
+      "source_quote": "推进节能减排协同增效，为转型升级蓄能添力；积极利用新的数字化手段、智能化技术提高生产效率；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223285131"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "2026年营收利润与安全生产目标",
+      "plan_summary": "2026年力争实现营业收入稳步增长、利润水平持续提升，安全生产零重大事故",
+      "source_page": 52,
+      "source_quote": "全年力争实现营业收入稳步增长，利润水平持续提升，安全生产零重大事故。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225215329"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "国际合作与海外产能布局",
+      "plan_summary": "深化与沙特阿美等伙伴合作，跟踪海外并购机会并推进国际化产能布局",
+      "source_page": 52,
+      "source_quote": "我们将持续深化与沙特阿美等国际战略伙伴的互利合作，积极跟踪海外优质项目投资并购机会，稳步推进国际化产能布局",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225215329"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "年度研发投入与技术创新",
+      "plan_summary": "加大科技创新资源倾斜，支持年度研发投入计划确保强度保持行业领先",
+      "source_page": 52,
+      "source_quote": "公司将持续加大对科技创新的资源倾斜，审议并支持年度研发投入计划，确保强度保持行业领先。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225215329"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "新加坡贸易平台功能升级",
+      "plan_summary": "推动新加坡贸易平台功能升级，构建覆盖全球的原料采购与产品销售网络",
+      "source_page": 52,
+      "source_quote": "我们将推动新加坡贸易平台功能升级，构建覆盖全球的原料采购与产品销售网络，提升国际资源整合能力。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225215329"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "MSCI ESG评级与绿色转型",
+      "plan_summary": "对照国际先进标准持续改进，力争MSCI ESG评级继续保持国内领先",
+      "source_page": 53,
+      "source_quote": "对照国际先进标准持续改进，力争MSCI ESG 评级继续保持国内领先。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225215329"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "风险预警与合规风控屏障",
+      "plan_summary": "健全风险监测预警机制，重点防范市场、资金流动性及合规风险",
+      "source_page": 53,
+      "source_quote": "健全风险监测预警机制，重点防范市场风险、资金流动性风险及合规风险，守住不发生重大风险的底线。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225215329"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "五位一体人才评价体系",
+      "plan_summary": "推动完善“五位一体”人才评价体系，加大国际化与高端化人才引进培养力度",
+      "source_page": 53,
+      "source_quote": "推动完善“五位一体”人才评价体系，加大国际化、高端化人才引进培养力度。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225215329"
+    }
+  ]
+}

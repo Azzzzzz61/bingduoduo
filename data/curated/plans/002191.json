@@ -1,0 +1,389 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "002191",
+    "name": "劲嘉股份"
+  },
+  "plans": [
+    {
+      "target_type": "方向表述",
+      "topic": "烟标业务巩固与份额提升",
+      "plan_summary": "完善服务网络并优化营销策略，巩固烟标市场优势并提升市场份额",
+      "source_page": 36,
+      "source_quote": "不断完善服务网络和提升服务能力，正确把握市场供求关系，根据市场形势的变化及时调整营销策略，满足市场需求，抢占市场空间，不断提升市场份额；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212942748"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "新型烟草国际化布局",
+      "plan_summary": "在合规监管前提下服务国内外优质大客户，完善新型烟草国际化布局",
+      "source_page": 36,
+      "source_quote": "在坚决响应监管的基础上探索更多的发展路径，背靠资金资源、生产和技术等优势，服务国内外优质大客户，完善国际化布局",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212942748"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "高端彩盒包装大客户拓展",
+      "plan_summary": "布局国内重点区域并在全球拓展配套产业链，重点培育服务大客户",
+      "source_page": 37,
+      "source_quote": "实施差异化的市场策略，布局国内重点区域，同时在全球范围内拓展配套产业链业务，重点培育及服务大客户，提升与客户的合作深度，与客户实现共同发展；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212942748"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "光刻机群组建",
+      "plan_summary": "引进新光刻机并完成高精度、大幅面、高速、多效果国内领先光刻机群组建",
+      "source_page": 37,
+      "source_quote": "引进新光刻机，完成组建具有高精度、大幅面、高速、多效果相结合的国内领先光刻机群。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212942748"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "PLA及PBS材料产线建设投产",
+      "plan_summary": "加快PLA、PBS材料产线建设并推动产品量化投产",
+      "source_page": 37,
+      "source_quote": "加快PLA、PBS材料的产线建设，推动产品量化投产，为客户带来多品类、高品质的功能产品储备；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212942748"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "菏泽中丰田项目投产",
+      "plan_summary": "加快菏泽中丰田项目建设并尽快实现投产",
+      "source_page": 37,
+      "source_quote": "加快菏泽中丰田项目建设，尽快实现投产，探讨和推动电子功能膜项目合作",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212942748"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "产业并购与新业务培育",
+      "plan_summary": "积极寻求国内外优质并购标的推进产业整合，提升整体规模",
+      "source_page": 37,
+      "source_quote": "积极寻求国内外优质并购标的，进行产业并购整合，进一步提升公司的整体规模；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212942748"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "烟标招投标与份额提升",
+      "plan_summary": "2023年加大烟标招投标力度，稳步提升市场份额并开拓空白市场",
+      "source_page": 31,
+      "source_quote": "2023 年，公司将紧紧围绕烟草产业链做好配套服务，千方百计稳市场、保市场、争市场、拼市场，通过加大招投标力度逐步提升市场份额；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216415620"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "酒包产业链拓展",
+      "plan_summary": "深耕西南、华东、华南酒包市场，力争实现新突破并打造区域性酒包头部企业",
+      "source_page": 31,
+      "source_quote": "深耕西南、华东、华南酒包市场，力争酒包装领域实现新突破，打造区域性酒包头部企业；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216415620"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "彩盒智能制造技改降本",
+      "plan_summary": "加大设备技术改造，以自动化、智能制造及数字化管理实现降本增效",
+      "source_page": 31,
+      "source_quote": "继续加大设备技术改造，以自动化、智能制造为降本增效的基础，以数字化、信息化为精细化管理的抓手",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216415620"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "包装新材料外部市场营收提升",
+      "plan_summary": "加大开发外部市场力度，实现包装新材料外部市场营业收入进一步提升",
+      "source_page": 31,
+      "source_quote": "继续保持国内高端镭射包装材料龙头地位，加大开发外部市场力度，实现外部市场营业收入进一步提升。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216415620"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "电子烟代工与头部客户绑定",
+      "plan_summary": "在国内以雾化电子烟代工为核心绑定头部客户，带动烟用辅料市场份额提升",
+      "source_page": 31,
+      "source_quote": "在国内，以雾化电子烟生产制造代工为核心，深度绑定头部客户，带动提升烟用辅料生产制造的市场份额",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216415620"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "海外新型烟草基地布局",
+      "plan_summary": "在海外持续布局雾化电子烟及HNB产业链生产基地",
+      "source_page": 32,
+      "source_quote": "在海外持续布局雾化电子烟及HNB 产业链生产基地，开展研发、生产和品牌运营。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216415620"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "研发投入与数字车间建设",
+      "plan_summary": "加大包装印刷与新型烟草研发创新投入，推进智能制造与数字化车间建设",
+      "source_page": 32,
+      "source_quote": "不断加大研发创新领域的投入力度，围绕包装印刷领域和新型烟草领域进行相关新产品、新材料和新工艺和新应用领域的技术开发",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216415620"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "产业并购与多元化投资",
+      "plan_summary": "通过直投与并购基金并行方式，在大包装主业及新型烟草产业推进外延式发展",
+      "source_page": 32,
+      "source_quote": "通过直接投资与产业并购基金间接投资并行的方式，持续在大包装主业及新型烟草产业推进外延式发展",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216415620"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "组织优化与核心骨干激励",
+      "plan_summary": "优化组织机构效率，对核心骨干力量开展多层次多维度激励",
+      "source_page": 32,
+      "source_quote": "针对公司的核心骨干力量进行多层次多维度激励，将公司与个人的利益合二为一，形成共同战略目标，实现双赢。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216415620"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "烟标成本控制与毛利率保障",
+      "plan_summary": "提升烟标产品合格率、简化流程并控制成本，保持中标市场毛利率在合理水平",
+      "source_page": 35,
+      "source_quote": "同时致力于提升产品合格率，简化生产流程，控制生产成本，以确保中标市场的产品毛利率保持在合理水平；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219701083"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "酒包业务突破拓展",
+      "plan_summary": "深耕酒包产业链，力争在酒包装领域实现新突破并打造头部企业",
+      "source_page": 35,
+      "source_quote": "深耕酒包产业链，提升产品质量和服务水平，力争在酒包装领域实现新的突破，打造成为区域性乃至全国的酒包头部企业；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219701083"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "新材料南北双基地模式",
+      "plan_summary": "重新规划新材料板块顶层设计，构建南北双基地经营模式",
+      "source_page": 36,
+      "source_quote": "在顶层设计上对新材料板块进行重新规划设计，构建南北双基地经营模式",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219701083"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "复合集流体试产送样",
+      "plan_summary": "推进复合集流体产业落地，确保2024年上半年开展产品试产送样工作",
+      "source_page": 36,
+      "source_quote": "全力以赴推进复合集流体产业落地工作，严格按照规划的时间节点，确保产品试产送样工作在2024 年上半年开展",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219701083"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "新型烟草海外品牌拓展",
+      "plan_summary": "发挥海外基地优势，在雾化及加热不燃烧两个自主品牌上加大力度并开拓重要市场",
+      "source_page": 36,
+      "source_quote": "发挥海外生产基地优势，在雾化和加热不燃烧两个自主品牌上加大力度，积极参与海外市场竞逐，开拓重要市场；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219701083"
+    },
+    {
+      "target_type": "数值",
+      "topic": "2024年重大科研成果",
+      "plan_summary": "加大研发力度，争取在2024年内取得2-3项对全局具有重大影响的科研成果",
+      "source_page": 36,
+      "source_quote": "争取在2024 内取得2-3 项对全局具有重大影响的科研成果",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219701083"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "市值管理与资产盘活",
+      "plan_summary": "开展资产盘活并处置低效资产，优化资产配置以支撑市值增长",
+      "source_page": 36,
+      "source_quote": "积极开展资产盘活工作，通过优化资产配置、处置低效资产等方式，不断提高公司资产质量，为市值增长提供坚实保障；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219701083"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "薪酬考核与股权激励探索",
+      "plan_summary": "完善薪酬与绩效考核体系，探索建立中长期股权激励计划",
+      "source_page": 36,
+      "source_quote": "进一步完善薪酬与绩效考核体系，实现薪酬与效益及个人业绩紧密挂钩，探索建立中长期股权激励计划",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219701083"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "精品纸包装海外智造布局",
+      "plan_summary": "以印尼、迪拜两大智造基地为支点辐射中东与东南亚市场并搭建全球服务网络",
+      "source_page": 33,
+      "source_quote": "以印尼、迪拜两大智造基地为战略支点，辐射中东、东南亚等高增长市场，同步搭建覆盖全球的服务网络。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223360621"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "彩膜应用场景拓展",
+      "plan_summary": "加速彩膜产品应用场景开发，向酒类、化妆品等高增长领域延伸服务链条",
+      "source_page": 33,
+      "source_quote": "加速推进彩膜产品应用场景开发，同步向酒类、化妆品等高增长领域延伸服务链条，建立跨行业业务协同机制；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223360621"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "复合集流体认证与客户导入",
+      "plan_summary": "全力推进复合集流体产品认证工作及客户引入过程",
+      "source_page": 33,
+      "source_quote": "在复合集流体业务领域，集中精力突破产业瓶颈，全力以赴推进产品的认证工作以及客户的引入过程",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223360621"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "印尼生产基地扩建升级",
+      "plan_summary": "依托头部客户出海战略，推进新型烟草印尼生产基地扩建与技术升级",
+      "source_page": 33,
+      "source_quote": "依托国内头部客户出海战略，建立国际化服务模式，重点推进印尼生产基地扩建与技术升级",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223360621"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "集团集采降本增效",
+      "plan_summary": "整合集团采购需求发挥规模效应降低采购成本并保障核心物料供应稳定",
+      "source_page": 33,
+      "source_quote": "通过整合集团采购需求形成规模效应降低采购成本，同时建立市场价格波动响应机制和长期战略合作框架保障核心物料供应稳定性；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223360621"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "环保包装材料研发",
+      "plan_summary": "开发可降解回收包装材料与生物基透明膜，扩大水性油墨和UV油墨应用范围",
+      "source_page": 34,
+      "source_quote": "开发可降解回收的包装材料以及生物基透明膜等新型纸质复合材料，同步升级印刷工艺体系，扩大水性油墨、UV 油墨的应用范围",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223360621"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "股东回报与市值管理",
+      "plan_summary": "健全分红政策加强股东回报，常态化开展投资者关系管理",
+      "source_page": 34,
+      "source_quote": "持续加强股东回报，通过健全的分红政策，提振投资者信心并吸引长期价值投资者；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223360621"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "烟标存量巩固与海外拓展",
+      "plan_summary": "烟标业务坚持守存量拓增量方针，巩固国内存量市场基本盘",
+      "source_page": 26,
+      "source_quote": "作为该板块的核心组成部分，烟标业务将秉持“守存量、拓增量、优结构、强合作”的总体方针，全力巩固国内存量市场基本盘",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225205942"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "新材料外部市场拓展",
+      "plan_summary": "系统性进军酒类、化妆品、电子等市场以提升新材料外部订单比重",
+      "source_page": 27,
+      "source_quote": "系统性进军酒类、化妆品、电子等广阔市场，以提升外部订单比重。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225205942"
+    },
+    {
+      "target_type": "数值",
+      "topic": "屏蔽材料及复合集流体客户导入",
+      "plan_summary": "加快产品送样验证与批量供货，力争进入2-3家主流企业供应链体系",
+      "source_page": 27,
+      "source_quote": "加快产品送样、验证与批量供货进程，力争进入2-3 家主流企业供应链体系。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225205942"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "新型烟草海外产能布局",
+      "plan_summary": "聚焦亚洲、中东等重点区域，推进海外产能与技术布局前期规划与建设",
+      "source_page": 27,
+      "source_quote": "聚焦亚洲、中东等重点区域，稳步推进海外产能与技术布局的前期规划与建设。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225205942"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "组织与人力编制优化",
+      "plan_summary": "合并职能重叠岗位、剥离低效冗余编制，构建精干高效组织体系",
+      "source_page": 27,
+      "source_quote": "重点合并职能重叠岗位、剥离低效冗余编制，构建精干高效的组织体系；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225205942"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "供应链降本与开支压缩",
+      "plan_summary": "通过集采、材料替代研发与定额能耗监控降低采购成本并压缩非必要开支",
+      "source_page": 27,
+      "source_quote": "通过集中采购、供应商协同管理与材料替代研发，降低采购成本，同时完善生产物料定额管理、能耗监控及过程监督机制，系统性压缩非必要运营开支。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225205942"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "绿色技术产学研攻关",
+      "plan_summary": "深化产学研合作开展可循环、可降解材料关键技术攻关与产业化",
+      "source_page": 27,
+      "source_quote": "深化与高校、科研机构的产学研合作，联合开展可循环、可降解材料等关键技术的攻关，加速绿色技术的成果转化与产业化。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225205942"
+    }
+  ]
+}

@@ -74,7 +74,7 @@ jobs:
           assert "./assets/" in index_html, "Expected relative ./assets/ paths for GitHub Pages subpath"
 
           dist_shards = sorted(p for p in pathlib.Path("web/dist/data").rglob("*.json") if p.is_file())
-          assert len(dist_shards) >= 286, f"Expected >= 286 dist JSON shards, got {len(dist_shards)}"
+          assert len(dist_shards) >= 306, f"Expected >= 306 dist JSON shards, got {len(dist_shards)}"
           for p in dist_shards:
               mode = stat.S_IMODE(p.stat().st_mode)
               assert mode == 0o644, f"Unexpected permission {oct(mode)} on {p}"

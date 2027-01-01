@@ -1,0 +1,419 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "002186",
+    "name": "全聚德"
+  },
+  "plans": [
+    {
+      "target_type": "可验事项",
+      "topic": "扭亏为盈目标",
+      "plan_summary": "2022年全力推动公司实现扭亏为盈和高质量发展",
+      "source_page": 24,
+      "source_quote": "全力推动公司扭亏为盈，实现高质量发展",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213059454"
+    },
+    {
+      "target_type": "数值",
+      "topic": "手工片制烤鸭产能",
+      "plan_summary": "申请SC增项，力争实现年产20万套手工片制烤鸭的生产能力",
+      "source_page": 24,
+      "source_quote": "申请SC增项，力争实现年产20万套手工片制烤鸭的生产能力，使其真正成为真空包装烤鸭的升级替代产品。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213059454"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "食品线上渠道与收入比重",
+      "plan_summary": "优化调整销售渠道，以电商渠道为突破口提升食品线上收入比重",
+      "source_page": 24,
+      "source_quote": "优化调整销售渠道，进一步深度拥抱“新零售”，提升食品线上收入比重，以电商渠道为重点突破口，带动其他渠道发展。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213059454"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "预包装食品新品研发",
+      "plan_summary": "加快预包装食品新品研发并丰富四大品牌系列产品品种",
+      "source_page": 24,
+      "source_quote": "加快预包装食品新品研发，推进餐饮、食品在产品研发上的联动，丰富预包装食品品种，打造全聚德、仿膳、丰泽园、四川饭店品牌系列产品。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213059454"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "餐饮菜品质量提升",
+      "plan_summary": "出台菜品提升整体方案，总部与门店联动提升菜品质量",
+      "source_page": 24,
+      "source_quote": "公司将出台菜品提升整体方案，总部与门店上下联动共同推进菜品提升。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213059454"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "激励机制改革完善",
+      "plan_summary": "完善经营者薪酬绩效办法、员工工资绩效方案及星级员工评价体系",
+      "source_page": 25,
+      "source_quote": "完善《企业经营者薪酬与绩效管理办法》、员工工资绩效方案、星级员工评价体系，激励一线员工在工作态度、工作技能、工作标准等方面逐步提高。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213059454"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "开店模型与新店扩张",
+      "plan_summary": "研究完善四个品牌易于复制的开店模型，建立高效开店流程",
+      "source_page": 25,
+      "source_quote": "研究完善四个品牌开店模型，打造满足目标顾客群喜好、贴合市场并易于复制的开店模型。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213059454"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "线上平台营业额增长",
+      "plan_summary": "加快双平台系统建设，实现2022年线上平台营业额同比增长",
+      "source_page": 25,
+      "source_quote": "加快双平台系统建设，实现2022年线上平台营业额同比增长；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213059454"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "内控管理手册与风险预警",
+      "plan_summary": "实施合规管控并形成新版《内部控制管理手册》",
+      "source_page": 25,
+      "source_quote": "实施合规管控，形成新版《内部控制管理手册》；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1213059454"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "三大店升级项目落地",
+      "plan_summary": "发挥三大店升级项目影响力，试行新激励机制并推动项目可研目标落地",
+      "source_page": 26,
+      "source_quote": "推进试行新激励机制，提升管控水平，努力实现项目可研目标落地。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216369819"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "新开门店运营引流",
+      "plan_summary": "加强新开门店营销引流，完善产品结构并提升线上双平台收入占比",
+      "source_page": 26,
+      "source_quote": "新开门店根据所处商圈主流消费群体特点，加强营销引流；完善产品结构，提升线上双平台收入占比。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216369819"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "社会团膳业务拓展",
+      "plan_summary": "提升团膳制作水平，拓展社会团膳项目并力争实现突破",
+      "source_page": 26,
+      "source_quote": "通过定期开展不同风味的美食节活动，吸引消费，提升收入和口碑，同时努力拓展社会团膳项目，力争实现突破。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216369819"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "手工片制烤鸭3.0版上市",
+      "plan_summary": "推进手工片制烤鸭品质升级与包装换代，完成3.0版上市工作",
+      "source_page": 26,
+      "source_quote": "进一步推动全聚德品牌手工片制烤鸭品质升级和包装换代，完成手工片制烤鸭3.0 版上市工作。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216369819"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "月饼销售收入增长",
+      "plan_summary": "推进2023年月饼线上销售、线下团购及分销客户开发，实现销售收入增长",
+      "source_page": 27,
+      "source_quote": "2023 年月饼将在产品、销售渠道上提前做好规划，推动线上平台销售稳步提升，加强线下礼品团购市场代理客户的开发，试水开发分销客户，实现销售收入的增长。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216369819"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "三元金星产线自动化改造",
+      "plan_summary": "引进自动检重、喷码连续包装等设备，实现鸭坯入库环节自动化并减少用工岗位",
+      "source_page": 27,
+      "source_quote": "引进自动检重、喷码连续包装等设备，使鸭坯入库环节实现自动分级入库、自动喷码、自动封箱，在提升产品品质的同时，减少现有用工岗位。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216369819"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "会员提质管理",
+      "plan_summary": "聚焦会员消费，围绕重构、激活、分析、变现推进会员提质管理",
+      "source_page": 27,
+      "source_quote": "一是聚焦会员消费，拉升实施会员提质管理。关键动作是重构、激活、分析、变现。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216369819"
+    },
+    {
+      "target_type": "数值",
+      "topic": "新激励模式试点",
+      "plan_summary": "2023年拟通过超额奖励、模拟股权等模式开拓新激励模式，并试点1-2家企业",
+      "source_page": 27,
+      "source_quote": "2023 年拟计划通过超额奖励、模拟股权等模式，尝试开拓新的激励模式，并试点1-2 家企业。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216369819"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "特许加盟规范管理",
+      "plan_summary": "推进特许加盟规范管理，加快解决历史遗留问题并推动制度化运作",
+      "source_page": 27,
+      "source_quote": "继续深入推进特许加盟管理，规范工作程序，加快解决历史遗留问题，使加盟管理工作制度化和有序化",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216369819"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "资本运作与合资合作",
+      "plan_summary": "积极探索创新性合资合作模式，以市场化方式驱动资本运作和业务创新",
+      "source_page": 28,
+      "source_quote": "在合资合作模式上，积极开展更多的创新性探索，以更加市场化的方式驱动资本运作和业务创新突破。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216369819"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "见习店长梯队培养",
+      "plan_summary": "启动第二批见习店长培养并安排至新项目锻炼",
+      "source_page": 24,
+      "source_quote": "壮大人才梯队，启动第二批见习店长培养，到新项目锻炼；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219620572"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "餐饮菜品持续创新",
+      "plan_summary": "坚持季度创新、年度更新的菜品管理机制并加大创新菜研发力度",
+      "source_page": 25,
+      "source_quote": "坚持季度创新、年度更新的菜品管理机制，加大创新菜研发力度，形成创新菜品对品牌的强力支撑。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219620572"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "食品板块爆品打造",
+      "plan_summary": "食品板块推出优势产品，继续打造百万级别爆品并提升附加值",
+      "source_page": 25,
+      "source_quote": "二是食品板块推出优势产品，继续打造百万级别爆品，重视年轻消费者对产品文化内涵和品牌差异的关注，提升产品口碑和附加值。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219620572"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "门店装修持续焕新",
+      "plan_summary": "借鉴三大店改造创新成果深化门店改造项目，推动现有门店见新焕新",
+      "source_page": 25,
+      "source_quote": "继续深化门店改造项目，要确保体现提质对经济效益与口碑效应的双贡献；借鉴三大店改造创新成果，推动现有门店见新、焕新，使品牌形象更加统一。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219620572"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "食品渠道拓展与会员打通",
+      "plan_summary": "打通线上商城与线下会员体系，加强品牌联名整合渠道",
+      "source_page": 25,
+      "source_quote": "打通线上商城与线下会员体系，将餐饮与食品的线上线下场景并入，互相引流借力；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219620572"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "外卖菜品品质强化",
+      "plan_summary": "强化外卖菜品品质，打造精品、健康外卖",
+      "source_page": 25,
+      "source_quote": "强化外卖菜品品质，打造精品、健康外卖；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219620572"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "线上直播间运营",
+      "plan_summary": "打造抖音“全聚德星厨甄选”直播间以提升品牌关注度",
+      "source_page": 25,
+      "source_quote": "打造抖音“全聚德星厨甄选”直播间，提升品牌关注度；",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219620572"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "2025年总体经营导向",
+      "plan_summary": "2025年以创新发展为驱动、增收创效为目标，聚焦品牌提升、品质优化与市场拓展",
+      "source_page": 26,
+      "source_quote": "展望2025 年公司将以创新发展为驱动，以增收创效为目标，深度聚焦品牌提升、品质优化与市场拓展",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223096137"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "2025优厨计划启动",
+      "plan_summary": "启动“2025优厨计划”，选拔培养优秀中青年厨师骨干",
+      "source_page": 27,
+      "source_quote": "三是启动“2025 优厨计划”，选拔优秀中青年厨师骨干，加快培养更多具有较高专业技术水平，具备较强厨政管理能力的综合型技能人才。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223096137"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "餐饮菜品与食品产品线拓展",
+      "plan_summary": "坚持季度创新、年度更新的菜品机制，拓宽丰富食品产品线并打造爆品",
+      "source_page": 27,
+      "source_quote": "拓宽和丰富食品产品线。找准市场趋势、客户需求与痛点，在现有产品属性及概念上延伸，推出优势产品，继续打造爆品。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223096137"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "门店改造持续焕新",
+      "plan_summary": "借鉴三大店改造创新成果，深化门店改造项目并统一品牌形象",
+      "source_page": 27,
+      "source_quote": "继续深化门店改造项目，要确保体现提质对经济效益与口碑效应的双贡献；借鉴三大店改造创新成果，推动现有门店焕新，使品牌形象更加统一。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223096137"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "线上促销与会员复购",
+      "plan_summary": "把握大众点评、抖音大促开展促销并围绕会员复购推进会员回馈活动",
+      "source_page": 27,
+      "source_quote": "重点抓好大众点评、抖音平台主题大促活动时机，开展多元化促销，围绕提升会员复购开展会员回馈活动，提升会员粘性与忠诚度。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223096137"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "食品线上线下渠道深耕",
+      "plan_summary": "围绕切片鸭、鸭休食等重点产品线上线下双主场发力，推进重点渠道向纵深发展",
+      "source_page": 27,
+      "source_quote": "对消费者市场反馈好的切片鸭、鸭休食等产品，进一步分析产品特点，线上线下双主场发力，加强营销推广，推进重点渠道向纵深发展。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223096137"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "全记货铺重点项目及积分商城",
+      "plan_summary": "推动完成全记货铺重点项目并开启积分商城运营，实现线上线下会员融合",
+      "source_page": 27,
+      "source_quote": "其一，推动完成全记货铺重点项目，跑通私域业务全流程。开启全记货铺积分商城运营，实现线上线下会员资源融合。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223096137"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "市集展会拓展",
+      "plan_summary": "优化产品结构并拓展市集市场，推动销售实现新突破",
+      "source_page": 27,
+      "source_quote": "优化产品结构，拓展市集市场，扩大品牌影响力与知名度，销售实现新突破。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223096137"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "外卖新项目落地与模式复制",
+      "plan_summary": "拓展线上外卖业务，推动新项目落地并加快优化盈利模式实现快速复制",
+      "source_page": 27,
+      "source_quote": "拓展线上外卖业务，保持与平台企业的密切沟通，全力推动新项目落地。加快试跑并优化盈利模式，实现快速复制，抢占市场。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223096137"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "2026年业绩与品牌核心目标",
+      "plan_summary": "锚定业绩增长与形象提升核心目标，聚焦门店焕新、服务升级、产品矩阵及成本管控增强盈利能力",
+      "source_page": 28,
+      "source_quote": "聚焦存量门店焕新、服务体系升级、产品矩阵构建、成本精细管控等关键环节，增强企业盈利能力",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225131927"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "餐饮门店主题化改造与运营",
+      "plan_summary": "推动三大门店主题化改造见效，深化数智化运营与跨界合作提升经营效益",
+      "source_page": 28,
+      "source_quote": "推动三大门店主题化改造深度见效，通过深化数智化运营，搭建年轻化数字传播矩阵，升级文创联动、深化跨界合作，全面提升消费体验与经营效益。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225131927"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "食品产品创新与休闲食品布局",
+      "plan_summary": "深耕鸭类市场并完善全品类产业链，布局健康休闲食品打造超级单品",
+      "source_page": 28,
+      "source_quote": "食品板块以产品创新破局，坚持“品类聚焦+联名破圈+全渠道渗透”，深耕鸭类市场，契合Z 世代消费趋势，完善全品类产业链，布局健康休闲食品，打造超级单品；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225131927"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "销售网络构建与海外延伸",
+      "plan_summary": "系统构建全渠道高效协同销售网络，稳步探索国际市场延伸",
+      "source_page": 29,
+      "source_quote": "系统构建高效协同的销售网络，稳步探索国际市场延伸，并持续通过品牌联名、IP 合作及会员营销等方式，增强品牌在年轻消费群体中的影响力。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225131927"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "公私域流量运营转化",
+      "plan_summary": "深挖公域流量、做实私域运营，提升转化率与业绩贡献",
+      "source_page": 29,
+      "source_quote": "同时深挖公域流量、做实私域运营，全力提升转化与业绩贡献。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225131927"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "一线管理人才梯队优化",
+      "plan_summary": "推进管理者年轻化，完善年轻干部全链条培养机制并强化考核运用",
+      "source_page": 29,
+      "source_quote": "着力推进管理者年轻化，加强青年骨干跟踪培养，完善年轻干部全链条培养机制；强化考核运用，及时调整不适岗人员，树立鲜明导向；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225131927"
+    }
+  ]
+}

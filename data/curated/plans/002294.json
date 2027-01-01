@@ -1,0 +1,249 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "002294",
+    "name": "信立泰"
+  },
+  "plans": [
+    {
+      "target_type": "数值",
+      "topic": "创新产品NDA目标",
+      "plan_summary": "稳步推进在研临床产品研发，争取实现2~3个产品NDA",
+      "source_page": 44,
+      "source_quote": "稳步推进在研临床产品的研发进展，争取实现2~3 个产品NDA",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212711809"
+    },
+    {
+      "target_type": "数值",
+      "topic": "创新产品IND申报目标",
+      "plan_summary": "稳步推进在研临床产品研发，争取申报4~5个创新产品IND",
+      "source_page": 44,
+      "source_quote": "争取申报4~5 个创新产品IND，为持续发展增强产品储备的厚度。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212711809"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "创新药循证医学推广与商业化",
+      "plan_summary": "加强创新药物循证医学推广和销售，提升商业化能力和新产品市场占有率",
+      "source_page": 44,
+      "source_quote": "加强创新药物循证医学推广和销售。理解市场规律，用发展的眼光来看待趋势，提升商业化能力；",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212711809"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "仿制药带量采购与市占率提升",
+      "plan_summary": "积极参与国家带量采购并争取产品中标，提升仿制药市场占有率",
+      "source_page": 44,
+      "source_quote": "积极参与国家带量采购，全力争取产品中标，提升产品市场占有率",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212711809"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "器械板块引战与海外研发融资",
+      "plan_summary": "器械板块引入战略投资者，美国信立泰通过海外融资支持全球创新产品研发",
+      "source_page": 44,
+      "source_quote": "资本市场方面，器械板块引入战略投资者；美国信立泰亦将通过海外融资来支持全球创新产品的研发。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212711809"
+    },
+    {
+      "target_type": "数值",
+      "topic": "创新产品NDA目标",
+      "plan_summary": "稳步推进在研临床产品研发，争取实现2个产品NDA",
+      "source_page": 43,
+      "source_quote": "稳步推进在研临床产品的研发进展，争取实现2 个产品NDA",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216245817"
+    },
+    {
+      "target_type": "数值",
+      "topic": "创新产品IND申报目标",
+      "plan_summary": "稳步推进在研临床产品研发，争取申报3个创新产品IND",
+      "source_page": 43,
+      "source_quote": "争取申报3 个创新产品IND，为持续发展增强产品储备的厚度。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216245817"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "小核酸研发平台搭建",
+      "plan_summary": "在强化研发创新的同时搭建小核酸研发平台",
+      "source_page": 43,
+      "source_quote": "同时，搭建小核酸研发平台。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216245817"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "创新药商业化推广",
+      "plan_summary": "提高已上市新产品市场占有率，做好新上市产品推广策略及生命周期管理",
+      "source_page": 43,
+      "source_quote": "已上市的产品要不断提高新产品的市场占有率，新上市的产品做好推广策略，做好产品生命周期管理。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216245817"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "仿制药参与国家集采",
+      "plan_summary": "积极参与国家带量采购争取中标，提升仿制药市场占有率",
+      "source_page": 43,
+      "source_quote": "积极参与国家带量采购，全力争取产品中标，提升产品市场占有率",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216245817"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "器械板块启动IPO申报",
+      "plan_summary": "器械板块启动IPO申报并接受审核",
+      "source_page": 43,
+      "source_quote": "资本市场方面，器械板块启动IPO 申报，接受审核；",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216245817"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "美国信立泰海外融资",
+      "plan_summary": "美国信立泰根据临床成果择机开展海外融资支持全球创新药研发",
+      "source_page": 43,
+      "source_quote": "美国信立泰根据创新产品的临床阶段成果，择机通过海外融资来支持全球创新产品的研发。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216245817"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "重点产品研发与小核酸平台建设",
+      "plan_summary": "加快重点产品研发推进并提升立项质量，完善小核酸技术平台建设",
+      "source_page": 43,
+      "source_quote": "加快重点产品研发推进速度；遵循科学发展规律，提升立项质量，为持续发展增强产品储备的厚度。同时，完善小核酸技术平台建设",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219404372"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "创新药物商业化推广",
+      "plan_summary": "做好新产品推广策略，不断提高市场占有率并完善产品生命周期管理",
+      "source_page": 43,
+      "source_quote": "在新的形势下，做好新产品推广策略，不断提高市场占有率，完善产品生命周期管理。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219404372"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "仿制药带量采购与市占率提升",
+      "plan_summary": "积极参与国家带量采购争取产品中标，提升仿制药品市场占有率",
+      "source_page": 43,
+      "source_quote": "积极参与国家带量采购，全力争取产品中标，提升产品市场占有率",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219404372"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "优秀人才引进与团队建设",
+      "plan_summary": "引入优秀人才，进一步增强团队实力并营造创新探索环境",
+      "source_page": 43,
+      "source_quote": "引入优秀人才，进一步增强团队实力，提升奋斗者意识。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219404372"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "关键技术攻关与新产品商业化",
+      "plan_summary": "加大研发关键技术攻关力度，深化新产品商业化布局并提升渗透率",
+      "source_page": 45,
+      "source_quote": "公司将持续深耕核心业务领域，在研发创新层面加大关键技术攻关力度，同时深化新产品商业化布局，提升产品渗透率。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222946959"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "精益生产与经营效率提升",
+      "plan_summary": "优化精益生产流程、完善部门协同与人才激励机制以提升经营效率",
+      "source_page": 45,
+      "source_quote": "内部管理方面，通过精益生产流程优化、部门协同机制完善及人才激励机制创新，推动经营效率提升。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222946959"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "创新产品出海推进",
+      "plan_summary": "自2025年起加快推进创新产品出海进程",
+      "source_page": 45,
+      "source_quote": "2025 年起，公司将加快推进创新产品出海进程。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1222946959"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "CKM慢病领域创新产品商业化",
+      "plan_summary": "持续深耕CKM慢病治疗领域并全力推进创新产品商业化进程",
+      "source_page": 35,
+      "source_quote": "公司将持续深耕CKM 慢病治疗领域，全力推进创新产品商业化进程，驱动公司高质量发展。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225130579"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "海外授权与国际多中心临床",
+      "plan_summary": "多渠道加快推进创新药海外授权及国际多中心临床研究进程",
+      "source_page": 35,
+      "source_quote": "推进创新研发体系建设和全球化布局，多渠道加快推进海外授权进程和创新药国际多中心临床研究进程。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225130579"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "精益运营与供应链优化",
+      "plan_summary": "深化精益运营与供应链优化以推动经营效率提升",
+      "source_page": 35,
+      "source_quote": "同时深化精益运营与供应链优化，推动经营效率提升。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225130579"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "品牌建设与慢病管理服务",
+      "plan_summary": "着力打造中国高血压用药品牌并助力构建慢病管理服务体系",
+      "source_page": 35,
+      "source_quote": "着力打造中国高血压用药第一品牌、助力构建完善的慢病管理服务体系，强化核心产品全维度壁垒建设",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225130579"
+    },
+    {
+      "target_type": "可验事项",
+      "topic": "筹划H股挂牌上市",
+      "plan_summary": "积极筹划发行境外上市外资股（H股）并申请在香港联交所挂牌上市",
+      "source_page": 35,
+      "source_quote": "此外，公司正在积极筹划发行境外上市外资股（H 股）股票并申请在香港联交所挂牌上市",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225130579"
+    }
+  ]
+}

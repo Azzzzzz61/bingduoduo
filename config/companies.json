@@ -2068,6 +2068,166 @@
       "exchange": "sse",
       "market": "A股",
       "listed_date": "2006-12-01"
+    },
+    {
+      "code": "000798",
+      "name": "中水渔业",
+      "org_id": "gssz0000798",
+      "exchange": "szse",
+      "market": "A股",
+      "listed_date": "1998-02-12"
+    },
+    {
+      "code": "605086",
+      "name": "龙高股份",
+      "org_id": "9900041409",
+      "exchange": "sse",
+      "market": "A股",
+      "listed_date": "2021-04-16"
+    },
+    {
+      "code": "300577",
+      "name": "开润股份",
+      "org_id": "9900030575",
+      "exchange": "szse",
+      "market": "A股",
+      "listed_date": "2016-12-21"
+    },
+    {
+      "code": "000910",
+      "name": "大亚圣象",
+      "org_id": "gssz0000910",
+      "exchange": "szse",
+      "market": "A股",
+      "listed_date": "1999-06-30"
+    },
+    {
+      "code": "002191",
+      "name": "劲嘉股份",
+      "org_id": "9900003910",
+      "exchange": "szse",
+      "market": "A股",
+      "listed_date": "2007-12-05"
+    },
+    {
+      "code": "300424",
+      "name": "航新科技",
+      "org_id": "9900023797",
+      "exchange": "szse",
+      "market": "A股",
+      "listed_date": "2015-04-22"
+    },
+    {
+      "code": "002930",
+      "name": "宏川智慧",
+      "org_id": "gfbj0834337",
+      "exchange": "szse",
+      "market": "A股",
+      "listed_date": "2018-03-28"
+    },
+    {
+      "code": "002186",
+      "name": "全聚德",
+      "org_id": "9900003863",
+      "exchange": "szse",
+      "market": "A股",
+      "listed_date": "2007-11-20"
+    },
+    {
+      "code": "000504",
+      "name": "南华生物",
+      "org_id": "gssz0000504",
+      "exchange": "szse",
+      "market": "A股",
+      "listed_date": "1992-12-08"
+    },
+    {
+      "code": "603466",
+      "name": "风语筑",
+      "org_id": "9900033216",
+      "exchange": "sse",
+      "market": "A股",
+      "listed_date": "2017-10-20"
+    },
+    {
+      "code": "002858",
+      "name": "力盛体育",
+      "org_id": "9900029827",
+      "exchange": "szse",
+      "market": "A股",
+      "listed_date": "2017-03-24"
+    },
+    {
+      "code": "002493",
+      "name": "荣盛石化",
+      "org_id": "9900015502",
+      "exchange": "szse",
+      "market": "A股",
+      "listed_date": "2010-11-02"
+    },
+    {
+      "code": "600160",
+      "name": "巨化股份",
+      "org_id": "gssh0600160",
+      "exchange": "sse",
+      "market": "A股",
+      "listed_date": "1998-06-26"
+    },
+    {
+      "code": "000630",
+      "name": "铜陵有色",
+      "org_id": "gssz0000630",
+      "exchange": "szse",
+      "market": "A股",
+      "listed_date": "1996-11-20"
+    },
+    {
+      "code": "600549",
+      "name": "厦门钨业",
+      "org_id": "gssh0600549",
+      "exchange": "sse",
+      "market": "A股",
+      "listed_date": "2002-11-07"
+    },
+    {
+      "code": "002916",
+      "name": "深南电路",
+      "org_id": "9900022488",
+      "exchange": "szse",
+      "market": "A股",
+      "listed_date": "2017-12-13"
+    },
+    {
+      "code": "600183",
+      "name": "生益科技",
+      "org_id": "gssh0600183",
+      "exchange": "sse",
+      "market": "A股",
+      "listed_date": "1998-10-28"
+    },
+    {
+      "code": "601698",
+      "name": "中国卫通",
+      "org_id": "9900036546",
+      "exchange": "sse",
+      "market": "A股",
+      "listed_date": "2019-06-28"
+    },
+    {
+      "code": "002294",
+      "name": "信立泰",
+      "org_id": "9900008010",
+      "exchange": "szse",
+      "market": "A股",
+      "listed_date": "2009-09-10"
+    },
+    {
+      "code": "002080",
+      "name": "中材科技",
+      "org_id": "9900001282",
+      "exchange": "szse",
+      "market": "A股",
+      "listed_date": "2006-11-20"
     }
   ]
 }

@@ -1,0 +1,259 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "code": "002858",
+    "name": "力盛体育"
+  },
+  "plans": [
+    {
+      "target_type": "方向表述",
+      "topic": "全民健身平台与运动银行建设",
+      "plan_summary": "推进全民健身平台建设，打造运动银行运动数字化服务能力",
+      "source_page": 39,
+      "source_quote": "重点包括打造“运动银行”运动数字化服务能力，为城市和企事业单位提供运动数字化服务工具和平台",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212840883"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "新能源车体育赛事IP研发",
+      "plan_summary": "在提升现有赛事品质的同时着力研发适合新能源车参赛的新赛事IP",
+      "source_page": 39,
+      "source_quote": "尤其是随着新能源车市场的爆发，着力研发适合新能源车参赛的赛事。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212840883"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "赛卡联盟场馆门店拓展",
+      "plan_summary": "持续拓展以赛卡联盟为主的体育场馆新店并改善客户体验，实现个人客户平台化",
+      "source_page": 39,
+      "source_quote": "持续以“赛卡联盟”为主的体育场馆门店的新店拓展以及持续改善客户体验，实现个人客户群体的全面平台化。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212840883"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "数字化体育教育产品推广",
+      "plan_summary": "深耕体育教育行业，着力推广AI体育课、智能体育教室等产品和服务",
+      "source_page": 39,
+      "source_quote": "深耕体育教育行业，着力推广AI体育课、智能体育教室等产品和服务。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212840883"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "内部流程优化与降本增效",
+      "plan_summary": "开展各业务板块效能管理，优化内部流程提升效率并降低成本",
+      "source_page": 39,
+      "source_quote": "公司将开展各业务板块的效能管理，通过不断复盘纠正和改善工作中存在的问题，从而提升公司的管理效率和服务水平，降低成本，增强公司的核心竞争力。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212840883"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "人才队伍建设",
+      "plan_summary": "完善优化绩效考评、培训及薪酬激励体系以加强人才队伍建设",
+      "source_page": 39,
+      "source_quote": "公司将通过完善和优化员工绩效考评体系、员工培训体系、薪酬激励体系等方式做好人才队伍建设，保持团队活力。",
+      "report_year": 2021,
+      "planning_year": 2022,
+      "report_id": "1212840883"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "数字体育双轮驱动发展",
+      "plan_summary": "2023年深入布局全民健身与体育教育领域，以双轮驱动模式发展数字体育业务",
+      "source_page": 42,
+      "source_quote": "2023 年公司继续深入布局“全民健身”与“体育教育”领域，以双轮驱动模式大力发展数字体育业务。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216459214"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "体育中考测评系统研发测试",
+      "plan_summary": "积极推进与地方教育主管部门合作开展体育中考测评系统研发与测试",
+      "source_page": 43,
+      "source_quote": "同时，积极推进与地方教育主管部门就体育中考测评系统的研发及测试，为地市考试院或招考办体育考评办法研究提供区域化AI 技术支持。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216459214"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "新赛事IP体系研发丰富",
+      "plan_summary": "2023年着力研发上海360耐力赛、长三角赛车嘉年华等新赛事IP",
+      "source_page": 43,
+      "source_quote": "2023 年公司着力研发符合当下体育市场需求的新赛事IP，如“上海360 耐力赛”、“长三角赛车嘉年华”、“方程式公开挑战赛OFC”、以及卡丁车“CKC＆赛卡联盟超级联赛”等，不断丰富公司赛事IP 体系。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216459214"
+    },
+    {
+      "target_type": "数值",
+      "topic": "赛卡联盟门店扩张目标",
+      "plan_summary": "2023年“赛卡联盟”计划在全国范围内新开10家门店，并提高RACEBY平台市占率",
+      "source_page": 43,
+      "source_quote": "2023 年“赛卡联盟”计划在全国范围内新开10 家门店，并不断提高RACEBY 生态平台市场占有率。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216459214"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "人工智能健康大平台建设",
+      "plan_summary": "2023年推动“人工智能健康大平台”项目建设，挖掘分析运动消费用户数据",
+      "source_page": 43,
+      "source_quote": "2023 年公司计划推动“人工智能健康大平台”项目的建设，利用人工智能技术赋能实现对运动消费用户数据的深度挖掘和分析",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216459214"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "VR直播平台建设",
+      "plan_summary": "2023年进一步探索VR直播业务，推动赛车赛事VR直播平台建设",
+      "source_page": 43,
+      "source_quote": "2023 年公司将在此基础上进一步探索VR 直播业务，推动赛车赛事的VR 直播平台建设",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216459214"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "体育产业上下游投资布局",
+      "plan_summary": "关注体育产业上下游寻找优质企业，通过投资赋能公司业务和战略布局",
+      "source_page": 43,
+      "source_quote": "持续关注体育产业上下游领域，寻找“体育+”领域内有发展潜力的优质企业，把握投资机会赋能公司业务、推进公司战略布局。",
+      "report_year": 2022,
+      "planning_year": 2023,
+      "report_id": "1216459214"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "海外赛事与新兴运动IP拓展",
+      "plan_summary": "拓展亚洲中东及澳大利亚海外顶级赛事，加快启动高尔夫、马拉松及新兴时尚运动方向",
+      "source_page": 45,
+      "source_quote": "继续拓展公司在亚洲中东地区、澳大利亚等海外国际顶级赛事，推动加快启动商业化程度较高的高尔夫运动产业、马拉松运动产业及新兴时尚运动产业方向。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219831177"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "空间业务IP化与坪效提升",
+      "plan_summary": "根据空间特征匹配IP入驻，提升空间品牌与坪效并实现空间业务IP化",
+      "source_page": 45,
+      "source_quote": "根据空间的特征，匹配IP 入驻，提升空间品牌与空间坪效，实现空间业务IP 化。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219831177"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "数字化场景落地与数据确权",
+      "plan_summary": "推动运动数据多场景应用落地，持续推进数据确权与数字资产价值认定工作",
+      "source_page": 46,
+      "source_quote": "推动运动数据在全民健身、体育教育、健康管理等领域的应用落地，进一步丰富数字化业务应用场景，重视数据要素的价值，持续推动数据确权与数字资产的价值认定相关工作。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219831177"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "体育加AI产业融合创新",
+      "plan_summary": "拥抱人工智能、大数据与物联网技术，加快形成体育+新质生产力",
+      "source_page": 46,
+      "source_quote": "积极拥抱人工智能、大数据、物联网等新一代信息技术，加速形成体育产业与人工智能、数字经济多元融合发展的新质生产力",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219831177"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "组织架构与决策效能优化",
+      "plan_summary": "进一步优化组织结构和管理机制，缩短决策周期并提升组织效能",
+      "source_page": 46,
+      "source_quote": "持续完善与公司当下发展需求相匹配的管理机制，优化决策周期，提升组织效能。",
+      "report_year": 2023,
+      "planning_year": 2024,
+      "report_id": "1219831177"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "高尔夫马拉松等新IP开发",
+      "plan_summary": "深化IP战略布局，聚焦高尔夫、马拉松及新兴时尚运动加速新IP资源开发",
+      "source_page": 51,
+      "source_quote": "深化IP 战略布局，重点聚焦市场化程度较高的高尔夫、马拉松及新兴时尚运动产业，加速推进新IP 资源开发。",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223245046"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "空间业务数字化升级与平台合作",
+      "plan_summary": "深化本地生活领域空间管理数字化升级，强化平台合作提升空间流量与转化效率",
+      "source_page": 51,
+      "source_quote": "深化本地生活领域的空间管理数字化升级，强化平台合作，通过数据共享与联合营销提升空间流量及转化效率；",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223245046"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "组织优化与双轨激励模式",
+      "plan_summary": "优化组织管理层级，推行“核心员工持股+超额利润分享”双轨激励模式",
+      "source_page": 51,
+      "source_quote": "推行“核心员工持股+超额利润分享”的双轨激励模式，增强团队凝聚力，充分激发创新活力推动业绩持续突破",
+      "report_year": 2024,
+      "planning_year": 2025,
+      "report_id": "1223245046"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "高尔夫与汽车赛事双IP矩阵",
+      "plan_summary": "以IP价值深化与国际化跃升为核心，推动高尔夫与汽车赛事双IP矩阵高质量发展",
+      "source_page": 49,
+      "source_quote": "以“IP 价值深化”与“国际化跃升”为核心目标，推动高尔夫与汽车赛事双IP 矩阵高质量发展。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225232760"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "IP版权及文化衍生品拓展",
+      "plan_summary": "联合平台合作推动流量变现，开拓IP版权及文化衍生品业务",
+      "source_page": 49,
+      "source_quote": "联合平台合作推动流量变现，开拓IP 版权及文化衍生品业务。",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225232760"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "空间业务本地生活联合会员",
+      "plan_summary": "强化本地生活平台合作，推动数据洞察共创与会员体系互通，共建联合会员中心",
+      "source_page": 49,
+      "source_quote": "将基础的数据共享与联合营销升维至“数据洞察共创”与“会员体系互通”，通过共建联合会员中心深化精准营销；",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225232760"
+    },
+    {
+      "target_type": "方向表述",
+      "topic": "品宣与执行中台平台建设",
+      "plan_summary": "优化组织结构与资源配置，构建以品宣与执行“中台”为核心的新型能力平台",
+      "source_page": 49,
+      "source_quote": "进一步优化组织结构与资源配置，着力构建以品宣与执行“中台”为核心的新型能力平台",
+      "report_year": 2025,
+      "planning_year": 2026,
+      "report_id": "1225232760"
+    }
+  ]
+}
